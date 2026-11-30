@@ -21,6 +21,11 @@
   dataframe and `y` a numpy array. Random subsamples of pandas and polars
   objects now contain different rows than before.
   [#2470](https://github.com/skrub-data/skrub/pull/2470) by [Toma Stefan Ionescu](https://github.com/tomaionescu).
+- [`choose_float()`](reference/generated/skrub.choose_floathtml.md#skrub.choose_float) and [`choose_int()`](reference/generated/skrub.choose_inthtml.md#skrub.choose_int) with `n_steps` are now sampled
+  on their grid of `n_steps` values when the choices are made by optuna
+  (`backend="optuna"` or `make_learner(choose=trial)`). Previously the
+  grid was ignored and any value in the range could be sampled.
+  [#2473](https://github.com/skrub-data/skrub/pull/2473) by [Toma Stefan Ionescu](https://github.com/tomaionescu).
 
 ### Deprecations
 

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**04:26.244** total execution time for 3 files **from auto_examples/01_encoding**:
+**03:38.903** total execution time for 3 files **from auto_examples/01_encoding**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_01_encoding_0020_text_with_string_encoders.py` (``0020_text_with_string_encoders.py``)
-     - 03:15.529
-     - 898.9
+     - 02:36.318
+     - 865.2
    * - :ref:`sphx_glr_auto_examples_01_encoding_0010_encodings.py` (``0010_encodings.py``)
-     - 00:57.186
-     - 564.3
+     - 00:50.964
+     - 579.8
    * - :ref:`sphx_glr_auto_examples_01_encoding_0030_datetime_encoder.py` (``0030_datetime_encoder.py``)
-     - 00:13.528
-     - 560.8
+     - 00:11.621
+     - 576.1
