@@ -17,6 +17,23 @@ Examples
 
 .. raw:: html
 
+    <div class="sphx-glr-thumbcontainer" tooltip="The |TableReport| gives an interactive overview of a dataframe: a preview of its rows, summary statistics for each column, plots of their distributions, and the associations between columns. In this example, we go through its features on the employee salaries dataset.">
+
+.. only:: html
+
+  .. image:: /auto_examples/images/thumb/sphx_glr_0000_table_report_thumb.svg
+    :alt:
+
+  :doc:`/auto_examples/0000_table_report`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Exploring a dataframe with the TableReport</div>
+    </div>
+
+
+.. raw:: html
+
     <div class="sphx-glr-thumbcontainer" tooltip=" .. |ApplyToCols| replace:: ApplyToCols .. |StringEncoder| replace:: StringEncoder .. |SelectCols| replace:: SelectCols .. |DropCols| replace:: DropCols .. |TableVectorizer| replace:: TableVectorizer .. |OrdinalEncoder| replace:: OrdinalEncoder .. |PCA| replace:: PCA .. |Pipeline| replace:: Pipeline .. |ColumnTransformer| replace:: ColumnTransformer">
 
 .. only:: html
@@ -93,6 +110,7 @@ Examples
 .. toctree::
    :hidden:
 
+   /auto_examples/0000_table_report
    /auto_examples/0010_apply_to_cols
    /auto_examples/0100_squashing_scaler
    /auto_examples/0110_session_encoder

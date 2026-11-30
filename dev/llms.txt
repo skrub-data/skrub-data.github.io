@@ -210,6 +210,7 @@
 - [make_retail_events](https://skrub-data.org/stable/_sources/reference/generated/skrub.datasets.make_retail_events.md)
 - [TableReport JSON schema](https://skrub-data.org/stable/_sources/reference/table_report_json_schema.md)
 - [Examples](https://skrub-data.org/stable/_sources/auto_examples/index.md)
+- [Exploring a dataframe with the TableReport](https://skrub-data.org/stable/_sources/auto_examples/0000_table_report.md)
 - [Hands-On with Column Selection and Transformers](https://skrub-data.org/stable/_sources/auto_examples/0010_apply_to_cols.md)
 - [SquashingScaler: Robust numerical preprocessing for neural networks](https://skrub-data.org/stable/_sources/auto_examples/0100_squashing_scaler.md)
 - [Sessions in time-based data: Predicting user purchases with the SessionEncoder](https://skrub-data.org/stable/_sources/auto_examples/0110_session_encoder.md)
