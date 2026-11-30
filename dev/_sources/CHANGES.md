@@ -8,6 +8,12 @@
 
 ### Changes
 
+- [`TableVectorizer`](reference/generated/skrub.TableVectorizerhtml.md#skrub.TableVectorizer) now warns when the input contains columns with a
+  `"geometry"` dtype, such as GeoPandas geometry columns. These columns are
+  still encoded as strings unless they are handled with
+  `specific_transformers` or dropped.
+  [#2374](https://github.com/skrub-data/skrub/pull/2374) by [Oscar-man-shrestha](https://github.com/Oscar-man-shrestha).
+
 ### Bugfixes
 
 - [`choose_int()`](reference/generated/skrub.choose_inthtml.md#skrub.choose_int) now samples every integer in the range uniformly during

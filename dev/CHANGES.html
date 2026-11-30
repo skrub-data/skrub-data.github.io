@@ -10,10 +10,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://skrub-data.github.io/stable/CHANGES.html" />
 <meta property="og:site_name" content="skrub" />
-<meta property="og:description" content="Ongoing Development: New Features: Changes: Bugfixes: choose_int() now samples every integer in the range uniformly during randomized hyperparameter search when low is negative. Previously low was ..." />
+<meta property="og:description" content="Ongoing Development: New Features: Changes: TableVectorizer now warns when the input contains columns with a&quot;geometry&quot; dtype, such as GeoPandas geometry columns. These columns are still e..." />
 <meta property="og:image" content="https://skrub-data.github.io/stable/_static/skrub.svg" />
 <meta property="og:image:alt" content="skrub" />
-<meta name="description" content="Ongoing Development: New Features: Changes: Bugfixes: choose_int() now samples every integer in the range uniformly during randomized hyperparameter search when low is negative. Previously low was ..." />
+<meta name="description" content="Ongoing Development: New Features: Changes: TableVectorizer now warns when the input contains columns with a&quot;geometry&quot; dtype, such as GeoPandas geometry columns. These columns are still e..." />
 
     <title>Release history &#8212; skrub</title>
   
@@ -597,6 +597,13 @@
 </section>
 <section id="id1">
 <h3>Changes<a class="headerlink" href="#id1" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><a class="reference internal" href="reference/generated/skrub.TableVectorizer.html#skrub.TableVectorizer" title="skrub.TableVectorizer"><code class="xref py py-class docutils literal notranslate"><span class="pre">TableVectorizer</span></code></a> now warns when the input contains columns with a
+<code class="docutils literal notranslate"><span class="pre">&quot;geometry&quot;</span></code> dtype, such as GeoPandas geometry columns. These columns are
+still encoded as strings unless they are handled with
+<code class="docutils literal notranslate"><span class="pre">specific_transformers</span></code> or dropped.
+<a class="reference external" href="https://github.com/skrub-data/skrub/pull/2374">#2374</a> by <a class="reference external" href="https://github.com/Oscar-man-shrestha">Oscar-man-shrestha</a>.</p></li>
+</ul>
 </section>
 <section id="bugfixes">
 <h3>Bugfixes<a class="headerlink" href="#bugfixes" title="Link to this heading">#</a></h3>

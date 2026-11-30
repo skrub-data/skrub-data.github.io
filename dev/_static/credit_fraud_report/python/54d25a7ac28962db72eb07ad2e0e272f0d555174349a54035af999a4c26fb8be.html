@@ -59,6 +59,7 @@ pre[data-line]{position:relative;padding:1em 0 1em 3em}.line-highlight{position:
 
 <div class="code-scroll">
 <pre id="code-container" class="line-numbers" data-line=""><code class="language-python" id="code">import reprlib
+import warnings
 from collections import UserDict
 from collections.abc import Iterable
 
@@ -1044,6 +1045,7 @@ class TableVectorizer(TransformerMixin, SkrubBaseEstimator):
             The transformed input.
         &#34;&#34;&#34;
         self._check_specific_columns()
+        self._warn_geometry_columns(X)
         self._make_pipeline()
         output = self._pipeline.fit_transform(X, y=y)
         self.all_outputs_ = sbd.column_names(output)
@@ -1097,6 +1099,28 @@ class TableVectorizer(TransformerMixin, SkrubBaseEstimator):
                     )
             specific_columns.update(dict.fromkeys(cols, i))
         self._specific_columns = list(specific_columns.keys())
+
+    def _warn_geometry_columns(self, X):
+        # Check the dtype name rather than isinstance so that geopandas does
+        # not need to be imported.
+        if not (sbd.is_dataframe(X) and sbd.is_pandas(X)):
+            return
+        geometry_columns = [
+            sbd.name(col)
+            for col in sbd.to_column_list(X)
+            if sbd.dtype(col).name == &#34;geometry&#34;
+            and sbd.name(col) not in self._specific_columns
+        ]
+        if geometry_columns:
+            warnings.warn(
+                f&#34;The columns {geometry_columns} have a &#39;geometry&#39; dtype and &#34;
+                &#34;probably contain geometries, for example from GeoPandas. The &#34;
+                &#34;TableVectorizer treats these values as strings rather than using &#34;
+                &#34;their spatial information, which is unlikely to be useful. Consider &#34;
+                &#34;encoding them yourself, for example by extracting coordinates, &#34;
+                &#34;and passing them to &#39;specific_transformers&#39;, or dropping them.&#34;,
+                UserWarning,
+            )
 
     def _make_pipeline(self):
         def add_step(steps, transformer, cols, allow_reject=False):
