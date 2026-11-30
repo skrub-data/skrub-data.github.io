@@ -761,6 +761,13 @@ longer count <code class="docutils literal notranslate"><span class="pre">NaN</s
 dataframes. <code class="docutils literal notranslate"><span class="pre">NaN</span></code> is already counted as a missing value there, so the
 number of distinct values was off by one and differed from pandas.
 <a class="reference external" href="https://github.com/skrub-data/skrub/pull/2417">#2417</a> by <a class="reference external" href="https://github.com/JoeyTan21">Joey Tan</a>.</p></li>
+<li><p><a class="reference internal" href="reference/generated/skrub.ToDatetime.html#skrub.ToDatetime" title="skrub.ToDatetime"><code class="xref py py-class docutils literal notranslate"><span class="pre">ToDatetime</span></code></a> (and therefore <a class="reference internal" href="reference/generated/skrub.TableVectorizer.html#skrub.TableVectorizer" title="skrub.TableVectorizer"><code class="xref py py-class docutils literal notranslate"><span class="pre">TableVectorizer</span></code></a>, <a class="reference internal" href="reference/generated/skrub.Cleaner.html#skrub.Cleaner" title="skrub.Cleaner"><code class="xref py py-class docutils literal notranslate"><span class="pre">Cleaner</span></code></a>
+and <a class="reference internal" href="reference/generated/skrub.to_datetime.html#skrub.to_datetime" title="skrub.to_datetime"><code class="xref py py-func docutils literal notranslate"><span class="pre">to_datetime()</span></code></a>) now parses string columns of polars dataframes that
+use the <code class="docutils literal notranslate"><span class="pre">Z</span></code> suffix for UTC (e.g. <code class="docutils literal notranslate"><span class="pre">&quot;2020-01-01T10:00:00Z&quot;</span></code>) or offsets
+such as <code class="docutils literal notranslate"><span class="pre">+02</span></code>. Previously these columns were rejected, so the
+<a class="reference internal" href="reference/generated/skrub.TableVectorizer.html#skrub.TableVectorizer" title="skrub.TableVectorizer"><code class="xref py py-class docutils literal notranslate"><span class="pre">TableVectorizer</span></code></a> encoded them as categories, whereas pandas parsed
+them.
+<a class="reference external" href="https://github.com/skrub-data/skrub/pull/2456">#2456</a> by <a class="reference external" href="https://github.com/tushar-mahalya">Tushar Sharma</a>.</p></li>
 </ul>
 </section>
 <section id="id6">

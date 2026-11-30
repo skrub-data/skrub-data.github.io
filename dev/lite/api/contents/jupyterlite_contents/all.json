@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-11-30T08:52:42.520146Z",
+      "created": "2026-11-30T09:02:56.113374Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-30T08:52:42.520146Z",
+      "last_modified": "2026-11-30T09:02:56.113374Z",
       "mimetype": null,
       "name": "auto_examples",
       "path": "jupyterlite_contents/auto_examples",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-11-30T08:52:42.522931Z",
+      "created": "2026-11-30T09:02:56.116654Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-30T08:52:42.522931Z",
+      "last_modified": "2026-11-30T09:02:56.116654Z",
       "mimetype": null,
       "name": "auto_tutorials",
       "path": "jupyterlite_contents/auto_tutorials",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-11-30T08:52:42.522091Z",
+  "created": "2026-11-30T09:02:56.115693Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-11-30T08:52:42.522091Z",
+  "last_modified": "2026-11-30T09:02:56.115693Z",
   "mimetype": null,
   "name": "jupyterlite_contents",
   "path": "jupyterlite_contents",

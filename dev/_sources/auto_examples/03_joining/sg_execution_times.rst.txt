@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**04:38.914** total execution time for 5 files **from auto_examples/03_joining**:
+**03:58.956** total execution time for 5 files **from auto_examples/03_joining**:
 
 .. container::
 
@@ -33,17 +33,17 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_03_joining_0070_join_aggregation.py` (``0070_join_aggregation.py``)
-     - 03:13.627
-     - 1008.9
+     - 02:28.543
+     - 1013.7
    * - :ref:`sphx_glr_auto_examples_03_joining_0040_fuzzy_joining.py` (``0040_fuzzy_joining.py``)
-     - 00:37.834
-     - 580.2
+     - 00:39.532
+     - 596.3
    * - :ref:`sphx_glr_auto_examples_03_joining_0060_multiple_key_join.py` (``0060_multiple_key_join.py``)
-     - 00:23.536
-     - 1144.3
+     - 00:26.452
+     - 1147.1
    * - :ref:`sphx_glr_auto_examples_03_joining_0080_interpolation_join.py` (``0080_interpolation_join.py``)
-     - 00:18.314
-     - 591.3
+     - 00:18.653
+     - 577.0
    * - :ref:`sphx_glr_auto_examples_03_joining_0050_deduplication.py` (``0050_deduplication.py``)
-     - 00:05.604
-     - 572.9
+     - 00:05.776
+     - 575.8

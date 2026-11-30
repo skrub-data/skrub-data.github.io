@@ -162,6 +162,13 @@
   dataframes. `NaN` is already counted as a missing value there, so the
   number of distinct values was off by one and differed from pandas.
   [#2417](https://github.com/skrub-data/skrub/pull/2417) by [Joey Tan](https://github.com/JoeyTan21).
+- [`ToDatetime`](reference/generated/skrub.ToDatetimehtml.md#skrub.ToDatetime) (and therefore [`TableVectorizer`](reference/generated/skrub.TableVectorizerhtml.md#skrub.TableVectorizer), [`Cleaner`](reference/generated/skrub.Cleanerhtml.md#skrub.Cleaner)
+  and [`to_datetime()`](reference/generated/skrub.to_datetimehtml.md#skrub.to_datetime)) now parses string columns of polars dataframes that
+  use the `Z` suffix for UTC (e.g. `"2020-01-01T10:00:00Z"`) or offsets
+  such as `+02`. Previously these columns were rejected, so the
+  [`TableVectorizer`](reference/generated/skrub.TableVectorizerhtml.md#skrub.TableVectorizer) encoded them as categories, whereas pandas parsed
+  them.
+  [#2456](https://github.com/skrub-data/skrub/pull/2456) by [Tushar Sharma](https://github.com/tushar-mahalya).
 
 ### Deprecations
 
