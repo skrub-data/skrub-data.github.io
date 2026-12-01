@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-01T09:53:50.987497Z",
+      "created": "2026-12-01T11:28:18.261636Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-01T09:53:47.661627Z",
+      "last_modified": "2026-12-01T11:28:14.090031Z",
       "mimetype": null,
       "name": "0000_getting_started.ipynb",
       "path": "jupyterlite_contents/auto_tutorials/0000_getting_started.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-01T09:53:50.987910Z",
+      "created": "2026-12-01T11:28:18.262250Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-01T09:53:47.662627Z",
+      "last_modified": "2026-12-01T11:28:14.090829Z",
       "mimetype": null,
       "name": "1111_data_ops_quick_tour.ipynb",
       "path": "jupyterlite_contents/auto_tutorials/1111_data_ops_quick_tour.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-01T09:53:50.987679Z",
+  "created": "2026-12-01T11:28:18.262250Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-01T09:53:50.987679Z",
+  "last_modified": "2026-12-01T11:28:18.262250Z",
   "mimetype": null,
   "name": "auto_tutorials",
   "path": "jupyterlite_contents/auto_tutorials",
