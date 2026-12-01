@@ -148,8 +148,8 @@ whether the basket is fraudulent or not.
     </details>
     <strong><samp>Result:</samp></strong>
 
-    <div id="report_73fd186b-wrapper" hidden>
-        <template id="report_73fd186b-template">
+    <div id="report_2eaa2f1b-wrapper" hidden>
+        <template id="report_2eaa2f1b-template">
             <style>
              /*!
     Pure v3.0.0
@@ -1576,7 +1576,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="058e9f0a"
+                    id="2eab22b4"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -1606,7 +1606,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="c8e4b997"
+                    id="58cc71e6"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1640,7 +1640,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="b3e0aec5"
+                    id="e8e6b537"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1688,7 +1688,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="bb9a77b6"
+                    id="a0c0d30d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -1716,7 +1716,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="8b144366"
+                    id="083f5927"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1746,7 +1746,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="d5d42525"
+                    id="c5ab326d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1780,7 +1780,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="d96468d6"
+                    id="c6c3dd35"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -1808,7 +1808,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="1bb5d54b"
+                    id="7da5c21f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1838,7 +1838,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="cfe1d07c"
+                    id="47cfc70f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1872,7 +1872,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="5eae0651"
+                    id="c4e47d4f"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -1900,7 +1900,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="0d2882b0"
+                    id="76c116a2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1930,7 +1930,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="aee6faee"
+                    id="485949a3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1964,7 +1964,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="81650d05"
+                    id="d3c71bbd"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -1992,7 +1992,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="87078117"
+                    id="6e56eb09"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2022,7 +2022,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="48b07d69"
+                    id="bf2e5bef"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2056,7 +2056,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="3e22e9eb"
+                    id="007c4cbc"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2084,7 +2084,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="d28df72f"
+                    id="9505df8f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2114,7 +2114,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="89c8ec19"
+                    id="3f19b16b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2188,7 +2188,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="0ecc12a2"
+                    id="a6545f5d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2216,7 +2216,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="be5f6985"
+                    id="7cf07c1f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2246,7 +2246,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="722cb9c4"
+                    id="4c6d206c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2280,7 +2280,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="634c0a39"
+                    id="272d5a55"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2308,7 +2308,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="e4da4fc7"
+                    id="16a32815"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2338,7 +2338,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="e5dfebf0"
+                    id="4862118a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2372,7 +2372,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="aa9818b0"
+                    id="6e7b2845"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2400,7 +2400,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="1f7889e2"
+                    id="fc7c2d1a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2430,7 +2430,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="aa179107"
+                    id="8e532a92"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2464,7 +2464,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="f51e9cc4"
+                    id="72df0ab1"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2492,7 +2492,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="d44d7dfa"
+                    id="0161a15e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2522,7 +2522,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="3b5887b4"
+                    id="6dbfaa7a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2556,7 +2556,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <th
-                    id="ae058fb2"
+                    id="ce321e75"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2584,7 +2584,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="bcbeec12"
+                    id="2b1bd9cc"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2614,7 +2614,7 @@ whether the basket is fraudulent or not.
                 
                 
                     <td
-                    id="c9e6dd5f"
+                    id="06a2b632"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3303,7 +3303,7 @@ whether the basket is fraudulent or not.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_73fd186b">
+        <skrub-table-report class="report" id="report_2eaa2f1b">
         </skrub-table-report>
 
         <script type="module">
@@ -4407,7 +4407,7 @@ whether the basket is fraudulent or not.
         </script>
     </div>
 
-    <div id="report_73fd186b-wrapper-fallback">
+    <div id="report_2eaa2f1b-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -4418,8 +4418,8 @@ whether the basket is fraudulent or not.
     </div>
 
     <script>
-     document.getElementById("report_73fd186b-wrapper").removeAttribute("hidden");
-     document.getElementById("report_73fd186b-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_2eaa2f1b-wrapper").removeAttribute("hidden");
+     document.getElementById("report_2eaa2f1b-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     </div>
@@ -4495,8 +4495,8 @@ column.
     </details>
     <strong><samp>Result:</samp></strong>
 
-    <div id="report_87323fb9-wrapper" hidden>
-        <template id="report_87323fb9-template">
+    <div id="report_605e8d3d-wrapper" hidden>
+        <template id="report_605e8d3d-template">
             <style>
              /*!
     Pure v3.0.0
@@ -5923,7 +5923,7 @@ column.
                 
                 
                     <th
-                    id="1c82ebaf"
+                    id="f600182c"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -5953,7 +5953,7 @@ column.
                 
                 
                     <th
-                    id="a07f86a6"
+                    id="2ae17967"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -5987,7 +5987,7 @@ column.
                 
                 
                     <th
-                    id="b3518946"
+                    id="7a9011b2"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -6021,7 +6021,7 @@ column.
                 
                 
                     <th
-                    id="1d64c683"
+                    id="09e9c7bf"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -6055,7 +6055,7 @@ column.
                 
                 
                     <th
-                    id="db7d7c53"
+                    id="566ad323"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -6089,7 +6089,7 @@ column.
                 
                 
                     <th
-                    id="66161c7b"
+                    id="6a0d2f7c"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -6123,7 +6123,7 @@ column.
                 
                 
                     <th
-                    id="dbf86b03"
+                    id="3a60f6a7"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -6157,7 +6157,7 @@ column.
                 
                 
                     <th
-                    id="157a33a1"
+                    id="7a49db2b"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -6205,7 +6205,7 @@ column.
                 
                 
                     <th
-                    id="48d24a99"
+                    id="38251756"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -6233,7 +6233,7 @@ column.
                 
                 
                     <td
-                    id="f1517504"
+                    id="36feb245"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6263,7 +6263,7 @@ column.
                 
                 
                     <td
-                    id="1c880804"
+                    id="0669da0b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6293,7 +6293,7 @@ column.
                 
                 
                     <td
-                    id="405fa456"
+                    id="46818c62"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6323,7 +6323,7 @@ column.
                 
                 
                     <td
-                    id="a49c74cb"
+                    id="f37e3725"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6353,7 +6353,7 @@ column.
                 
                 
                     <td
-                    id="bddd04c7"
+                    id="2e64325a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6383,7 +6383,7 @@ column.
                 
                 
                     <td
-                    id="78872990"
+                    id="2e57a7bf"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6413,7 +6413,7 @@ column.
                 
                 
                     <td
-                    id="0e7e545e"
+                    id="e13c5fc8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6447,7 +6447,7 @@ column.
                 
                 
                     <th
-                    id="e7409a9e"
+                    id="9cec17ab"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -6475,7 +6475,7 @@ column.
                 
                 
                     <td
-                    id="1595a3f1"
+                    id="d0c7f8ae"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6505,7 +6505,7 @@ column.
                 
                 
                     <td
-                    id="cf510b40"
+                    id="2393115d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6535,7 +6535,7 @@ column.
                 
                 
                     <td
-                    id="376ab4b9"
+                    id="3c0516f4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6565,7 +6565,7 @@ column.
                 
                 
                     <td
-                    id="062e9b57"
+                    id="e145da3c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6595,7 +6595,7 @@ column.
                 
                 
                     <td
-                    id="c0ee5fdb"
+                    id="517cad83"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6625,7 +6625,7 @@ column.
                 
                 
                     <td
-                    id="24741f19"
+                    id="2fda8e16"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6655,7 +6655,7 @@ column.
                 
                 
                     <td
-                    id="c4ae4914"
+                    id="0dabaeb9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6689,7 +6689,7 @@ column.
                 
                 
                     <th
-                    id="b09116f3"
+                    id="a278dc58"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -6717,7 +6717,7 @@ column.
                 
                 
                     <td
-                    id="7142f0ed"
+                    id="bfc30e54"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6747,7 +6747,7 @@ column.
                 
                 
                     <td
-                    id="4883e2c0"
+                    id="202904af"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6777,7 +6777,7 @@ column.
                 
                 
                     <td
-                    id="f6f615f3"
+                    id="a21254c8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6807,7 +6807,7 @@ column.
                 
                 
                     <td
-                    id="daf6fed7"
+                    id="85d60a68"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6837,7 +6837,7 @@ column.
                 
                 
                     <td
-                    id="61e444e5"
+                    id="d75237c7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6867,7 +6867,7 @@ column.
                 
                 
                     <td
-                    id="2deb1275"
+                    id="bd0856e2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6897,7 +6897,7 @@ column.
                 
                 
                     <td
-                    id="3ea7b6b0"
+                    id="057372f7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6931,7 +6931,7 @@ column.
                 
                 
                     <th
-                    id="be8488ed"
+                    id="7ec1beef"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -6959,7 +6959,7 @@ column.
                 
                 
                     <td
-                    id="7f9310aa"
+                    id="0be02e24"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6989,7 +6989,7 @@ column.
                 
                 
                     <td
-                    id="a56217d4"
+                    id="5a2e049a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7019,7 +7019,7 @@ column.
                 
                 
                     <td
-                    id="63895437"
+                    id="517de696"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7049,7 +7049,7 @@ column.
                 
                 
                     <td
-                    id="461c8259"
+                    id="9b4667c4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7079,7 +7079,7 @@ column.
                 
                 
                     <td
-                    id="827115a9"
+                    id="366492e2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7109,7 +7109,7 @@ column.
                 
                 
                     <td
-                    id="95ea85d9"
+                    id="0d439f8a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7139,7 +7139,7 @@ column.
                 
                 
                     <td
-                    id="15ff13b6"
+                    id="6cf35c90"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7173,7 +7173,7 @@ column.
                 
                 
                     <th
-                    id="3378ea6e"
+                    id="6d5de428"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -7201,7 +7201,7 @@ column.
                 
                 
                     <td
-                    id="aaa720ba"
+                    id="0152f606"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7231,7 +7231,7 @@ column.
                 
                 
                     <td
-                    id="ee66c20f"
+                    id="b14a4c44"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7261,7 +7261,7 @@ column.
                 
                 
                     <td
-                    id="472c4e8b"
+                    id="99ad758f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7291,7 +7291,7 @@ column.
                 
                 
                     <td
-                    id="704c88f6"
+                    id="dd43d289"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7321,7 +7321,7 @@ column.
                 
                 
                     <td
-                    id="4dee3864"
+                    id="84b7e365"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7351,7 +7351,7 @@ column.
                 
                 
                     <td
-                    id="c65f2df5"
+                    id="d6674cda"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7381,7 +7381,7 @@ column.
                 
                 
                     <td
-                    id="38bdbbb4"
+                    id="80447f44"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7505,7 +7505,7 @@ column.
                 
                 
                     <th
-                    id="e6ea5f75"
+                    id="22358049"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -7533,7 +7533,7 @@ column.
                 
                 
                     <td
-                    id="066cf5d9"
+                    id="13660eab"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7563,7 +7563,7 @@ column.
                 
                 
                     <td
-                    id="78508bf9"
+                    id="8fb21e21"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7593,7 +7593,7 @@ column.
                 
                 
                     <td
-                    id="496083d9"
+                    id="4b8f43df"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7623,7 +7623,7 @@ column.
                 
                 
                     <td
-                    id="cc0e9240"
+                    id="0ab92a05"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7653,7 +7653,7 @@ column.
                 
                 
                     <td
-                    id="3332e568"
+                    id="debe6e04"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7683,7 +7683,7 @@ column.
                 
                 
                     <td
-                    id="d0b8caf1"
+                    id="26755c28"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7713,7 +7713,7 @@ column.
                 
                 
                     <td
-                    id="eb4f8db8"
+                    id="afa09b70"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7747,7 +7747,7 @@ column.
                 
                 
                     <th
-                    id="c89e31d8"
+                    id="6d09ed70"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -7775,7 +7775,7 @@ column.
                 
                 
                     <td
-                    id="13023d2e"
+                    id="050701bd"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7805,7 +7805,7 @@ column.
                 
                 
                     <td
-                    id="0e14bb8a"
+                    id="19639da1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7835,7 +7835,7 @@ column.
                 
                 
                     <td
-                    id="01d61ebd"
+                    id="b06a1022"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7865,7 +7865,7 @@ column.
                 
                 
                     <td
-                    id="8a042082"
+                    id="d74008a1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7895,7 +7895,7 @@ column.
                 
                 
                     <td
-                    id="df5e5eca"
+                    id="2f7960ca"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7925,7 +7925,7 @@ column.
                 
                 
                     <td
-                    id="9d0c587f"
+                    id="33b785bd"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7955,7 +7955,7 @@ column.
                 
                 
                     <td
-                    id="ab782959"
+                    id="a26eaa8c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7989,7 +7989,7 @@ column.
                 
                 
                     <th
-                    id="9a486a93"
+                    id="d4801509"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -8017,7 +8017,7 @@ column.
                 
                 
                     <td
-                    id="b5e61f70"
+                    id="4dafbd16"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8047,7 +8047,7 @@ column.
                 
                 
                     <td
-                    id="b655a7d7"
+                    id="b9faecc5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8077,7 +8077,7 @@ column.
                 
                 
                     <td
-                    id="19379a70"
+                    id="05d8a7e9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8107,7 +8107,7 @@ column.
                 
                 
                     <td
-                    id="06cc6a58"
+                    id="84b3a062"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8137,7 +8137,7 @@ column.
                 
                 
                     <td
-                    id="cb985048"
+                    id="db201da8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8167,7 +8167,7 @@ column.
                 
                 
                     <td
-                    id="d8d5f244"
+                    id="a67fdf90"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8197,7 +8197,7 @@ column.
                 
                 
                     <td
-                    id="38ff4d96"
+                    id="fac51870"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8231,7 +8231,7 @@ column.
                 
                 
                     <th
-                    id="4c6ce48e"
+                    id="e2f8e5ce"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -8259,7 +8259,7 @@ column.
                 
                 
                     <td
-                    id="4a4e0781"
+                    id="e550e793"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8289,7 +8289,7 @@ column.
                 
                 
                     <td
-                    id="a8ba180e"
+                    id="136f5118"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8319,7 +8319,7 @@ column.
                 
                 
                     <td
-                    id="6dc296c8"
+                    id="dc9426a9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8349,7 +8349,7 @@ column.
                 
                 
                     <td
-                    id="f236c72c"
+                    id="ff1704a1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8379,7 +8379,7 @@ column.
                 
                 
                     <td
-                    id="68f4409e"
+                    id="fb888da7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8409,7 +8409,7 @@ column.
                 
                 
                     <td
-                    id="a9d7a686"
+                    id="cb81b4e7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8439,7 +8439,7 @@ column.
                 
                 
                     <td
-                    id="7bcab901"
+                    id="30e4c29e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8473,7 +8473,7 @@ column.
                 
                 
                     <th
-                    id="d2418019"
+                    id="3e9c1466"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -8501,7 +8501,7 @@ column.
                 
                 
                     <td
-                    id="00f2023b"
+                    id="ea1104d5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8531,7 +8531,7 @@ column.
                 
                 
                     <td
-                    id="48143f6a"
+                    id="980321e2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8561,7 +8561,7 @@ column.
                 
                 
                     <td
-                    id="3d231acd"
+                    id="74641f2f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8591,7 +8591,7 @@ column.
                 
                 
                     <td
-                    id="f0090d90"
+                    id="80162eb0"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8621,7 +8621,7 @@ column.
                 
                 
                     <td
-                    id="8c844f59"
+                    id="5b1078ad"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8651,7 +8651,7 @@ column.
                 
                 
                     <td
-                    id="94e0341b"
+                    id="adb62264"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8681,7 +8681,7 @@ column.
                 
                 
                     <td
-                    id="a3983363"
+                    id="bd5d4028"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -9881,7 +9881,7 @@ column.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_87323fb9">
+        <skrub-table-report class="report" id="report_605e8d3d">
         </skrub-table-report>
 
         <script type="module">
@@ -10985,7 +10985,7 @@ column.
         </script>
     </div>
 
-    <div id="report_87323fb9-wrapper-fallback">
+    <div id="report_605e8d3d-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -10996,8 +10996,8 @@ column.
     </div>
 
     <script>
-     document.getElementById("report_87323fb9-wrapper").removeAttribute("hidden");
-     document.getElementById("report_87323fb9-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_605e8d3d-wrapper").removeAttribute("hidden");
+     document.getElementById("report_605e8d3d-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     </div>
@@ -11264,8 +11264,8 @@ amount for each kind of product in a basket:
     </details>
     <strong><samp>Result:</samp></strong>
 
-    <div id="report_297336ed-wrapper" hidden>
-        <template id="report_297336ed-template">
+    <div id="report_7fc5fe69-wrapper" hidden>
+        <template id="report_7fc5fe69-template">
             <style>
              /*!
     Pure v3.0.0
@@ -12692,7 +12692,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="28cb4e21"
+                    id="5ba583d2"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -12722,7 +12722,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="9609cc7b"
+                    id="99a83f14"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -12756,7 +12756,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="d2acd6d6"
+                    id="3ea4daf4"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -12790,7 +12790,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="2beecf92"
+                    id="23eecca8"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -12824,7 +12824,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="826d48c1"
+                    id="a718c718"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -12858,7 +12858,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="5f29129e"
+                    id="32e3cf80"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -12892,7 +12892,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="17884e21"
+                    id="16de2d32"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -12926,7 +12926,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="a001d99d"
+                    id="9e4a6b7a"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -12960,7 +12960,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="c6aab69e"
+                    id="f014c59b"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -13008,7 +13008,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="63b1489f"
+                    id="62adaa2d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -13036,7 +13036,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="d82cb78c"
+                    id="158d6edb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13066,7 +13066,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="dd34a487"
+                    id="065ad1cf"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13096,7 +13096,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="06338d58"
+                    id="36e5d641"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13126,7 +13126,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="5fc69e0c"
+                    id="4c88dbd2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13156,7 +13156,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="7e317380"
+                    id="9e308332"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13186,7 +13186,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="8d7abb16"
+                    id="895bd4c6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13216,7 +13216,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="ed1bddf3"
+                    id="594c6f79"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13246,7 +13246,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="1808cf3f"
+                    id="59646eaa"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13280,7 +13280,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="164c6b1a"
+                    id="245972e5"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -13308,7 +13308,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="08d9f74b"
+                    id="f01e1863"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13338,7 +13338,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="12cdd86d"
+                    id="ac8bb09f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13368,7 +13368,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="4ba36d81"
+                    id="d69e2449"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13398,7 +13398,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="e03a5898"
+                    id="9ff557d9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13428,7 +13428,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="0771959a"
+                    id="325fdda5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13458,7 +13458,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="9192a2a2"
+                    id="01f1ee63"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13488,7 +13488,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="ecc32ec3"
+                    id="336c178e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13518,7 +13518,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="2096ae71"
+                    id="1b79d74c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13552,7 +13552,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="95ce4e6e"
+                    id="a929634b"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -13580,7 +13580,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="3f82ad73"
+                    id="96610257"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13610,7 +13610,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="9bfd85e7"
+                    id="0aa9cd13"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13640,7 +13640,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="3a977ca0"
+                    id="a4a9ccff"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13670,7 +13670,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="9fad6247"
+                    id="5118adf9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13700,7 +13700,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="6370ba78"
+                    id="7fd72c83"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13730,7 +13730,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="5fda56f6"
+                    id="e523a837"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13760,7 +13760,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="0b9b91bc"
+                    id="638d7873"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13790,7 +13790,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="1f02338d"
+                    id="ad69bd84"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13824,7 +13824,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="8da1e180"
+                    id="a19cf37d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -13852,7 +13852,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="15dd04e3"
+                    id="6e21a759"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13882,7 +13882,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="a5e35989"
+                    id="804b940f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13912,7 +13912,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="4476763d"
+                    id="3c493ebf"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13942,7 +13942,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="bdd0ea31"
+                    id="bfb7a716"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13972,7 +13972,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="32c8fbb6"
+                    id="2fa2c34f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14002,7 +14002,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="c83a8cfc"
+                    id="b06447bf"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14032,7 +14032,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="b6520805"
+                    id="ae47b56f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14062,7 +14062,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="3b010638"
+                    id="ff656b61"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14096,7 +14096,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="0d9e23e0"
+                    id="643dbecd"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -14124,7 +14124,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="8c7534eb"
+                    id="5acfede4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14154,7 +14154,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="f252acd3"
+                    id="0f4057b1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14184,7 +14184,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="c02e10b7"
+                    id="231d7e72"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14214,7 +14214,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="204e10ff"
+                    id="6d621e0f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14244,7 +14244,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="18d9da4d"
+                    id="89d91d1c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14274,7 +14274,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="53f3b7fa"
+                    id="3253536c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14304,7 +14304,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="bc5c7377"
+                    id="db04e9e3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14334,7 +14334,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="1affcc48"
+                    id="91647678"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14468,7 +14468,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="2b7feaae"
+                    id="30f2f663"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -14496,7 +14496,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="01bc3ab9"
+                    id="0fdd5723"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14526,7 +14526,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="2128aeaf"
+                    id="2f3d18c2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14556,7 +14556,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="d0ea9b0f"
+                    id="8dcc5270"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14586,7 +14586,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="52460f51"
+                    id="ff1ee48d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14616,7 +14616,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="ca04a2e2"
+                    id="01e97b77"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14646,7 +14646,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="8714391d"
+                    id="1b124456"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14676,7 +14676,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="7dbc5952"
+                    id="21b5a64a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14706,7 +14706,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="475faadc"
+                    id="ff39680b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14740,7 +14740,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="1b66102a"
+                    id="f91521ec"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -14768,7 +14768,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="8c513193"
+                    id="f2ebae2d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14798,7 +14798,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="fab26c6b"
+                    id="6ce77d21"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14828,7 +14828,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="6630e70a"
+                    id="31c77353"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14858,7 +14858,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="72b058c8"
+                    id="14226968"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14888,7 +14888,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="78cb2b06"
+                    id="c2ad1586"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14918,7 +14918,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="b0f4ad79"
+                    id="fc716d2e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14948,7 +14948,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="f35a9766"
+                    id="9787ecf3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -14978,7 +14978,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="4796a928"
+                    id="a0dbb706"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15012,7 +15012,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="2383e7e3"
+                    id="6efeaf30"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -15040,7 +15040,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="7217a070"
+                    id="1e0c06c8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15070,7 +15070,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="35d30c43"
+                    id="52d338fa"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15100,7 +15100,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="8cbde28a"
+                    id="4ceec8f3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15130,7 +15130,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="2aa3392a"
+                    id="f19917c9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15160,7 +15160,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="c1c2c992"
+                    id="ed2ea8e3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15190,7 +15190,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="8b4cc42a"
+                    id="99a61d58"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15220,7 +15220,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="9c94de94"
+                    id="ea39e0e2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15250,7 +15250,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="0b14d89c"
+                    id="7a54563f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15284,7 +15284,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="ed7631c1"
+                    id="d7ff4cb8"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -15312,7 +15312,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="83acc484"
+                    id="50954c2a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15342,7 +15342,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="bd093013"
+                    id="b348d067"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15372,7 +15372,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="10b24042"
+                    id="b4abd905"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15402,7 +15402,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="cdb58334"
+                    id="447f4378"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15432,7 +15432,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="c6d5711b"
+                    id="0a46b1d0"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15462,7 +15462,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="2085b67c"
+                    id="096d0adb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15492,7 +15492,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="17c54bcf"
+                    id="b0e2987b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15522,7 +15522,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="aee6d101"
+                    id="aae22e94"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15556,7 +15556,7 @@ amount for each kind of product in a basket:
                 
                 
                     <th
-                    id="05b2260c"
+                    id="9f90eee0"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -15584,7 +15584,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="b78a351f"
+                    id="22090b8f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15614,7 +15614,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="697ce308"
+                    id="ccd5d677"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15644,7 +15644,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="cd4ce354"
+                    id="2ade51a9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15674,7 +15674,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="af028a31"
+                    id="ecabe309"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15704,7 +15704,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="1bc446e8"
+                    id="00cc07ca"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15734,7 +15734,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="1984a815"
+                    id="4e22c101"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15764,7 +15764,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="5537da54"
+                    id="e830d6b2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -15794,7 +15794,7 @@ amount for each kind of product in a basket:
                 
                 
                     <td
-                    id="64be58cc"
+                    id="3fc63990"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17117,7 +17117,7 @@ amount for each kind of product in a basket:
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_297336ed">
+        <skrub-table-report class="report" id="report_7fc5fe69">
         </skrub-table-report>
 
         <script type="module">
@@ -18221,7 +18221,7 @@ amount for each kind of product in a basket:
         </script>
     </div>
 
-    <div id="report_297336ed-wrapper-fallback">
+    <div id="report_7fc5fe69-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -18232,8 +18232,8 @@ amount for each kind of product in a basket:
     </div>
 
     <script>
-     document.getElementById("report_297336ed-wrapper").removeAttribute("hidden");
-     document.getElementById("report_297336ed-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_7fc5fe69-wrapper").removeAttribute("hidden");
+     document.getElementById("report_7fc5fe69-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     </div>
@@ -18673,8 +18673,8 @@ add the learning rate as a hyperparameter to tune.
     </details>
     <strong><samp>Result:</samp></strong>
 
-    <div id="report_d8855d3e-wrapper" hidden>
-        <template id="report_d8855d3e-template">
+    <div id="report_1a963154-wrapper" hidden>
+        <template id="report_1a963154-template">
             <style>
              /*!
     Pure v3.0.0
@@ -20101,7 +20101,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <th
-                    id="98acbd37"
+                    id="4ed5d1df"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -20131,7 +20131,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <th
-                    id="0a6cb62e"
+                    id="97706c37"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -20179,7 +20179,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <th
-                    id="78a9c44c"
+                    id="1fc1b0f0"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -20207,7 +20207,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <td
-                    id="d7c7d941"
+                    id="c27146b5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -20241,7 +20241,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <th
-                    id="2c66b361"
+                    id="cb7487ba"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -20269,7 +20269,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <td
-                    id="3c344b01"
+                    id="0a60a3d5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -20303,7 +20303,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <th
-                    id="a2e1c125"
+                    id="d89d023e"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -20331,7 +20331,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <td
-                    id="3c1a9554"
+                    id="8af8eb09"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -20365,7 +20365,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <th
-                    id="b9c5b4cf"
+                    id="d980ff33"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -20393,7 +20393,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <td
-                    id="8d008e6a"
+                    id="14a56e5d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -20427,7 +20427,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <th
-                    id="33f4d1b2"
+                    id="20290265"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -20455,7 +20455,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <td
-                    id="b7534da0"
+                    id="7bb61fd9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -20519,7 +20519,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <th
-                    id="4eed17c7"
+                    id="a76ef66d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -20547,7 +20547,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <td
-                    id="66fdea2a"
+                    id="62083289"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -20581,7 +20581,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <th
-                    id="24e8048d"
+                    id="a4e1c527"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -20609,7 +20609,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <td
-                    id="a7af47fd"
+                    id="e70728f6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -20643,7 +20643,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <th
-                    id="e025f4e4"
+                    id="d8b123b5"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -20671,7 +20671,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <td
-                    id="ab1d626d"
+                    id="5581bd6c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -20705,7 +20705,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <th
-                    id="b2392c23"
+                    id="ac679d95"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -20733,7 +20733,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <td
-                    id="beac943d"
+                    id="af11affb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -20767,7 +20767,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <th
-                    id="3a532e5f"
+                    id="f3022d93"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -20795,7 +20795,7 @@ add the learning rate as a hyperparameter to tune.
                 
                 
                     <td
-                    id="57ec0ead"
+                    id="041c5025"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21363,7 +21363,7 @@ add the learning rate as a hyperparameter to tune.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_d8855d3e">
+        <skrub-table-report class="report" id="report_1a963154">
         </skrub-table-report>
 
         <script type="module">
@@ -22467,7 +22467,7 @@ add the learning rate as a hyperparameter to tune.
         </script>
     </div>
 
-    <div id="report_d8855d3e-wrapper-fallback">
+    <div id="report_1a963154-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -22478,8 +22478,8 @@ add the learning rate as a hyperparameter to tune.
     </div>
 
     <script>
-     document.getElementById("report_d8855d3e-wrapper").removeAttribute("hidden");
-     document.getElementById("report_d8855d3e-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_1a963154-wrapper").removeAttribute("hidden");
+     document.getElementById("report_1a963154-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     </div>
@@ -22542,8 +22542,8 @@ our search result and some plotting logic.
 
     <div class="output_subarea output_html rendered_html output_result">
 
-    <div id="report_160f4797-wrapper" hidden>
-        <template id="report_160f4797-template">
+    <div id="report_ba9df9c7-wrapper" hidden>
+        <template id="report_ba9df9c7-template">
             <style>
              /*!
     Pure v3.0.0
@@ -23970,7 +23970,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="cef78524"
+                    id="db828b91"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -24000,7 +24000,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="353f369a"
+                    id="6602e9d1"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -24034,7 +24034,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="c6ec48cc"
+                    id="6a9ef09c"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -24068,7 +24068,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="170beba8"
+                    id="b39d54c5"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -24102,7 +24102,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="a0817a3b"
+                    id="bfde1f3b"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -24150,7 +24150,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="a7095610"
+                    id="d1ec0eae"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -24178,7 +24178,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="d036bc6c"
+                    id="67577126"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24208,7 +24208,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="753936d8"
+                    id="31e3edf1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24238,7 +24238,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="753cb8a4"
+                    id="973e508f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24268,7 +24268,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="30252bf0"
+                    id="74d16eae"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24289,12 +24289,12 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.8876551298649564"
-                    data-value-str="0.8876551298649564"
+                    data-value-repr="0.8870924864498315"
+                    data-value-str="0.8870924864498315"
                 
                     data-column-idx="3"
                 
-                    >0.888</td>
+                    >0.887</td>
                 
                 </tr>
             
@@ -24302,7 +24302,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="9903ba1a"
+                    id="46c4efea"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -24330,7 +24330,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="2502c42a"
+                    id="487b85d1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24351,16 +24351,16 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="10"
-                    data-value-str="10"
+                    data-value-repr="15"
+                    data-value-str="15"
                 
                     data-column-idx="0"
                 
-                    >10</td>
+                    >15</td>
                 
                 
                     <td
-                    id="f70d5f52"
+                    id="49e8720b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24381,16 +24381,16 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="&#39;LSA&#39;"
-                    data-value-str="LSA"
+                    data-value-repr="&#39;MinHash&#39;"
+                    data-value-str="MinHash"
                 
                     data-column-idx="1"
                 
-                    >LSA</td>
+                    >MinHash</td>
                 
                 
                     <td
-                    id="c29b4bce"
+                    id="6550d899"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24411,16 +24411,16 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.06728592361054951"
-                    data-value-str="0.06728592361054951"
+                    data-value-repr="0.05614844277029357"
+                    data-value-str="0.05614844277029357"
                 
                     data-column-idx="2"
                 
-                    >0.0673</td>
+                    >0.0561</td>
                 
                 
                     <td
-                    id="0be3f434"
+                    id="d254ed6c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24441,8 +24441,8 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.8842787961743654"
-                    data-value-str="0.8842787961743654"
+                    data-value-repr="0.8837573485980247"
+                    data-value-str="0.8837573485980247"
                 
                     data-column-idx="3"
                 
@@ -24454,7 +24454,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="0fa295c8"
+                    id="d6dd94ec"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -24482,7 +24482,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="77b52ef0"
+                    id="5e33c4ac"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24503,16 +24503,16 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="12"
-                    data-value-str="12"
+                    data-value-repr="10"
+                    data-value-str="10"
                 
                     data-column-idx="0"
                 
-                    >12</td>
+                    >10</td>
                 
                 
                     <td
-                    id="ebd0812e"
+                    id="8fd49950"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24542,7 +24542,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="6f0cb913"
+                    id="9e94ce7e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24563,16 +24563,16 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.05243644867843412"
-                    data-value-str="0.05243644867843412"
+                    data-value-repr="0.06728592361054951"
+                    data-value-str="0.06728592361054951"
                 
                     data-column-idx="2"
                 
-                    >0.0524</td>
+                    >0.0673</td>
                 
                 
                     <td
-                    id="ed293442"
+                    id="da4888ff"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24593,12 +24593,12 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.8833647698015425"
-                    data-value-str="0.8833647698015425"
+                    data-value-repr="0.8837364044225012"
+                    data-value-str="0.8837364044225012"
                 
                     data-column-idx="3"
                 
-                    >0.883</td>
+                    >0.884</td>
                 
                 </tr>
             
@@ -24606,7 +24606,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="0cba25a4"
+                    id="a36bacf4"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -24634,7 +24634,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="c240f527"
+                    id="672bdb15"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24664,7 +24664,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="dcf44b89"
+                    id="220c4018"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24694,7 +24694,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="ce2db373"
+                    id="5f482acc"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24724,7 +24724,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="2e20053f"
+                    id="11cd2a99"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24745,12 +24745,12 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.8819630959757531"
-                    data-value-str="0.8819630959757531"
+                    data-value-repr="0.8827524039657494"
+                    data-value-str="0.8827524039657494"
                 
                     data-column-idx="3"
                 
-                    >0.882</td>
+                    >0.883</td>
                 
                 </tr>
             
@@ -24758,7 +24758,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="bc5e12d3"
+                    id="3d5f7f00"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -24786,7 +24786,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="df8cce0e"
+                    id="129cf02f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24807,16 +24807,16 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="15"
-                    data-value-str="15"
+                    data-value-repr="12"
+                    data-value-str="12"
                 
                     data-column-idx="0"
                 
-                    >15</td>
+                    >12</td>
                 
                 
                     <td
-                    id="2b747906"
+                    id="ac843239"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24837,16 +24837,16 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="&#39;MinHash&#39;"
-                    data-value-str="MinHash"
+                    data-value-repr="&#39;LSA&#39;"
+                    data-value-str="LSA"
                 
                     data-column-idx="1"
                 
-                    >MinHash</td>
+                    >LSA</td>
                 
                 
                     <td
-                    id="69a9aee0"
+                    id="13076f61"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24867,16 +24867,16 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.05614844277029357"
-                    data-value-str="0.05614844277029357"
+                    data-value-repr="0.05243644867843412"
+                    data-value-str="0.05243644867843412"
                 
                     data-column-idx="2"
                 
-                    >0.0561</td>
+                    >0.0524</td>
                 
                 
                     <td
-                    id="0277d277"
+                    id="b5c8c818"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24897,12 +24897,12 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.8814940478242448"
-                    data-value-str="0.8814940478242448"
+                    data-value-repr="0.8818403315621817"
+                    data-value-str="0.8818403315621817"
                 
                     data-column-idx="3"
                 
-                    >0.881</td>
+                    >0.882</td>
                 
                 </tr>
             
@@ -24910,7 +24910,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="82274e0b"
+                    id="67063a5b"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -24938,7 +24938,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="de92e135"
+                    id="3d0d66de"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24968,7 +24968,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="a499e310"
+                    id="a0574a0d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24998,7 +24998,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="b5ef3185"
+                    id="4381eb3a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -25028,7 +25028,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="22c4336e"
+                    id="77b4fc0d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -25049,8 +25049,8 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.8785341094369192"
-                    data-value-str="0.8785341094369192"
+                    data-value-repr="0.8793526089548127"
+                    data-value-str="0.8793526089548127"
                 
                     data-column-idx="3"
                 
@@ -25062,7 +25062,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="53ac3771"
+                    id="ec54c4d1"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -25090,7 +25090,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="3a350ad1"
+                    id="989f4d61"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -25120,7 +25120,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="12ccad1c"
+                    id="1aa81243"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -25150,7 +25150,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="a3ece612"
+                    id="494724bc"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -25180,7 +25180,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="22a1ac3e"
+                    id="18bab372"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -25201,12 +25201,12 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.7351981729802205"
-                    data-value-str="0.7351981729802205"
+                    data-value-repr="0.7329956198690095"
+                    data-value-str="0.7329956198690095"
                 
                     data-column-idx="3"
                 
-                    >0.735</td>
+                    >0.733</td>
                 
                 </tr>
             
@@ -25214,7 +25214,7 @@ our search result and some plotting logic.
                 
                 
                     <th
-                    id="554e9be3"
+                    id="2747bc3b"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -25242,7 +25242,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="8506a757"
+                    id="d9e8ccc9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -25272,7 +25272,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="7e6e4bd1"
+                    id="b1b93cca"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -25302,7 +25302,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="4079ae70"
+                    id="dd2a6438"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -25332,7 +25332,7 @@ our search result and some plotting logic.
                 
                 
                     <td
-                    id="25f2f902"
+                    id="0e6f101a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -25353,12 +25353,12 @@ our search result and some plotting logic.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.7334404555981834"
-                    data-value-str="0.7334404555981834"
+                    data-value-repr="0.7290282029502279"
+                    data-value-str="0.7290282029502279"
                 
                     data-column-idx="3"
                 
-                    >0.733</td>
+                    >0.729</td>
                 
                 </tr>
             
@@ -25665,22 +25665,22 @@ our search result and some plotting logic.
 
                 
                     <dt>Mean ± Std</dt>
-                    <dd>0.846 ±
-                        0.0688
+                    <dd>0.845 ±
+                        0.0704
                     
                     </dd>
                 
                 
                     <dt>Median ± IQR</dt>
-                    <dd>0.882 ±
-                        0.00483
+                    <dd>0.883 ±
+                        0.00438
                     
                     </dd>
 
                     <dt>Min | Max</dt>
                     <dd>
-                        <span class="min-value">0.733</span> |
-                        <span class="max-value">0.888</span>
+                        <span class="min-value">0.729</span> |
+                        <span class="max-value">0.887</span>
                     
                     </dd>
                 
@@ -26135,7 +26135,7 @@ our search result and some plotting logic.
                     
 
                     
-                        <td data-value="0.15781177141986505" data-numeric>
+                        <td data-value="0.15781177141986508" data-numeric>
                             0.158</td>
                         <td data-value="0.19684124537112366" data-numeric>
                             0.197</td>
@@ -26170,19 +26170,19 @@ our search result and some plotting logic.
                     
 
                     
-                        <td data-value="0.8457410722070232" data-numeric>
-                            0.846</td>
-                        <td data-value="0.06882103254192984" data-numeric>
-                            0.0688</td>
+                        <td data-value="0.8450694258465423" data-numeric>
+                            0.845</td>
+                        <td data-value="0.07043880283131707" data-numeric>
+                            0.0704</td>
                     
 
                     
-                        <td data-value="0.7334404555981834" data-numeric>
-                            0.733</td>
-                        <td data-value="0.8819630959757531" data-numeric>
-                            0.882</td>
-                        <td data-value="0.8876551298649564" data-numeric>
-                            0.888</td>
+                        <td data-value="0.7290282029502279" data-numeric>
+                            0.729</td>
+                        <td data-value="0.8827524039657494" data-numeric>
+                            0.883</td>
+                        <td data-value="0.8870924864498315" data-numeric>
+                            0.887</td>
                     
 
                     </tr>
@@ -26215,7 +26215,7 @@ our search result and some plotting logic.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_160f4797">
+        <skrub-table-report class="report" id="report_ba9df9c7">
         </skrub-table-report>
 
         <script type="module">
@@ -27319,7 +27319,7 @@ our search result and some plotting logic.
         </script>
     </div>
 
-    <div id="report_160f4797-wrapper-fallback">
+    <div id="report_ba9df9c7-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -27330,8 +27330,8 @@ our search result and some plotting logic.
     </div>
 
     <script>
-     document.getElementById("report_160f4797-wrapper").removeAttribute("hidden");
-     document.getElementById("report_160f4797-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_ba9df9c7-wrapper").removeAttribute("hidden");
+     document.getElementById("report_ba9df9c7-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     <br />
@@ -27356,7 +27356,7 @@ We can also display the results of the search in a parallel coordinates plot:
 
     <div class="output_subarea output_html rendered_html output_result">
     <div style="height:100%; width:100%;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
-            <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="92c1b3b9-3917-4fd6-b0f4-2aec512eb0b4" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("92c1b3b9-3917-4fd6-b0f4-2aec512eb0b4")) {                    Plotly.newPlot(                        "92c1b3b9-3917-4fd6-b0f4-2aec512eb0b4",                        [{"dimensions":[{"label":"n_components","ticktext":["9","10","11","12","13","14","15"],"tickvals":[9,10,11,12,13,14,15],"values":{"dtype":"f8","bdata":"AAAAAAAAIkBMOGLxpAokQDLuBH\u002fc+SdAMzt\u002fymMDKkAAAAAAAAAuQMNG5FHN\u002fy1ANySR5d0HJkD4ZJAzs\u002fspQA=="}},{"label":"encoder","ticktext":["LSA","MinHash"],"tickvals":[0,1],"values":{"dtype":"f8","bdata":"AAAAAAAAAACkN6mDfA1RP66lbHBga2c\u002fAAAAAAAA8D+BQVyHtejvPwAAAAAAAAAAAAAAAAAA8D\u002fP0qWdFYNxPw=="}},{"label":"learning_rate","ticktext":["0.014","0.021","0.031","0.046","0.068","0.101","0.151","0.226","0.336","0.501"],"tickvals":[-4.285521444367096,-3.8860502958821126,-3.4865791473971295,-3.0871079989121464,-2.687636850427163,-2.2881657019421793,-1.8886945534571962,-1.489223404972213,-1.0897522564872295,-0.690281108002246],"values":{"dtype":"f8","bdata":"kAaymGUECsCxaJF0dZ8FwLBD\u002feTHhAfAyps5h+R1A8CrCvFgiSQHwBV0x7tfJBHAj96upvuC6b9AUv1nyBbmvw=="}},{"label":"score time","ticktext":["1.2","1.4","1.6","1.7","1.9","2.1","2.3","2.5","2.7","2.9"],"tickvals":[1.1896857738494873,1.3761822806464301,1.5626787874433727,1.7491752942403156,1.9356718010372584,2.122168307834201,2.308664814631144,2.4951613214280868,2.6816578282250294,2.8681543350219725],"values":{"dtype":"f8","bdata":"ZPqtg9abBUAX7X9vbB4CQGma40gixARARHrc1l+k\u002fj+suQxIHKsBQGZmZub68QZAMzMz8\u002fMI8z+1ufGG2339Pw=="}},{"label":"fit time","ticktext":["4.1","5.8","7.5","9.2","10.9","12.6","14.2","15.9","17.6","19.3"],"tickvals":[4.142757415771484,5.826458199818929,7.510158983866374,9.193859767913818,10.877560551961263,12.561261336008709,14.244962120056153,15.928662904103597,17.612363688151042,19.296064472198488],"values":{"dtype":"f8","bdata":"5+ZeDuTgLkAyWEgltEcpQAMJuXqkcTFAEVbaQVHFHUB9ActvT9UiQJqZmeHKSzNAAAAAAC+SEEC8TyVQr4InQA=="}},{"label":"score","ticktext":["0.73","0.75","0.77","0.78","0.80","0.82","0.84","0.85","0.87","0.89"],"tickvals":[0.7334404555981834,0.7505754194056026,0.7677103832130219,0.7848453470204411,0.8019803108278603,0.8191152746352796,0.8362502384426987,0.8533852022501179,0.8705201660575372,0.8876551298649564],"values":{"dtype":"f8","bdata":"HrEcu6tn7D9Or8MLA0zsP+aOlzGGROw\u002fJdWvqwo57D\u002fmwmABMzXsPzh3jpDzHOw\u002fje2gUb6G5z\u002fzcEseWHjnPw=="}}],"labelangle":15,"labelside":"top","line":{"color":{"dtype":"f8","bdata":"HrEcu6tn7D9Or8MLA0zsP+aOlzGGROw\u002fJdWvqwo57D\u002fmwmABMzXsPzh3jpDzHOw\u002fje2gUb6G5z\u002fzcEseWHjnPw=="},"colorbar":{"title":{"text":"score"}},"colorscale":[[0.0,"rgb(0,0,255)"],[1.0,"rgb(255,0,0)"]],"showscale":true},"type":"parcoords"}],                        {"font":{"size":18},"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05}}}},                        {"responsive": true}                    )                };            </script>        </div>
+            <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="b34bdfe9-4714-495d-beb8-11ebad311e05" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("b34bdfe9-4714-495d-beb8-11ebad311e05")) {                    Plotly.newPlot(                        "b34bdfe9-4714-495d-beb8-11ebad311e05",                        [{"dimensions":[{"label":"n_components","ticktext":["9","10","11","12","13","14","15"],"tickvals":[9,10,11,12,13,14,15],"values":{"dtype":"f8","bdata":"AAAAAAAAIkAAAAAAAAAuQDLuBH\u002fc+SNAMzt\u002fymMDKkDvndqfrA0oQMNG5FHN\u002fy1ANySR5d0HJkD4ZJAzs\u002fspQA=="}},{"label":"encoder","ticktext":["LSA","MinHash"],"tickvals":[0,1],"values":{"dtype":"f8","bdata":"AAAAAAAAAAAAAAAAAADwP66lbHBga2c\u002fAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D\u002fP0qWdFYNxPw=="}},{"label":"learning_rate","ticktext":["0.014","0.021","0.031","0.046","0.068","0.101","0.151","0.226","0.336","0.501"],"tickvals":[-4.285521444367096,-3.8860502958821126,-3.4865791473971295,-3.0871079989121464,-2.687636850427163,-2.2881657019421793,-1.8886945534571962,-1.489223404972213,-1.0897522564872295,-0.690281108002246],"values":{"dtype":"f8","bdata":"kAaymGUECsCTl3N5DBIHwLnzfiQdhgXAyps5h+R1A8DAK40cnbAHwBV0x7tfJBHAj96upvuC6b9AUv1nyBbmvw=="}},{"label":"score time","ticktext":["1.3","1.4","1.6","1.7","1.9","2.0","2.2","2.3","2.4","2.6"],"tickvals":[1.3062957286834718,1.4476813952128094,1.589067061742147,1.7304527282714843,1.871838394800822,2.0132240613301597,2.154609727859497,2.2959953943888345,2.437381060918172,2.5787667274475097],"values":{"dtype":"f8","bdata":"75w6AU89AEDrOaBx9H76PxqGGz40Uv8\u002fb8piPMR++D8zMzNzUKEEQFYlBb0\u002fAwNAmpmZWZbm9D+C3Md8NkP+Pw=="}},{"label":"fit time","ticktext":["5.1","6.4","7.7","9.0","10.3","11.6","12.9","14.2","15.5","16.8"],"tickvals":[5.13029294013977,6.428817998038397,7.727343055937025,9.025868113835653,10.324393171734279,11.622918229632905,12.921443287531535,14.21996834543016,15.518493403328787,16.817018461227416],"values":{"dtype":"f8","bdata":"\u002fMWy0mCXKECY2b1SZG8fQJzu094fwidABK1GXHxTGEDGWZmqhWkuQDMzMx8o0TBAMzMzg2uFFEBdn\u002fqWxmcmQA=="}},{"label":"score","ticktext":["0.73","0.75","0.76","0.78","0.80","0.82","0.83","0.85","0.87","0.89"],"tickvals":[0.7290282029502279,0.7465909011168504,0.7641535992834732,0.7817162974500957,0.7992789956167183,0.816841693783341,0.8344043919499636,0.8519670901165862,0.8695297882832089,0.8870924864498315],"values":{"dtype":"f8","bdata":"CIo6yA9j7D+DgLp9vUfsP83vaJGRR+w\u002f3fEv+IE\u002f7D\u002fITgs3CTjsP1CfIxWoI+w\u002fSlvuOrN05z9ZDTH0MlTnPw=="}}],"labelangle":15,"labelside":"top","line":{"color":{"dtype":"f8","bdata":"CIo6yA9j7D+DgLp9vUfsP83vaJGRR+w\u002f3fEv+IE\u002f7D\u002fITgs3CTjsP1CfIxWoI+w\u002fSlvuOrN05z9ZDTH0MlTnPw=="},"colorbar":{"title":{"text":"score"}},"colorscale":[[0.0,"rgb(0,0,255)"],[1.0,"rgb(255,0,0)"]],"showscale":true},"type":"parcoords"}],                        {"font":{"size":18},"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05}}}},                        {"responsive": true}                    )                };            </script>        </div>
     </div>
     <br />
     <br />
@@ -27437,9 +27437,9 @@ in-depth tutorial.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (3 minutes 5.001 seconds)
+   **Total running time of the script:** (2 minutes 51.818 seconds)
 
-**Estimated memory usage:**  686 MB
+**Estimated memory usage:**  690 MB
 
 
 .. _sphx_glr_download_auto_examples_02_data_ops_1120_multiple_tables.py:

@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-11-30T16:25:32.898452Z",
+      "created": "2026-12-01T09:00:18.331638Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-30T16:25:32.898452Z",
+      "last_modified": "2026-12-01T09:00:18.331638Z",
       "mimetype": null,
       "name": "jupyterlite_contents",
       "path": "jupyterlite_contents",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-11-30T16:25:32.890169Z",
+  "created": "2026-12-01T09:00:18.322080Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-11-30T16:25:32.890169Z",
+  "last_modified": "2026-12-01T09:00:18.322080Z",
   "mimetype": null,
   "name": "",
   "path": "",
