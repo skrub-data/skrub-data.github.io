@@ -59,8 +59,8 @@ full_data
 </details>
 <strong><samp>Result:</samp></strong>
 
-<div id="report_5f4b7fba-wrapper" hidden>
-    <template id="report_5f4b7fba-template">
+<div id="report_0771c8a8-wrapper" hidden>
+    <template id="report_0771c8a8-template">
         <style>
          /\*!
 Pure v3.0.0
@@ -1487,7 +1487,7 @@ button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
 
 
                 <th
-                id="4e4d9c92"
+                id="3993dd0e"
                 class="table-cell elided-short "
 
                 data-role="padding"
@@ -1517,7 +1517,7 @@ data-spans_\_-1_\_-1
 
 
                 <th
-                id="e841d3c2"
+                id="7a5dfc3a"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1551,7 +1551,7 @@ data-spans_\_-1_\_0
 
 
                 <th
-                id="04289e75"
+                id="45879a56"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1585,7 +1585,7 @@ data-spans_\_-1_\_1
 
 
                 <th
-                id="f773e150"
+                id="8ab41711"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1619,7 +1619,7 @@ data-spans_\_-1_\_2
 
 
                 <th
-                id="215c0954"
+                id="9dfad817"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1653,7 +1653,7 @@ data-spans_\_-1_\_3
 
 
                 <th
-                id="f731fb9d"
+                id="e788d3ba"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1687,7 +1687,7 @@ data-spans_\_-1_\_4
 
 
                 <th
-                id="3e70b5e4"
+                id="a7cb7356"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1721,7 +1721,7 @@ data-spans_\_-1_\_5
 
 
                 <th
-                id="eba5dc34"
+                id="03805321"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1755,7 +1755,7 @@ data-spans_\_-1_\_6
 
 
                 <th
-                id="b026ba3c"
+                id="42afcf4f"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1789,7 +1789,7 @@ data-spans_\_-1_\_7
 
 
                 <th
-                id="d610f766"
+                id="3cefd9ec"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1837,7 +1837,7 @@ data-spans_\_-1_\_8
 
 
                 <th
-                id="8a5121f4"
+                id="30099be0"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -1865,7 +1865,7 @@ data-spans_\_0_\_-1
 
 
                 <td
-                id="cef8ce32"
+                id="ad5d03a3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -1895,7 +1895,7 @@ data-spans_\_0_\_0
 
 
                 <td
-                id="f07c760d"
+                id="2627112c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -1925,7 +1925,7 @@ data-spans_\_0_\_1
 
 
                 <td
-                id="cc6b04e5"
+                id="ea897eb9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -1955,7 +1955,7 @@ data-spans_\_0_\_2
 
 
                 <td
-                id="24d205c2"
+                id="2c35487f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -1985,7 +1985,7 @@ data-spans_\_0_\_3
 
 
                 <td
-                id="d069f4c4"
+                id="4735d2d7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2015,7 +2015,7 @@ data-spans_\_0_\_4
 
 
                 <td
-                id="e0470d5e"
+                id="cb0f9eea"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2045,7 +2045,7 @@ data-spans_\_0_\_5
 
 
                 <td
-                id="96b42fa2"
+                id="1e89adf5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2075,7 +2075,7 @@ data-spans_\_0_\_6
 
 
                 <td
-                id="4edbf025"
+                id="98407178"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2105,7 +2105,7 @@ data-spans_\_0_\_7
 
 
                 <td
-                id="4d83a098"
+                id="39cac53a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2139,7 +2139,7 @@ data-spans_\_0_\_8
 
 
                 <th
-                id="ea55485b"
+                id="c6bd51d9"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -2167,7 +2167,7 @@ data-spans_\_1_\_-1
 
 
                 <td
-                id="565b3720"
+                id="57907c14"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2197,7 +2197,7 @@ data-spans_\_1_\_0
 
 
                 <td
-                id="98c8ddb3"
+                id="4a5630b0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2227,7 +2227,7 @@ data-spans_\_1_\_1
 
 
                 <td
-                id="0e19a2c5"
+                id="81b74966"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2257,7 +2257,7 @@ data-spans_\_1_\_2
 
 
                 <td
-                id="cc92d5ea"
+                id="f12d1421"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2287,7 +2287,7 @@ data-spans_\_1_\_3
 
 
                 <td
-                id="98bdce86"
+                id="286c446e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2317,7 +2317,7 @@ data-spans_\_1_\_4
 
 
                 <td
-                id="16c3e336"
+                id="cb634ea2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2347,7 +2347,7 @@ data-spans_\_1_\_5
 
 
                 <td
-                id="5c2a105e"
+                id="0c94966f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2377,7 +2377,7 @@ data-spans_\_1_\_6
 
 
                 <td
-                id="d5f1a125"
+                id="8591abfa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2407,7 +2407,7 @@ data-spans_\_1_\_7
 
 
                 <td
-                id="4bd802e8"
+                id="fbcb5be1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2441,7 +2441,7 @@ data-spans_\_1_\_8
 
 
                 <th
-                id="d86f3454"
+                id="694d04fa"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -2469,7 +2469,7 @@ data-spans_\_2_\_-1
 
 
                 <td
-                id="c3c9cd1f"
+                id="6754279c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2499,7 +2499,7 @@ data-spans_\_2_\_0
 
 
                 <td
-                id="5059ba41"
+                id="746c518b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2529,7 +2529,7 @@ data-spans_\_2_\_1
 
 
                 <td
-                id="2261dc9f"
+                id="fb391c74"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2559,7 +2559,7 @@ data-spans_\_2_\_2
 
 
                 <td
-                id="f07791d4"
+                id="59dd0c6e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2589,7 +2589,7 @@ data-spans_\_2_\_3
 
 
                 <td
-                id="4636d401"
+                id="17a22730"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2619,7 +2619,7 @@ data-spans_\_2_\_4
 
 
                 <td
-                id="1ca636a5"
+                id="f83b29a9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2649,7 +2649,7 @@ data-spans_\_2_\_5
 
 
                 <td
-                id="873ce8af"
+                id="c65927ec"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2679,7 +2679,7 @@ data-spans_\_2_\_6
 
 
                 <td
-                id="a2fd1498"
+                id="4202b84c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2709,7 +2709,7 @@ data-spans_\_2_\_7
 
 
                 <td
-                id="6d2cae37"
+                id="4091a4e1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2743,7 +2743,7 @@ data-spans_\_2_\_8
 
 
                 <th
-                id="79dbf7ff"
+                id="2553bc89"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -2771,7 +2771,7 @@ data-spans_\_3_\_-1
 
 
                 <td
-                id="329568f4"
+                id="9b2073e2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2801,7 +2801,7 @@ data-spans_\_3_\_0
 
 
                 <td
-                id="fda058ab"
+                id="6d1bfb6c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2831,7 +2831,7 @@ data-spans_\_3_\_1
 
 
                 <td
-                id="2e75d0e4"
+                id="adbd98ae"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2861,7 +2861,7 @@ data-spans_\_3_\_2
 
 
                 <td
-                id="622c5778"
+                id="9ef597be"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2891,7 +2891,7 @@ data-spans_\_3_\_3
 
 
                 <td
-                id="040c457a"
+                id="4376b4f0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2921,7 +2921,7 @@ data-spans_\_3_\_4
 
 
                 <td
-                id="71ca5f60"
+                id="e34e357b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2951,7 +2951,7 @@ data-spans_\_3_\_5
 
 
                 <td
-                id="57d2dc00"
+                id="e393e1af"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2981,7 +2981,7 @@ data-spans_\_3_\_6
 
 
                 <td
-                id="1cde4083"
+                id="332cceaa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3011,7 +3011,7 @@ data-spans_\_3_\_7
 
 
                 <td
-                id="368d795d"
+                id="d6c6f746"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3045,7 +3045,7 @@ data-spans_\_3_\_8
 
 
                 <th
-                id="0b539c27"
+                id="1463bdb3"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -3073,7 +3073,7 @@ data-spans_\_4_\_-1
 
 
                 <td
-                id="adb8881f"
+                id="729db970"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3103,7 +3103,7 @@ data-spans_\_4_\_0
 
 
                 <td
-                id="08fca09b"
+                id="2823c6b2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3133,7 +3133,7 @@ data-spans_\_4_\_1
 
 
                 <td
-                id="9555a596"
+                id="afe4c785"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3163,7 +3163,7 @@ data-spans_\_4_\_2
 
 
                 <td
-                id="105d39ed"
+                id="8e36d6d6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3193,7 +3193,7 @@ data-spans_\_4_\_3
 
 
                 <td
-                id="22de7c48"
+                id="19fc447e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3223,7 +3223,7 @@ data-spans_\_4_\_4
 
 
                 <td
-                id="d9a7b9da"
+                id="9de535db"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3253,7 +3253,7 @@ data-spans_\_4_\_5
 
 
                 <td
-                id="18c7a26b"
+                id="5bee8716"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3283,7 +3283,7 @@ data-spans_\_4_\_6
 
 
                 <td
-                id="33ce1517"
+                id="3e47d72a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3313,7 +3313,7 @@ data-spans_\_4_\_7
 
 
                 <td
-                id="1eee2606"
+                id="81111a25"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3457,7 +3457,7 @@ data-spans_\_4_\_8
 
 
                 <th
-                id="7eaa7e99"
+                id="69018ae5"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -3485,7 +3485,7 @@ data-spans_\_5_\_-1
 
 
                 <td
-                id="8f54725a"
+                id="df3685a4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3515,7 +3515,7 @@ data-spans_\_5_\_0
 
 
                 <td
-                id="a7351b8f"
+                id="878dc4a6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3545,7 +3545,7 @@ data-spans_\_5_\_1
 
 
                 <td
-                id="1c3663d1"
+                id="37c1e2e6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3575,7 +3575,7 @@ data-spans_\_5_\_2
 
 
                 <td
-                id="39e32c3d"
+                id="0cb49902"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3605,7 +3605,7 @@ data-spans_\_5_\_3
 
 
                 <td
-                id="4becb55c"
+                id="027cab3b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3635,7 +3635,7 @@ data-spans_\_5_\_4
 
 
                 <td
-                id="e7975726"
+                id="34983e2c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3665,7 +3665,7 @@ data-spans_\_5_\_5
 
 
                 <td
-                id="a99ff3dd"
+                id="2dad82e1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3695,7 +3695,7 @@ data-spans_\_5_\_6
 
 
                 <td
-                id="a1c068e3"
+                id="e035617b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3725,7 +3725,7 @@ data-spans_\_5_\_7
 
 
                 <td
-                id="425c724e"
+                id="dddbb98f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3759,7 +3759,7 @@ data-spans_\_5_\_8
 
 
                 <th
-                id="769aa646"
+                id="18ad34c3"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -3787,7 +3787,7 @@ data-spans_\_6_\_-1
 
 
                 <td
-                id="b198a26a"
+                id="cf5c6a03"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3817,7 +3817,7 @@ data-spans_\_6_\_0
 
 
                 <td
-                id="c0c9ac56"
+                id="5cdf9284"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3847,7 +3847,7 @@ data-spans_\_6_\_1
 
 
                 <td
-                id="1cee7521"
+                id="5541573a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3877,7 +3877,7 @@ data-spans_\_6_\_2
 
 
                 <td
-                id="0eaa4850"
+                id="8f97f858"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3907,7 +3907,7 @@ data-spans_\_6_\_3
 
 
                 <td
-                id="96d37401"
+                id="f2c6e793"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3937,7 +3937,7 @@ data-spans_\_6_\_4
 
 
                 <td
-                id="977a05fd"
+                id="23801fe6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3967,7 +3967,7 @@ data-spans_\_6_\_5
 
 
                 <td
-                id="026a9161"
+                id="3b642d41"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3997,7 +3997,7 @@ data-spans_\_6_\_6
 
 
                 <td
-                id="dbbeee50"
+                id="97cc8f0f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4027,7 +4027,7 @@ data-spans_\_6_\_7
 
 
                 <td
-                id="b0458041"
+                id="02aed4ec"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4061,7 +4061,7 @@ data-spans_\_6_\_8
 
 
                 <th
-                id="631d8849"
+                id="2f8d2aea"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -4089,7 +4089,7 @@ data-spans_\_7_\_-1
 
 
                 <td
-                id="b4ed0d09"
+                id="3a225182"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4119,7 +4119,7 @@ data-spans_\_7_\_0
 
 
                 <td
-                id="e51edf73"
+                id="093fecef"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4149,7 +4149,7 @@ data-spans_\_7_\_1
 
 
                 <td
-                id="55debb64"
+                id="741044f3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4179,7 +4179,7 @@ data-spans_\_7_\_2
 
 
                 <td
-                id="f51c6700"
+                id="00f6c031"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4209,7 +4209,7 @@ data-spans_\_7_\_3
 
 
                 <td
-                id="1c0dddba"
+                id="9211f3c1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4239,7 +4239,7 @@ data-spans_\_7_\_4
 
 
                 <td
-                id="7cb8a28f"
+                id="be4098ad"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4269,7 +4269,7 @@ data-spans_\_7_\_5
 
 
                 <td
-                id="938d2380"
+                id="9c279302"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4299,7 +4299,7 @@ data-spans_\_7_\_6
 
 
                 <td
-                id="4a959f2c"
+                id="9cd3b23f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4329,7 +4329,7 @@ data-spans_\_7_\_7
 
 
                 <td
-                id="f8525df3"
+                id="6aeee430"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4363,7 +4363,7 @@ data-spans_\_7_\_8
 
 
                 <th
-                id="96104acc"
+                id="6a1d1103"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -4391,7 +4391,7 @@ data-spans_\_8_\_-1
 
 
                 <td
-                id="3d5d38d5"
+                id="047a6551"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4421,7 +4421,7 @@ data-spans_\_8_\_0
 
 
                 <td
-                id="77889294"
+                id="7aa5bef7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4451,7 +4451,7 @@ data-spans_\_8_\_1
 
 
                 <td
-                id="f8f31afa"
+                id="31ab447b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4481,7 +4481,7 @@ data-spans_\_8_\_2
 
 
                 <td
-                id="9ff784fa"
+                id="692c8495"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4511,7 +4511,7 @@ data-spans_\_8_\_3
 
 
                 <td
-                id="2e5e7179"
+                id="4248db8a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4541,7 +4541,7 @@ data-spans_\_8_\_4
 
 
                 <td
-                id="2849b2cd"
+                id="5119e3e6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4571,7 +4571,7 @@ data-spans_\_8_\_5
 
 
                 <td
-                id="11afd299"
+                id="f99b1a98"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4601,7 +4601,7 @@ data-spans_\_8_\_6
 
 
                 <td
-                id="6da02e03"
+                id="74e4e743"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4631,7 +4631,7 @@ data-spans_\_8_\_7
 
 
                 <td
-                id="6c60a971"
+                id="d8d764be"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4665,7 +4665,7 @@ data-spans_\_8_\_8
 
 
                 <th
-                id="eb1b6785"
+                id="9e3b67e9"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -4693,7 +4693,7 @@ data-spans_\_9_\_-1
 
 
                 <td
-                id="99c4fe81"
+                id="3331825b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4723,7 +4723,7 @@ data-spans_\_9_\_0
 
 
                 <td
-                id="8fe3ec45"
+                id="ce3efe03"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4753,7 +4753,7 @@ data-spans_\_9_\_1
 
 
                 <td
-                id="5b169532"
+                id="ad81eee3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4783,7 +4783,7 @@ data-spans_\_9_\_2
 
 
                 <td
-                id="a9d07e37"
+                id="19b0145c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4813,7 +4813,7 @@ data-spans_\_9_\_3
 
 
                 <td
-                id="bf486a20"
+                id="df2a0427"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4843,7 +4843,7 @@ data-spans_\_9_\_4
 
 
                 <td
-                id="26f6248e"
+                id="66167932"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4873,7 +4873,7 @@ data-spans_\_9_\_5
 
 
                 <td
-                id="0d530d92"
+                id="17f7edf0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4903,7 +4903,7 @@ data-spans_\_9_\_6
 
 
                 <td
-                id="b514682d"
+                id="abc95ec1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -4933,7 +4933,7 @@ data-spans_\_9_\_7
 
 
                 <td
-                id="1b7005ae"
+                id="59f6e2b0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -6279,7 +6279,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
         </div>
     </template>
 
-    <skrub-table-report class="report" id="report_5f4b7fba">
+    <skrub-table-report class="report" id="report_0771c8a8">
     </skrub-table-report>
 
     <script type="module">
@@ -7383,7 +7383,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
     </script>
 </div>
 
-<div id="report_5f4b7fba-wrapper-fallback">
+<div id="report_0771c8a8-wrapper-fallback">
     <h2>Please enable javascript</h2>
     <p>
         The skrub table reports need javascript to display correctly. If you are
@@ -7394,8 +7394,8 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 </div>
 
 <script>
- document.getElementById("report_5f4b7fba-wrapper").removeAttribute("hidden");
- document.getElementById("report_5f4b7fba-wrapper-fallback").setAttribute("hidden", "");
+ document.getElementById("report_0771c8a8-wrapper").removeAttribute("hidden");
+ document.getElementById("report_0771c8a8-wrapper-fallback").setAttribute("hidden", "");
 </script>
 </div>
 </div>
@@ -7465,8 +7465,8 @@ data
 </details>
 <strong><samp>Result (on a subsample):</samp></strong>
 
-<div id="report_9255a983-wrapper" hidden>
-    <template id="report_9255a983-template">
+<div id="report_1b358f2c-wrapper" hidden>
+    <template id="report_1b358f2c-template">
         <style>
          /\*!
 Pure v3.0.0
@@ -8893,7 +8893,7 @@ button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
 
 
                 <th
-                id="ce3a93eb"
+                id="d9c68b82"
                 class="table-cell elided-short "
 
                 data-role="padding"
@@ -8923,7 +8923,7 @@ data-spans_\_-1_\_-1
 
 
                 <th
-                id="6f75a765"
+                id="2c5d8dd6"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8957,7 +8957,7 @@ data-spans_\_-1_\_0
 
 
                 <th
-                id="fedc93f6"
+                id="b056101d"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8991,7 +8991,7 @@ data-spans_\_-1_\_1
 
 
                 <th
-                id="839a795b"
+                id="5f216339"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -9025,7 +9025,7 @@ data-spans_\_-1_\_2
 
 
                 <th
-                id="e9cc883c"
+                id="2827c674"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -9059,7 +9059,7 @@ data-spans_\_-1_\_3
 
 
                 <th
-                id="f391d65c"
+                id="9443cdb5"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -9093,7 +9093,7 @@ data-spans_\_-1_\_4
 
 
                 <th
-                id="8970e16f"
+                id="75ff3b48"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -9127,7 +9127,7 @@ data-spans_\_-1_\_5
 
 
                 <th
-                id="93cbff63"
+                id="49d1dfc4"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -9161,7 +9161,7 @@ data-spans_\_-1_\_6
 
 
                 <th
-                id="83e63500"
+                id="85fd2ebb"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -9195,7 +9195,7 @@ data-spans_\_-1_\_7
 
 
                 <th
-                id="77d20614"
+                id="df34e953"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -9243,7 +9243,7 @@ data-spans_\_-1_\_8
 
 
                 <th
-                id="af76b8f3"
+                id="ac0d6c61"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -9271,7 +9271,7 @@ data-spans_\_0_\_-1
 
 
                 <td
-                id="abcd4f07"
+                id="384b5228"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9301,7 +9301,7 @@ data-spans_\_0_\_0
 
 
                 <td
-                id="ff440532"
+                id="9ebdab7a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9331,7 +9331,7 @@ data-spans_\_0_\_1
 
 
                 <td
-                id="1d6c9e16"
+                id="02d82015"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9361,7 +9361,7 @@ data-spans_\_0_\_2
 
 
                 <td
-                id="844cc6bb"
+                id="8b8bfb55"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9391,7 +9391,7 @@ data-spans_\_0_\_3
 
 
                 <td
-                id="68f80c06"
+                id="1c99ba6d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9421,7 +9421,7 @@ data-spans_\_0_\_4
 
 
                 <td
-                id="5f1ff186"
+                id="9f6a7606"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9451,7 +9451,7 @@ data-spans_\_0_\_5
 
 
                 <td
-                id="edddb685"
+                id="b72987df"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9481,7 +9481,7 @@ data-spans_\_0_\_6
 
 
                 <td
-                id="167f6b48"
+                id="1cc9a916"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9511,7 +9511,7 @@ data-spans_\_0_\_7
 
 
                 <td
-                id="3a5b8867"
+                id="da81962a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9545,7 +9545,7 @@ data-spans_\_0_\_8
 
 
                 <th
-                id="0587bf55"
+                id="5fbfa896"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -9573,7 +9573,7 @@ data-spans_\_1_\_-1
 
 
                 <td
-                id="72fa7d3f"
+                id="0639f063"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9603,7 +9603,7 @@ data-spans_\_1_\_0
 
 
                 <td
-                id="bac0176a"
+                id="acccdb05"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9633,7 +9633,7 @@ data-spans_\_1_\_1
 
 
                 <td
-                id="a3668ebd"
+                id="e2ad318e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9663,7 +9663,7 @@ data-spans_\_1_\_2
 
 
                 <td
-                id="9602e328"
+                id="42b11008"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9693,7 +9693,7 @@ data-spans_\_1_\_3
 
 
                 <td
-                id="82d5b727"
+                id="51f883d5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9723,7 +9723,7 @@ data-spans_\_1_\_4
 
 
                 <td
-                id="df8d290f"
+                id="0e709ce8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9753,7 +9753,7 @@ data-spans_\_1_\_5
 
 
                 <td
-                id="1edb0d2b"
+                id="33677da9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9783,7 +9783,7 @@ data-spans_\_1_\_6
 
 
                 <td
-                id="fdfe76e0"
+                id="86867c06"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9813,7 +9813,7 @@ data-spans_\_1_\_7
 
 
                 <td
-                id="18e48c84"
+                id="5ad7dcd1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9847,7 +9847,7 @@ data-spans_\_1_\_8
 
 
                 <th
-                id="41947c1a"
+                id="d2900260"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -9875,7 +9875,7 @@ data-spans_\_2_\_-1
 
 
                 <td
-                id="4fb99c7d"
+                id="3a29f230"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9905,7 +9905,7 @@ data-spans_\_2_\_0
 
 
                 <td
-                id="e33ea317"
+                id="e65f2e1b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9935,7 +9935,7 @@ data-spans_\_2_\_1
 
 
                 <td
-                id="0d91f2fc"
+                id="89da072b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9965,7 +9965,7 @@ data-spans_\_2_\_2
 
 
                 <td
-                id="139b0750"
+                id="971b71c5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9995,7 +9995,7 @@ data-spans_\_2_\_3
 
 
                 <td
-                id="c446359c"
+                id="da4f134d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10025,7 +10025,7 @@ data-spans_\_2_\_4
 
 
                 <td
-                id="f2dc7f50"
+                id="ed081298"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10055,7 +10055,7 @@ data-spans_\_2_\_5
 
 
                 <td
-                id="18e1b198"
+                id="20229b3a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10085,7 +10085,7 @@ data-spans_\_2_\_6
 
 
                 <td
-                id="f9c59c39"
+                id="a0e3585a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10115,7 +10115,7 @@ data-spans_\_2_\_7
 
 
                 <td
-                id="94f18124"
+                id="67894cef"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10149,7 +10149,7 @@ data-spans_\_2_\_8
 
 
                 <th
-                id="a9ae7e15"
+                id="ca261978"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -10177,7 +10177,7 @@ data-spans_\_3_\_-1
 
 
                 <td
-                id="f9d7ba6c"
+                id="a468c424"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10207,7 +10207,7 @@ data-spans_\_3_\_0
 
 
                 <td
-                id="56d9265b"
+                id="eec68e6e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10237,7 +10237,7 @@ data-spans_\_3_\_1
 
 
                 <td
-                id="e25aaca9"
+                id="6e0bb757"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10267,7 +10267,7 @@ data-spans_\_3_\_2
 
 
                 <td
-                id="a4ed32b7"
+                id="a36089e9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10297,7 +10297,7 @@ data-spans_\_3_\_3
 
 
                 <td
-                id="b37e5552"
+                id="7b4e323e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10327,7 +10327,7 @@ data-spans_\_3_\_4
 
 
                 <td
-                id="1991752e"
+                id="7970b236"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10357,7 +10357,7 @@ data-spans_\_3_\_5
 
 
                 <td
-                id="23de4998"
+                id="7bc08e3d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10387,7 +10387,7 @@ data-spans_\_3_\_6
 
 
                 <td
-                id="33605e22"
+                id="e101f880"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10417,7 +10417,7 @@ data-spans_\_3_\_7
 
 
                 <td
-                id="c58c2469"
+                id="6e4d2974"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10451,7 +10451,7 @@ data-spans_\_3_\_8
 
 
                 <th
-                id="f6fd857f"
+                id="f319d626"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -10479,7 +10479,7 @@ data-spans_\_4_\_-1
 
 
                 <td
-                id="79247428"
+                id="17c659fb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10509,7 +10509,7 @@ data-spans_\_4_\_0
 
 
                 <td
-                id="de696c6a"
+                id="114da5ac"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10539,7 +10539,7 @@ data-spans_\_4_\_1
 
 
                 <td
-                id="0ef1be63"
+                id="e38495c5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10569,7 +10569,7 @@ data-spans_\_4_\_2
 
 
                 <td
-                id="d38f8d1a"
+                id="8dee5a34"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10599,7 +10599,7 @@ data-spans_\_4_\_3
 
 
                 <td
-                id="435603fa"
+                id="13d0cadf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10629,7 +10629,7 @@ data-spans_\_4_\_4
 
 
                 <td
-                id="bd3991e0"
+                id="0131a9b6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10659,7 +10659,7 @@ data-spans_\_4_\_5
 
 
                 <td
-                id="0866485e"
+                id="77f5aa4f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10689,7 +10689,7 @@ data-spans_\_4_\_6
 
 
                 <td
-                id="bc1ccb4b"
+                id="0337532c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10719,7 +10719,7 @@ data-spans_\_4_\_7
 
 
                 <td
-                id="a519388d"
+                id="e0e43e86"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10863,7 +10863,7 @@ data-spans_\_4_\_8
 
 
                 <th
-                id="775ebb70"
+                id="9b7c10a3"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -10891,7 +10891,7 @@ data-spans_\_5_\_-1
 
 
                 <td
-                id="f5646cad"
+                id="090925a9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10921,7 +10921,7 @@ data-spans_\_5_\_0
 
 
                 <td
-                id="3ad9c4a7"
+                id="9a3499b6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10951,7 +10951,7 @@ data-spans_\_5_\_1
 
 
                 <td
-                id="27e48bfc"
+                id="4a71fb33"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10981,7 +10981,7 @@ data-spans_\_5_\_2
 
 
                 <td
-                id="d1affd9e"
+                id="9554723c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11011,7 +11011,7 @@ data-spans_\_5_\_3
 
 
                 <td
-                id="0f00b5b8"
+                id="667640c3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11041,7 +11041,7 @@ data-spans_\_5_\_4
 
 
                 <td
-                id="358c1971"
+                id="908b4f49"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11071,7 +11071,7 @@ data-spans_\_5_\_5
 
 
                 <td
-                id="287aeeac"
+                id="69196f61"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11101,7 +11101,7 @@ data-spans_\_5_\_6
 
 
                 <td
-                id="db2a4ab6"
+                id="e835202a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11131,7 +11131,7 @@ data-spans_\_5_\_7
 
 
                 <td
-                id="e52650f8"
+                id="0d58609b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11165,7 +11165,7 @@ data-spans_\_5_\_8
 
 
                 <th
-                id="359fb330"
+                id="d98fcc3c"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -11193,7 +11193,7 @@ data-spans_\_6_\_-1
 
 
                 <td
-                id="fea4f0a6"
+                id="1062b756"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11223,7 +11223,7 @@ data-spans_\_6_\_0
 
 
                 <td
-                id="51f0c068"
+                id="d756fc43"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11253,7 +11253,7 @@ data-spans_\_6_\_1
 
 
                 <td
-                id="4d0a16d8"
+                id="03b5acb7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11283,7 +11283,7 @@ data-spans_\_6_\_2
 
 
                 <td
-                id="58c940ae"
+                id="a3ac5c70"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11313,7 +11313,7 @@ data-spans_\_6_\_3
 
 
                 <td
-                id="d6127156"
+                id="634a218d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11343,7 +11343,7 @@ data-spans_\_6_\_4
 
 
                 <td
-                id="9cd93aa4"
+                id="4541b761"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11373,7 +11373,7 @@ data-spans_\_6_\_5
 
 
                 <td
-                id="af27f66d"
+                id="a2842e8b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11403,7 +11403,7 @@ data-spans_\_6_\_6
 
 
                 <td
-                id="d95008dd"
+                id="d97c7f97"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11433,7 +11433,7 @@ data-spans_\_6_\_7
 
 
                 <td
-                id="c5007a76"
+                id="ad486c93"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11467,7 +11467,7 @@ data-spans_\_6_\_8
 
 
                 <th
-                id="9299fda6"
+                id="0124c68f"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -11495,7 +11495,7 @@ data-spans_\_7_\_-1
 
 
                 <td
-                id="8a87be82"
+                id="5e278706"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11525,7 +11525,7 @@ data-spans_\_7_\_0
 
 
                 <td
-                id="e48f94a7"
+                id="71b8c9aa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11555,7 +11555,7 @@ data-spans_\_7_\_1
 
 
                 <td
-                id="f75479fe"
+                id="5654359b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11585,7 +11585,7 @@ data-spans_\_7_\_2
 
 
                 <td
-                id="4c12ffc7"
+                id="8100d9d2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11615,7 +11615,7 @@ data-spans_\_7_\_3
 
 
                 <td
-                id="ecec5bed"
+                id="4737d8ea"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11645,7 +11645,7 @@ data-spans_\_7_\_4
 
 
                 <td
-                id="af10c84f"
+                id="9967d8b9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11675,7 +11675,7 @@ data-spans_\_7_\_5
 
 
                 <td
-                id="265793f2"
+                id="61d8b435"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11705,7 +11705,7 @@ data-spans_\_7_\_6
 
 
                 <td
-                id="69149cc7"
+                id="b18681bc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11735,7 +11735,7 @@ data-spans_\_7_\_7
 
 
                 <td
-                id="d50ae010"
+                id="72a80b24"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11769,7 +11769,7 @@ data-spans_\_7_\_8
 
 
                 <th
-                id="99d6f526"
+                id="c824a742"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -11797,7 +11797,7 @@ data-spans_\_8_\_-1
 
 
                 <td
-                id="63918f7c"
+                id="cd4b3be5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11827,7 +11827,7 @@ data-spans_\_8_\_0
 
 
                 <td
-                id="525971f3"
+                id="07e01b94"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11857,7 +11857,7 @@ data-spans_\_8_\_1
 
 
                 <td
-                id="d9e01373"
+                id="87cc7e33"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11887,7 +11887,7 @@ data-spans_\_8_\_2
 
 
                 <td
-                id="e2232965"
+                id="8368da6b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11917,7 +11917,7 @@ data-spans_\_8_\_3
 
 
                 <td
-                id="d814c870"
+                id="f7e6e6d5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11947,7 +11947,7 @@ data-spans_\_8_\_4
 
 
                 <td
-                id="6ca2d340"
+                id="e1440aba"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11977,7 +11977,7 @@ data-spans_\_8_\_5
 
 
                 <td
-                id="fe46d318"
+                id="5fc48c43"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12007,7 +12007,7 @@ data-spans_\_8_\_6
 
 
                 <td
-                id="a501f67b"
+                id="f628ddcb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12037,7 +12037,7 @@ data-spans_\_8_\_7
 
 
                 <td
-                id="cf006e28"
+                id="ac08251b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12071,7 +12071,7 @@ data-spans_\_8_\_8
 
 
                 <th
-                id="e6462274"
+                id="5d7e31f9"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -12099,7 +12099,7 @@ data-spans_\_9_\_-1
 
 
                 <td
-                id="28608fae"
+                id="26bfb80f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12129,7 +12129,7 @@ data-spans_\_9_\_0
 
 
                 <td
-                id="157d87fb"
+                id="7c95dd29"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12159,7 +12159,7 @@ data-spans_\_9_\_1
 
 
                 <td
-                id="7988b33f"
+                id="b05c61d9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12189,7 +12189,7 @@ data-spans_\_9_\_2
 
 
                 <td
-                id="0719e095"
+                id="fc85c491"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12219,7 +12219,7 @@ data-spans_\_9_\_3
 
 
                 <td
-                id="46cce6c3"
+                id="f11cf9a1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12249,7 +12249,7 @@ data-spans_\_9_\_4
 
 
                 <td
-                id="fce11ae4"
+                id="03d96e0a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12279,7 +12279,7 @@ data-spans_\_9_\_5
 
 
                 <td
-                id="58998a68"
+                id="adc766ef"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12309,7 +12309,7 @@ data-spans_\_9_\_6
 
 
                 <td
-                id="39fedada"
+                id="d8b852d0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12339,7 +12339,7 @@ data-spans_\_9_\_7
 
 
                 <td
-                id="f04a95ed"
+                id="82e9c1a5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13677,7 +13677,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
         </div>
     </template>
 
-    <skrub-table-report class="report" id="report_9255a983">
+    <skrub-table-report class="report" id="report_1b358f2c">
     </skrub-table-report>
 
     <script type="module">
@@ -14781,7 +14781,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
     </script>
 </div>
 
-<div id="report_9255a983-wrapper-fallback">
+<div id="report_1b358f2c-wrapper-fallback">
     <h2>Please enable javascript</h2>
     <p>
         The skrub table reports need javascript to display correctly. If you are
@@ -14792,8 +14792,8 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 </div>
 
 <script>
- document.getElementById("report_9255a983-wrapper").removeAttribute("hidden");
- document.getElementById("report_9255a983-wrapper-fallback").setAttribute("hidden", "");
+ document.getElementById("report_1b358f2c-wrapper").removeAttribute("hidden");
+ document.getElementById("report_1b358f2c-wrapper-fallback").setAttribute("hidden", "");
 </script>
 </div>
 </div>
@@ -14963,8 +14963,8 @@ predictions
 </details>
 <strong><samp>Result (on a subsample):</samp></strong>
 
-<div id="report_76f459d1-wrapper" hidden>
-    <template id="report_76f459d1-template">
+<div id="report_a4bc1af5-wrapper" hidden>
+    <template id="report_a4bc1af5-template">
         <style>
          /\*!
 Pure v3.0.0
@@ -16391,7 +16391,7 @@ button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
 
 
                 <th
-                id="c854dff0"
+                id="b8559660"
                 class="table-cell elided-short "
 
                 data-role="padding"
@@ -16421,7 +16421,7 @@ data-spans_\_-1_\_-1
 
 
                 <th
-                id="101a958f"
+                id="636674d3"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -16469,7 +16469,7 @@ data-spans_\_-1_\_0
 
 
                 <th
-                id="21855dcc"
+                id="e0b8f110"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -16497,7 +16497,7 @@ data-spans_\_0_\_-1
 
 
                 <td
-                id="3afa622e"
+                id="dae2481b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16518,12 +16518,12 @@ data-spans_\_0_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="66566.86089091875"
-                data-value-str="66566.86089091875"
+                data-value-repr="68491.46436901609"
+                data-value-str="68491.46436901609"
 
                 data-column-idx="0"
 
-                >6.66e+04</td>
+                >6.85e+04</td>
 
             </tr>
 
@@ -16531,7 +16531,7 @@ data-spans_\_0_\_0
 
 
                 <th
-                id="8b4cbded"
+                id="e26c8b12"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -16559,7 +16559,7 @@ data-spans_\_1_\_-1
 
 
                 <td
-                id="48ed1bd9"
+                id="729bf356"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16580,12 +16580,12 @@ data-spans_\_1_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="101071.44754417009"
-                data-value-str="101071.44754417009"
+                data-value-repr="102904.52059030684"
+                data-value-str="102904.52059030684"
 
                 data-column-idx="0"
 
-                >1.01e+05</td>
+                >1.03e+05</td>
 
             </tr>
 
@@ -16593,7 +16593,7 @@ data-spans_\_1_\_0
 
 
                 <th
-                id="b03dabcb"
+                id="bce46c5f"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -16621,7 +16621,7 @@ data-spans_\_2_\_-1
 
 
                 <td
-                id="6ba1155c"
+                id="036f116f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16642,12 +16642,12 @@ data-spans_\_2_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="104186.55267616575"
-                data-value-str="104186.55267616575"
+                data-value-repr="101164.60485817911"
+                data-value-str="101164.60485817911"
 
                 data-column-idx="0"
 
-                >1.04e+05</td>
+                >1.01e+05</td>
 
             </tr>
 
@@ -16655,7 +16655,7 @@ data-spans_\_2_\_0
 
 
                 <th
-                id="5a0c4812"
+                id="422b7ed0"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -16683,7 +16683,7 @@ data-spans_\_3_\_-1
 
 
                 <td
-                id="64277b94"
+                id="4949ad86"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16704,12 +16704,12 @@ data-spans_\_3_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="55334.78104231715"
-                data-value-str="55334.78104231715"
+                data-value-repr="57509.05251867456"
+                data-value-str="57509.05251867456"
 
                 data-column-idx="0"
 
-                >5.53e+04</td>
+                >5.75e+04</td>
 
             </tr>
 
@@ -16717,7 +16717,7 @@ data-spans_\_3_\_0
 
 
                 <th
-                id="a08c993d"
+                id="0d527d76"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -16745,7 +16745,7 @@ data-spans_\_4_\_-1
 
 
                 <td
-                id="7d052681"
+                id="76fc0b50"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16766,12 +16766,12 @@ data-spans_\_4_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="97901.71441550486"
-                data-value-str="97901.71441550486"
+                data-value-repr="98048.02727550165"
+                data-value-str="98048.02727550165"
 
                 data-column-idx="0"
 
-                >9.79e+04</td>
+                >9.80e+04</td>
 
             </tr>
 
@@ -16809,7 +16809,7 @@ data-spans_\_4_\_0
 
 
                 <th
-                id="318a1be9"
+                id="9fb4d849"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -16837,7 +16837,7 @@ data-spans_\_5_\_-1
 
 
                 <td
-                id="6c69f5b7"
+                id="51189e4f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16858,12 +16858,12 @@ data-spans_\_5_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="66874.08751392458"
-                data-value-str="66874.08751392458"
+                data-value-repr="62911.364347955976"
+                data-value-str="62911.364347955976"
 
                 data-column-idx="0"
 
-                >6.69e+04</td>
+                >6.29e+04</td>
 
             </tr>
 
@@ -16871,7 +16871,7 @@ data-spans_\_5_\_0
 
 
                 <th
-                id="443c5caf"
+                id="fd191df1"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -16899,7 +16899,7 @@ data-spans_\_6_\_-1
 
 
                 <td
-                id="1928ad02"
+                id="be9664d4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16920,12 +16920,12 @@ data-spans_\_6_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="27505.935301117483"
-                data-value-str="27505.935301117483"
+                data-value-repr="27823.04440477412"
+                data-value-str="27823.04440477412"
 
                 data-column-idx="0"
 
-                >2.75e+04</td>
+                >2.78e+04</td>
 
             </tr>
 
@@ -16933,7 +16933,7 @@ data-spans_\_6_\_0
 
 
                 <th
-                id="fd1a7722"
+                id="5c20369a"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -16961,7 +16961,7 @@ data-spans_\_7_\_-1
 
 
                 <td
-                id="8faf90a7"
+                id="5c8b75dd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16982,12 +16982,12 @@ data-spans_\_7_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="66315.89957659294"
-                data-value-str="66315.89957659294"
+                data-value-repr="64156.623521691145"
+                data-value-str="64156.623521691145"
 
                 data-column-idx="0"
 
-                >6.63e+04</td>
+                >6.42e+04</td>
 
             </tr>
 
@@ -16995,7 +16995,7 @@ data-spans_\_7_\_0
 
 
                 <th
-                id="57657f82"
+                id="ee4df8b6"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -17023,7 +17023,7 @@ data-spans_\_8_\_-1
 
 
                 <td
-                id="44b29efa"
+                id="9e4dd244"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17044,12 +17044,12 @@ data-spans_\_8_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="27663.26505641281"
-                data-value-str="27663.26505641281"
+                data-value-repr="29955.984059145354"
+                data-value-str="29955.984059145354"
 
                 data-column-idx="0"
 
-                >2.77e+04</td>
+                >3.00e+04</td>
 
             </tr>
 
@@ -17057,7 +17057,7 @@ data-spans_\_8_\_0
 
 
                 <th
-                id="fdd39080"
+                id="3e1d6ac7"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -17085,7 +17085,7 @@ data-spans_\_9_\_-1
 
 
                 <td
-                id="29bd4310"
+                id="ec150c81"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17106,12 +17106,12 @@ data-spans_\_9_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="45950.90359127559"
-                data-value-str="45950.90359127559"
+                data-value-repr="46344.70092006114"
+                data-value-str="46344.70092006114"
 
                 data-column-idx="0"
 
-                >4.60e+04</td>
+                >4.63e+04</td>
 
             </tr>
 
@@ -17194,7 +17194,7 @@ data-spans_\_9_\_0
 
                 <dt>Unique values</dt>
                 <dd>
-                    95 (95.0%)
+                    98 (98.0%)
 
                     <span class="toggletip-wrapper">
                         <div class="toggletip" data-manager="Toggletip">
@@ -17214,21 +17214,21 @@ data-spans_\_9_\_0
 
                 <dt>Mean ± Std</dt>
                 <dd>6.62e+04 ±
-                    2.86e+04
+                    2.89e+04
 
                 </dd>
 
 
                 <dt>Median ± IQR</dt>
-                <dd>6.18e+04 ±
-                    3.54e+04
+                <dd>6.22e+04 ±
+                    3.77e+04
 
                 </dd>
 
                 <dt>Min | Max</dt>
                 <dd>
-                    <span class="min-value">2.39e+04</span> |
-                    <span class="max-value">1.55e+05</span>
+                    <span class="min-value">1.96e+04</span> |
+                    <span class="max-value">1.56e+05</span>
 
                 </dd>
 
@@ -17612,25 +17612,25 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
                     </td>
 
 
-                    <td data-value="95" data-numeric>
-                        95 (95.0%)
+                    <td data-value="98" data-numeric>
+                        98 (98.0%)
                     </td>
 
 
 
-                    <td data-value="66185.24999863529" data-numeric>
+                    <td data-value="66185.24999412063" data-numeric>
                         6.62e+04</td>
-                    <td data-value="28632.09307495416" data-numeric>
-                        2.86e+04</td>
+                    <td data-value="28907.20166019645" data-numeric>
+                        2.89e+04</td>
 
 
 
-                    <td data-value="23918.059872381797" data-numeric>
-                        2.39e+04</td>
-                    <td data-value="61781.76901265103" data-numeric>
-                        6.18e+04</td>
-                    <td data-value="154944.51354265012" data-numeric>
-                        1.55e+05</td>
+                    <td data-value="19555.90474330492" data-numeric>
+                        1.96e+04</td>
+                    <td data-value="62248.809268870435" data-numeric>
+                        6.22e+04</td>
+                    <td data-value="155881.61584807545" data-numeric>
+                        1.56e+05</td>
 
 
                 </tr>
@@ -17663,7 +17663,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
         </div>
     </template>
 
-    <skrub-table-report class="report" id="report_76f459d1">
+    <skrub-table-report class="report" id="report_a4bc1af5">
     </skrub-table-report>
 
     <script type="module">
@@ -18767,7 +18767,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
     </script>
 </div>
 
-<div id="report_76f459d1-wrapper-fallback">
+<div id="report_a4bc1af5-wrapper-fallback">
     <h2>Please enable javascript</h2>
     <p>
         The skrub table reports need javascript to display correctly. If you are
@@ -18778,8 +18778,8 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 </div>
 
 <script>
- document.getElementById("report_76f459d1-wrapper").removeAttribute("hidden");
- document.getElementById("report_76f459d1-wrapper-fallback").setAttribute("hidden", "");
+ document.getElementById("report_a4bc1af5-wrapper").removeAttribute("hidden");
+ document.getElementById("report_a4bc1af5-wrapper-fallback").setAttribute("hidden", "");
 </script>
 </div>
 </div>
@@ -18825,8 +18825,8 @@ predictions.skb.cross_validate(keep_subsampling=True)
 
 <div class="output_subarea output_html rendered_html output_result">
 
-<div id="report_4b88ba54-wrapper" hidden>
-    <template id="report_4b88ba54-template">
+<div id="report_063b92c9-wrapper" hidden>
+    <template id="report_063b92c9-template">
         <style>
          /\*!
 Pure v3.0.0
@@ -20253,7 +20253,7 @@ button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
 
 
                 <th
-                id="63cf01cd"
+                id="a9b2b779"
                 class="table-cell elided-short "
 
                 data-role="padding"
@@ -20283,7 +20283,7 @@ data-spans_\_-1_\_-1
 
 
                 <th
-                id="249293c6"
+                id="69aa666f"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -20317,7 +20317,7 @@ data-spans_\_-1_\_0
 
 
                 <th
-                id="b5b0437d"
+                id="12eb83d9"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -20351,7 +20351,7 @@ data-spans_\_-1_\_1
 
 
                 <th
-                id="d2b2a9a0"
+                id="4bd524a5"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -20399,7 +20399,7 @@ data-spans_\_-1_\_2
 
 
                 <th
-                id="f56706c6"
+                id="35eeb212"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -20427,7 +20427,7 @@ data-spans_\_0_\_-1
 
 
                 <td
-                id="1ed017b6"
+                id="bce2c450"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20448,16 +20448,16 @@ data-spans_\_0_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.33061742782592773"
-                data-value-str="0.33061742782592773"
+                data-value-repr="0.34349584579467773"
+                data-value-str="0.34349584579467773"
 
                 data-column-idx="0"
 
-                >0.331</td>
+                >0.343</td>
 
 
                 <td
-                id="2ce8e62a"
+                id="6641a3f1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20478,16 +20478,16 @@ data-spans_\_0_\_1
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.11748051643371582"
-                data-value-str="0.11748051643371582"
+                data-value-repr="0.14161419868469238"
+                data-value-str="0.14161419868469238"
 
                 data-column-idx="1"
 
-                >0.117</td>
+                >0.142</td>
 
 
                 <td
-                id="030ff93f"
+                id="adc340ad"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20508,12 +20508,12 @@ data-spans_\_0_\_2
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.10264295682852032"
-                data-value-str="0.10264295682852032"
+                data-value-repr="0.061398074617486254"
+                data-value-str="0.061398074617486254"
 
                 data-column-idx="2"
 
-                >0.103</td>
+                >0.0614</td>
 
             </tr>
 
@@ -20521,7 +20521,7 @@ data-spans_\_0_\_2
 
 
                 <th
-                id="f08b2ccb"
+                id="437482a0"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -20549,7 +20549,7 @@ data-spans_\_1_\_-1
 
 
                 <td
-                id="1fd1d9d6"
+                id="21d72a2a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20570,8 +20570,252 @@ data-spans_\_1_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.28191614151000977"
-                data-value-str="0.28191614151000977"
+                data-value-repr="0.31629228591918945"
+                data-value-str="0.31629228591918945"
+
+                data-column-idx="0"
+
+                >0.316</td>
+
+
+                <td
+                id="546fce4b"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="1"
+                data-j="1"
+
+
+
+
+
+data-spans_\_1_\_1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.13401365280151367"
+                data-value-str="0.13401365280151367"
+
+                data-column-idx="1"
+
+                >0.134</td>
+
+
+                <td
+                id="62506142"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="1"
+                data-j="2"
+
+
+
+
+
+data-spans_\_1_\_2
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.4100299960239385"
+                data-value-str="0.4100299960239385"
+
+                data-column-idx="2"
+
+                >0.410</td>
+
+            </tr>
+
+            <tr>
+
+
+                <th
+                id="12578a33"
+                class="table-cell elided-short clickable"
+
+                data-role="index-level-value"
+
+
+                data-manager="SampleTableCell "
+
+                data-i="2"
+                data-j="-1"
+
+
+
+
+
+data-spans_\_2_\_-1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="2"
+                data-value-str="2"
+
+                >2</th>
+
+
+                <td
+                id="ab558de7"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="2"
+                data-j="0"
+
+
+
+
+
+data-spans_\_2_\_0
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.3065972328186035"
+                data-value-str="0.3065972328186035"
+
+                data-column-idx="0"
+
+                >0.307</td>
+
+
+                <td
+                id="1c9370b9"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="2"
+                data-j="1"
+
+
+
+
+
+data-spans_\_2_\_1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.12775349617004395"
+                data-value-str="0.12775349617004395"
+
+                data-column-idx="1"
+
+                >0.128</td>
+
+
+                <td
+                id="dee86e2b"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="2"
+                data-j="2"
+
+
+
+
+
+data-spans_\_2_\_2
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.6725011213554335"
+                data-value-str="0.6725011213554335"
+
+                data-column-idx="2"
+
+                >0.673</td>
+
+            </tr>
+
+            <tr>
+
+
+                <th
+                id="3568112f"
+                class="table-cell elided-short clickable"
+
+                data-role="index-level-value"
+
+
+                data-manager="SampleTableCell "
+
+                data-i="3"
+                data-j="-1"
+
+
+
+
+
+data-spans_\_3_\_-1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="3"
+                data-value-str="3"
+
+                >3</th>
+
+
+                <td
+                id="462cfaee"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="3"
+                data-j="0"
+
+
+
+
+
+data-spans_\_3_\_0
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.2820091247558594"
+                data-value-str="0.2820091247558594"
 
                 data-column-idx="0"
 
@@ -20579,251 +20823,7 @@ data-spans_\_1_\_0
 
 
                 <td
-                id="c28078df"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="1"
-                data-j="1"
-
-
-
-
-
-data-spans_\_1_\_1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.15475201606750488"
-                data-value-str="0.15475201606750488"
-
-                data-column-idx="1"
-
-                >0.155</td>
-
-
-                <td
-                id="de0a8647"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="1"
-                data-j="2"
-
-
-
-
-
-data-spans_\_1_\_2
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.4024527428584367"
-                data-value-str="0.4024527428584367"
-
-                data-column-idx="2"
-
-                >0.402</td>
-
-            </tr>
-
-            <tr>
-
-
-                <th
-                id="a8bf77c9"
-                class="table-cell elided-short clickable"
-
-                data-role="index-level-value"
-
-
-                data-manager="SampleTableCell "
-
-                data-i="2"
-                data-j="-1"
-
-
-
-
-
-data-spans_\_2_\_-1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="2"
-                data-value-str="2"
-
-                >2</th>
-
-
-                <td
-                id="7e88bb4e"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="2"
-                data-j="0"
-
-
-
-
-
-data-spans_\_2_\_0
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.2828340530395508"
-                data-value-str="0.2828340530395508"
-
-                data-column-idx="0"
-
-                >0.283</td>
-
-
-                <td
-                id="860035dc"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="2"
-                data-j="1"
-
-
-
-
-
-data-spans_\_2_\_1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.14514899253845215"
-                data-value-str="0.14514899253845215"
-
-                data-column-idx="1"
-
-                >0.145</td>
-
-
-                <td
-                id="682bb83a"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="2"
-                data-j="2"
-
-
-
-
-
-data-spans_\_2_\_2
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.6019788637059561"
-                data-value-str="0.6019788637059561"
-
-                data-column-idx="2"
-
-                >0.602</td>
-
-            </tr>
-
-            <tr>
-
-
-                <th
-                id="72e311ac"
-                class="table-cell elided-short clickable"
-
-                data-role="index-level-value"
-
-
-                data-manager="SampleTableCell "
-
-                data-i="3"
-                data-j="-1"
-
-
-
-
-
-data-spans_\_3_\_-1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="3"
-                data-value-str="3"
-
-                >3</th>
-
-
-                <td
-                id="3bf765ff"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="3"
-                data-j="0"
-
-
-
-
-
-data-spans_\_3_\_0
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.318925142288208"
-                data-value-str="0.318925142288208"
-
-                data-column-idx="0"
-
-                >0.319</td>
-
-
-                <td
-                id="ae64020d"
+                id="4d5a0a2f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20844,16 +20844,16 @@ data-spans_\_3_\_1
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.10399842262268066"
-                data-value-str="0.10399842262268066"
+                data-value-repr="0.11160922050476074"
+                data-value-str="0.11160922050476074"
 
                 data-column-idx="1"
 
-                >0.104</td>
+                >0.112</td>
 
 
                 <td
-                id="8df81af3"
+                id="65d66f2b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20874,12 +20874,12 @@ data-spans_\_3_\_2
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.2548957021963725"
-                data-value-str="0.2548957021963725"
+                data-value-repr="0.038896976112572035"
+                data-value-str="0.038896976112572035"
 
                 data-column-idx="2"
 
-                >0.255</td>
+                >0.0389</td>
 
             </tr>
 
@@ -20887,7 +20887,7 @@ data-spans_\_3_\_2
 
 
                 <th
-                id="0ad48a07"
+                id="09b48abd"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -20915,7 +20915,7 @@ data-spans_\_4_\_-1
 
 
                 <td
-                id="329d921b"
+                id="fbac6310"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20936,16 +20936,16 @@ data-spans_\_4_\_0
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.2517831325531006"
-                data-value-str="0.2517831325531006"
+                data-value-repr="0.2771451473236084"
+                data-value-str="0.2771451473236084"
 
                 data-column-idx="0"
 
-                >0.252</td>
+                >0.277</td>
 
 
                 <td
-                id="ea529afa"
+                id="7ef9b5fa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20966,16 +20966,16 @@ data-spans_\_4_\_1
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.09903120994567871"
-                data-value-str="0.09903120994567871"
+                data-value-repr="0.11382102966308594"
+                data-value-str="0.11382102966308594"
 
                 data-column-idx="1"
 
-                >0.0990</td>
+                >0.114</td>
 
 
                 <td
-                id="64ca2f6b"
+                id="867fbc4f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20996,12 +20996,12 @@ data-spans_\_4_\_2
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.3666302468537652"
-                data-value-str="0.3666302468537652"
+                data-value-repr="0.40521768019204896"
+                data-value-str="0.40521768019204896"
 
                 data-column-idx="2"
 
-                >0.367</td>
+                >0.405</td>
 
             </tr>
 
@@ -21093,22 +21093,22 @@ data-spans_\_4_\_2
 
 
                 <dt>Mean ± Std</dt>
-                <dd>0.293 ±
-                    0.0317
+                <dd>0.305 ±
+                    0.0270
 
                 </dd>
 
 
                 <dt>Median ± IQR</dt>
-                <dd>0.283 ±
-                    0.0370
+                <dd>0.307 ±
+                    0.0343
 
                 </dd>
 
                 <dt>Min | Max</dt>
                 <dd>
-                    <span class="min-value">0.252</span> |
-                    <span class="max-value">0.331</span>
+                    <span class="min-value">0.277</span> |
+                    <span class="max-value">0.343</span>
 
                 </dd>
 
@@ -21171,22 +21171,22 @@ data-spans_\_4_\_2
 
 
                 <dt>Mean ± Std</dt>
-                <dd>0.124 ±
-                    0.0248
+                <dd>0.126 ±
+                    0.0129
 
                 </dd>
 
 
                 <dt>Median ± IQR</dt>
-                <dd>0.117 ±
-                    0.0412
+                <dd>0.128 ±
+                    0.0202
 
                 </dd>
 
                 <dt>Min | Max</dt>
                 <dd>
-                    <span class="min-value">0.0990</span> |
-                    <span class="max-value">0.155</span>
+                    <span class="min-value">0.112</span> |
+                    <span class="max-value">0.142</span>
 
                 </dd>
 
@@ -21249,4104 +21249,22 @@ data-spans_\_4_\_2
 
 
                 <dt>Mean ± Std</dt>
-                <dd>0.346 ±
-                    0.185
+                <dd>0.318 ±
+                    0.267
 
                 </dd>
 
 
                 <dt>Median ± IQR</dt>
-                <dd>0.367 ±
-                    0.148
+                <dd>0.405 ±
+                    0.349
 
                 </dd>
 
                 <dt>Min | Max</dt>
                 <dd>
-                    <span class="min-value">0.103</span> |
-                    <span class="max-value">0.602</span>
-
-                </dd>
-
-
-
-
-            </dl>
-        </div>
-
-
-
-
-    </div>
-</div>
-
-
-    </div>
-</article>
-
-<div data-hidden
-     data-hide-on="NON_EMPTY_COLUMN_FILTER_SELECTED"
-     data-show-on="EMPTY_COLUMN_FILTER_SELECTED"
-     class="text wrapper">
-<p>
-No columns match the selected filter: <strong data-manager="ColumnFilterName"></strong>. You can change the column filter in the dropdown menu above.
-</p>
-<p>
-    <button type="button"
-            data-manager="ResetColumnFilter"
-            data-test="show-all-columns-button">Show all columns</button>
-</p>
-</div>
-</div>
-<div class="tab-panel" id="summary-statistics-panel" data-hidden
-    data-test="summary-statistics-panel">
-
-
-
-
-<article class="wrapper relative margin-t-s" data-show-on="NON_EMPTY_COLUMN_FILTER_SELECTED"
-    data-hide-on="EMPTY_COLUMN_FILTER_SELECTED">
-    <div class="horizontal-scroll" data-manager="StickyColTableScroller" data-sticky-col="2">
-        <table class="pure-table pure-table-bordered summary-stats-table" data-manager="SortableTable">
-            <thead>
-                <tr>
-
-<th class="sort-button-group-wrapper  " scope="col">
-
-    <span>Column</span>
-
-    <div class="sort-button-group">
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
-            title="Sort from first column to last column">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
-  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
-            title="Sort from last column to first column">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-    </div>
-</th>
-
-
-<th class="sort-button-group-wrapper  elided" scope="col">
-
-    <span>Column name</span>
-
-    <div class="sort-button-group">
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
-            title="Sort by column name from A to Z">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M10.082 5.629 9.664 7H8.598l1.789-5.332h1.234L13.402 7h-1.12l-.419-1.371zm1.57-.785L11 2.687h-.047l-.652 2.157z"/>
-  <path d="M12.96 14H9.028v-.691l2.579-3.72v-.054H9.098v-.867h3.785v.691l-2.567 3.72v.054h2.645zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
-            title="Sort by column name from Z to A">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M12.96 7H9.028v-.691l2.579-3.72v-.054H9.098v-.867h3.785v.691l-2.567 3.72v.054h2.645z"/>
-  <path fill-rule="evenodd" d="M10.082 12.629 9.664 14H8.598l1.789-5.332h1.234L13.402 14h-1.12l-.419-1.371zm1.57-.785L11 9.688h-.047l-.652 2.156z"/>
-  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-    </div>
-</th>
-
-
-<th class="sort-button-group-wrapper  " scope="col">
-
-    <span>dtype</span>
-
-    <div class="sort-button-group">
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
-            title="Sort by dtype from A to Z">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M10.082 5.629 9.664 7H8.598l1.789-5.332h1.234L13.402 7h-1.12l-.419-1.371zm1.57-.785L11 2.687h-.047l-.652 2.157z"/>
-  <path d="M12.96 14H9.028v-.691l2.579-3.72v-.054H9.098v-.867h3.785v.691l-2.567 3.72v.054h2.645zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
-            title="Sort by dtype from Z to A">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M12.96 7H9.028v-.691l2.579-3.72v-.054H9.098v-.867h3.785v.691l-2.567 3.72v.054h2.645z"/>
-  <path fill-rule="evenodd" d="M10.082 12.629 9.664 14H8.598l1.789-5.332h1.234L13.402 14h-1.12l-.419-1.371zm1.57-.785L11 9.688h-.047l-.652 2.156z"/>
-  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-    </div>
-</th>
-
-
-<th class="sort-button-group-wrapper  " scope="col">
-
-    <span>Is sorted</span>
-
-    <div class="sort-button-group">
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
-            title="Sort False on top">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M10.082 5.629 9.664 7H8.598l1.789-5.332h1.234L13.402 7h-1.12l-.419-1.371zm1.57-.785L11 2.687h-.047l-.652 2.157z"/>
-  <path d="M12.96 14H9.028v-.691l2.579-3.72v-.054H9.098v-.867h3.785v.691l-2.567 3.72v.054h2.645zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
-            title="Sort True on top">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M12.96 7H9.028v-.691l2.579-3.72v-.054H9.098v-.867h3.785v.691l-2.567 3.72v.054h2.645z"/>
-  <path fill-rule="evenodd" d="M10.082 12.629 9.664 14H8.598l1.789-5.332h1.234L13.402 14h-1.12l-.419-1.371zm1.57-.785L11 9.688h-.047l-.652 2.156z"/>
-  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-    </div>
-</th>
-
-
-
-<th class="sort-button-group-wrapper  " scope="col">
-
-    <span>Null values</span>
-
-    <div class="sort-button-group">
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
-            title="Sort from columns with the fewest null values to columns with the most null values">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
-  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
-            title="Sort from columns with the most null values to columns with the fewest null values">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-    </div>
-</th>
-
-
-
-
-<th class="sort-button-group-wrapper  " scope="col">
-
-    <span>Unique values</span>
-
-    <div class="sort-button-group">
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
-            title="Sort from columns with the fewest unique values to columns with the most unique values">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
-  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
-            title="Sort from columns with the most unique values to columns with the fewest unique values">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-    </div>
-</th>
-
-
-
-
-<th class="sort-button-group-wrapper  " scope="col">
-
-    <span>Mean</span>
-
-    <div class="sort-button-group">
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
-            title="Sort from columns with the lowest mean to columns with the highest mean">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
-  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
-            title="Sort from columns with the highest mean to columns with the lowest mean">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-    </div>
-</th>
-
-
-
-
-<th class="sort-button-group-wrapper  " scope="col">
-
-    <span>Std</span>
-
-    <div class="sort-button-group">
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
-            title="Sort from columns with the lowest standard deviation to columns with the highest standard deviation">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
-  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
-            title="Sort from columns with the highest standard deviation to columns with the lowest standard deviation">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-    </div>
-</th>
-
-
-
-
-<th class="sort-button-group-wrapper  " scope="col">
-
-    <span>Min</span>
-
-    <div class="sort-button-group">
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
-            title="Sort from columns with the lowest minimum value to columns with the highest minimum value">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
-  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
-            title="Sort from columns with the highest minimum value to columns with the lowest minimum value">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-    </div>
-</th>
-
-
-
-
-<th class="sort-button-group-wrapper  " scope="col">
-
-    <span>Median</span>
-
-    <div class="sort-button-group">
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
-            title="Sort from columns with the lowest median to columns with the highest median">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
-  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
-            title="Sort from columns with the highest median to columns with the lowest median">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-    </div>
-</th>
-
-
-
-
-<th class="sort-button-group-wrapper  " scope="col">
-
-    <span>Max</span>
-
-    <div class="sort-button-group">
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
-            title="Sort from columns with the lowest maximum value to columns with the highest maximum value">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
-  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
-            title="Sort from columns with the highest maximum value to columns with the lowest maximum value">
-
-            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
-  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
-</svg>
-
-        </button>
-    </div>
-</th>
-
-
-                </tr>
-            </thead>
-            <tbody>
-
-                <tr data-manager="FilterableColumn" data-column-name="fit_time"
-                    data-column-idx="0" data-dataframe-column-idx="0">
-                    <td data-value="0" data-numeric>0
-                    </td>
-                    <td class="elided">fit_time</td>
-                    <td>Float64DType</td>
-                    <td>False</td>
-                    <td class="ok" data-value="0" data-numeric>
-                        0 (0.0%)
-                    </td>
-
-
-                    <td data-value="5" data-numeric>
-                        5 (100.0%)
-                    </td>
-
-
-
-                    <td data-value="0.2932151794433594" data-numeric>
-                        0.293</td>
-                    <td data-value="0.031670099963145695" data-numeric>
-                        0.0317</td>
-
-
-
-                    <td data-value="0.2517831325531006" data-numeric>
-                        0.252</td>
-                    <td data-value="0.2828340530395508" data-numeric>
-                        0.283</td>
-                    <td data-value="0.33061742782592773" data-numeric>
-                        0.331</td>
-
-
-                </tr>
-
-                <tr data-manager="FilterableColumn" data-column-name="score_time"
-                    data-column-idx="1" data-dataframe-column-idx="1">
-                    <td data-value="1" data-numeric>1
-                    </td>
-                    <td class="elided">score_time</td>
-                    <td>Float64DType</td>
-                    <td>False</td>
-                    <td class="ok" data-value="0" data-numeric>
-                        0 (0.0%)
-                    </td>
-
-
-                    <td data-value="5" data-numeric>
-                        5 (100.0%)
-                    </td>
-
-
-
-                    <td data-value="0.12408223152160644" data-numeric>
-                        0.124</td>
-                    <td data-value="0.024793849075025496" data-numeric>
-                        0.0248</td>
-
-
-
-                    <td data-value="0.09903120994567871" data-numeric>
-                        0.0990</td>
-                    <td data-value="0.11748051643371582" data-numeric>
-                        0.117</td>
-                    <td data-value="0.15475201606750488" data-numeric>
-                        0.155</td>
-
-
-                </tr>
-
-                <tr data-manager="FilterableColumn" data-column-name="test_score"
-                    data-column-idx="2" data-dataframe-column-idx="2">
-                    <td data-value="2" data-numeric>2
-                    </td>
-                    <td class="elided">test_score</td>
-                    <td>Float64DType</td>
-                    <td>False</td>
-                    <td class="ok" data-value="0" data-numeric>
-                        0 (0.0%)
-                    </td>
-
-
-                    <td data-value="5" data-numeric>
-                        5 (100.0%)
-                    </td>
-
-
-
-                    <td data-value="0.3457201024886102" data-numeric>
-                        0.346</td>
-                    <td data-value="0.18483773272255152" data-numeric>
-                        0.185</td>
-
-
-
-                    <td data-value="0.10264295682852032" data-numeric>
-                        0.103</td>
-                    <td data-value="0.3666302468537652" data-numeric>
-                        0.367</td>
-                    <td data-value="0.6019788637059561" data-numeric>
-                        0.602</td>
-
-
-                </tr>
-
-            </tbody>
-        </table>
-    </div>
-</article>
-
-<div data-hidden
-     data-hide-on="NON_EMPTY_COLUMN_FILTER_SELECTED"
-     data-show-on="EMPTY_COLUMN_FILTER_SELECTED"
-     class="text wrapper">
-<p>
-No columns match the selected filter: <strong data-manager="ColumnFilterName"></strong>. You can change the column filter in the dropdown menu above.
-</p>
-<p>
-    <button type="button"
-            data-manager="ResetColumnFilter"
-            data-test="show-all-columns-button">Show all columns</button>
-</p>
-</div>
-</div>
-
-
-
-<div class="report-bottom-border"></div>
-
-
-        </div>
-    </template>
-
-    <skrub-table-report class="report" id="report_4b88ba54">
-    </skrub-table-report>
-
-    <script type="module">
-     if (customElements.get('skrub-table-report') === undefined) {
-
-    class Exchange {
-        constructor() {
-            this.subscribers = [];
-        }
-
-        add(sub) {
-            this.subscribers.push(sub);
-        }
-
-        send(msg) {
-            setTimeout(() => this.distribute(msg));
-        }
-
-        distribute(msg) {
-            for (let sub of this.subscribers) {
-                sub.send(msg);
-            }
-        }
-    }
-
-    class Manager {
-        constructor(elem, exchange) {
-            this.elem = elem;
-            this.exchange = exchange;
-        }
-
-        send(msg) {
-            if (msg.kind in this) {
-                this[msg.kind](msg);
-            }
-        }
-
-        hide() {
-            this.elem.dataset.hidden = "";
-        }
-
-        show() {
-            delete this.elem.dataset.hidden;
-        }
-
-        matchesColumnIdx(idx) {
-            if (!this.elem.hasAttribute("data-column-idx")) {
-                return false;
-            }
-            return Number(this.elem.dataset.columnIdx) === idx;
-        }
-
-        matchesColumnFilter({
-            acceptedColumns
-        }) {
-            return acceptedColumns.has(Number(this.elem.dataset.columnIdx));
-        }
-    }
-
-    class SkrubTableReport extends HTMLElement {
-        static managerClasses = new Map();
-
-        constructor() {
-            super();
-            this.exchange = new Exchange();
-        }
-
-        connectedCallback() {
-            const template = document.getElementById(\`${this.id}-template\`);
-            this.attachShadow({
-                mode: "open"
-            });
-            this.shadowRoot.appendChild(template.content.cloneNode(true));
-
-            setTimeout(() => this.init());
-        }
-
-        static register(managerClass) {
-            SkrubTableReport.managerClasses.set(managerClass.name, managerClass);
-        }
-
-        init() {
-            this.shadowRoot.querySelectorAll("[data-manager]").forEach((elem) => {
-                for (let className of elem.dataset.manager.split(/\\s+/)) {
-                    const cls = SkrubTableReport.managerClasses.get(
-                        className);
-                    if (cls !== undefined) {
-                        this.exchange.add(new cls(elem, this.exchange));
-                    }
-                }
-            });
-            this.shadowRoot.querySelectorAll("[data-show-on]").forEach((elem) => {
-                this.exchange.add(new ShowOn(elem, this.exchange));
-            });
-            this.shadowRoot.querySelectorAll("[data-hide-on]").forEach((elem) => {
-                this.exchange.add(new HideOn(elem, this.exchange));
-            });
-
-            const report = this.shadowRoot.getElementById("report");
-            report.classList.add(detectTheme(\`${this.id}-wrapper\`));
-            adjustAllSvgViewBoxes(report);
-        }
-
-    }
-    customElements.define("skrub-table-report", SkrubTableReport);
-
-    class ShowOn extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.showMsgKinds = this.elem.dataset.showOn.split(/\\s+/);
-        }
-
-        send(msg) {
-            if (this.showMsgKinds.includes(msg.kind)) {
-                this.show();
-            }
-        }
-    }
-
-    class HideOn extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.hideMsgKinds = this.elem.dataset.hideOn.split(/\\s+/);
-        }
-
-        send(msg) {
-            if (this.hideMsgKinds.includes(msg.kind)) {
-                this.hide();
-            }
-        }
-    }
-
-    class InvisibleInAssociationsTabPanel extends Manager {
-        TAB_SELECTED(msg) {
-            if (msg.targetPanelId === "column-associations-panel") {
-                this.elem.dataset.notVisible = "";
-            } else {
-                delete this.elem.dataset.notVisible;
-            }
-        }
-    }
-    SkrubTableReport.register(InvisibleInAssociationsTabPanel);
-
-    class ColumnFilter extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.filters = JSON.parse(atob(this.elem.dataset.allFiltersBase64));
-            this.elem.addEventListener("change", () => this.onSelectChange());
-        }
-
-        onSelectChange() {
-            const filterName = this.elem.value;
-            const filterDisplayName = this.filters[filterName]["display_name"];
-            const acceptedColumns = new Set(this.filters[filterName]["columns"]);
-            const msg = {
-                kind: "COLUMN_FILTER_CHANGED",
-                filterName,
-                filterDisplayName,
-                acceptedColumns,
-            };
-            this.exchange.send(msg);
-            const filterKind = acceptedColumns.size === 0 ? "EMPTY" : "NON_EMPTY";
-            this.exchange.send({
-                kind: \`${filterKind}_COLUMN_FILTER_SELECTED\`
-            });
-        }
-
-        RESET_COLUMN_FILTER() {
-            this.elem.value = "all()";
-            this.onSelectChange();
-        }
-
-    }
-    SkrubTableReport.register(ColumnFilter);
-
-    class ResetColumnFilter extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.elem.addEventListener("click", () => this.exchange.send({
-                kind: "RESET_COLUMN_FILTER"
-            }));
-        }
-    }
-    SkrubTableReport.register(ResetColumnFilter);
-
-    class ColumnFilterName extends Manager {
-        COLUMN_FILTER_CHANGED(msg) {
-            this.elem.textContent = msg.filterDisplayName;
-        }
-    }
-    SkrubTableReport.register(ColumnFilterName);
-
-    class ColumnFilterMatchCount extends Manager {
-        COLUMN_FILTER_CHANGED(msg) {
-            this.elem.textContent = msg.acceptedColumns.size.toString();
-        }
-    }
-    SkrubTableReport.register(ColumnFilterMatchCount);
-
-    class SampleColumnSummary extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.elem.querySelector("[data-role='close-button']").addEventListener(
-                "click",
-                () => this.close());
-        }
-
-        close() {
-            this.exchange.send({
-                kind: "SAMPLE_COLUMN_SUMMARY_CLOSED"
-            });
-        }
-
-        SAMPLE_TABLE_CELL_ACTIVATED(msg) {
-            if (this.matchesColumnIdx(msg.columnIdx)) {
-                this.show();
-            } else {
-                this.hide();
-            }
-        }
-
-        SAMPLE_TABLE_CELL_DEACTIVATED() {
-            this.hide();
-        }
-    }
-    SkrubTableReport.register(SampleColumnSummary);
-
-    class FilterableColumn extends Manager {
-        COLUMN_FILTER_CHANGED(msg) {
-            if (this.matchesColumnFilter(msg)) {
-                delete this.elem.dataset.excludedByColumnFilter;
-            } else {
-                this.elem.dataset.excludedByColumnFilter = "";
-            }
-        }
-    }
-    SkrubTableReport.register(FilterableColumn);
-
-    class SampleTableCell extends Manager {
-
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.elem.addEventListener("click", (event) => {
-                this.activate();
-                event.preventDefault();
-            });
-            // See forwardKeyboardEvent for details about captureKeys
-            this.elem.dataset.captureKeys =
-                "ArrowRight ArrowLeft ArrowUp ArrowDown Escape";
-            this.elem.setAttribute("tabindex", -1);
-            this.elem.oncopy = (event) => this.copyCell(event);
-        }
-
-        copyCell(event) {
-            const selection = document.getSelection().toString();
-            if (selection !== "") {
-                return;
-            }
-            event.clipboardData.setData("text/plain", this.elem.dataset
-                .valueRepr);
-            event.preventDefault();
-            this.elem.dataset.justCopied = "";
-            setTimeout(() => this.elem.removeAttribute("data-just-copied"), 1000);
-        }
-
-        activate() {
-            const msg = {
-                kind: "SAMPLE_TABLE_CELL_ACTIVATED",
-                cellId: this.elem.id,
-                columnIdx: Number(this.elem.dataset.columnIdx),
-                valueStr: this.elem.dataset.valueStr,
-                valueRepr: this.elem.dataset.valueRepr,
-            };
-            this.exchange.send(msg);
-        }
-
-        deactivate() {
-            if ("isActive" in this.elem.dataset) {
-                this.exchange.send({
-                    kind: "SAMPLE_TABLE_CELL_DEACTIVATED"
-                });
-            }
-        }
-
-        ACTIVATE_SAMPLE_TABLE_CELL(msg) {
-            if (msg.cellId == this.elem.id) {
-                this.activate();
-            }
-        }
-
-        SAMPLE_TABLE_CELL_DEACTIVATED() {
-            this.elem.setAttribute("tabindex", -1);
-            this.elem.blur();
-            delete this.elem.dataset.isActive;
-            delete this.elem.dataset.isInActiveColumn;
-        }
-
-        SAMPLE_TABLE_CELL_ACTIVATED(msg) {
-            if (msg.cellId === this.elem.id) {
-                this.elem.dataset.isActive = "";
-                this.elem.setAttribute("tabindex", 0);
-                this.elem.contentEditable = "true";
-                this.elem.focus({});
-                this.elem.contentEditable = "false";
-            } else {
-                delete this.elem.dataset.isActive;
-                this.elem.setAttribute("tabindex", -1);
-            }
-            if (this.matchesColumnIdx(msg.columnIdx)) {
-                this.elem.dataset.isInActiveColumn = "";
-            } else {
-                delete this.elem.dataset.isInActiveColumn;
-            }
-        }
-
-        SAMPLE_COLUMN_SUMMARY_CLOSED() {
-            this.deactivate();
-        }
-
-        COLUMN_FILTER_CHANGED(msg) {
-            if (this.elem.hasAttribute("data-column-idx") && !this
-                .matchesColumnFilter(msg)) {
-                this.deactivate();
-            }
-        }
-    }
-    SkrubTableReport.register(SampleTableCell);
-
-    class SampleTable extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.root = this.elem.getRootNode();
-            this.startI = Number(this.elem.dataset.startI) || 0;
-            this.stopI = Number(this.elem.dataset.stopI) || 0;
-            this.startJ = Number(this.elem.dataset.startJ) || 0;
-            this.stopJ = Number(this.elem.dataset.stopJ) || 0;
-            this.elem.addEventListener('keydown', (e) => this.onKeyDown(e));
-            this.elem.addEventListener('skrub-keydown', (e) => this.onKeyDown(
-                unwrapSkrubKeyDown(e)));
-            this.elem.tabIndex = "0";
-            this.elem.addEventListener('focus', (e) => this.activateFirstCell());
-        }
-
-        onKeyDown(event) {
-            if (hasModifier(event)) {
-                return;
-            }
-            const cell = event.target;
-            let {
-                i,
-                j
-            } = cell.dataset;
-            [i, j] = [Number(i), Number(j)];
-            if (isNaN(i) || isNaN(j)) {
-                return;
-            }
-            let newCellId = null;
-            switch (event.key) {
-                case "ArrowLeft":
-                    newCellId = this.findCellLeft(cell.id, i, j);
-                    break;
-                case "ArrowRight":
-                    newCellId = this.findCellRight(cell.id, i, j);
-                    break;
-                case "ArrowUp":
-                    newCellId = this.findCellUp(cell.id, i, j);
-                    break;
-                case "ArrowDown":
-                    newCellId = this.findCellDown(cell.id, i, j);
-                    break;
-                case "Escape":
-                    this.exchange.send({
-                        kind: "SAMPLE_TABLE_CELL_DEACTIVATED"
-                    });
-                    event.preventDefault();
-                    return;
-                default:
-                    return;
-            }
-            if (newCellId !== null) {
-                this.exchange.send({
-                    kind: "ACTIVATE_SAMPLE_TABLE_CELL",
-                    cellId: newCellId
-                });
-                event.preventDefault();
-                return;
-            }
-        }
-
-        findNextCell(startCellId, i, j, next, stop) {
-            [i, j] = next(i, j);
-            while (!stop(i, j)) {
-                const cell = this.elem.querySelector(\`[data-spans_\_${i}_\_${j}]\`);
-                if (cell !== null && cell.id !== startCellId && !cell.hasAttribute(
-                    "data-excluded-by-column-filter") && cell.dataset.role !==
-                    "padding" && cell.dataset.role !== "ellipsis") {
-                    return cell.id;
-                }
-                [i, j] = next(i, j);
-            }
-            return null;
-        }
-
-        findCellLeft(startCellId, i, j) {
-            return this.findNextCell(startCellId, i, j, (i, j) => [i, j - 1], (i,
-                j) => (j < this
-                    .startJ));
-        }
-        findCellRight(startCellId, i, j) {
-            return this.findNextCell(startCellId, i, j, (i, j) => [i, j + 1], (i,
-                j) => (this
-                    .stopJ <= j));
-        }
-
-        findCellUp(startCellId, i, j) {
-            return this.findNextCell(startCellId, i, j, (i, j) => [i - 1, j], (i,
-                j) => (i < this
-                    .startI));
-        }
-
-        findCellDown(startCellId, i, j) {
-            return this.findNextCell(startCellId, i, j, (i, j) => [i + 1, j], (i,
-                j) => (this
-                    .stopI <= i));
-        }
-
-        /\*
-          When no cell is active, the table itself is sequentially focusable.
-          When it receives focus, it redirects it to the first visible data cell
-          (if any). Once a cell is active, the cell is sequentially focusable
-          and the table is not. If a cell is active but the focus is given to
-          the table (by clicking one of the non-clickable elements such as the
-          ellipsis "..." cells), focus is set on the active cell rather than the
-          first one.
-         \*/
-        activateFirstCell() {
-            const activeCell = this.elem.querySelector("[data-is-active]");
-            if (activeCell) {
-                activeCell.focus();
-                return;
-            }
-            const firstCell = this.elem.querySelector(
-                "[data-role='dataframe-data']:not([data-excluded-by-column-filter])"
-            );
-            if (!firstCell) {
-                return;
-            }
-            // blur immediately to avoid the focus ring flashing before the cell
-            // grabs keyboard focus.
-            this.elem.blur();
-            this.exchange.send({
-                kind: "ACTIVATE_SAMPLE_TABLE_CELL",
-                cellId: firstCell.id
-            });
-        }
-
-        SAMPLE_TABLE_CELL_ACTIVATED() {
-            this.elem.tabIndex = "-1";
-        }
-
-        SAMPLE_TABLE_CELL_DEACTIVATED() {
-            this.elem.tabIndex = "0";
-        }
-
-    }
-    SkrubTableReport.register(SampleTable);
-
-    class SampleTableBar extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.display = elem.querySelector("[data-role='content-display']");
-            this.displayValues = new Map();
-        }
-
-        updateDisplay() {
-            this.display.textContent = this.displayValues.get(this.select.value) ||
-                "";
-        }
-
-        SAMPLE_TABLE_CELL_ACTIVATED(msg) {
-            this.display.textContent = msg.valueStr || "";
-            this.display.dataset.copyText = msg.valueRepr || "";
-        }
-
-        SAMPLE_TABLE_CELL_DEACTIVATED() {
-            this.display.textContent = "";
-            this.display.removeAttribute("data-copy-text");
-        }
-    }
-    SkrubTableReport.register(SampleTableBar);
-
-    class TabList extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.tabs = new Map();
-            let preSelectedTab = null;
-            this.elem.querySelectorAll("button[data-role='tab']").forEach(
-                tab => {
-                    const panel = tab.getRootNode().getElementById(tab.dataset
-                        .targetPanelId);
-                    this.tabs.set(tab, panel);
-                    if (!this.firstTab) {
-                        this.firstTab = tab;
-                    }
-                    this.lastTab = tab;
-                    // Check for pre-selected tab
-                    if (tab.hasAttribute('data-is-selected')) {
-                        preSelectedTab = tab;
-                    }
-                    tab.addEventListener("click", () => this.selectTab(tab));
-                    // See forwardKeyboardEvent for details about captureKeys
-                    tab.dataset.captureKeys = "ArrowRight ArrowLeft";
-                    tab.addEventListener("keydown", (event) => this.onKeyDown(
-                        event));
-                    tab.addEventListener("skrub-keydown", (event) => this
-                        .onKeyDown(
-                            unwrapSkrubKeyDown(event)));
-                });
-            // Select pre-selected tab if exists, otherwise select first tab
-            this.selectTab(preSelectedTab || this.firstTab, false);
-        }
-
-        selectTab(tabToSelect, focus = true) {
-            this.tabs.forEach((tabPanel, tab) => {
-                delete tab.dataset.isSelected;
-                tab.setAttribute("tabindex", -1);
-                tabPanel.dataset.hidden = "";
-            });
-            tabToSelect.dataset.isSelected = "";
-            tabToSelect.removeAttribute("tabindex");
-            if (focus) {
-                tabToSelect.focus();
-            }
-            delete this.tabs.get(tabToSelect).dataset.hidden;
-            this.currentTab = tabToSelect;
-            this.exchange.send({
-                kind: "TAB_SELECTED",
-                targetPanelId: this.currentTab.dataset.targetPanelId
-            });
-        }
-
-        selectPreviousTab() {
-            if (this.currentTab === this.firstTab) {
-                this.selectTab(this.lastTab);
-                return;
-            }
-            const keys = [...this.tabs.keys()];
-            const idx = keys.indexOf(this.currentTab);
-            this.selectTab(keys[idx - 1]);
-        }
-
-        selectNextTab() {
-            if (this.currentTab === this.lastTab) {
-                this.selectTab(this.firstTab);
-                return;
-            }
-            const keys = [...this.tabs.keys()];
-            const idx = keys.indexOf(this.currentTab);
-            this.selectTab(keys[idx + 1]);
-        }
-
-        onKeyDown(event) {
-            if (hasModifier(event)) {
-                return;
-            }
-            switch (event.key) {
-                case "ArrowLeft":
-                    this.selectPreviousTab();
-                    break;
-                case "ArrowRight":
-                    this.selectNextTab();
-                    break;
-                default:
-                    return;
-            }
-            event.stopPropagation();
-            event.preventDefault();
-        }
-    }
-    SkrubTableReport.register(TabList);
-
-    class SortableTable extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.elem.querySelectorAll("button[data-role='sort-button']").forEach(
-                b => b.addEventListener("click", e => this.sort(e)));
-        }
-
-        getVal(row, tableColIdx) {
-            const td = row.querySelectorAll("td")[tableColIdx];
-            if (!td.hasAttribute("data-value")) {
-                return td.textContent;
-            }
-            let value = td.dataset.value;
-            if (td.hasAttribute("data-numeric")) {
-                value = Number(value);
-            }
-            return value;
-        }
-
-        compare(rowA, rowB, tableColIdx, ascending) {
-            let valA = this.getVal(rowA, tableColIdx);
-            let valB = this.getVal(rowB, tableColIdx);
-            // NaNs go at the bottom regardless of sorting order
-            if (typeof (valA) === "number" && typeof (valB) === "number") {
-                if (isNaN(valA) && !isNaN(valB)) {
-                    return 1;
-                }
-                if (isNaN(valB) && !isNaN(valA)) {
-                    return -1;
-                }
-            }
-            // When the values are equal, keep the original dataframe column
-            // order
-            if (!(valA > valB || valB > valA)) {
-                valA = Number(rowA.dataset.dataframeColumnIdx);
-                valB = Number(rowB.dataset.dataframeColumnIdx);
-                return valA - valB;
-            }
-            // Sort
-            if (!ascending) {
-                [valA, valB] = [valB, valA];
-            }
-            return valA > valB ? 1 : -1;
-        }
-
-        sort(event) {
-            const colHeaders = Array.from(this.elem.querySelectorAll(
-                "thead tr th"));
-            const tableColIdx = colHeaders.indexOf(event.target.closest("th"));
-            const body = this.elem.querySelector("tbody");
-            const rows = Array.from(body.querySelectorAll("tr"));
-            const ascending = event.target.dataset.direction === "ascending";
-
-            rows.sort((a, b) => this.compare(a, b, tableColIdx, ascending));
-
-            this.elem.querySelectorAll("button").forEach(b => b.removeAttribute(
-                "data-is-active"));
-            event.target.dataset.isActive = "";
-
-            body.innerHTML = "";
-            for (let r of rows) {
-                body.appendChild(r);
-            }
-        }
-
-    }
-    SkrubTableReport.register(SortableTable);
-
-    /\*
-      Add the "data-is-scrolling" attribute to the scrolling div whenever a
-      given column is partially hidden; used to manage the border of the sticky
-      column in the summary statistics table.
-    \*/
-    class StickyColTableScroller extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.stickyCol = Number(this.elem.dataset.stickyCol) || 1;
-            this.registerObserver();
-        }
-
-        registerObserver() {
-            const options = {
-                root: this.elem,
-                // The first threshold is crossed when the parent becomes
-                // visible (eg when the summary statistics table is loaded, it
-                // is in a hidden tab panel so the intersection is 0). The other
-                // thresholds are crossed when the left border is just past the
-                // edge of the scrollable area.
-                threshold: [0.01, 0.93, 0.97]
-            };
-            const observer = new IntersectionObserver(e => this
-                .intersectionCallback(e), options);
-            this.elem.querySelectorAll(\`:is(th, td):nth-child(${this.stickyCol})\`)
-                .forEach((e) => observer.observe(e));
-        }
-
-        intersectionCallback(entries) {
-            entries.forEach((entry) => {
-                if (!entry.isIntersecting) {
-                    return;
-                }
-                if (entry.intersectionRatio >= 0.95) {
-                    this.elem.removeAttribute("data-is-scrolling");
-                } else {
-                    this.elem.dataset.isScrolling = "";
-                }
-            });
-        }
-
-    }
-    SkrubTableReport.register(StickyColTableScroller);
-
-    class SelectedColumnsDisplay extends Manager {
-
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.COLUMN_SELECTION_CHANGED();
-        }
-
-        COLUMN_SELECTION_CHANGED() {
-            const allColumns = this.elem.getRootNode().querySelectorAll(
-                "[data-role='selectable-column']");
-            const allColumnsRepr = [];
-            for (let col of allColumns) {
-                if (col.querySelector("[data-role='select-column-checkbox']")
-                    .checked) {
-                    allColumnsRepr.push(col.dataset.nameRepr);
-                }
-            }
-            this.elem.textContent = "[" + allColumnsRepr.join(", ") + "]";
-        }
-    }
-    SkrubTableReport.register(SelectedColumnsDisplay);
-
-    class SelectColumnCheckBox extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.elem.addEventListener("change", () => this.exchange.send({
-                kind: "COLUMN_SELECTION_CHANGED"
-            }));
-        }
-
-        DESELECT_ALL_COLUMNS() {
-            this.elem.checked = false;
-        }
-
-        SELECT_ALL_VISIBLE_COLUMNS() {
-            this.elem.checked = !("excludedByColumnFilter" in this.elem.closest(
-                "[data-role='selectable-column']").dataset);
-        }
-    }
-    SkrubTableReport.register(SelectColumnCheckBox);
-
-    class DeselectAllColumns extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.elem.addEventListener("click", () => {
-                this.exchange.send({
-                    kind: "DESELECT_ALL_COLUMNS"
-                });
-                this.exchange.send({
-                    kind: "COLUMN_SELECTION_CHANGED"
-                });
-            });
-        }
-    }
-    SkrubTableReport.register(DeselectAllColumns);
-
-    class SelectAllVisibleColumns extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.elem.addEventListener("click", () => {
-                this.exchange.send({
-                    kind: "SELECT_ALL_VISIBLE_COLUMNS"
-                });
-                this.exchange.send({
-                    kind: "COLUMN_SELECTION_CHANGED"
-                });
-            });
-        }
-    }
-    SkrubTableReport.register(SelectAllVisibleColumns);
-
-
-    class Toggletip extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.elem.querySelector("button").addEventListener("keydown", e => {
-                if (e.key === "Escape") {
-                    e.target.blur();
-                }
-            });
-        }
-    }
-    SkrubTableReport.register(Toggletip);
-
-    class CopyButton extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.elem.addEventListener("click", e => copyButtonClick(e));
-        }
-    }
-    SkrubTableReport.register(CopyButton);
-
-    class AlertDismissable extends Manager {
-        constructor(elem, exchange) {
-            super(elem, exchange);
-            this.elem.querySelector("[data-role='dismiss-button']")
-                .addEventListener("click", (e) => this.hide());
-        }
-
-    }
-
-    SkrubTableReport.register(AlertDismissable);
-
-
-    function detectTheme(refElementId) {
-
-        const shadowRootBody = document.querySelector('body');
-
-        // Check VSCode theme
-        const themeKindAttr = shadowRootBody.getAttribute('data-vscode-theme-kind');
-        const themeNameAttr = shadowRootBody.getAttribute('data-vscode-theme-name');
-
-        if (themeKindAttr && themeNameAttr) {
-            const themeKind = themeKindAttr.toLowerCase();
-            const themeName = themeNameAttr.toLowerCase();
-
-            if (themeKind.includes("dark") || themeName.includes("dark")) {
-                return "dark";
-            }
-            if (themeKind.includes("light") || themeName.includes("light")) {
-                return "light";
-            }
-        }
-
-        // Check Jupyter theme
-        if (shadowRootBody.getAttribute('data-jp-theme-light') === 'false') {
-            return 'dark';
-        } else if (shadowRootBody.getAttribute('data-jp-theme-light') === 'true') {
-            return 'light';
-        }
-
-        // Guess based on a reference element's color
-        const refElement = document.getElementById(refElementId);
-        const color = window.getComputedStyle(refElement, null).getPropertyValue('color');
-        const match = color.match(/^rgb\\s\*\\(\\s\*(\\d+)\\s\*,\\s\*(\\d+)\\s\*,\\s\*(\\d+)\\s\*\\)\\s\*$/i);
-        if(match){
-            const [r, g, b] = [match[1], match[2], match[3]];
-
-            // https://en.wikipedia.org/wiki/HSL_and_HSV#Lightness
-            const luma = 0.299 \* r + 0.587 \* g + 0.114 \* b;
-
-            if (luma > 180) {
-                // If the text is very bright we have a dark theme
-                return 'dark';
-            }
-            if (luma < 75 ) {
-                // If the text is very dark we have a light theme
-                return 'light';
-            }
-            // Otherwise fall back to the next heuristic.
-        }
-
-        // Fallback to system preference
-        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-    }
-
-    /\*
-      In the matplotlib svg plots, the labels are stored as text (we want the
-      browser, rather than matplotlib, to choose the font & render the text, and
-      this also makes the plots smaller than letting matplotlib draw the
-      glyphs). As matplotlib may use a different font than the one eventually
-      chosen by the browser, it cannot compute the correct viewbox for the svg.
-
-      When the page loads, we render the svg plot and iterate over all children
-      to compute the correct viewbox. We then adjust the svg element's width and
-      height (otherwise if we put a wider viewbox but don't adjust the size we
-      effectively zoom out and details will appear smaller).
-
-      In the default report view, all plots are hidden (they only show up if we
-      select a column or change the displayed tab panel). Thus when the page
-      loads they are not rendered. To force rendering the svg so that we get
-      correct bounding boxes for all the child elements, we clone it and insert
-      the clone in the DOM (but with absolute positioning and a big offset so it
-      is outside of the viewport and the user does not see it). We insert the
-      clone as a child of the #report element so that we know it is displayed
-      and uses the same font family and size as the actual figure we want to
-      resize. Once we have the viewbox we remove the clone from the DOM.
-    \*/
-
-    /\*
-      Compute a tight viewbox for all elements in an svg document.
-    \*/
-    function computeViewBox(svg) {
-        try {
-            const {
-                width
-            } = svg.getBBox();
-            if (width === 0) {
-                return null;
-            }
-        } catch (e) {
-            return null;
-        }
-        let [xMin, yMin, xMax, yMax] = [null, null, null, null];
-        for (const child of svg.children) {
-            if (typeof child.getBBox !== 'function') {
-                continue;
-            }
-            const {
-                x,
-                y,
-                width,
-                height
-            } = child.getBBox();
-            if (width === 0 || height === 0) {
-                continue;
-            }
-            if (xMin === null) {
-                xMin = x;
-                yMin = y;
-                xMax = x + width;
-                yMax = y + height;
-                continue;
-            }
-            xMin = Math.min(x, xMin);
-            yMin = Math.min(y, yMin);
-            xMax = Math.max(x + width, xMax);
-            yMax = Math.max(y + height, yMax);
-        }
-        if (xMin === null) {
-            return null;
-        }
-        return {
-            x: xMin,
-            y: yMin,
-            width: xMax - xMin,
-            height: yMax - yMin
-        };
-    }
-
-    /\*
-      Adjust the svg element's width and height so that if we need to set a
-      wider viewbox, we get a bigger figure rather than zooming out while
-      keeping the figure size constant.
-    \*/
-    function adjustSvgSize(svg, newViewBox, attribute) {
-        const match = svg.getAttribute(attribute).match(/^([0-9.]+)(.+)$/);
-        if (!match) {
-            return;
-        }
-        const size = Number(match[1]);
-        if (isNaN(size)) {
-            return;
-        }
-        const unit = match[2];
-        const scale = newViewBox[attribute] / svg.viewBox.baseVal[attribute];
-        const newSize = size \* scale;
-        if (isNaN(newSize)) {
-            return;
-        }
-        svg.setAttribute(attribute, \`${newSize}${unit}\`);
-    }
-
-    /\*
-      Adjust the size and viewbox of all svg elements that require it so that
-      their content is not cropped.
-    \*/
-    function adjustAllSvgViewBoxes(reportElem) {
-        const allSvg = Array.from(reportElem.querySelectorAll(
-            '[data-svg-needs-adjust-viewbox] svg'));
-        let svgClones = [];
-        try {
-            for (const svg of allSvg) {
-                // The svg is inside a div with {display: none} in its style. So it
-                // is not rendered and all bounding boxes will have 0 width and
-                // height. We insert a clone higher up the DOM below #report, which
-                // we know is displayed. To avoid the user seeing it flash we position
-                // it outside of the viewport. The column summary cards use the same
-                // font family & size as #report so the computed sizes will be the
-                // same as those of the actual svg when it is rendered.
-
-                const clone = svg.cloneNode(true);
-                clone.style.position = 'absolute';
-                clone.style.left = '-9999px';
-                clone.style.top = '-9999px';
-                clone.style.visibility = 'hidden';
-                reportElem.appendChild(clone);
-                svgClones.push([svg, clone]);
-            }
-
-            // We use 3 separate loops so that we do not modify the document (by
-            // inserting or removing the cloned svg elements) between the
-            // getBBox() computations, to avoid re-computation of styles and
-            // layout.
-            for (const [svg, clone] of svgClones) {
-                const viewBox = clone.getBBox();
-                if (viewBox !== null) {
-                    adjustSvgSize(svg, viewBox, 'width');
-                    adjustSvgSize(svg, viewBox, 'height');
-                    svg.setAttribute('viewBox',
-                        \`${viewBox.x} ${viewBox.y} ${viewBox.width} ${viewBox.height}\`
-                    );
-                }
-            }
-
-        } finally {
-            for (const [_, clone] of svgClones) {
-                reportElem.removeChild(clone);
-            }
-        }
-    }
-
-    function copyButtonClick(event) {
-        const button = event.target;
-        button.dataset.showCheckmark = "";
-        setTimeout(() => button.removeAttribute("data-show-checkmark"), 2000);
-        const textElem = button.getRootNode().getElementById(button.dataset.targetId);
-        copyTextToClipboard(textElem);
-    }
-
-    function copyTextToClipboard(elem) {
-        if (elem.hasAttribute("data-shows-placeholder")) {
-            return;
-        }
-        if (navigator.clipboard) {
-            navigator.clipboard.writeText(elem.dataset.copyText || elem.textContent ||
-                "");
-        } else {
-            // fallback when navigator not available. in this case we just copy
-            // the text content of the element (we could create a hidden one to
-            // fill it with the data-copy-text and select that but this is
-            // probably good enough)
-            const selection = window.getSelection();
-            if (selection == null) {
-                return;
-            }
-            selection.removeAllRanges();
-            const range = document.createRange();
-            range.selectNodeContents(elem);
-            selection.addRange(range);
-            document.execCommand("copy");
-            selection.removeAllRanges();
-        }
-    }
-
-    function hasModifier(event) {
-        return event.ctrlKey || event.metaKey || event.shiftKey || event.altKey;
-    }
-
-    /\* Jupyter notebooks and vscode stop the propagation of some keyboard events
-    during the capture phase to implement their keyboard shortcuts etc. When an
-    element inside the TableReport has the keyboard focus and wants to react on
-    that event (eg in the sample table arrow keys allow selecting a neighbouring
-    cell) we need to override that behavior.
-
-    We do that by adding an event listener on the window that is triggered
-    during the capture phase. If it can make sure the key press is for a report
-    element that will react to it, we stop its propagation (to avoid eg the
-    notebook jumping to the next jupyter code cell) and dispatch an event on the
-    targeted element. To make sure it does not get handled again by the listener
-    on the window and cause infinite recursion, we dispatch a custom event
-    instead of a KeyDown event.
-
-    This capture is only enabled if we detect the report is inserted in a page
-    where it is needed, by checking if there are elements in the page with class
-    names that are used by jupyter or vscode.
-    \*/
-    function forwardKeyboardEvent(e) {
-        if (e.eventPhase !== 1) {
-            return;
-        }
-        if (e.target.tagName !== "SKRUB-TABLE-REPORT") {
-            return;
-        }
-        if (hasModifier(e)) {
-            return;
-        }
-        const target = e.target.shadowRoot.activeElement;
-        // only capture the event if the element lists the key in the keys it
-        // wants to capture ie in captureKeys
-        const wantsKey = target?.dataset.captureKeys?.split(/\\s+/).includes(e.key);
-        if (!wantsKey) {
-            return;
-        }
-        const newEvent = new CustomEvent('skrub-keydown', {
-            bubbles: true,
-            cancelable: true,
-            detail: {
-                key: e.key,
-                code: e.code,
-                shiftKey: e.shiftKey,
-                altKey: e.altKey,
-                ctrlKey: e.ctrlKey,
-                metaKey: e.metaKey,
-            }
-        });
-        target.dispatchEvent(newEvent);
-        e.stopImmediatePropagation();
-        e.preventDefault();
-    }
-
-    /\* Helper to unpack the custom event (see forwardKeyboardEvent above) and
-    make it look like a regular KeyDown event. \*/
-    function unwrapSkrubKeyDown(e) {
-        return {
-            preventDefault: () => { },
-            stopPropagation: () => { },
-            target: e.target,
-            ...e.detail
-        };
-    }
-
-    if (document.querySelector(".jp-Cell, .widgetarea, .reveal")) {
-        window.addEventListener("keydown", forwardKeyboardEvent, true);
-    }
-
-}
-    </script>
-</div>
-
-<div id="report_4b88ba54-wrapper-fallback">
-    <h2>Please enable javascript</h2>
-    <p>
-        The skrub table reports need javascript to display correctly. If you are
-        displaying a report in a Jupyter notebook and you see this message, you may need to
-        re-execute the cell or to trust the notebook (button on the top right or
-        "File &gt; Trust notebook").
-    </p>
-</div>
-
-<script>
- document.getElementById("report_4b88ba54-wrapper").removeAttribute("hidden");
- document.getElementById("report_4b88ba54-wrapper-fallback").setAttribute("hidden", "");
-</script>
-</div>
-<br />
-<br />
-<!-- GENERATED FROM PYTHON SOURCE LINES 99-106 -->
-
-## Evaluating the DataOps plan on the full data
-
-By default, when we do not explicitly ask for `keep_subsampling=True`, no
-subsampling takes place.
-
-Here we run the cross-validation **on the full data**.
-Note the longer `fit_time` and much better `test_score`.
-
-<!-- GENERATED FROM PYTHON SOURCE LINES 108-109 -->
-```Python
-predictions.skb.cross_validate()
-```
-
-<div class="output_subarea output_html rendered_html output_result">
-
-<div id="report_05d74931-wrapper" hidden>
-    <template id="report_05d74931-template">
-        <style>
-         /\*!
-Pure v3.0.0
-Copyright 2013 Yahoo!
-Licensed under the BSD License.
-https://github.com/pure-css/pure/blob/master/LICENSE
-\*/
-/\*!
-normalize.css v | MIT License | https://necolas.github.io/normalize.css/
-Copyright (c) Nicolas Gallagher and Jonathan Neal
-\*/
-/\*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css \*/html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}main{display:block}h1{font-size:2em;margin:.67em 0}hr{box-sizing:content-box;height:0;overflow:visible}pre{font-family:monospace,monospace;font-size:1em}a{background-color:transparent}abbr[title]{border-bottom:none;text-decoration:underline;-webkit-text-decoration:underline dotted;text-decoration:underline dotted}b,strong{font-weight:bolder}code,kbd,samp{font-family:monospace,monospace;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}img{border-style:none}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;line-height:1.15;margin:0}button,input{overflow:visible}button,select{text-transform:none}[type=button],[type=reset],[type=submit],button{-webkit-appearance:button}[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner,button::-moz-focus-inner{border-style:none;padding:0}[type=button]:-moz-focusring,[type=reset]:-moz-focusring,[type=submit]:-moz-focusring,button:-moz-focusring{outline:1px dotted ButtonText}fieldset{padding:.35em .75em .625em}legend{box-sizing:border-box;color:inherit;display:table;max-width:100%;padding:0;white-space:normal}progress{vertical-align:baseline}textarea{overflow:auto}[type=checkbox],[type=radio]{box-sizing:border-box;padding:0}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}details{display:block}summary{display:list-item}template{display:none}[hidden]{display:none}html{font-family:sans-serif}.hidden,[hidden]{display:none!important}.pure-img{max-width:100%;height:auto;display:block}
-
-/\*\*
- \* All variables are centralized here.
- \* This opens a possibility to create themes.
- \*
- \* A note on variable naming convention:
- \* Proposal here is to use a consistent pattern: --what-where-variation-interactivity
- \* \`what\` could be colors for now but may scale to sizes
- \* \`where\` defines in which css rules the variable should be used (background for background, text for font color, ...)
- \* \`variation\` values may be variable according to context a title may not have exactly the same color as a subtitle for example
- \* \`interactivity\` value on hover for example
- \*/
-
-:host {
-    --base-size: 1em;
-
-    /\* typography \*/
-    --font-size-xs: calc(0.8 \* var(--base-size));
-    --font-size-s: calc(0.9 \* var(--base-size));
-    --font-size-m: var(--base-size);
-    --font-size-l: calc(1.2 \* var(--base-size));
-    --font-size-xl: calc(1.5 \* var(--base-size));
-    --line-height: 1.5;
-    --font-family-monospace: ui-monospace, SFMono-Regular, SF Mono, Menlo,
-        Consolas, "DejaVu Sans Mono", Liberation Mono, monospace;
-
-    /\* buttons \*/
-    --button-size-xs: calc(1.6 \* var(--base-size));
-    --button-size-s: calc(1.8 \* var(--base-size));
-    --button-size-m: calc(2.0 \* var(--base-size));
-
-    /\* spacings \*/
-    --spacing-xs: calc(0.125 \* var(--base-size));
-    --spacing-s: calc(0.25 \* var(--base-size));
-    --spacing-m: calc(0.5 \* var(--base-size));
-    --spacing-l: calc(1 \* var(--base-size));
-    --spacing-xl: calc(1.2 \* var(--base-size));
-    --spacing-xxl: calc(1.5 \* var(--base-size));
-
-    /\* strokes & radii \*/
-    --border-s: 1px;
-    --border-m: 2px;
-    --radius: var(--spacing-s);
-
-    /\* branding \*/
-    --color-branding-orange: #f89939;
-    --color-branding-blue: #3499cd;
-
-    /\* animations \*/
-    --animation-duration: 0.3s;
-    --animation-easing: ease;
-}
-
-#report.light {
-    /\* backgrounds \*/
-    --color-background-primary: white;
-    --color-background-secondary: #f0f0f0;
-    --color-background-tertiary: #fafafa;
-    --color-background-quaternary: #d2d2d2;
-    --color-background-highlight-primary: #d6f5d6;
-    --color-background-active: #ffffaa;
-    --color-background-info: #0f4e9b;
-    --color-background-card: #f5fff5;
-    --color-background-card-header: #d6f5d6;
-
-    /\* buttons \*/
-    --color-background-button-primary: #e0e0e0;
-    --color-background-button-primary-hover: #eee;
-    --color-background-button-primary-active: #ccc;
-    --color-background-button-secondary: transparent;
-    --color-background-button-secondary-hover: #84e184;
-    --color-background-button-secondary-active: #eafaea;
-    --color-background-button-tertiary-hover: #0c3e7c;
-
-    /\* texts \*/
-    --color-text-primary: black;
-    --color-text-secondary: #555;
-    --color-text-success: #006600;
-    --color-text-info: white;
-    --color-text-warning: #ff6600;
-    --color-text-critical: #dd0000;
-    --color-text-link: #0000ee;
-    --color-text-visited: #551a8b;
-
-    /\* borders \*/
-    --color-border-primary: #aaa;
-    --color-border-secondary: #bfbfbf;
-    --color-border-card: #9fce9f;
-
-    /\* shadows \*/
-    --color-shadow: hsl(0, 0%, 63%);
-    --color-shadow-keyboard: var(--color-border-secondary);
-}
-
-#report.dark {
-    /\* backgrounds \*/
-    --color-background-primary: #202020;
-    --color-background-secondary: #242424;
-    --color-background-tertiary: #2b2b2b;
-    --color-background-quaternary: #353535;
-    --color-background-highlight-primary: #512ca4;
-    --color-background-active: #1A6154;
-    --color-background-info: #0f4e9b;
-    --color-background-card-header: #392662;
-    --color-background-card: #2c2833;
-
-    /\* buttons \*/
-    --color-background-button-primary: #212121;
-    --color-background-button-primary-hover: #313131;
-    --color-background-button-primary-active: #353535;
-    --color-background-button-secondary: transparent;
-    --color-background-button-secondary-hover: #457b9d;
-    --color-background-button-secondary-active: #1d3557;
-    --color-background-button-tertiary-hover: #0c3e7c;
-
-    /\* texts \*/
-    --color-text-primary: white;
-    --color-text-secondary: #d4d4d4;
-    --color-text-success: #6ED8CC;
-    --color-text-info: white;
-    --color-text-warning: #E8B254;
-    --color-text-critical: #F4A4A4;
-    --color-text-link: #8c8cff;
-    --color-text-visited: #ffadff;
-
-    /\* borders \*/
-    --color-border-primary: #666;
-    --color-border-secondary: #444;
-    --color-border-card: #6549a1;
-
-    /\* shadows \*/
-    --color-shadow: #0f0f0f;
-    --color-shadow-keyboard: var(--color-border-secondary);
-}
-/\* Default styles for html elements \*/
-/\* -------------------------------- \*/
-
-:host {
-    font-size: var(--font-size-m);
-    line-height: var(--line-height);
-    -webkit-text-size-adjust: 100%;
-    -webkit-font-smoothing: antialiased;
-}
-
-\*,
-\*::before,
-\*::after {
-    box-sizing: border-box;
-}
-
-#report {
-    background: var(--color-background-primary);
-    color: var(--color-text-primary);
-    color-scheme: light dark;
-    border-radius: var(--radius, 0);
-    max-width: max-content;
-}
-
-a:link {
-    color: var(--color-text-link);
-}
-
-a:visited {
-    color: var(--color-text-visited);
-}
-
-h1 {
-    font-size: var(--font-size-xl);
-}
-
-button {
-    background: var(--color-background-button-primary);
-    color: var(--color-text-primary);
-    border: 1px solid var(--color-border-primary);
-    border-radius: var(--radius);
-    padding: var(--spacing-s) var(--spacing-m);
-}
-
-button:hover {
-    background: var(--color-background-button-primary-hover);
-}
-
-button:active {
-    background: var(--color-background-button-primary-active);
-}
-
-button > \* {
-    pointer-events: none;
-}
-
-select {
-    background: var(--color-background-button-primary);
-    color: var(--color-text-primary);
-    box-shadow: none;
-    border-radius: var(--radius);
-    border: 1px solid var(--color-border-primary);
-}
-
-input[type="checkbox"] {
-    width: var(--font-size-s);
-}
-
-/\* pure.css / Normalize.css overrides the default firefox blue ring around focussed \*/
-/\* elements with something almost impossible to see, making it impossible to use \*/
-/\* tab navigation. We revert it to the browser's appropriate default. \*/
-#report :focus-visible {
-    outline: revert;
-}
-
-:is(select, summary, button) {
-    cursor: pointer;
-}
-
-summary > \* {
-    display: inline;
-}
-
-p {
-    margin: var(--spacing-m) 0;
-}
-
-code {
-    overflow-wrap: anywhere;
-}
-
-pre {
-    margin: 0;
-}
-
-code,
-pre {
-    font-family: var(--font-family-monospace);
-    font-size: var(--font-size-s);
-}
-
-table {
-    font-size: var(--font-size-m);
-}
-
-#report :is(td, th) {
-    padding: var(--spacing-s) var(--spacing-m);
-    white-space: nowrap;
-}
-
-/\* Align the items of definition lists, used to show the columns metadata (number \*/
-/\* of null values, mean, etc) \*/
-
-dl {
-    display: grid;
-    grid-template-columns: max-content auto;
-    column-gap: var(--spacing-m);
-    margin: 0;
-}
-
-dt {
-    grid-column-start: 1;
-    font-weight: bold;
-    justify-self: end;
-}
-
-dt::after {
-    content: ":";
-}
-
-dd {
-    grid-column-start: 2;
-    justify-self: start;
-    margin: 0;
-}
-
-/\* Generic utility classes \*/
-/\* ----------------------- \*/
-
-:is([data-hidden], [data-excluded-by-column-filter]) {
-    display: none !important;
-}
-
-[data-not-visible] {
-    visibility: hidden;
-}
-
-.wrap-long-name {
-    overflow-wrap: anywhere;
-}
-
-.margin-r-m {
-    margin-inline-end: var(--spacing-m);
-}
-
-.margin-v-m {
-    margin-block-start: var(--spacing-m);
-    margin-block-end: var(--spacing-m);
-}
-
-.margin-t-s {
-    margin-top: var(--spacing-s);
-}
-
-.margin-t-m {
-    margin-top: var(--spacing-m);
-}
-
-.padding-b-s {
-    padding-bottom: var(--spacing-s);
-}
-
-.horizontal-scroll {
-    overflow-x: auto;
-}
-
-/\* Wrap a table by making it scrollable and placing a fixed border at the bottom. \*/
-.vertical-scroll-table-wrapper {
-    overflow-y: auto;
-    max-height: 35em;
-    border-bottom: 1px solid var(--color-border-secondary);
-}
-
-.vertical-scroll-table-wrapper > table {
-    /\* Already added by the wrapper \*/
-    border-bottom: 0px;
-}
-
-/\* Make the header of a table sticky; #report is here to make it more specific
-   than the default table styling. \*/
-#report .sticky-header-table {
-    border-collapse: separate;
-    border-left: none;
-    border-top: none;
-}
-
-#report .sticky-header-table > thead > tr > th {
-  position: sticky;
-  top: 0px;
-  border-top: 1px solid var(--color-border-secondary);
-  border-bottom: 1px solid var(--color-border-secondary);
-  background-color: var(--color-background-quaternary);
-}
-
-.select-all {
-    user-select: all;
-}
-
-.select-none {
-    user-select: none;
-}
-
-.wrapper {
-    padding-inline-start: var(--spacing-l);
-    padding-inline-end: var(--spacing-l);
-    padding-block-end: var(--spacing-m);
-}
-
-/\* Special-case the article (container) \*/
-article.wrapper {
-    padding-block-end: 0;
-}
-
-.flow > \* + \* {
-    margin-top: var(--spacing-m);
-}
-
-.text {
-    max-width: 100%;
-}
-
-.shrink {
-    display: flex;
-}
-
-.shrink > \* {
-    width: 0;
-    flex-grow: 1;
-}
-
-.shrinkable-text {
-    flex-basis: 20em;
-    flex-grow: 1;
-}
-
-.flex {
-    display: flex;
-    gap: var(--spacing-m);
-    align-items: center;
-}
-
-.gap-l {
-    gap: var(--spacing-xl);
-}
-
-.flex-reverse {
-    display: flex;
-    flex-wrap: wrap-reverse;
-}
-
-.flex-end {
-    align-items: flex-end;
-}
-
-.space-between {
-    justify-content: space-between;
-}
-
-.flex-wrap {
-    flex-wrap: wrap;
-}
-
-.flex-wrap > \* {
-    margin: 0;
-}
-
-#report .elided {
-    max-width: 70ch;
-    overflow: hidden;
-    white-space: nowrap;
-    text-overflow: ellipsis;
-}
-
-#report .elided-short {
-    max-width: 30ch;
-    overflow: hidden;
-    white-space: nowrap;
-    text-overflow: ellipsis;
-}
-
-.clickable {
-    cursor: pointer;
-}
-
-:is(.ok, .warning, .critical) {
-    font-weight: bold;
-}
-
-.ok {
-    color: var(--color-text-success);
-}
-
-.warning {
-    color: var(--color-text-warning);
-}
-
-.critical {
-    color: var(--color-text-critical);
-}
-
-.box-shadow {
-    box-shadow: 0.3px 0.5px 0.7px var(--color-shadow),
-        0.8px 1.6px 2px -0.8px var(--color-shadow),
-        2.1px 4.1px 5.2px -1.7px var(--color-shadow),
-        5px 10px 12.6px -2.5px var(--color-shadow);
-}
-
-/\* Misc tweaks \*/
-/\* ----------- \*/
-
-#report {
-    padding-top: var(--spacing-s);
-}
-
-#report svg {
-    max-width: 100%;
-}
-
-.report-header {
-    font-size: var(--font-size-l);
-    padding-block-start: var(--spacing-s);
-    padding-block-end: var(--spacing-s);
-}
-
-.report-header > h1 {
-    margin: 0;
-}
-
-.important-note {
-    background-color: var(--color-background-highlight-primary);
-    padding: var(--spacing-m);
-    border-radius: var(--radius);
-}
-
-.alert-info-dismissable {
-    position: relative;
-    padding: var(--spacing-m);
-    background-color: var(--color-background-info);
-    border-color: var(--color-border-info);
-    color: var(--color-text-info);
-    border-radius: var(--radius);
-    margin-bottom: var(--spacing-m);
-}
-
-.alert-dismiss-button {
-    height: var(--button-size-xs);
-    width: var(--button-size-xs);
-
-    padding: var(--spacing-s);
-    border: none;
-    border-radius: var(--radius);
-    background-color: var(--color-background-button-secondary);
-
-    transition: background-color var(--animation-duration)
-        var(--animation-easing);
-}
-
-.alert-dismiss-button:hover {
-    background-color: var(--color-background-button-tertiary-hover);
-}
-
-.alert-dismiss-button:active {
-    background-color: var(--color-background-button-secondary-active);
-}
-
-.alert-dismiss-button svg {
-    fill: var(--color-text-info);
-    stroke: var(--color-text-info);
-    stroke-width: var(--border-s);
-}
-
-
-.dismiss-container {
-    position: absolute;
-    top: var(--spacing-xs);
-    right: var(--spacing-xs);
-}
-.pure-table {
-    border-collapse: collapse;
-    border-spacing: 0;
-    empty-cells: show;
-    border: var(--border-s) solid var(--color-border-secondary);
-}
-
-.pure-table td,
-.pure-table th {
-    border-left: var(--border-s) solid var(--color-border-secondary);
-    border-width: 0 0 0 var(--border-s);
-    font-size: inherit;
-    margin: 0;
-    overflow: visible;
-    padding: var(--sacing-xs) var(--sacing-s);
-}
-
-.pure-table thead {
-    text-align: left;
-    vertical-align: bottom;
-    background-color: var(--color-background-quaternary);
-}
-
-.pure-table-bordered td {
-    border-bottom: var(--border-s) solid var(--color-border-secondary);
-}
-.pure-table-bordered tbody > tr:last-child > td {
-    border-bottom-width: 0;
-}
-
-.pure-table-horizontal td,
-.pure-table-horizontal th {
-    border-bottom: var(--border-s) solid var(--color-border-secondary);
-}
-.pure-table-horizontal tbody > tr:last-child > td {
-    border-bottom-width: 0;
-}
-/\* Boxes with copy-to-clipboard buttons \*/
-/\* ------------------------------------ \*/
-
-/\* Those are used to quickly copy some code snippets, column names, etc. \*/
-
-:host {
-    --box-min-width: calc(6 \* var(--base-size));
-    --box-max-width: calc(40 \* var(--base-size));
-    --table-box-max-width: calc(55 \* var(--base-size));
-    --box-min-height: calc(1.9 \* var(--base-size));
-    --box-max-height: calc(10 \* var(--base-size));
-}
-
-.box {
-    display: flex;
-    justify-content: space-between;
-    align-items: stretch;
-    border: var(--border-s) solid var(--color-border-primary);
-    padding: 0;
-    min-width: var(--box-min-width);
-    max-width: var(--box-max-width);
-    min-height: var(--box-min-height);
-    max-height: var(--box-max-height);
-}
-
-.box pre {
-    overflow-x: auto;
-    padding: var(--spacing-s);
-    padding-left: var(--spacing-m);
-    flex-grow: 1;
-    white-space: pre;
-}
-
-.copybutton {
-    margin: var(--spacing-xs);
-    padding: var(--spacing-s);
-    min-width: var(--button-size-s);
-    max-width: var(--button-size-s);
-    max-height: var(--button-size-s);
-    border-radius: 0;
-    border: none;
-    position: relative;
-}
-
-.copybutton-left {
-    order: -1;
-}
-
-.copybutton {
-    background: var(--color-background-button-primary);
-}
-
-.copybutton:hover {
-    background: var(--color-background-button-primary-hover);
-}
-
-.copybutton:active {
-    background: var(--color-background-button-primary-active);
-}
-
-.copybutton:not([data-show-checkmark]) > :not(:first-child) {
-    display: none;
-}
-
-.copybutton[data-show-checkmark] > :first-child {
-    display: none;
-}
-
-.copied-message {
-    font-size: var(--font-size-s);
-    font-weight: bold;
-    background-color: var(--color-background-primary);
-    color: var(--color-text-primary);
-    padding: var(--spacing-s);
-    border-radius: var(--radius);
-    position: absolute;
-    top: var(--spacing-xs);
-    margin: 0;
-    right: calc(100% + var(--spacing-s));
-    filter: invert(1);
-}
-
-.copybutton-left .copied-message {
-    left: calc(100% + var(--spacing-s));
-    right: auto;
-}
-
-[data-shows-placeholder] {
-    color: var(--color-background-secondary);
-}
-
-.table-bar .box {
-    flex-grow: 1;
-    max-width: var(--table-box-max-width);
-}
-/\* The column summary cards \*/
-/\* ------------------------ \*/
-
-/\* Collection of column summary cards (as shown in the "column summaries" tab) \*/
-/\* --------------------------------------------------------------------------- \*/
-
-/\* The cards next to each other and horizontal scrolling. \*/
-.column-summary-group {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    gap: var(--spacing-l);
-    width: max-content;
-}
-
-.column-summary-group > .card {
-    margin: 0;
-}
-
-/\* Individual column summary cards \*/
-/\* ------------------------------- \*/
-
-.card {
-    padding: 0;
-    margin: var(--spacing-l);
-    border-radius: var(--radius);
-    min-width: min-content;
-    border: 1px solid var(--color-border-card);
-    background-color: var(--color-background-card);
-}
-
-.card-header {
-    border-radius: var(--radius) var(--radius) 0 0;
-
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    column-gap: var(--spacing-l);
-
-    padding: var(--spacing-m);
-    margin-block-end: var(--spacing-m);
-    background-color: var(--color-background-card-header);
-    border-block-end: var(--border-s) solid var(--color-border-card);
-}
-
-.card-header > \* {
-    margin-block-start: 0;
-    margin-block-end: 0;
-    font-size: var(--spacing-l);
-}
-
-.card-header input[type="checkbox"] {
-    margin-right: var(--spacing-s);
-}
-
-.column-summary-content {
-    display: flex;
-    flex-direction: column;
-}
-
-/\* Grid of boxes with copybuttons for a column's most frequent values \*/
-
-.copybutton-grid {
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-m);
-    padding-block-start: var(--spacing-m);
-    padding-block-end: var(--spacing-m);
-}
-
-.grid-separator {
-    grid-column: 1/-1;
-    justify-self: left;
-}
-
-/\* Highlight min and max values when outliers were truncated from the histogram\*/
-
-.column-summary[data-has-low-outliers] .min-value {
-    color: var(--color-text-critical);
-    font-weight: bold;
-}
-
-.column-summary[data-has-high-outliers] .max-value {
-    color: var(--color-text-critical);
-    font-weight: bold;
-}
-
-/\* Aspects specific to the single card shown in the dataframe sample tab \*/
-/\* --------------------------------------------------------------------- \*/
-
-.columns-in-sample-tab {
-    margin-top: var(--spacing-m);
-}
-
-/\* Hide the container when it is empty \*/
-
-.columns-in-sample-tab:not(
-        :has([data-role="sample-column"]:not([data-hidden]))
-    ) {
-    display: none;
-}
-
-/\* The header has the same color as the selected cells in the table \*/
-
-.columns-in-sample-tab .card-header {
-    position: relative;
-    padding-right: calc(var(--button-size-s) + var(--spacing-m));
-}
-
-
-/\* Button for closing the card / deselecting the column in the table \*/
-
-.card .close-card-button {
-    height: var(--button-size-s);
-    width: var(--button-size-s);
-
-    padding: var(--spacing-s);
-    border: none;
-    border-radius: var(--radius);
-    background-color: var(--color-background-button-secondary);
-
-    position: absolute;
-    top: var(--spacing-s);
-    right: var(--spacing-s);
-
-    transition: background-color var(--animation-duration)
-        var(--animation-easing);
-}
-
-.card .close-card-button:hover {
-    background-color: var(--color-background-button-secondary-hover);
-}
-
-.card .close-card-button:active {
-    background-color: var(--color-background-button-secondary-active);
-}
-/\* The table showing the first few and last rows of the dataframe \*/
-/\* -------------------------------------------------------------- \*/
-
-td,
-th {
-  width: var(--spacing-xl);
-}
-
-tr {
-  height: var(--font-size-xs);
-}
-
-.table-with-selectable-cells {
-  --arrow-width: var(--base-size);
-}
-
-.table-with-selectable-cells {
-  margin: var(--border-m);
-  border: none;
-}
-
-.table-with-selectable-cells tbody {
-  border: var(--border-s) solid var(--color-border-secondary);
-}
-
-.table-with-selectable-cells .table-cell {
-  transition: background-color var(--animation-duration) var(--animation-easing);
-}
-
-.table-with-selectable-cells thead th {
-  vertical-align: top;
-  border: var(--border-s) solid var(--color-border-secondary);
-  background-color: var(--color-background-quaternary);
-}
-
-.table-with-selectable-cells tbody tr {
-  background-color: var(--color-background-tertiary);
-}
-
-.table-with-selectable-cells tbody tr:nth-child(2n -1) {
-  background-color: var(--color-background-secondary);
-}
-
-.table-with-selectable-cells thead tr .table-cell[data-is-in-active-column],
-.table-with-selectable-cells tbody tr .table-cell[data-is-in-active-column] {
-  background-color: var(--color-background-highlight-primary);
-}
-
-.table-with-selectable-cells
-  tbody
-  tr:nth-child(2n -1)
-  .table-cell[data-is-in-active-column] {
-  background-color: color-mix(
-    in srgb,
-    var(--color-background-highlight-primary),
-    var(--color-background-primary)
-  );
-}
-
-.table-with-selectable-cells thead tr .table-cell[data-is-active],
-.table-with-selectable-cells thead tr .table-cell[data-is-active]:focus,
-.table-with-selectable-cells tbody tr .table-cell[data-is-active],
-.table-with-selectable-cells tbody tr .table-cell[data-is-active]:focus {
-  background-color: var(--color-background-active);
-}
-
-.table-with-selectable-cells th[data-role="padding"] {
-  background-color: var(--color-background-primary);
-  border: none;
-  transition: none;
-}
-
-#report .table-with-selectable-cells th[data-role="columns-level-name"] {
-  text-align: right;
-  padding-right: calc(calc(2 \* var(--spacing-s)) + var(--arrow-width));
-  position: relative;
-}
-
-.table-with-selectable-cells th[data-role="columns-level-name"] > .arrow-icon {
-  position: absolute;
-  width: var(--arrow-width);
-  height: 100%;
-  top: 0;
-  bottom: 0;
-  left: 100%;
-  right: calc(-1 \* var(--arrow-width));
-  transform: translateX(calc(-1 \* var(--spacing-s) - var(--arrow-width)));
-  display: flex;
-  user-select: none;
-}
-
-.table-with-selectable-cells th[data-role="index-level-name"],
-.table-with-selectable-cells th[data-role="index-level-value"] {
-  background-color: var(--color-background-primary);
-  border: var(--border-s) solid var(--color-border-secondary);
-  text-align: right;
-}
-
-table:not(:focus-within):not(:has(:active)) .table-cell[data-is-active] {
-  outline: var(--border-m) dotted;
-}
-
-.table-cell[data-is-active]:focus {
-  outline-width: var(--border-m);
-  outline-style: solid;
-}
-
-#report .table-cell[data-is-active][data-just-copied]:focus {
-  outline-width: var(--border-m);
-  outline-style: dashed;
-}
-
-/\* The gap separating the head and the tail of the table \*/
-
-#report .elided-table-part,
-#report .elided-table-part td {
-  border: var(--border-m) dashed var(--color-border-secondary);
-  text-align: center;
-  border-top: 0;
-  border-bottom: 0;
-  background: var(--color-background-primary);
-}
-
-#report .ellipsis-icon {
-  display: flex;
-  flex-direction: column;
-  max-height: var(--spacing-xl);
-}
-
-#report
-  table:has([data-role="index-level-value"])
-  .elided-table-part
-  td:first-child
-  .ellipsis-icon
-  \* {
-  align-self: flex-end;
-}
-
-.table-bar-wrapper {
-  min-height: calc(var(--line-height) \* 1em + 2 \* var(--spacing-m));
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  margin-bottom: var(--spacing-s);
-}
-
-/\* Information below the table: dimensions and keyboard shortcuts \*/
-
-.table-footer {
-  display: flex;
-  justify-content: flex-start;
-  column-gap: var(--spacing-xxl);
-  padding-top: var(--spacing-s);
-}
-
-.table-footer > \* {
-  flex-shrink: 1;
-}
-
-.keyboard-hints {
-  display: none;
-  flex-basis: max(0px, min(50%, calc((50% - 25ch) \* 99999)));
-  min-width: 0px;
-  height: 2em;
-  margin-bottom: calc(-1 \* var(--spacing-m));
-  margin-right: var(--spacing-s);
-  overflow: hidden;
-  flex-shrink: 10000;
-}
-/\*
-To make this computation binary, our two options are:
-- 40ch >= 50% -> flex-basis: 0 (no display of the buttons)
-- 40ch < 50% -> flex-basis: 50% (display of the buttons)
-
-The \*99999 makes it impossible to be in the intermediate regime where 0px < 50% - 40ch < 50%
-\*/
-.keyboard-hints-when-subsampling {
-  flex-basis: max(0px, min(50%, calc((50% - 40ch) \* 99999)));
-}
-
-.keyboard-hints > div {
-  display: flex;
-  flex-wrap: wrap;
-  row-gap: 2em;
-}
-
-:has(.table-with-selectable-cells:focus-within)
-  ~ .table-footer
-  .keyboard-hints {
-  display: block;
-}
-
-.keyboard-key {
-  font-size: var(--font-size-xs);
-  font-family: var(--font-family-monospace);
-  padding: 0 var(--spacing-m);
-  line-height: 1.8;
-  color: var(--color-text-secondary);
-  border: var(--border-s) solid var(--color-border-secondary);
-  border-bottom: var(--border-s) solid var(--color-border-secondary);
-  box-shadow: inset 0 calc(-1 \* var(--border-s)) 0 var(--color-shadow-keyboard);
-  border-radius: 0.2em;
-  min-width: 1em;
-  text-align: center;
-  margin: var(--spacing-xs);
-  display: inline-block;
-  text-wrap: nowrap;
-  flex-shrink: 0;
-}
-.summary-stats-table {
-  margin: var(--border-m);
-
-  /\* "collapse" prevents reliably showing the right border of the sticky
-       column when it overlaps others \*/
-  border-collapse: separate;
-
-  /\* Avoid a border twice as thick on the left of the table due to separate
-       border (there is already a left border on the table cells). \*/
-  border-left: none;
-}
-
-.relative {
-  position: relative;
-}
-#report .summary-stats-table thead th {
-  background-color: var(--color-background-quaternary);
-}
-/\* pure.css puts the border on the left of each cell, but we want one on the
-   right of the second column which will overlap other columns. \*/
-#report .summary-stats-table tr > :is(th, td):nth-child(3) {
-  border-left: none;
-}
-
-/\* Make the second column sticky and allow it to overlap others. \*/
-#report .summary-stats-table tr > :is(th, td):nth-child(2) {
-  /\* We allow part of the column to be hidden to save space; seeing the end of
-       the column name should be enough to recognize to which column a row
-       belongs. \*/
-  --left-overlap: calc(4 \* var(--base-size));
-
-  position: sticky;
-  left: calc(-1 \* var(--left-overlap));
-  z-index: 10;
-
-  text-align: right;
-  max-width: calc(min(30ch, var(--left-overlap) + 40vw));
-
-  border-right: var(--border-s) solid var(--color-border-secondary);
-  /\* shadow not visible unless part of the table is actually hidden \*/
-  box-shadow: 0 0 0 0 var(--color-shadow);
-  transition: box-shadow var(--animation-duration) var(--animation-easing);
-}
-
-/\* Draw a larger & darker border when the 2nd column is overlapping others. \*/
-#report
-  [data-is-scrolling]
-  > .summary-stats-table
-  tr
-  > :is(th, td):nth-child(2) {
-  box-shadow: 2px 0 0 0 var(--color-shadow);
-  transition: box-shadow var(--animation-duration) var(--animation-easing);
-}
-
-/\* Elements in the 2nd column should have an opaque background as they overlap
-   others. \*/
-#report .summary-stats-table tr > th:nth-child(2) {
-  background-color: var(--color-background-quaternary);
-}
-#report .summary-stats-table tr > td:nth-child(2) {
-  background-color: var(--color-background-primary);
-}
-
-#report th.sort-button-group-wrapper {
-  --btn-width: var(--button-size-m);
-  --btn-group-width: calc(var(--btn-width) \* 2);
-  position: relative;
-  padding-top: var(--spacing-s);
-  padding-bottom: var(--spacing-s);
-  padding-right: calc(var(--spacing-m) + var(--btn-group-width));
-}
-
-.sort-button-group {
-    position: absolute;
-    top: 0;
-    bottom: var(--border-s);
-    right: calc(-1 \* var(--btn-group-width));
-    left: 100%;
-    transform: translateX(calc(-1 \* var(--btn-group-width)));
-    display: flex;
-    gap: 0;
-    padding: 0;
-}
-
-.sort-button {
-  box-sizing: border-box;
-  height: 100%;
-  flex-grow: 1;
-  margin: 0;
-  padding: var(--spacing-s);
-  border-radius: 0;
-  border: var(--border-s) solid var(--color-border-primary);
-  background-color: var(--color-background-button-primary);
-  color: var(--color-text-secondary);
-}
-
-.sort-button-group > .sort-button:focus-visible {
-  z-index: 2;
-}
-
-.sort-button-group > .sort-button ~ .sort-button {
-    margin-left: calc(-1 \* var(--border-s));
-}
-
-.sort-button:hover {
-  background-color: var(--color-background-button-primary-hover);
-}
-
-.sort-button:active {
-  background-color: var(--color-background-button-primary-active);
-}
-
-.sort-button[data-is-active]{
-    background: var(--color-background-button-secondary-active);
-    color: var(--color-text-primary);
-}
-/\* The report's tab panels (dataframe sample, column summaries, column associations) \*/
-/\* --------------------------------------------------------------------------------- \*/
-
-/\* The tabs (buttons that allow selecting the tab panel) \*/
-/\* ----------------------------------------------------- \*/
-
-.tab-list-wrapper {
-    align-items: flex-start;
-    border-bottom: var(--border-s) solid var(--color-border-primary);
-
-    column-gap: calc(var(--spacing-xs));
-    row-gap: var(--spacing-s);
-}
-
-.tab-list-scroller {
-    overflow: auto hidden;
-}
-
-.tab-list {
-    display: flex;
-    column-gap: var(--spacing-m);
-    padding-left: var(--spacing-m);
-    padding-right: var(--spacing-m);
-    align-items: stretch;
-    margin-bottom: calc(-1 \* var(--border-s));
-}
-
-.tab-list > \* {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    margin-top: var(--border-m);
-}
-
-button.tab {
-    display: flex;
-    align-items: center;
-    column-gap: var(--spacing-s);
-    border: var(--border-s) solid transparent;
-    border-bottom: none;
-    border-radius: var(--radius) var(--radius) 0 0;
-    padding: var(--spacing-m);
-    padding-top: var(--spacing-s);
-    padding-bottom: calc(var(--spacing-s) + var(--border-s));
-    font-size: var(--font-size-m);
-    background-color: transparent;
-    color: var(--color-text-secondary);
-}
-
-.tab:hover {
-    color: var(--color-text-primary);
-}
-
-.tab[data-is-selected] {
-    border-color: var(--color-border-primary);
-    background-color: var(--color-background-primary);
-    color: var(--color-text-primary);
-}
-
-/\* When a tab contains critical content we highlight the corresponding button so \*/
-/\* the user is more likely to click on it. ATM this is just used for the \*/
-/\* associations tab when some columns are very strongly associated. \*/
-
-.tab-list .tab .warning-sign {
-    display: none;
-    width: var(--font-size-m);
-    height: var(--font-size-m);
-    margin: var(--spacing-xs);
-}
-
-button.tab[data-has-warning] {
-    color: var(--color-text-critical);
-}
-
-button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
-    color: color-mix(in srgb, var(--color-text-critical) 75%, var(--color-text-primary));
-}
-
-.tab-list .tab[data-has-warning] .warning-sign {
-    display: inline-block;
-}
-
-/\* The panels (the main content) \*/
-/\* ----------------------------- \*/
-
-.tab-panel {
-    padding-top: var(--spacing-m);
-    border-radius: 0 0 var(--radius) var(--radius);
-}
-
-.report-bottom-border {
-    width: calc(100% - 2 \* var(--radius));
-    border-bottom: var(--border-s) solid var(--color-border-secondary);
-    margin: var(--spacing-s) auto 0 auto;
-}
-.toggletip-wrapper {
-    position: relative;
-}
-
-.toggletip {
-    display: inline-block;
-    --height-button: var(--font-size-xl);
-}
-
-.toggletip > button {
-    height: var(--height-button);
-    width: var(--height-button);
-    background-color: var(--color-background-info);
-    text-shadow: 0 0 1px color-mix(in srgb, var(--color-background-info) 20%, black);
-    font-family: var(--font-family-monospace);
-    font-weight: bold;
-    color: var(--color-text-info);
-    border: var(--border-s) solid var(--color-background-info);
-    border-radius: 50%;
-    margin: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.toggletip > .toggletip-info {
-    box-sizing: border-box;
-    position: absolute;
-    top: calc(1.3 \* var(--height-button));
-    min-width: calc-size(max-content, min(size, 40dvw));
-    padding: var(--spacing-l);
-    background-color: var(--color-background-primary);
-    border: var(--border-m) solid var(--color-background-info);
-    border-radius: var(--radius);
-    z-index: 2;
-    visibility: hidden;
-    transition: visibility 0ms 400ms;
-}
-
-.toggletip:hover > .toggletip-info,
-.toggletip:has(button:is(:focus, :active, :hover)) > .toggletip-info {
-    visibility: visible;
-    transition-delay: 0ms;
-}
-
-.toggletip button:is(:focus, :active) {
-    outline: var(--border-m) solid var(--color-background-info);
-    outline-offset: var(--border-m);
-}
-.column-filter {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--spacing-m);
-    align-items: flex-end;
-    margin-bottom: var(--spacing-s);
-    margin-left: var(--spacing-m);
-    margin-right: var(--spacing-s);
-}
-
-.column-filter > select {
-    max-width: 16ch;
-    text-overflow: ellipsis;
-    padding: var(--spacing-xs) var(--spacing-s);
-    font-size: var(--font-size-s);
-}
-        </style>
-        <div id="report"
-
-             data-test-plots-skipped
-             data-test-associations-skipped >
-
-
-
-
-
-
-
-
-
-
-<div>
-    <div class="flex-reverse tab-list-wrapper">
-        <div class="tab-list tab-list-scroller" data-manager="TabList" >
-            <div>
-                <button type="button" data-target-panel-id="dataframe-sample-panel"
-                    data-role="tab" data-is-selected data-test="sample-tab" class="tab"
-                    title="Display a few rows of the dataframe in a table.">Table</button>
-            </div>
-            <div>
-                <button type="button" data-target-panel-id="summary-statistics-panel"
-                    data-role="tab"  data-test="summary-statistics-tab" class="tab"
-                    title="Summary statistics for all columns.">Stats</button>
-            </div>
-
-        </div>
-        <div class="column-filter" data-manager="InvisibleInAssociationsTabPanel">
-    <select data-manager="ColumnFilter"
-            data-all-filters-base64="eyJhbGwoKSI6IHsiZGlzcGxheV9uYW1lIjogIkFsbCBjb2x1bW5zIiwgImNvbHVtbnMiOiBbMCwgMSwgMl19LCAiaGFzX251bGxzKDAuMCkiOiB7ImRpc3BsYXlfbmFtZSI6ICJXaXRoIG51bGxzIiwgImNvbHVtbnMiOiBbXX0sICIofmhhc19udWxscygwLjApKSI6IHsiZGlzcGxheV9uYW1lIjogIldpdGhvdXQgbnVsbHMiLCAiY29sdW1ucyI6IFswLCAxLCAyXX0sICJudW1lcmljKCkiOiB7ImRpc3BsYXlfbmFtZSI6ICJOdW1lcmljIiwgImNvbHVtbnMiOiBbMCwgMSwgMl19LCAiKH5udW1lcmljKCkpIjogeyJkaXNwbGF5X25hbWUiOiAiTm9uLW51bWVyaWMiLCAiY29sdW1ucyI6IFtdfSwgInN0cmluZygpIjogeyJkaXNwbGF5X25hbWUiOiAiU3RyaW5nIiwgImNvbHVtbnMiOiBbXX0sICIofnN0cmluZygpKSI6IHsiZGlzcGxheV9uYW1lIjogIk5vbi1zdHJpbmciLCAiY29sdW1ucyI6IFswLCAxLCAyXX0sICJjYXRlZ29yaWNhbCgpIjogeyJkaXNwbGF5X25hbWUiOiAiQ2F0ZWdvcmljYWwiLCAiY29sdW1ucyI6IFtdfSwgIih+Y2F0ZWdvcmljYWwoKSkiOiB7ImRpc3BsYXlfbmFtZSI6ICJOb24tY2F0ZWdvcmljYWwiLCAiY29sdW1ucyI6IFswLCAxLCAyXX0sICJhbnlfZGF0ZSgpIjogeyJkaXNwbGF5X25hbWUiOiAiRGF0ZXRpbWUiLCAiY29sdW1ucyI6IFtdfSwgIih+YW55X2RhdGUoKSkiOiB7ImRpc3BsYXlfbmFtZSI6ICJOb24tZGF0ZXRpbWUiLCAiY29sdW1ucyI6IFswLCAxLCAyXX19"
-            data-test="column-filter-select"
-            aria-label="Filter columns"
-            autocomplete="off">
-        <optgroup label="Select columns to show:">
-        <option value="all()" selected disabled hidden>Filter columns</option>
-
-        <option value="all()">
-            All columns</option>
-
-        <option value="has_nulls(0.0)">
-            With nulls</option>
-
-        <option value="(~has_nulls(0.0))">
-            Without nulls</option>
-
-        <option value="numeric()">
-            Numeric</option>
-
-        <option value="(~numeric())">
-            Non-numeric</option>
-
-        <option value="string()">
-            String</option>
-
-        <option value="(~string())">
-            Non-string</option>
-
-        <option value="categorical()">
-            Categorical</option>
-
-        <option value="(~categorical())">
-            Non-categorical</option>
-
-        <option value="any_date()">
-            Datetime</option>
-
-        <option value="(~any_date())">
-            Non-datetime</option>
-
-        </optgroup>
-    </select>
-</div>
-    </div>
-</div>
-
-<div class="tab-panel" id="dataframe-sample-panel"
-    data-test="sample-panel">
-
-
-
-
-<article class="wrapper" data-show-on="NON_EMPTY_COLUMN_FILTER_SELECTED"
-    data-hide-on="EMPTY_COLUMN_FILTER_SELECTED">
-
-
-<div class="table-bar-wrapper">
-<div class="flex flex-wrap table-bar"
-     data-manager="SampleTableBar"
-     data-hidden
-     data-show-on="SAMPLE_TABLE_CELL_ACTIVATED"
-     data-hide-on="SAMPLE_TABLE_CELL_DEACTIVATED">
-    <div class="box">
-        <pre id="sample-table-bar-display" data-role="content-display"></pre>
-
-<button
-    class="copybutton copybutton-left"
-    data-manager="CopyButton"
-    type="button"
-    aria-label="Copy to clipboard"
-    data-target-id="sample-table-bar-display">
-    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1z"/>
-</svg>
-    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425z"/>
-</svg>
-    <div class="copied-message">Copied!</div>
-</button>
-
-    </div>
-</div>
-<div class="flex">
-    <div class="text important-note"
-         data-hide-on="SAMPLE_TABLE_CELL_ACTIVATED"
-         data-show-on="SAMPLE_TABLE_CELL_DEACTIVATED"
-         data-test="click-on-table-announcement">
-        Click a table cell for more info about its column.
-    </div>
-</div>
-</div>
-
-    <div class="horizontal-scroll" tabindex="-1">
-        <table class="pure-table pure-table-striped table-with-selectable-cells"
-               data-manager="SampleTable"
-        data-start-i="-2"
-        data-stop-i="5"
-        data-start-j="-1"
-        data-stop-j="3"
-        >
-
-
-            <thead>
-
-            <tr>
-
-
-                <th
-                id="62341b37"
-                class="table-cell elided-short "
-
-                data-role="padding"
-
-
-                data-i="-2"
-                data-j="-1"
-
-
-
-
-
-data-spans_\_-2_\_-1
-
-
-
-data-spans_\_-1_\_-1
-
-
-
-                rowspan="2"
-                colspan="1"
-                data-value-repr="None"
-                data-value-str="None"
-
-                ></th>
-
-
-                <th
-                id="2aad44ba"
-                class="table-cell elided-short clickable"
-
-                data-role="columns-level-value"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="-2"
-                data-j="0"
-
-
-
-
-
-data-spans_\_-2_\_0
-
-
-
-data-spans_\_-1_\_0
-
-
-
-                rowspan="2"
-                colspan="1"
-                data-value-repr="&#39;fit_time&#39;"
-                data-value-str="fit_time"
-
-                data-column-idx="0"
-
-                >fit_time</th>
-
-
-                <th
-                id="17bf6fbe"
-                class="table-cell elided-short clickable"
-
-                data-role="columns-level-value"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="-2"
-                data-j="1"
-
-
-
-
-
-data-spans_\_-2_\_1
-
-
-
-data-spans_\_-1_\_1
-
-
-
-                rowspan="2"
-                colspan="1"
-                data-value-repr="&#39;score_time&#39;"
-                data-value-str="score_time"
-
-                data-column-idx="1"
-
-                >score_time</th>
-
-
-                <th
-                id="ba462241"
-                class="table-cell elided-short clickable"
-
-                data-role="columns-level-value"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="-2"
-                data-j="2"
-
-
-
-
-
-data-spans_\_-2_\_2
-
-
-
-data-spans_\_-1_\_2
-
-
-
-                rowspan="2"
-                colspan="1"
-                data-value-repr="&#39;test_score&#39;"
-                data-value-str="test_score"
-
-                data-column-idx="2"
-
-                >test_score</th>
-
-            </tr>
-
-            <tr>
-
-            </tr>
-
-            </thead>
-
-
-
-            <tbody>
-
-            <tr>
-
-
-                <th
-                id="c693d2ce"
-                class="table-cell elided-short clickable"
-
-                data-role="index-level-value"
-
-
-                data-manager="SampleTableCell "
-
-                data-i="0"
-                data-j="-1"
-
-
-
-
-
-data-spans_\_0_\_-1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0"
-                data-value-str="0"
-
-                >0</th>
-
-
-                <td
-                id="75c666eb"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="0"
-                data-j="0"
-
-
-
-
-
-data-spans_\_0_\_0
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="2.0433826446533203"
-                data-value-str="2.0433826446533203"
-
-                data-column-idx="0"
-
-                >2.04</td>
-
-
-                <td
-                id="9e691dc8"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="0"
-                data-j="1"
-
-
-
-
-
-data-spans_\_0_\_1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.23765230178833008"
-                data-value-str="0.23765230178833008"
-
-                data-column-idx="1"
-
-                >0.238</td>
-
-
-                <td
-                id="b4ceadbc"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="0"
-                data-j="2"
-
-
-
-
-
-data-spans_\_0_\_2
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.9092191444583549"
-                data-value-str="0.9092191444583549"
-
-                data-column-idx="2"
-
-                >0.909</td>
-
-            </tr>
-
-            <tr>
-
-
-                <th
-                id="901a89c8"
-                class="table-cell elided-short clickable"
-
-                data-role="index-level-value"
-
-
-                data-manager="SampleTableCell "
-
-                data-i="1"
-                data-j="-1"
-
-
-
-
-
-data-spans_\_1_\_-1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="1"
-                data-value-str="1"
-
-                >1</th>
-
-
-                <td
-                id="358dd61f"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="1"
-                data-j="0"
-
-
-
-
-
-data-spans_\_1_\_0
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="2.0204198360443115"
-                data-value-str="2.0204198360443115"
-
-                data-column-idx="0"
-
-                >2.02</td>
-
-
-                <td
-                id="7779423d"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="1"
-                data-j="1"
-
-
-
-
-
-data-spans_\_1_\_1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.2732696533203125"
-                data-value-str="0.2732696533203125"
-
-                data-column-idx="1"
-
-                >0.273</td>
-
-
-                <td
-                id="2ea673d5"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="1"
-                data-j="2"
-
-
-
-
-
-data-spans_\_1_\_2
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.8811914886507632"
-                data-value-str="0.8811914886507632"
-
-                data-column-idx="2"
-
-                >0.881</td>
-
-            </tr>
-
-            <tr>
-
-
-                <th
-                id="c0d2591d"
-                class="table-cell elided-short clickable"
-
-                data-role="index-level-value"
-
-
-                data-manager="SampleTableCell "
-
-                data-i="2"
-                data-j="-1"
-
-
-
-
-
-data-spans_\_2_\_-1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="2"
-                data-value-str="2"
-
-                >2</th>
-
-
-                <td
-                id="8a7b7c75"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="2"
-                data-j="0"
-
-
-
-
-
-data-spans_\_2_\_0
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="1.9690511226654053"
-                data-value-str="1.9690511226654053"
-
-                data-column-idx="0"
-
-                >1.97</td>
-
-
-                <td
-                id="56ddc968"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="2"
-                data-j="1"
-
-
-
-
-
-data-spans_\_2_\_1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.2718789577484131"
-                data-value-str="0.2718789577484131"
-
-                data-column-idx="1"
-
-                >0.272</td>
-
-
-                <td
-                id="3749b2c1"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="2"
-                data-j="2"
-
-
-
-
-
-data-spans_\_2_\_2
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.913106138329429"
-                data-value-str="0.913106138329429"
-
-                data-column-idx="2"
-
-                >0.913</td>
-
-            </tr>
-
-            <tr>
-
-
-                <th
-                id="d83d6523"
-                class="table-cell elided-short clickable"
-
-                data-role="index-level-value"
-
-
-                data-manager="SampleTableCell "
-
-                data-i="3"
-                data-j="-1"
-
-
-
-
-
-data-spans_\_3_\_-1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="3"
-                data-value-str="3"
-
-                >3</th>
-
-
-                <td
-                id="f59f914f"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="3"
-                data-j="0"
-
-
-
-
-
-data-spans_\_3_\_0
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="1.9288978576660156"
-                data-value-str="1.9288978576660156"
-
-                data-column-idx="0"
-
-                >1.93</td>
-
-
-                <td
-                id="2eaeb23b"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="3"
-                data-j="1"
-
-
-
-
-
-data-spans_\_3_\_1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.23345184326171875"
-                data-value-str="0.23345184326171875"
-
-                data-column-idx="1"
-
-                >0.233</td>
-
-
-                <td
-                id="a9c419c5"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="3"
-                data-j="2"
-
-
-
-
-
-data-spans_\_3_\_2
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.9274505836601287"
-                data-value-str="0.9274505836601287"
-
-                data-column-idx="2"
-
-                >0.927</td>
-
-            </tr>
-
-            <tr>
-
-
-                <th
-                id="ad2da0ac"
-                class="table-cell elided-short clickable"
-
-                data-role="index-level-value"
-
-
-                data-manager="SampleTableCell "
-
-                data-i="4"
-                data-j="-1"
-
-
-
-
-
-data-spans_\_4_\_-1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="4"
-                data-value-str="4"
-
-                >4</th>
-
-
-                <td
-                id="d8a415a5"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="4"
-                data-j="0"
-
-
-
-
-
-data-spans_\_4_\_0
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="1.9035580158233643"
-                data-value-str="1.9035580158233643"
-
-                data-column-idx="0"
-
-                >1.90</td>
-
-
-                <td
-                id="2c99ed76"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="4"
-                data-j="1"
-
-
-
-
-
-data-spans_\_4_\_1
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.21568799018859863"
-                data-value-str="0.21568799018859863"
-
-                data-column-idx="1"
-
-                >0.216</td>
-
-
-                <td
-                id="6af9afef"
-                class="table-cell elided-short clickable"
-
-                data-role="dataframe-data"
-
-
-                data-manager="SampleTableCell FilterableColumn"
-
-                data-i="4"
-                data-j="2"
-
-
-
-
-
-data-spans_\_4_\_2
-
-
-
-                rowspan="1"
-                colspan="1"
-                data-value-repr="0.9256539758404793"
-                data-value-str="0.9256539758404793"
-
-                data-column-idx="2"
-
-                >0.926</td>
-
-            </tr>
-
-            </tbody>
-
-
-        </table>
-    </div>
-
-    <div class="table-footer">
-    <div>
-        <strong>5</strong> rows ✕
-        <strong data-manager="ColumnFilterMatchCount"
-            data-test="n-columns-display">3</strong> columns
-
-    </div>
-    <div class=" keyboard-hints">
-        <div>
-
-<span class="keyboard-key">Ctrl-C</span>
-
-
-<span class="keyboard-key">←</span>
-
-
-<span class="keyboard-key">↑</span>
-
-
-<span class="keyboard-key">↓</span>
-
-
-<span class="keyboard-key">→</span>
-
-
-<span class="keyboard-key">Esc</span>
-
-        </div>
-    </div>
-    </div>
-
-
-    <div class="column-summary-group columns-in-sample-tab">
-
-
-
-
-
-<div class="card column-summary" id="col_0_in_sample_tab"
-    data-name-repr="&#39;fit_time&#39;"
-    data-column-name="fit_time"
-    data-column-idx="0"
-
-
-    data-manager="FilterableColumn SampleColumnSummary"
-
-     data-role="sample-column" data-hidden >
-    <div class="card-header">
-        <h3>
-
-            <span class="select-all wrap-long-name">fit_time</span>
-        </h3>
-        <span>Float64DType</span>
-<button class="close-card-button"
-        type="button"
-        aria-label="Close"
-        data-role="close-button">
-    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/>
-</svg>
-</button>
-</div>
-    <div class="column-summary-content wrapper">
-        <div>
-            <dl>
-                <dt>Null values</dt>
-               <dd class="ok">0 (0.0%)</dd>
-
-
-                <dt>Unique values</dt>
-                <dd>
-                    5 (100.0%)
-
-                </dd>
-
-
-
-
-
-
-
-                <dt>Mean ± Std</dt>
-                <dd>1.97 ±
-                    0.0591
-
-                </dd>
-
-
-                <dt>Median ± IQR</dt>
-                <dd>1.97 ±
-                    0.0915
-
-                </dd>
-
-                <dt>Min | Max</dt>
-                <dd>
-                    <span class="min-value">1.90</span> |
-                    <span class="max-value">2.04</span>
-
-                </dd>
-
-
-
-
-            </dl>
-        </div>
-
-
-
-
-    </div>
-</div>
-
-
-
-
-<div class="card column-summary" id="col_1_in_sample_tab"
-    data-name-repr="&#39;score_time&#39;"
-    data-column-name="score_time"
-    data-column-idx="1"
-
-
-    data-manager="FilterableColumn SampleColumnSummary"
-
-     data-role="sample-column" data-hidden >
-    <div class="card-header">
-        <h3>
-
-            <span class="select-all wrap-long-name">score_time</span>
-        </h3>
-        <span>Float64DType</span>
-<button class="close-card-button"
-        type="button"
-        aria-label="Close"
-        data-role="close-button">
-    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/>
-</svg>
-</button>
-</div>
-    <div class="column-summary-content wrapper">
-        <div>
-            <dl>
-                <dt>Null values</dt>
-               <dd class="ok">0 (0.0%)</dd>
-
-
-                <dt>Unique values</dt>
-                <dd>
-                    5 (100.0%)
-
-                </dd>
-
-
-
-
-
-
-
-                <dt>Mean ± Std</dt>
-                <dd>0.246 ±
-                    0.0253
-
-                </dd>
-
-
-                <dt>Median ± IQR</dt>
-                <dd>0.238 ±
-                    0.0384
-
-                </dd>
-
-                <dt>Min | Max</dt>
-                <dd>
-                    <span class="min-value">0.216</span> |
-                    <span class="max-value">0.273</span>
-
-                </dd>
-
-
-
-
-            </dl>
-        </div>
-
-
-
-
-    </div>
-</div>
-
-
-
-
-<div class="card column-summary" id="col_2_in_sample_tab"
-    data-name-repr="&#39;test_score&#39;"
-    data-column-name="test_score"
-    data-column-idx="2"
-
-
-    data-manager="FilterableColumn SampleColumnSummary"
-
-     data-role="sample-column" data-hidden >
-    <div class="card-header">
-        <h3>
-
-            <span class="select-all wrap-long-name">test_score</span>
-        </h3>
-        <span>Float64DType</span>
-<button class="close-card-button"
-        type="button"
-        aria-label="Close"
-        data-role="close-button">
-    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
-  <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/>
-</svg>
-</button>
-</div>
-    <div class="column-summary-content wrapper">
-        <div>
-            <dl>
-                <dt>Null values</dt>
-               <dd class="ok">0 (0.0%)</dd>
-
-
-                <dt>Unique values</dt>
-                <dd>
-                    5 (100.0%)
-
-                </dd>
-
-
-
-
-
-
-
-                <dt>Mean ± Std</dt>
-                <dd>0.911 ±
-                    0.0186
-
-                </dd>
-
-
-                <dt>Median ± IQR</dt>
-                <dd>0.913 ±
-                    0.0164
-
-                </dd>
-
-                <dt>Min | Max</dt>
-                <dd>
-                    <span class="min-value">0.881</span> |
-                    <span class="max-value">0.927</span>
+                    <span class="min-value">0.0389</span> |
+                    <span class="max-value">0.673</span>
 
                 </dd>
 
@@ -25736,19 +21654,19 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 
 
 
-                    <td data-value="1.9730618953704835" data-numeric>
-                        1.97</td>
-                    <td data-value="0.05912934998949196" data-numeric>
-                        0.0591</td>
+                    <td data-value="0.3051079273223877" data-numeric>
+                        0.305</td>
+                    <td data-value="0.02700190705295501" data-numeric>
+                        0.0270</td>
 
 
 
-                    <td data-value="1.9035580158233643" data-numeric>
-                        1.90</td>
-                    <td data-value="1.9690511226654053" data-numeric>
-                        1.97</td>
-                    <td data-value="2.0433826446533203" data-numeric>
-                        2.04</td>
+                    <td data-value="0.2771451473236084" data-numeric>
+                        0.277</td>
+                    <td data-value="0.3065972328186035" data-numeric>
+                        0.307</td>
+                    <td data-value="0.34349584579467773" data-numeric>
+                        0.343</td>
 
 
                 </tr>
@@ -25771,19 +21689,19 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 
 
 
-                    <td data-value="0.24638814926147462" data-numeric>
-                        0.246</td>
-                    <td data-value="0.025291102135318003" data-numeric>
-                        0.0253</td>
+                    <td data-value="0.12576231956481934" data-numeric>
+                        0.126</td>
+                    <td data-value="0.0129057736460112" data-numeric>
+                        0.0129</td>
 
 
 
-                    <td data-value="0.21568799018859863" data-numeric>
-                        0.216</td>
-                    <td data-value="0.23765230178833008" data-numeric>
-                        0.238</td>
-                    <td data-value="0.2732696533203125" data-numeric>
-                        0.273</td>
+                    <td data-value="0.11160922050476074" data-numeric>
+                        0.112</td>
+                    <td data-value="0.12775349617004395" data-numeric>
+                        0.128</td>
+                    <td data-value="0.14161419868469238" data-numeric>
+                        0.142</td>
 
 
                 </tr>
@@ -25806,19 +21724,19 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 
 
 
-                    <td data-value="0.911324266187831" data-numeric>
-                        0.911</td>
-                    <td data-value="0.018580834089659864" data-numeric>
-                        0.0186</td>
+                    <td data-value="0.31760876966029583" data-numeric>
+                        0.318</td>
+                    <td data-value="0.2671562135229753" data-numeric>
+                        0.267</td>
 
 
 
-                    <td data-value="0.8811914886507632" data-numeric>
-                        0.881</td>
-                    <td data-value="0.913106138329429" data-numeric>
-                        0.913</td>
-                    <td data-value="0.9274505836601287" data-numeric>
-                        0.927</td>
+                    <td data-value="0.038896976112572035" data-numeric>
+                        0.0389</td>
+                    <td data-value="0.40521768019204896" data-numeric>
+                        0.405</td>
+                    <td data-value="0.6725011213554335" data-numeric>
+                        0.673</td>
 
 
                 </tr>
@@ -25851,7 +21769,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
         </div>
     </template>
 
-    <skrub-table-report class="report" id="report_05d74931">
+    <skrub-table-report class="report" id="report_063b92c9">
     </skrub-table-report>
 
     <script type="module">
@@ -26955,7 +22873,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
     </script>
 </div>
 
-<div id="report_05d74931-wrapper-fallback">
+<div id="report_063b92c9-wrapper-fallback">
     <h2>Please enable javascript</h2>
     <p>
         The skrub table reports need javascript to display correctly. If you are
@@ -26966,15 +22884,4097 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 </div>
 
 <script>
- document.getElementById("report_05d74931-wrapper").removeAttribute("hidden");
- document.getElementById("report_05d74931-wrapper-fallback").setAttribute("hidden", "");
+ document.getElementById("report_063b92c9-wrapper").removeAttribute("hidden");
+ document.getElementById("report_063b92c9-wrapper-fallback").setAttribute("hidden", "");
+</script>
+</div>
+<br />
+<br />
+<!-- GENERATED FROM PYTHON SOURCE LINES 99-106 -->
+
+## Evaluating the DataOps plan on the full data
+
+By default, when we do not explicitly ask for `keep_subsampling=True`, no
+subsampling takes place.
+
+Here we run the cross-validation **on the full data**.
+Note the longer `fit_time` and much better `test_score`.
+
+<!-- GENERATED FROM PYTHON SOURCE LINES 108-109 -->
+```Python
+predictions.skb.cross_validate()
+```
+
+<div class="output_subarea output_html rendered_html output_result">
+
+<div id="report_52606cc9-wrapper" hidden>
+    <template id="report_52606cc9-template">
+        <style>
+         /\*!
+Pure v3.0.0
+Copyright 2013 Yahoo!
+Licensed under the BSD License.
+https://github.com/pure-css/pure/blob/master/LICENSE
+\*/
+/\*!
+normalize.css v | MIT License | https://necolas.github.io/normalize.css/
+Copyright (c) Nicolas Gallagher and Jonathan Neal
+\*/
+/\*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css \*/html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}main{display:block}h1{font-size:2em;margin:.67em 0}hr{box-sizing:content-box;height:0;overflow:visible}pre{font-family:monospace,monospace;font-size:1em}a{background-color:transparent}abbr[title]{border-bottom:none;text-decoration:underline;-webkit-text-decoration:underline dotted;text-decoration:underline dotted}b,strong{font-weight:bolder}code,kbd,samp{font-family:monospace,monospace;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}img{border-style:none}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;line-height:1.15;margin:0}button,input{overflow:visible}button,select{text-transform:none}[type=button],[type=reset],[type=submit],button{-webkit-appearance:button}[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner,button::-moz-focus-inner{border-style:none;padding:0}[type=button]:-moz-focusring,[type=reset]:-moz-focusring,[type=submit]:-moz-focusring,button:-moz-focusring{outline:1px dotted ButtonText}fieldset{padding:.35em .75em .625em}legend{box-sizing:border-box;color:inherit;display:table;max-width:100%;padding:0;white-space:normal}progress{vertical-align:baseline}textarea{overflow:auto}[type=checkbox],[type=radio]{box-sizing:border-box;padding:0}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}details{display:block}summary{display:list-item}template{display:none}[hidden]{display:none}html{font-family:sans-serif}.hidden,[hidden]{display:none!important}.pure-img{max-width:100%;height:auto;display:block}
+
+/\*\*
+ \* All variables are centralized here.
+ \* This opens a possibility to create themes.
+ \*
+ \* A note on variable naming convention:
+ \* Proposal here is to use a consistent pattern: --what-where-variation-interactivity
+ \* \`what\` could be colors for now but may scale to sizes
+ \* \`where\` defines in which css rules the variable should be used (background for background, text for font color, ...)
+ \* \`variation\` values may be variable according to context a title may not have exactly the same color as a subtitle for example
+ \* \`interactivity\` value on hover for example
+ \*/
+
+:host {
+    --base-size: 1em;
+
+    /\* typography \*/
+    --font-size-xs: calc(0.8 \* var(--base-size));
+    --font-size-s: calc(0.9 \* var(--base-size));
+    --font-size-m: var(--base-size);
+    --font-size-l: calc(1.2 \* var(--base-size));
+    --font-size-xl: calc(1.5 \* var(--base-size));
+    --line-height: 1.5;
+    --font-family-monospace: ui-monospace, SFMono-Regular, SF Mono, Menlo,
+        Consolas, "DejaVu Sans Mono", Liberation Mono, monospace;
+
+    /\* buttons \*/
+    --button-size-xs: calc(1.6 \* var(--base-size));
+    --button-size-s: calc(1.8 \* var(--base-size));
+    --button-size-m: calc(2.0 \* var(--base-size));
+
+    /\* spacings \*/
+    --spacing-xs: calc(0.125 \* var(--base-size));
+    --spacing-s: calc(0.25 \* var(--base-size));
+    --spacing-m: calc(0.5 \* var(--base-size));
+    --spacing-l: calc(1 \* var(--base-size));
+    --spacing-xl: calc(1.2 \* var(--base-size));
+    --spacing-xxl: calc(1.5 \* var(--base-size));
+
+    /\* strokes & radii \*/
+    --border-s: 1px;
+    --border-m: 2px;
+    --radius: var(--spacing-s);
+
+    /\* branding \*/
+    --color-branding-orange: #f89939;
+    --color-branding-blue: #3499cd;
+
+    /\* animations \*/
+    --animation-duration: 0.3s;
+    --animation-easing: ease;
+}
+
+#report.light {
+    /\* backgrounds \*/
+    --color-background-primary: white;
+    --color-background-secondary: #f0f0f0;
+    --color-background-tertiary: #fafafa;
+    --color-background-quaternary: #d2d2d2;
+    --color-background-highlight-primary: #d6f5d6;
+    --color-background-active: #ffffaa;
+    --color-background-info: #0f4e9b;
+    --color-background-card: #f5fff5;
+    --color-background-card-header: #d6f5d6;
+
+    /\* buttons \*/
+    --color-background-button-primary: #e0e0e0;
+    --color-background-button-primary-hover: #eee;
+    --color-background-button-primary-active: #ccc;
+    --color-background-button-secondary: transparent;
+    --color-background-button-secondary-hover: #84e184;
+    --color-background-button-secondary-active: #eafaea;
+    --color-background-button-tertiary-hover: #0c3e7c;
+
+    /\* texts \*/
+    --color-text-primary: black;
+    --color-text-secondary: #555;
+    --color-text-success: #006600;
+    --color-text-info: white;
+    --color-text-warning: #ff6600;
+    --color-text-critical: #dd0000;
+    --color-text-link: #0000ee;
+    --color-text-visited: #551a8b;
+
+    /\* borders \*/
+    --color-border-primary: #aaa;
+    --color-border-secondary: #bfbfbf;
+    --color-border-card: #9fce9f;
+
+    /\* shadows \*/
+    --color-shadow: hsl(0, 0%, 63%);
+    --color-shadow-keyboard: var(--color-border-secondary);
+}
+
+#report.dark {
+    /\* backgrounds \*/
+    --color-background-primary: #202020;
+    --color-background-secondary: #242424;
+    --color-background-tertiary: #2b2b2b;
+    --color-background-quaternary: #353535;
+    --color-background-highlight-primary: #512ca4;
+    --color-background-active: #1A6154;
+    --color-background-info: #0f4e9b;
+    --color-background-card-header: #392662;
+    --color-background-card: #2c2833;
+
+    /\* buttons \*/
+    --color-background-button-primary: #212121;
+    --color-background-button-primary-hover: #313131;
+    --color-background-button-primary-active: #353535;
+    --color-background-button-secondary: transparent;
+    --color-background-button-secondary-hover: #457b9d;
+    --color-background-button-secondary-active: #1d3557;
+    --color-background-button-tertiary-hover: #0c3e7c;
+
+    /\* texts \*/
+    --color-text-primary: white;
+    --color-text-secondary: #d4d4d4;
+    --color-text-success: #6ED8CC;
+    --color-text-info: white;
+    --color-text-warning: #E8B254;
+    --color-text-critical: #F4A4A4;
+    --color-text-link: #8c8cff;
+    --color-text-visited: #ffadff;
+
+    /\* borders \*/
+    --color-border-primary: #666;
+    --color-border-secondary: #444;
+    --color-border-card: #6549a1;
+
+    /\* shadows \*/
+    --color-shadow: #0f0f0f;
+    --color-shadow-keyboard: var(--color-border-secondary);
+}
+/\* Default styles for html elements \*/
+/\* -------------------------------- \*/
+
+:host {
+    font-size: var(--font-size-m);
+    line-height: var(--line-height);
+    -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+}
+
+\*,
+\*::before,
+\*::after {
+    box-sizing: border-box;
+}
+
+#report {
+    background: var(--color-background-primary);
+    color: var(--color-text-primary);
+    color-scheme: light dark;
+    border-radius: var(--radius, 0);
+    max-width: max-content;
+}
+
+a:link {
+    color: var(--color-text-link);
+}
+
+a:visited {
+    color: var(--color-text-visited);
+}
+
+h1 {
+    font-size: var(--font-size-xl);
+}
+
+button {
+    background: var(--color-background-button-primary);
+    color: var(--color-text-primary);
+    border: 1px solid var(--color-border-primary);
+    border-radius: var(--radius);
+    padding: var(--spacing-s) var(--spacing-m);
+}
+
+button:hover {
+    background: var(--color-background-button-primary-hover);
+}
+
+button:active {
+    background: var(--color-background-button-primary-active);
+}
+
+button > \* {
+    pointer-events: none;
+}
+
+select {
+    background: var(--color-background-button-primary);
+    color: var(--color-text-primary);
+    box-shadow: none;
+    border-radius: var(--radius);
+    border: 1px solid var(--color-border-primary);
+}
+
+input[type="checkbox"] {
+    width: var(--font-size-s);
+}
+
+/\* pure.css / Normalize.css overrides the default firefox blue ring around focussed \*/
+/\* elements with something almost impossible to see, making it impossible to use \*/
+/\* tab navigation. We revert it to the browser's appropriate default. \*/
+#report :focus-visible {
+    outline: revert;
+}
+
+:is(select, summary, button) {
+    cursor: pointer;
+}
+
+summary > \* {
+    display: inline;
+}
+
+p {
+    margin: var(--spacing-m) 0;
+}
+
+code {
+    overflow-wrap: anywhere;
+}
+
+pre {
+    margin: 0;
+}
+
+code,
+pre {
+    font-family: var(--font-family-monospace);
+    font-size: var(--font-size-s);
+}
+
+table {
+    font-size: var(--font-size-m);
+}
+
+#report :is(td, th) {
+    padding: var(--spacing-s) var(--spacing-m);
+    white-space: nowrap;
+}
+
+/\* Align the items of definition lists, used to show the columns metadata (number \*/
+/\* of null values, mean, etc) \*/
+
+dl {
+    display: grid;
+    grid-template-columns: max-content auto;
+    column-gap: var(--spacing-m);
+    margin: 0;
+}
+
+dt {
+    grid-column-start: 1;
+    font-weight: bold;
+    justify-self: end;
+}
+
+dt::after {
+    content: ":";
+}
+
+dd {
+    grid-column-start: 2;
+    justify-self: start;
+    margin: 0;
+}
+
+/\* Generic utility classes \*/
+/\* ----------------------- \*/
+
+:is([data-hidden], [data-excluded-by-column-filter]) {
+    display: none !important;
+}
+
+[data-not-visible] {
+    visibility: hidden;
+}
+
+.wrap-long-name {
+    overflow-wrap: anywhere;
+}
+
+.margin-r-m {
+    margin-inline-end: var(--spacing-m);
+}
+
+.margin-v-m {
+    margin-block-start: var(--spacing-m);
+    margin-block-end: var(--spacing-m);
+}
+
+.margin-t-s {
+    margin-top: var(--spacing-s);
+}
+
+.margin-t-m {
+    margin-top: var(--spacing-m);
+}
+
+.padding-b-s {
+    padding-bottom: var(--spacing-s);
+}
+
+.horizontal-scroll {
+    overflow-x: auto;
+}
+
+/\* Wrap a table by making it scrollable and placing a fixed border at the bottom. \*/
+.vertical-scroll-table-wrapper {
+    overflow-y: auto;
+    max-height: 35em;
+    border-bottom: 1px solid var(--color-border-secondary);
+}
+
+.vertical-scroll-table-wrapper > table {
+    /\* Already added by the wrapper \*/
+    border-bottom: 0px;
+}
+
+/\* Make the header of a table sticky; #report is here to make it more specific
+   than the default table styling. \*/
+#report .sticky-header-table {
+    border-collapse: separate;
+    border-left: none;
+    border-top: none;
+}
+
+#report .sticky-header-table > thead > tr > th {
+  position: sticky;
+  top: 0px;
+  border-top: 1px solid var(--color-border-secondary);
+  border-bottom: 1px solid var(--color-border-secondary);
+  background-color: var(--color-background-quaternary);
+}
+
+.select-all {
+    user-select: all;
+}
+
+.select-none {
+    user-select: none;
+}
+
+.wrapper {
+    padding-inline-start: var(--spacing-l);
+    padding-inline-end: var(--spacing-l);
+    padding-block-end: var(--spacing-m);
+}
+
+/\* Special-case the article (container) \*/
+article.wrapper {
+    padding-block-end: 0;
+}
+
+.flow > \* + \* {
+    margin-top: var(--spacing-m);
+}
+
+.text {
+    max-width: 100%;
+}
+
+.shrink {
+    display: flex;
+}
+
+.shrink > \* {
+    width: 0;
+    flex-grow: 1;
+}
+
+.shrinkable-text {
+    flex-basis: 20em;
+    flex-grow: 1;
+}
+
+.flex {
+    display: flex;
+    gap: var(--spacing-m);
+    align-items: center;
+}
+
+.gap-l {
+    gap: var(--spacing-xl);
+}
+
+.flex-reverse {
+    display: flex;
+    flex-wrap: wrap-reverse;
+}
+
+.flex-end {
+    align-items: flex-end;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.flex-wrap > \* {
+    margin: 0;
+}
+
+#report .elided {
+    max-width: 70ch;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+#report .elided-short {
+    max-width: 30ch;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.clickable {
+    cursor: pointer;
+}
+
+:is(.ok, .warning, .critical) {
+    font-weight: bold;
+}
+
+.ok {
+    color: var(--color-text-success);
+}
+
+.warning {
+    color: var(--color-text-warning);
+}
+
+.critical {
+    color: var(--color-text-critical);
+}
+
+.box-shadow {
+    box-shadow: 0.3px 0.5px 0.7px var(--color-shadow),
+        0.8px 1.6px 2px -0.8px var(--color-shadow),
+        2.1px 4.1px 5.2px -1.7px var(--color-shadow),
+        5px 10px 12.6px -2.5px var(--color-shadow);
+}
+
+/\* Misc tweaks \*/
+/\* ----------- \*/
+
+#report {
+    padding-top: var(--spacing-s);
+}
+
+#report svg {
+    max-width: 100%;
+}
+
+.report-header {
+    font-size: var(--font-size-l);
+    padding-block-start: var(--spacing-s);
+    padding-block-end: var(--spacing-s);
+}
+
+.report-header > h1 {
+    margin: 0;
+}
+
+.important-note {
+    background-color: var(--color-background-highlight-primary);
+    padding: var(--spacing-m);
+    border-radius: var(--radius);
+}
+
+.alert-info-dismissable {
+    position: relative;
+    padding: var(--spacing-m);
+    background-color: var(--color-background-info);
+    border-color: var(--color-border-info);
+    color: var(--color-text-info);
+    border-radius: var(--radius);
+    margin-bottom: var(--spacing-m);
+}
+
+.alert-dismiss-button {
+    height: var(--button-size-xs);
+    width: var(--button-size-xs);
+
+    padding: var(--spacing-s);
+    border: none;
+    border-radius: var(--radius);
+    background-color: var(--color-background-button-secondary);
+
+    transition: background-color var(--animation-duration)
+        var(--animation-easing);
+}
+
+.alert-dismiss-button:hover {
+    background-color: var(--color-background-button-tertiary-hover);
+}
+
+.alert-dismiss-button:active {
+    background-color: var(--color-background-button-secondary-active);
+}
+
+.alert-dismiss-button svg {
+    fill: var(--color-text-info);
+    stroke: var(--color-text-info);
+    stroke-width: var(--border-s);
+}
+
+
+.dismiss-container {
+    position: absolute;
+    top: var(--spacing-xs);
+    right: var(--spacing-xs);
+}
+.pure-table {
+    border-collapse: collapse;
+    border-spacing: 0;
+    empty-cells: show;
+    border: var(--border-s) solid var(--color-border-secondary);
+}
+
+.pure-table td,
+.pure-table th {
+    border-left: var(--border-s) solid var(--color-border-secondary);
+    border-width: 0 0 0 var(--border-s);
+    font-size: inherit;
+    margin: 0;
+    overflow: visible;
+    padding: var(--sacing-xs) var(--sacing-s);
+}
+
+.pure-table thead {
+    text-align: left;
+    vertical-align: bottom;
+    background-color: var(--color-background-quaternary);
+}
+
+.pure-table-bordered td {
+    border-bottom: var(--border-s) solid var(--color-border-secondary);
+}
+.pure-table-bordered tbody > tr:last-child > td {
+    border-bottom-width: 0;
+}
+
+.pure-table-horizontal td,
+.pure-table-horizontal th {
+    border-bottom: var(--border-s) solid var(--color-border-secondary);
+}
+.pure-table-horizontal tbody > tr:last-child > td {
+    border-bottom-width: 0;
+}
+/\* Boxes with copy-to-clipboard buttons \*/
+/\* ------------------------------------ \*/
+
+/\* Those are used to quickly copy some code snippets, column names, etc. \*/
+
+:host {
+    --box-min-width: calc(6 \* var(--base-size));
+    --box-max-width: calc(40 \* var(--base-size));
+    --table-box-max-width: calc(55 \* var(--base-size));
+    --box-min-height: calc(1.9 \* var(--base-size));
+    --box-max-height: calc(10 \* var(--base-size));
+}
+
+.box {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    border: var(--border-s) solid var(--color-border-primary);
+    padding: 0;
+    min-width: var(--box-min-width);
+    max-width: var(--box-max-width);
+    min-height: var(--box-min-height);
+    max-height: var(--box-max-height);
+}
+
+.box pre {
+    overflow-x: auto;
+    padding: var(--spacing-s);
+    padding-left: var(--spacing-m);
+    flex-grow: 1;
+    white-space: pre;
+}
+
+.copybutton {
+    margin: var(--spacing-xs);
+    padding: var(--spacing-s);
+    min-width: var(--button-size-s);
+    max-width: var(--button-size-s);
+    max-height: var(--button-size-s);
+    border-radius: 0;
+    border: none;
+    position: relative;
+}
+
+.copybutton-left {
+    order: -1;
+}
+
+.copybutton {
+    background: var(--color-background-button-primary);
+}
+
+.copybutton:hover {
+    background: var(--color-background-button-primary-hover);
+}
+
+.copybutton:active {
+    background: var(--color-background-button-primary-active);
+}
+
+.copybutton:not([data-show-checkmark]) > :not(:first-child) {
+    display: none;
+}
+
+.copybutton[data-show-checkmark] > :first-child {
+    display: none;
+}
+
+.copied-message {
+    font-size: var(--font-size-s);
+    font-weight: bold;
+    background-color: var(--color-background-primary);
+    color: var(--color-text-primary);
+    padding: var(--spacing-s);
+    border-radius: var(--radius);
+    position: absolute;
+    top: var(--spacing-xs);
+    margin: 0;
+    right: calc(100% + var(--spacing-s));
+    filter: invert(1);
+}
+
+.copybutton-left .copied-message {
+    left: calc(100% + var(--spacing-s));
+    right: auto;
+}
+
+[data-shows-placeholder] {
+    color: var(--color-background-secondary);
+}
+
+.table-bar .box {
+    flex-grow: 1;
+    max-width: var(--table-box-max-width);
+}
+/\* The column summary cards \*/
+/\* ------------------------ \*/
+
+/\* Collection of column summary cards (as shown in the "column summaries" tab) \*/
+/\* --------------------------------------------------------------------------- \*/
+
+/\* The cards next to each other and horizontal scrolling. \*/
+.column-summary-group {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: var(--spacing-l);
+    width: max-content;
+}
+
+.column-summary-group > .card {
+    margin: 0;
+}
+
+/\* Individual column summary cards \*/
+/\* ------------------------------- \*/
+
+.card {
+    padding: 0;
+    margin: var(--spacing-l);
+    border-radius: var(--radius);
+    min-width: min-content;
+    border: 1px solid var(--color-border-card);
+    background-color: var(--color-background-card);
+}
+
+.card-header {
+    border-radius: var(--radius) var(--radius) 0 0;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    column-gap: var(--spacing-l);
+
+    padding: var(--spacing-m);
+    margin-block-end: var(--spacing-m);
+    background-color: var(--color-background-card-header);
+    border-block-end: var(--border-s) solid var(--color-border-card);
+}
+
+.card-header > \* {
+    margin-block-start: 0;
+    margin-block-end: 0;
+    font-size: var(--spacing-l);
+}
+
+.card-header input[type="checkbox"] {
+    margin-right: var(--spacing-s);
+}
+
+.column-summary-content {
+    display: flex;
+    flex-direction: column;
+}
+
+/\* Grid of boxes with copybuttons for a column's most frequent values \*/
+
+.copybutton-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-m);
+    padding-block-start: var(--spacing-m);
+    padding-block-end: var(--spacing-m);
+}
+
+.grid-separator {
+    grid-column: 1/-1;
+    justify-self: left;
+}
+
+/\* Highlight min and max values when outliers were truncated from the histogram\*/
+
+.column-summary[data-has-low-outliers] .min-value {
+    color: var(--color-text-critical);
+    font-weight: bold;
+}
+
+.column-summary[data-has-high-outliers] .max-value {
+    color: var(--color-text-critical);
+    font-weight: bold;
+}
+
+/\* Aspects specific to the single card shown in the dataframe sample tab \*/
+/\* --------------------------------------------------------------------- \*/
+
+.columns-in-sample-tab {
+    margin-top: var(--spacing-m);
+}
+
+/\* Hide the container when it is empty \*/
+
+.columns-in-sample-tab:not(
+        :has([data-role="sample-column"]:not([data-hidden]))
+    ) {
+    display: none;
+}
+
+/\* The header has the same color as the selected cells in the table \*/
+
+.columns-in-sample-tab .card-header {
+    position: relative;
+    padding-right: calc(var(--button-size-s) + var(--spacing-m));
+}
+
+
+/\* Button for closing the card / deselecting the column in the table \*/
+
+.card .close-card-button {
+    height: var(--button-size-s);
+    width: var(--button-size-s);
+
+    padding: var(--spacing-s);
+    border: none;
+    border-radius: var(--radius);
+    background-color: var(--color-background-button-secondary);
+
+    position: absolute;
+    top: var(--spacing-s);
+    right: var(--spacing-s);
+
+    transition: background-color var(--animation-duration)
+        var(--animation-easing);
+}
+
+.card .close-card-button:hover {
+    background-color: var(--color-background-button-secondary-hover);
+}
+
+.card .close-card-button:active {
+    background-color: var(--color-background-button-secondary-active);
+}
+/\* The table showing the first few and last rows of the dataframe \*/
+/\* -------------------------------------------------------------- \*/
+
+td,
+th {
+  width: var(--spacing-xl);
+}
+
+tr {
+  height: var(--font-size-xs);
+}
+
+.table-with-selectable-cells {
+  --arrow-width: var(--base-size);
+}
+
+.table-with-selectable-cells {
+  margin: var(--border-m);
+  border: none;
+}
+
+.table-with-selectable-cells tbody {
+  border: var(--border-s) solid var(--color-border-secondary);
+}
+
+.table-with-selectable-cells .table-cell {
+  transition: background-color var(--animation-duration) var(--animation-easing);
+}
+
+.table-with-selectable-cells thead th {
+  vertical-align: top;
+  border: var(--border-s) solid var(--color-border-secondary);
+  background-color: var(--color-background-quaternary);
+}
+
+.table-with-selectable-cells tbody tr {
+  background-color: var(--color-background-tertiary);
+}
+
+.table-with-selectable-cells tbody tr:nth-child(2n -1) {
+  background-color: var(--color-background-secondary);
+}
+
+.table-with-selectable-cells thead tr .table-cell[data-is-in-active-column],
+.table-with-selectable-cells tbody tr .table-cell[data-is-in-active-column] {
+  background-color: var(--color-background-highlight-primary);
+}
+
+.table-with-selectable-cells
+  tbody
+  tr:nth-child(2n -1)
+  .table-cell[data-is-in-active-column] {
+  background-color: color-mix(
+    in srgb,
+    var(--color-background-highlight-primary),
+    var(--color-background-primary)
+  );
+}
+
+.table-with-selectable-cells thead tr .table-cell[data-is-active],
+.table-with-selectable-cells thead tr .table-cell[data-is-active]:focus,
+.table-with-selectable-cells tbody tr .table-cell[data-is-active],
+.table-with-selectable-cells tbody tr .table-cell[data-is-active]:focus {
+  background-color: var(--color-background-active);
+}
+
+.table-with-selectable-cells th[data-role="padding"] {
+  background-color: var(--color-background-primary);
+  border: none;
+  transition: none;
+}
+
+#report .table-with-selectable-cells th[data-role="columns-level-name"] {
+  text-align: right;
+  padding-right: calc(calc(2 \* var(--spacing-s)) + var(--arrow-width));
+  position: relative;
+}
+
+.table-with-selectable-cells th[data-role="columns-level-name"] > .arrow-icon {
+  position: absolute;
+  width: var(--arrow-width);
+  height: 100%;
+  top: 0;
+  bottom: 0;
+  left: 100%;
+  right: calc(-1 \* var(--arrow-width));
+  transform: translateX(calc(-1 \* var(--spacing-s) - var(--arrow-width)));
+  display: flex;
+  user-select: none;
+}
+
+.table-with-selectable-cells th[data-role="index-level-name"],
+.table-with-selectable-cells th[data-role="index-level-value"] {
+  background-color: var(--color-background-primary);
+  border: var(--border-s) solid var(--color-border-secondary);
+  text-align: right;
+}
+
+table:not(:focus-within):not(:has(:active)) .table-cell[data-is-active] {
+  outline: var(--border-m) dotted;
+}
+
+.table-cell[data-is-active]:focus {
+  outline-width: var(--border-m);
+  outline-style: solid;
+}
+
+#report .table-cell[data-is-active][data-just-copied]:focus {
+  outline-width: var(--border-m);
+  outline-style: dashed;
+}
+
+/\* The gap separating the head and the tail of the table \*/
+
+#report .elided-table-part,
+#report .elided-table-part td {
+  border: var(--border-m) dashed var(--color-border-secondary);
+  text-align: center;
+  border-top: 0;
+  border-bottom: 0;
+  background: var(--color-background-primary);
+}
+
+#report .ellipsis-icon {
+  display: flex;
+  flex-direction: column;
+  max-height: var(--spacing-xl);
+}
+
+#report
+  table:has([data-role="index-level-value"])
+  .elided-table-part
+  td:first-child
+  .ellipsis-icon
+  \* {
+  align-self: flex-end;
+}
+
+.table-bar-wrapper {
+  min-height: calc(var(--line-height) \* 1em + 2 \* var(--spacing-m));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: var(--spacing-s);
+}
+
+/\* Information below the table: dimensions and keyboard shortcuts \*/
+
+.table-footer {
+  display: flex;
+  justify-content: flex-start;
+  column-gap: var(--spacing-xxl);
+  padding-top: var(--spacing-s);
+}
+
+.table-footer > \* {
+  flex-shrink: 1;
+}
+
+.keyboard-hints {
+  display: none;
+  flex-basis: max(0px, min(50%, calc((50% - 25ch) \* 99999)));
+  min-width: 0px;
+  height: 2em;
+  margin-bottom: calc(-1 \* var(--spacing-m));
+  margin-right: var(--spacing-s);
+  overflow: hidden;
+  flex-shrink: 10000;
+}
+/\*
+To make this computation binary, our two options are:
+- 40ch >= 50% -> flex-basis: 0 (no display of the buttons)
+- 40ch < 50% -> flex-basis: 50% (display of the buttons)
+
+The \*99999 makes it impossible to be in the intermediate regime where 0px < 50% - 40ch < 50%
+\*/
+.keyboard-hints-when-subsampling {
+  flex-basis: max(0px, min(50%, calc((50% - 40ch) \* 99999)));
+}
+
+.keyboard-hints > div {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 2em;
+}
+
+:has(.table-with-selectable-cells:focus-within)
+  ~ .table-footer
+  .keyboard-hints {
+  display: block;
+}
+
+.keyboard-key {
+  font-size: var(--font-size-xs);
+  font-family: var(--font-family-monospace);
+  padding: 0 var(--spacing-m);
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  border: var(--border-s) solid var(--color-border-secondary);
+  border-bottom: var(--border-s) solid var(--color-border-secondary);
+  box-shadow: inset 0 calc(-1 \* var(--border-s)) 0 var(--color-shadow-keyboard);
+  border-radius: 0.2em;
+  min-width: 1em;
+  text-align: center;
+  margin: var(--spacing-xs);
+  display: inline-block;
+  text-wrap: nowrap;
+  flex-shrink: 0;
+}
+.summary-stats-table {
+  margin: var(--border-m);
+
+  /\* "collapse" prevents reliably showing the right border of the sticky
+       column when it overlaps others \*/
+  border-collapse: separate;
+
+  /\* Avoid a border twice as thick on the left of the table due to separate
+       border (there is already a left border on the table cells). \*/
+  border-left: none;
+}
+
+.relative {
+  position: relative;
+}
+#report .summary-stats-table thead th {
+  background-color: var(--color-background-quaternary);
+}
+/\* pure.css puts the border on the left of each cell, but we want one on the
+   right of the second column which will overlap other columns. \*/
+#report .summary-stats-table tr > :is(th, td):nth-child(3) {
+  border-left: none;
+}
+
+/\* Make the second column sticky and allow it to overlap others. \*/
+#report .summary-stats-table tr > :is(th, td):nth-child(2) {
+  /\* We allow part of the column to be hidden to save space; seeing the end of
+       the column name should be enough to recognize to which column a row
+       belongs. \*/
+  --left-overlap: calc(4 \* var(--base-size));
+
+  position: sticky;
+  left: calc(-1 \* var(--left-overlap));
+  z-index: 10;
+
+  text-align: right;
+  max-width: calc(min(30ch, var(--left-overlap) + 40vw));
+
+  border-right: var(--border-s) solid var(--color-border-secondary);
+  /\* shadow not visible unless part of the table is actually hidden \*/
+  box-shadow: 0 0 0 0 var(--color-shadow);
+  transition: box-shadow var(--animation-duration) var(--animation-easing);
+}
+
+/\* Draw a larger & darker border when the 2nd column is overlapping others. \*/
+#report
+  [data-is-scrolling]
+  > .summary-stats-table
+  tr
+  > :is(th, td):nth-child(2) {
+  box-shadow: 2px 0 0 0 var(--color-shadow);
+  transition: box-shadow var(--animation-duration) var(--animation-easing);
+}
+
+/\* Elements in the 2nd column should have an opaque background as they overlap
+   others. \*/
+#report .summary-stats-table tr > th:nth-child(2) {
+  background-color: var(--color-background-quaternary);
+}
+#report .summary-stats-table tr > td:nth-child(2) {
+  background-color: var(--color-background-primary);
+}
+
+#report th.sort-button-group-wrapper {
+  --btn-width: var(--button-size-m);
+  --btn-group-width: calc(var(--btn-width) \* 2);
+  position: relative;
+  padding-top: var(--spacing-s);
+  padding-bottom: var(--spacing-s);
+  padding-right: calc(var(--spacing-m) + var(--btn-group-width));
+}
+
+.sort-button-group {
+    position: absolute;
+    top: 0;
+    bottom: var(--border-s);
+    right: calc(-1 \* var(--btn-group-width));
+    left: 100%;
+    transform: translateX(calc(-1 \* var(--btn-group-width)));
+    display: flex;
+    gap: 0;
+    padding: 0;
+}
+
+.sort-button {
+  box-sizing: border-box;
+  height: 100%;
+  flex-grow: 1;
+  margin: 0;
+  padding: var(--spacing-s);
+  border-radius: 0;
+  border: var(--border-s) solid var(--color-border-primary);
+  background-color: var(--color-background-button-primary);
+  color: var(--color-text-secondary);
+}
+
+.sort-button-group > .sort-button:focus-visible {
+  z-index: 2;
+}
+
+.sort-button-group > .sort-button ~ .sort-button {
+    margin-left: calc(-1 \* var(--border-s));
+}
+
+.sort-button:hover {
+  background-color: var(--color-background-button-primary-hover);
+}
+
+.sort-button:active {
+  background-color: var(--color-background-button-primary-active);
+}
+
+.sort-button[data-is-active]{
+    background: var(--color-background-button-secondary-active);
+    color: var(--color-text-primary);
+}
+/\* The report's tab panels (dataframe sample, column summaries, column associations) \*/
+/\* --------------------------------------------------------------------------------- \*/
+
+/\* The tabs (buttons that allow selecting the tab panel) \*/
+/\* ----------------------------------------------------- \*/
+
+.tab-list-wrapper {
+    align-items: flex-start;
+    border-bottom: var(--border-s) solid var(--color-border-primary);
+
+    column-gap: calc(var(--spacing-xs));
+    row-gap: var(--spacing-s);
+}
+
+.tab-list-scroller {
+    overflow: auto hidden;
+}
+
+.tab-list {
+    display: flex;
+    column-gap: var(--spacing-m);
+    padding-left: var(--spacing-m);
+    padding-right: var(--spacing-m);
+    align-items: stretch;
+    margin-bottom: calc(-1 \* var(--border-s));
+}
+
+.tab-list > \* {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    margin-top: var(--border-m);
+}
+
+button.tab {
+    display: flex;
+    align-items: center;
+    column-gap: var(--spacing-s);
+    border: var(--border-s) solid transparent;
+    border-bottom: none;
+    border-radius: var(--radius) var(--radius) 0 0;
+    padding: var(--spacing-m);
+    padding-top: var(--spacing-s);
+    padding-bottom: calc(var(--spacing-s) + var(--border-s));
+    font-size: var(--font-size-m);
+    background-color: transparent;
+    color: var(--color-text-secondary);
+}
+
+.tab:hover {
+    color: var(--color-text-primary);
+}
+
+.tab[data-is-selected] {
+    border-color: var(--color-border-primary);
+    background-color: var(--color-background-primary);
+    color: var(--color-text-primary);
+}
+
+/\* When a tab contains critical content we highlight the corresponding button so \*/
+/\* the user is more likely to click on it. ATM this is just used for the \*/
+/\* associations tab when some columns are very strongly associated. \*/
+
+.tab-list .tab .warning-sign {
+    display: none;
+    width: var(--font-size-m);
+    height: var(--font-size-m);
+    margin: var(--spacing-xs);
+}
+
+button.tab[data-has-warning] {
+    color: var(--color-text-critical);
+}
+
+button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
+    color: color-mix(in srgb, var(--color-text-critical) 75%, var(--color-text-primary));
+}
+
+.tab-list .tab[data-has-warning] .warning-sign {
+    display: inline-block;
+}
+
+/\* The panels (the main content) \*/
+/\* ----------------------------- \*/
+
+.tab-panel {
+    padding-top: var(--spacing-m);
+    border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.report-bottom-border {
+    width: calc(100% - 2 \* var(--radius));
+    border-bottom: var(--border-s) solid var(--color-border-secondary);
+    margin: var(--spacing-s) auto 0 auto;
+}
+.toggletip-wrapper {
+    position: relative;
+}
+
+.toggletip {
+    display: inline-block;
+    --height-button: var(--font-size-xl);
+}
+
+.toggletip > button {
+    height: var(--height-button);
+    width: var(--height-button);
+    background-color: var(--color-background-info);
+    text-shadow: 0 0 1px color-mix(in srgb, var(--color-background-info) 20%, black);
+    font-family: var(--font-family-monospace);
+    font-weight: bold;
+    color: var(--color-text-info);
+    border: var(--border-s) solid var(--color-background-info);
+    border-radius: 50%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.toggletip > .toggletip-info {
+    box-sizing: border-box;
+    position: absolute;
+    top: calc(1.3 \* var(--height-button));
+    min-width: calc-size(max-content, min(size, 40dvw));
+    padding: var(--spacing-l);
+    background-color: var(--color-background-primary);
+    border: var(--border-m) solid var(--color-background-info);
+    border-radius: var(--radius);
+    z-index: 2;
+    visibility: hidden;
+    transition: visibility 0ms 400ms;
+}
+
+.toggletip:hover > .toggletip-info,
+.toggletip:has(button:is(:focus, :active, :hover)) > .toggletip-info {
+    visibility: visible;
+    transition-delay: 0ms;
+}
+
+.toggletip button:is(:focus, :active) {
+    outline: var(--border-m) solid var(--color-background-info);
+    outline-offset: var(--border-m);
+}
+.column-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-m);
+    align-items: flex-end;
+    margin-bottom: var(--spacing-s);
+    margin-left: var(--spacing-m);
+    margin-right: var(--spacing-s);
+}
+
+.column-filter > select {
+    max-width: 16ch;
+    text-overflow: ellipsis;
+    padding: var(--spacing-xs) var(--spacing-s);
+    font-size: var(--font-size-s);
+}
+        </style>
+        <div id="report"
+
+             data-test-plots-skipped
+             data-test-associations-skipped >
+
+
+
+
+
+
+
+
+
+
+<div>
+    <div class="flex-reverse tab-list-wrapper">
+        <div class="tab-list tab-list-scroller" data-manager="TabList" >
+            <div>
+                <button type="button" data-target-panel-id="dataframe-sample-panel"
+                    data-role="tab" data-is-selected data-test="sample-tab" class="tab"
+                    title="Display a few rows of the dataframe in a table.">Table</button>
+            </div>
+            <div>
+                <button type="button" data-target-panel-id="summary-statistics-panel"
+                    data-role="tab"  data-test="summary-statistics-tab" class="tab"
+                    title="Summary statistics for all columns.">Stats</button>
+            </div>
+
+        </div>
+        <div class="column-filter" data-manager="InvisibleInAssociationsTabPanel">
+    <select data-manager="ColumnFilter"
+            data-all-filters-base64="eyJhbGwoKSI6IHsiZGlzcGxheV9uYW1lIjogIkFsbCBjb2x1bW5zIiwgImNvbHVtbnMiOiBbMCwgMSwgMl19LCAiaGFzX251bGxzKDAuMCkiOiB7ImRpc3BsYXlfbmFtZSI6ICJXaXRoIG51bGxzIiwgImNvbHVtbnMiOiBbXX0sICIofmhhc19udWxscygwLjApKSI6IHsiZGlzcGxheV9uYW1lIjogIldpdGhvdXQgbnVsbHMiLCAiY29sdW1ucyI6IFswLCAxLCAyXX0sICJudW1lcmljKCkiOiB7ImRpc3BsYXlfbmFtZSI6ICJOdW1lcmljIiwgImNvbHVtbnMiOiBbMCwgMSwgMl19LCAiKH5udW1lcmljKCkpIjogeyJkaXNwbGF5X25hbWUiOiAiTm9uLW51bWVyaWMiLCAiY29sdW1ucyI6IFtdfSwgInN0cmluZygpIjogeyJkaXNwbGF5X25hbWUiOiAiU3RyaW5nIiwgImNvbHVtbnMiOiBbXX0sICIofnN0cmluZygpKSI6IHsiZGlzcGxheV9uYW1lIjogIk5vbi1zdHJpbmciLCAiY29sdW1ucyI6IFswLCAxLCAyXX0sICJjYXRlZ29yaWNhbCgpIjogeyJkaXNwbGF5X25hbWUiOiAiQ2F0ZWdvcmljYWwiLCAiY29sdW1ucyI6IFtdfSwgIih+Y2F0ZWdvcmljYWwoKSkiOiB7ImRpc3BsYXlfbmFtZSI6ICJOb24tY2F0ZWdvcmljYWwiLCAiY29sdW1ucyI6IFswLCAxLCAyXX0sICJhbnlfZGF0ZSgpIjogeyJkaXNwbGF5X25hbWUiOiAiRGF0ZXRpbWUiLCAiY29sdW1ucyI6IFtdfSwgIih+YW55X2RhdGUoKSkiOiB7ImRpc3BsYXlfbmFtZSI6ICJOb24tZGF0ZXRpbWUiLCAiY29sdW1ucyI6IFswLCAxLCAyXX19"
+            data-test="column-filter-select"
+            aria-label="Filter columns"
+            autocomplete="off">
+        <optgroup label="Select columns to show:">
+        <option value="all()" selected disabled hidden>Filter columns</option>
+
+        <option value="all()">
+            All columns</option>
+
+        <option value="has_nulls(0.0)">
+            With nulls</option>
+
+        <option value="(~has_nulls(0.0))">
+            Without nulls</option>
+
+        <option value="numeric()">
+            Numeric</option>
+
+        <option value="(~numeric())">
+            Non-numeric</option>
+
+        <option value="string()">
+            String</option>
+
+        <option value="(~string())">
+            Non-string</option>
+
+        <option value="categorical()">
+            Categorical</option>
+
+        <option value="(~categorical())">
+            Non-categorical</option>
+
+        <option value="any_date()">
+            Datetime</option>
+
+        <option value="(~any_date())">
+            Non-datetime</option>
+
+        </optgroup>
+    </select>
+</div>
+    </div>
+</div>
+
+<div class="tab-panel" id="dataframe-sample-panel"
+    data-test="sample-panel">
+
+
+
+
+<article class="wrapper" data-show-on="NON_EMPTY_COLUMN_FILTER_SELECTED"
+    data-hide-on="EMPTY_COLUMN_FILTER_SELECTED">
+
+
+<div class="table-bar-wrapper">
+<div class="flex flex-wrap table-bar"
+     data-manager="SampleTableBar"
+     data-hidden
+     data-show-on="SAMPLE_TABLE_CELL_ACTIVATED"
+     data-hide-on="SAMPLE_TABLE_CELL_DEACTIVATED">
+    <div class="box">
+        <pre id="sample-table-bar-display" data-role="content-display"></pre>
+
+<button
+    class="copybutton copybutton-left"
+    data-manager="CopyButton"
+    type="button"
+    aria-label="Copy to clipboard"
+    data-target-id="sample-table-bar-display">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1z"/>
+</svg>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425z"/>
+</svg>
+    <div class="copied-message">Copied!</div>
+</button>
+
+    </div>
+</div>
+<div class="flex">
+    <div class="text important-note"
+         data-hide-on="SAMPLE_TABLE_CELL_ACTIVATED"
+         data-show-on="SAMPLE_TABLE_CELL_DEACTIVATED"
+         data-test="click-on-table-announcement">
+        Click a table cell for more info about its column.
+    </div>
+</div>
+</div>
+
+    <div class="horizontal-scroll" tabindex="-1">
+        <table class="pure-table pure-table-striped table-with-selectable-cells"
+               data-manager="SampleTable"
+        data-start-i="-2"
+        data-stop-i="5"
+        data-start-j="-1"
+        data-stop-j="3"
+        >
+
+
+            <thead>
+
+            <tr>
+
+
+                <th
+                id="d525af86"
+                class="table-cell elided-short "
+
+                data-role="padding"
+
+
+                data-i="-2"
+                data-j="-1"
+
+
+
+
+
+data-spans_\_-2_\_-1
+
+
+
+data-spans_\_-1_\_-1
+
+
+
+                rowspan="2"
+                colspan="1"
+                data-value-repr="None"
+                data-value-str="None"
+
+                ></th>
+
+
+                <th
+                id="26032e3c"
+                class="table-cell elided-short clickable"
+
+                data-role="columns-level-value"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="-2"
+                data-j="0"
+
+
+
+
+
+data-spans_\_-2_\_0
+
+
+
+data-spans_\_-1_\_0
+
+
+
+                rowspan="2"
+                colspan="1"
+                data-value-repr="&#39;fit_time&#39;"
+                data-value-str="fit_time"
+
+                data-column-idx="0"
+
+                >fit_time</th>
+
+
+                <th
+                id="5f7936f0"
+                class="table-cell elided-short clickable"
+
+                data-role="columns-level-value"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="-2"
+                data-j="1"
+
+
+
+
+
+data-spans_\_-2_\_1
+
+
+
+data-spans_\_-1_\_1
+
+
+
+                rowspan="2"
+                colspan="1"
+                data-value-repr="&#39;score_time&#39;"
+                data-value-str="score_time"
+
+                data-column-idx="1"
+
+                >score_time</th>
+
+
+                <th
+                id="911e17c7"
+                class="table-cell elided-short clickable"
+
+                data-role="columns-level-value"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="-2"
+                data-j="2"
+
+
+
+
+
+data-spans_\_-2_\_2
+
+
+
+data-spans_\_-1_\_2
+
+
+
+                rowspan="2"
+                colspan="1"
+                data-value-repr="&#39;test_score&#39;"
+                data-value-str="test_score"
+
+                data-column-idx="2"
+
+                >test_score</th>
+
+            </tr>
+
+            <tr>
+
+            </tr>
+
+            </thead>
+
+
+
+            <tbody>
+
+            <tr>
+
+
+                <th
+                id="171942b7"
+                class="table-cell elided-short clickable"
+
+                data-role="index-level-value"
+
+
+                data-manager="SampleTableCell "
+
+                data-i="0"
+                data-j="-1"
+
+
+
+
+
+data-spans_\_0_\_-1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0"
+                data-value-str="0"
+
+                >0</th>
+
+
+                <td
+                id="ed065bb3"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="0"
+                data-j="0"
+
+
+
+
+
+data-spans_\_0_\_0
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="1.9783971309661865"
+                data-value-str="1.9783971309661865"
+
+                data-column-idx="0"
+
+                >1.98</td>
+
+
+                <td
+                id="54fcd685"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="0"
+                data-j="1"
+
+
+
+
+
+data-spans_\_0_\_1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.23223876953125"
+                data-value-str="0.23223876953125"
+
+                data-column-idx="1"
+
+                >0.232</td>
+
+
+                <td
+                id="8226daa4"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="0"
+                data-j="2"
+
+
+
+
+
+data-spans_\_0_\_2
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.9101330472788927"
+                data-value-str="0.9101330472788927"
+
+                data-column-idx="2"
+
+                >0.910</td>
+
+            </tr>
+
+            <tr>
+
+
+                <th
+                id="051ec19a"
+                class="table-cell elided-short clickable"
+
+                data-role="index-level-value"
+
+
+                data-manager="SampleTableCell "
+
+                data-i="1"
+                data-j="-1"
+
+
+
+
+
+data-spans_\_1_\_-1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="1"
+                data-value-str="1"
+
+                >1</th>
+
+
+                <td
+                id="6bae8f61"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="1"
+                data-j="0"
+
+
+
+
+
+data-spans_\_1_\_0
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="1.8366613388061523"
+                data-value-str="1.8366613388061523"
+
+                data-column-idx="0"
+
+                >1.84</td>
+
+
+                <td
+                id="5c7601ff"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="1"
+                data-j="1"
+
+
+
+
+
+data-spans_\_1_\_1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.21281933784484863"
+                data-value-str="0.21281933784484863"
+
+                data-column-idx="1"
+
+                >0.213</td>
+
+
+                <td
+                id="8df75250"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="1"
+                data-j="2"
+
+
+
+
+
+data-spans_\_1_\_2
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.883522071934406"
+                data-value-str="0.883522071934406"
+
+                data-column-idx="2"
+
+                >0.884</td>
+
+            </tr>
+
+            <tr>
+
+
+                <th
+                id="db1338ec"
+                class="table-cell elided-short clickable"
+
+                data-role="index-level-value"
+
+
+                data-manager="SampleTableCell "
+
+                data-i="2"
+                data-j="-1"
+
+
+
+
+
+data-spans_\_2_\_-1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="2"
+                data-value-str="2"
+
+                >2</th>
+
+
+                <td
+                id="ec9ba20e"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="2"
+                data-j="0"
+
+
+
+
+
+data-spans_\_2_\_0
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="1.8021953105926514"
+                data-value-str="1.8021953105926514"
+
+                data-column-idx="0"
+
+                >1.80</td>
+
+
+                <td
+                id="c1472c03"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="2"
+                data-j="1"
+
+
+
+
+
+data-spans_\_2_\_1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.2176222801208496"
+                data-value-str="0.2176222801208496"
+
+                data-column-idx="1"
+
+                >0.218</td>
+
+
+                <td
+                id="350c202e"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="2"
+                data-j="2"
+
+
+
+
+
+data-spans_\_2_\_2
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.9149990659975321"
+                data-value-str="0.9149990659975321"
+
+                data-column-idx="2"
+
+                >0.915</td>
+
+            </tr>
+
+            <tr>
+
+
+                <th
+                id="9234c1ec"
+                class="table-cell elided-short clickable"
+
+                data-role="index-level-value"
+
+
+                data-manager="SampleTableCell "
+
+                data-i="3"
+                data-j="-1"
+
+
+
+
+
+data-spans_\_3_\_-1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="3"
+                data-value-str="3"
+
+                >3</th>
+
+
+                <td
+                id="ad9eb072"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="3"
+                data-j="0"
+
+
+
+
+
+data-spans_\_3_\_0
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="1.794013500213623"
+                data-value-str="1.794013500213623"
+
+                data-column-idx="0"
+
+                >1.79</td>
+
+
+                <td
+                id="2a8f4c96"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="3"
+                data-j="1"
+
+
+
+
+
+data-spans_\_3_\_1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.2143268585205078"
+                data-value-str="0.2143268585205078"
+
+                data-column-idx="1"
+
+                >0.214</td>
+
+
+                <td
+                id="21f8b801"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="3"
+                data-j="2"
+
+
+
+
+
+data-spans_\_3_\_2
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.9235686373988632"
+                data-value-str="0.9235686373988632"
+
+                data-column-idx="2"
+
+                >0.924</td>
+
+            </tr>
+
+            <tr>
+
+
+                <th
+                id="fc545528"
+                class="table-cell elided-short clickable"
+
+                data-role="index-level-value"
+
+
+                data-manager="SampleTableCell "
+
+                data-i="4"
+                data-j="-1"
+
+
+
+
+
+data-spans_\_4_\_-1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="4"
+                data-value-str="4"
+
+                >4</th>
+
+
+                <td
+                id="2c2e2a79"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="4"
+                data-j="0"
+
+
+
+
+
+data-spans_\_4_\_0
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="1.7708673477172852"
+                data-value-str="1.7708673477172852"
+
+                data-column-idx="0"
+
+                >1.77</td>
+
+
+                <td
+                id="b997cd6a"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="4"
+                data-j="1"
+
+
+
+
+
+data-spans_\_4_\_1
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.21578216552734375"
+                data-value-str="0.21578216552734375"
+
+                data-column-idx="1"
+
+                >0.216</td>
+
+
+                <td
+                id="fde47647"
+                class="table-cell elided-short clickable"
+
+                data-role="dataframe-data"
+
+
+                data-manager="SampleTableCell FilterableColumn"
+
+                data-i="4"
+                data-j="2"
+
+
+
+
+
+data-spans_\_4_\_2
+
+
+
+                rowspan="1"
+                colspan="1"
+                data-value-repr="0.9253076603729193"
+                data-value-str="0.9253076603729193"
+
+                data-column-idx="2"
+
+                >0.925</td>
+
+            </tr>
+
+            </tbody>
+
+
+        </table>
+    </div>
+
+    <div class="table-footer">
+    <div>
+        <strong>5</strong> rows ✕
+        <strong data-manager="ColumnFilterMatchCount"
+            data-test="n-columns-display">3</strong> columns
+
+    </div>
+    <div class=" keyboard-hints">
+        <div>
+
+<span class="keyboard-key">Ctrl-C</span>
+
+
+<span class="keyboard-key">←</span>
+
+
+<span class="keyboard-key">↑</span>
+
+
+<span class="keyboard-key">↓</span>
+
+
+<span class="keyboard-key">→</span>
+
+
+<span class="keyboard-key">Esc</span>
+
+        </div>
+    </div>
+    </div>
+
+
+    <div class="column-summary-group columns-in-sample-tab">
+
+
+
+
+
+<div class="card column-summary" id="col_0_in_sample_tab"
+    data-name-repr="&#39;fit_time&#39;"
+    data-column-name="fit_time"
+    data-column-idx="0"
+
+
+    data-manager="FilterableColumn SampleColumnSummary"
+
+     data-role="sample-column" data-hidden >
+    <div class="card-header">
+        <h3>
+
+            <span class="select-all wrap-long-name">fit_time</span>
+        </h3>
+        <span>Float64DType</span>
+<button class="close-card-button"
+        type="button"
+        aria-label="Close"
+        data-role="close-button">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/>
+</svg>
+</button>
+</div>
+    <div class="column-summary-content wrapper">
+        <div>
+            <dl>
+                <dt>Null values</dt>
+               <dd class="ok">0 (0.0%)</dd>
+
+
+                <dt>Unique values</dt>
+                <dd>
+                    5 (100.0%)
+
+                </dd>
+
+
+
+
+
+
+
+                <dt>Mean ± Std</dt>
+                <dd>1.84 ±
+                    0.0828
+
+                </dd>
+
+
+                <dt>Median ± IQR</dt>
+                <dd>1.80 ±
+                    0.0426
+
+                </dd>
+
+                <dt>Min | Max</dt>
+                <dd>
+                    <span class="min-value">1.77</span> |
+                    <span class="max-value">1.98</span>
+
+                </dd>
+
+
+
+
+            </dl>
+        </div>
+
+
+
+
+    </div>
+</div>
+
+
+
+
+<div class="card column-summary" id="col_1_in_sample_tab"
+    data-name-repr="&#39;score_time&#39;"
+    data-column-name="score_time"
+    data-column-idx="1"
+
+
+    data-manager="FilterableColumn SampleColumnSummary"
+
+     data-role="sample-column" data-hidden >
+    <div class="card-header">
+        <h3>
+
+            <span class="select-all wrap-long-name">score_time</span>
+        </h3>
+        <span>Float64DType</span>
+<button class="close-card-button"
+        type="button"
+        aria-label="Close"
+        data-role="close-button">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/>
+</svg>
+</button>
+</div>
+    <div class="column-summary-content wrapper">
+        <div>
+            <dl>
+                <dt>Null values</dt>
+               <dd class="ok">0 (0.0%)</dd>
+
+
+                <dt>Unique values</dt>
+                <dd>
+                    5 (100.0%)
+
+                </dd>
+
+
+
+
+
+
+
+                <dt>Mean ± Std</dt>
+                <dd>0.219 ±
+                    0.00785
+
+                </dd>
+
+
+                <dt>Median ± IQR</dt>
+                <dd>0.216 ±
+                    0.00330
+
+                </dd>
+
+                <dt>Min | Max</dt>
+                <dd>
+                    <span class="min-value">0.213</span> |
+                    <span class="max-value">0.232</span>
+
+                </dd>
+
+
+
+
+            </dl>
+        </div>
+
+
+
+
+    </div>
+</div>
+
+
+
+
+<div class="card column-summary" id="col_2_in_sample_tab"
+    data-name-repr="&#39;test_score&#39;"
+    data-column-name="test_score"
+    data-column-idx="2"
+
+
+    data-manager="FilterableColumn SampleColumnSummary"
+
+     data-role="sample-column" data-hidden >
+    <div class="card-header">
+        <h3>
+
+            <span class="select-all wrap-long-name">test_score</span>
+        </h3>
+        <span>Float64DType</span>
+<button class="close-card-button"
+        type="button"
+        aria-label="Close"
+        data-role="close-button">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/>
+</svg>
+</button>
+</div>
+    <div class="column-summary-content wrapper">
+        <div>
+            <dl>
+                <dt>Null values</dt>
+               <dd class="ok">0 (0.0%)</dd>
+
+
+                <dt>Unique values</dt>
+                <dd>
+                    5 (100.0%)
+
+                </dd>
+
+
+
+
+
+
+
+                <dt>Mean ± Std</dt>
+                <dd>0.912 ±
+                    0.0168
+
+                </dd>
+
+
+                <dt>Median ± IQR</dt>
+                <dd>0.915 ±
+                    0.0134
+
+                </dd>
+
+                <dt>Min | Max</dt>
+                <dd>
+                    <span class="min-value">0.884</span> |
+                    <span class="max-value">0.925</span>
+
+                </dd>
+
+
+
+
+            </dl>
+        </div>
+
+
+
+
+    </div>
+</div>
+
+
+    </div>
+</article>
+
+<div data-hidden
+     data-hide-on="NON_EMPTY_COLUMN_FILTER_SELECTED"
+     data-show-on="EMPTY_COLUMN_FILTER_SELECTED"
+     class="text wrapper">
+<p>
+No columns match the selected filter: <strong data-manager="ColumnFilterName"></strong>. You can change the column filter in the dropdown menu above.
+</p>
+<p>
+    <button type="button"
+            data-manager="ResetColumnFilter"
+            data-test="show-all-columns-button">Show all columns</button>
+</p>
+</div>
+</div>
+<div class="tab-panel" id="summary-statistics-panel" data-hidden
+    data-test="summary-statistics-panel">
+
+
+
+
+<article class="wrapper relative margin-t-s" data-show-on="NON_EMPTY_COLUMN_FILTER_SELECTED"
+    data-hide-on="EMPTY_COLUMN_FILTER_SELECTED">
+    <div class="horizontal-scroll" data-manager="StickyColTableScroller" data-sticky-col="2">
+        <table class="pure-table pure-table-bordered summary-stats-table" data-manager="SortableTable">
+            <thead>
+                <tr>
+
+<th class="sort-button-group-wrapper  " scope="col">
+
+    <span>Column</span>
+
+    <div class="sort-button-group">
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
+            title="Sort from first column to last column">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
+  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
+            title="Sort from last column to first column">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+    </div>
+</th>
+
+
+<th class="sort-button-group-wrapper  elided" scope="col">
+
+    <span>Column name</span>
+
+    <div class="sort-button-group">
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
+            title="Sort by column name from A to Z">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M10.082 5.629 9.664 7H8.598l1.789-5.332h1.234L13.402 7h-1.12l-.419-1.371zm1.57-.785L11 2.687h-.047l-.652 2.157z"/>
+  <path d="M12.96 14H9.028v-.691l2.579-3.72v-.054H9.098v-.867h3.785v.691l-2.567 3.72v.054h2.645zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
+            title="Sort by column name from Z to A">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.96 7H9.028v-.691l2.579-3.72v-.054H9.098v-.867h3.785v.691l-2.567 3.72v.054h2.645z"/>
+  <path fill-rule="evenodd" d="M10.082 12.629 9.664 14H8.598l1.789-5.332h1.234L13.402 14h-1.12l-.419-1.371zm1.57-.785L11 9.688h-.047l-.652 2.156z"/>
+  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+    </div>
+</th>
+
+
+<th class="sort-button-group-wrapper  " scope="col">
+
+    <span>dtype</span>
+
+    <div class="sort-button-group">
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
+            title="Sort by dtype from A to Z">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M10.082 5.629 9.664 7H8.598l1.789-5.332h1.234L13.402 7h-1.12l-.419-1.371zm1.57-.785L11 2.687h-.047l-.652 2.157z"/>
+  <path d="M12.96 14H9.028v-.691l2.579-3.72v-.054H9.098v-.867h3.785v.691l-2.567 3.72v.054h2.645zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
+            title="Sort by dtype from Z to A">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.96 7H9.028v-.691l2.579-3.72v-.054H9.098v-.867h3.785v.691l-2.567 3.72v.054h2.645z"/>
+  <path fill-rule="evenodd" d="M10.082 12.629 9.664 14H8.598l1.789-5.332h1.234L13.402 14h-1.12l-.419-1.371zm1.57-.785L11 9.688h-.047l-.652 2.156z"/>
+  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+    </div>
+</th>
+
+
+<th class="sort-button-group-wrapper  " scope="col">
+
+    <span>Is sorted</span>
+
+    <div class="sort-button-group">
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
+            title="Sort False on top">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M10.082 5.629 9.664 7H8.598l1.789-5.332h1.234L13.402 7h-1.12l-.419-1.371zm1.57-.785L11 2.687h-.047l-.652 2.157z"/>
+  <path d="M12.96 14H9.028v-.691l2.579-3.72v-.054H9.098v-.867h3.785v.691l-2.567 3.72v.054h2.645zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
+            title="Sort True on top">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.96 7H9.028v-.691l2.579-3.72v-.054H9.098v-.867h3.785v.691l-2.567 3.72v.054h2.645z"/>
+  <path fill-rule="evenodd" d="M10.082 12.629 9.664 14H8.598l1.789-5.332h1.234L13.402 14h-1.12l-.419-1.371zm1.57-.785L11 9.688h-.047l-.652 2.156z"/>
+  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+    </div>
+</th>
+
+
+
+<th class="sort-button-group-wrapper  " scope="col">
+
+    <span>Null values</span>
+
+    <div class="sort-button-group">
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
+            title="Sort from columns with the fewest null values to columns with the most null values">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
+  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
+            title="Sort from columns with the most null values to columns with the fewest null values">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+    </div>
+</th>
+
+
+
+
+<th class="sort-button-group-wrapper  " scope="col">
+
+    <span>Unique values</span>
+
+    <div class="sort-button-group">
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
+            title="Sort from columns with the fewest unique values to columns with the most unique values">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
+  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
+            title="Sort from columns with the most unique values to columns with the fewest unique values">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+    </div>
+</th>
+
+
+
+
+<th class="sort-button-group-wrapper  " scope="col">
+
+    <span>Mean</span>
+
+    <div class="sort-button-group">
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
+            title="Sort from columns with the lowest mean to columns with the highest mean">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
+  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
+            title="Sort from columns with the highest mean to columns with the lowest mean">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+    </div>
+</th>
+
+
+
+
+<th class="sort-button-group-wrapper  " scope="col">
+
+    <span>Std</span>
+
+    <div class="sort-button-group">
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
+            title="Sort from columns with the lowest standard deviation to columns with the highest standard deviation">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
+  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
+            title="Sort from columns with the highest standard deviation to columns with the lowest standard deviation">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+    </div>
+</th>
+
+
+
+
+<th class="sort-button-group-wrapper  " scope="col">
+
+    <span>Min</span>
+
+    <div class="sort-button-group">
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
+            title="Sort from columns with the lowest minimum value to columns with the highest minimum value">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
+  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
+            title="Sort from columns with the highest minimum value to columns with the lowest minimum value">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+    </div>
+</th>
+
+
+
+
+<th class="sort-button-group-wrapper  " scope="col">
+
+    <span>Median</span>
+
+    <div class="sort-button-group">
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
+            title="Sort from columns with the lowest median to columns with the highest median">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
+  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
+            title="Sort from columns with the highest median to columns with the lowest median">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+    </div>
+</th>
+
+
+
+
+<th class="sort-button-group-wrapper  " scope="col">
+
+    <span>Max</span>
+
+    <div class="sort-button-group">
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="ascending"
+            title="Sort from columns with the lowest maximum value to columns with the highest maximum value">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.438 1.668V7H11.39V2.684h-.051l-1.211.859v-.969l1.262-.906h1.046z"/>
+  <path fill-rule="evenodd" d="M11.36 14.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.835 1.973-1.835 1.09 0 2.063.636 2.063 2.687 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+        <button class="sort-button" type="button" data-role="sort-button" data-direction="descending"
+            title="Sort from columns with the highest maximum value to columns with the lowest maximum value">
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11.36 7.098c-1.137 0-1.708-.657-1.762-1.278h1.004c.058.223.343.45.773.45.824 0 1.164-.829 1.133-1.856h-.059c-.148.39-.57.742-1.261.742-.91 0-1.72-.613-1.72-1.758 0-1.148.848-1.836 1.973-1.836 1.09 0 2.063.637 2.063 2.688 0 1.867-.723 2.848-2.145 2.848zm.062-2.735c.504 0 .933-.336.933-.972 0-.633-.398-1.008-.94-1.008-.52 0-.927.375-.927 1 0 .64.418.98.934.98"/>
+  <path d="M12.438 8.668V14H11.39V9.684h-.051l-1.211.859v-.969l1.262-.906h1.046zM4.5 2.5a.5.5 0 0 0-1 0v9.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L4.5 12.293z"/>
+</svg>
+
+        </button>
+    </div>
+</th>
+
+
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr data-manager="FilterableColumn" data-column-name="fit_time"
+                    data-column-idx="0" data-dataframe-column-idx="0">
+                    <td data-value="0" data-numeric>0
+                    </td>
+                    <td class="elided">fit_time</td>
+                    <td>Float64DType</td>
+                    <td>True</td>
+                    <td class="ok" data-value="0" data-numeric>
+                        0 (0.0%)
+                    </td>
+
+
+                    <td data-value="5" data-numeric>
+                        5 (100.0%)
+                    </td>
+
+
+
+                    <td data-value="1.8364269256591796" data-numeric>
+                        1.84</td>
+                    <td data-value="0.0828015013940648" data-numeric>
+                        0.0828</td>
+
+
+
+                    <td data-value="1.7708673477172852" data-numeric>
+                        1.77</td>
+                    <td data-value="1.8021953105926514" data-numeric>
+                        1.80</td>
+                    <td data-value="1.9783971309661865" data-numeric>
+                        1.98</td>
+
+
+                </tr>
+
+                <tr data-manager="FilterableColumn" data-column-name="score_time"
+                    data-column-idx="1" data-dataframe-column-idx="1">
+                    <td data-value="1" data-numeric>1
+                    </td>
+                    <td class="elided">score_time</td>
+                    <td>Float64DType</td>
+                    <td>False</td>
+                    <td class="ok" data-value="0" data-numeric>
+                        0 (0.0%)
+                    </td>
+
+
+                    <td data-value="5" data-numeric>
+                        5 (100.0%)
+                    </td>
+
+
+
+                    <td data-value="0.21855788230895995" data-numeric>
+                        0.219</td>
+                    <td data-value="0.007851418425357809" data-numeric>
+                        0.00785</td>
+
+
+
+                    <td data-value="0.21281933784484863" data-numeric>
+                        0.213</td>
+                    <td data-value="0.21578216552734375" data-numeric>
+                        0.216</td>
+                    <td data-value="0.23223876953125" data-numeric>
+                        0.232</td>
+
+
+                </tr>
+
+                <tr data-manager="FilterableColumn" data-column-name="test_score"
+                    data-column-idx="2" data-dataframe-column-idx="2">
+                    <td data-value="2" data-numeric>2
+                    </td>
+                    <td class="elided">test_score</td>
+                    <td>Float64DType</td>
+                    <td>False</td>
+                    <td class="ok" data-value="0" data-numeric>
+                        0 (0.0%)
+                    </td>
+
+
+                    <td data-value="5" data-numeric>
+                        5 (100.0%)
+                    </td>
+
+
+
+                    <td data-value="0.9115060965965226" data-numeric>
+                        0.912</td>
+                    <td data-value="0.016831367957158595" data-numeric>
+                        0.0168</td>
+
+
+
+                    <td data-value="0.883522071934406" data-numeric>
+                        0.884</td>
+                    <td data-value="0.9149990659975321" data-numeric>
+                        0.915</td>
+                    <td data-value="0.9253076603729193" data-numeric>
+                        0.925</td>
+
+
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+</article>
+
+<div data-hidden
+     data-hide-on="NON_EMPTY_COLUMN_FILTER_SELECTED"
+     data-show-on="EMPTY_COLUMN_FILTER_SELECTED"
+     class="text wrapper">
+<p>
+No columns match the selected filter: <strong data-manager="ColumnFilterName"></strong>. You can change the column filter in the dropdown menu above.
+</p>
+<p>
+    <button type="button"
+            data-manager="ResetColumnFilter"
+            data-test="show-all-columns-button">Show all columns</button>
+</p>
+</div>
+</div>
+
+
+
+<div class="report-bottom-border"></div>
+
+
+        </div>
+    </template>
+
+    <skrub-table-report class="report" id="report_52606cc9">
+    </skrub-table-report>
+
+    <script type="module">
+     if (customElements.get('skrub-table-report') === undefined) {
+
+    class Exchange {
+        constructor() {
+            this.subscribers = [];
+        }
+
+        add(sub) {
+            this.subscribers.push(sub);
+        }
+
+        send(msg) {
+            setTimeout(() => this.distribute(msg));
+        }
+
+        distribute(msg) {
+            for (let sub of this.subscribers) {
+                sub.send(msg);
+            }
+        }
+    }
+
+    class Manager {
+        constructor(elem, exchange) {
+            this.elem = elem;
+            this.exchange = exchange;
+        }
+
+        send(msg) {
+            if (msg.kind in this) {
+                this[msg.kind](msg);
+            }
+        }
+
+        hide() {
+            this.elem.dataset.hidden = "";
+        }
+
+        show() {
+            delete this.elem.dataset.hidden;
+        }
+
+        matchesColumnIdx(idx) {
+            if (!this.elem.hasAttribute("data-column-idx")) {
+                return false;
+            }
+            return Number(this.elem.dataset.columnIdx) === idx;
+        }
+
+        matchesColumnFilter({
+            acceptedColumns
+        }) {
+            return acceptedColumns.has(Number(this.elem.dataset.columnIdx));
+        }
+    }
+
+    class SkrubTableReport extends HTMLElement {
+        static managerClasses = new Map();
+
+        constructor() {
+            super();
+            this.exchange = new Exchange();
+        }
+
+        connectedCallback() {
+            const template = document.getElementById(\`${this.id}-template\`);
+            this.attachShadow({
+                mode: "open"
+            });
+            this.shadowRoot.appendChild(template.content.cloneNode(true));
+
+            setTimeout(() => this.init());
+        }
+
+        static register(managerClass) {
+            SkrubTableReport.managerClasses.set(managerClass.name, managerClass);
+        }
+
+        init() {
+            this.shadowRoot.querySelectorAll("[data-manager]").forEach((elem) => {
+                for (let className of elem.dataset.manager.split(/\\s+/)) {
+                    const cls = SkrubTableReport.managerClasses.get(
+                        className);
+                    if (cls !== undefined) {
+                        this.exchange.add(new cls(elem, this.exchange));
+                    }
+                }
+            });
+            this.shadowRoot.querySelectorAll("[data-show-on]").forEach((elem) => {
+                this.exchange.add(new ShowOn(elem, this.exchange));
+            });
+            this.shadowRoot.querySelectorAll("[data-hide-on]").forEach((elem) => {
+                this.exchange.add(new HideOn(elem, this.exchange));
+            });
+
+            const report = this.shadowRoot.getElementById("report");
+            report.classList.add(detectTheme(\`${this.id}-wrapper\`));
+            adjustAllSvgViewBoxes(report);
+        }
+
+    }
+    customElements.define("skrub-table-report", SkrubTableReport);
+
+    class ShowOn extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.showMsgKinds = this.elem.dataset.showOn.split(/\\s+/);
+        }
+
+        send(msg) {
+            if (this.showMsgKinds.includes(msg.kind)) {
+                this.show();
+            }
+        }
+    }
+
+    class HideOn extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.hideMsgKinds = this.elem.dataset.hideOn.split(/\\s+/);
+        }
+
+        send(msg) {
+            if (this.hideMsgKinds.includes(msg.kind)) {
+                this.hide();
+            }
+        }
+    }
+
+    class InvisibleInAssociationsTabPanel extends Manager {
+        TAB_SELECTED(msg) {
+            if (msg.targetPanelId === "column-associations-panel") {
+                this.elem.dataset.notVisible = "";
+            } else {
+                delete this.elem.dataset.notVisible;
+            }
+        }
+    }
+    SkrubTableReport.register(InvisibleInAssociationsTabPanel);
+
+    class ColumnFilter extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.filters = JSON.parse(atob(this.elem.dataset.allFiltersBase64));
+            this.elem.addEventListener("change", () => this.onSelectChange());
+        }
+
+        onSelectChange() {
+            const filterName = this.elem.value;
+            const filterDisplayName = this.filters[filterName]["display_name"];
+            const acceptedColumns = new Set(this.filters[filterName]["columns"]);
+            const msg = {
+                kind: "COLUMN_FILTER_CHANGED",
+                filterName,
+                filterDisplayName,
+                acceptedColumns,
+            };
+            this.exchange.send(msg);
+            const filterKind = acceptedColumns.size === 0 ? "EMPTY" : "NON_EMPTY";
+            this.exchange.send({
+                kind: \`${filterKind}_COLUMN_FILTER_SELECTED\`
+            });
+        }
+
+        RESET_COLUMN_FILTER() {
+            this.elem.value = "all()";
+            this.onSelectChange();
+        }
+
+    }
+    SkrubTableReport.register(ColumnFilter);
+
+    class ResetColumnFilter extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.elem.addEventListener("click", () => this.exchange.send({
+                kind: "RESET_COLUMN_FILTER"
+            }));
+        }
+    }
+    SkrubTableReport.register(ResetColumnFilter);
+
+    class ColumnFilterName extends Manager {
+        COLUMN_FILTER_CHANGED(msg) {
+            this.elem.textContent = msg.filterDisplayName;
+        }
+    }
+    SkrubTableReport.register(ColumnFilterName);
+
+    class ColumnFilterMatchCount extends Manager {
+        COLUMN_FILTER_CHANGED(msg) {
+            this.elem.textContent = msg.acceptedColumns.size.toString();
+        }
+    }
+    SkrubTableReport.register(ColumnFilterMatchCount);
+
+    class SampleColumnSummary extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.elem.querySelector("[data-role='close-button']").addEventListener(
+                "click",
+                () => this.close());
+        }
+
+        close() {
+            this.exchange.send({
+                kind: "SAMPLE_COLUMN_SUMMARY_CLOSED"
+            });
+        }
+
+        SAMPLE_TABLE_CELL_ACTIVATED(msg) {
+            if (this.matchesColumnIdx(msg.columnIdx)) {
+                this.show();
+            } else {
+                this.hide();
+            }
+        }
+
+        SAMPLE_TABLE_CELL_DEACTIVATED() {
+            this.hide();
+        }
+    }
+    SkrubTableReport.register(SampleColumnSummary);
+
+    class FilterableColumn extends Manager {
+        COLUMN_FILTER_CHANGED(msg) {
+            if (this.matchesColumnFilter(msg)) {
+                delete this.elem.dataset.excludedByColumnFilter;
+            } else {
+                this.elem.dataset.excludedByColumnFilter = "";
+            }
+        }
+    }
+    SkrubTableReport.register(FilterableColumn);
+
+    class SampleTableCell extends Manager {
+
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.elem.addEventListener("click", (event) => {
+                this.activate();
+                event.preventDefault();
+            });
+            // See forwardKeyboardEvent for details about captureKeys
+            this.elem.dataset.captureKeys =
+                "ArrowRight ArrowLeft ArrowUp ArrowDown Escape";
+            this.elem.setAttribute("tabindex", -1);
+            this.elem.oncopy = (event) => this.copyCell(event);
+        }
+
+        copyCell(event) {
+            const selection = document.getSelection().toString();
+            if (selection !== "") {
+                return;
+            }
+            event.clipboardData.setData("text/plain", this.elem.dataset
+                .valueRepr);
+            event.preventDefault();
+            this.elem.dataset.justCopied = "";
+            setTimeout(() => this.elem.removeAttribute("data-just-copied"), 1000);
+        }
+
+        activate() {
+            const msg = {
+                kind: "SAMPLE_TABLE_CELL_ACTIVATED",
+                cellId: this.elem.id,
+                columnIdx: Number(this.elem.dataset.columnIdx),
+                valueStr: this.elem.dataset.valueStr,
+                valueRepr: this.elem.dataset.valueRepr,
+            };
+            this.exchange.send(msg);
+        }
+
+        deactivate() {
+            if ("isActive" in this.elem.dataset) {
+                this.exchange.send({
+                    kind: "SAMPLE_TABLE_CELL_DEACTIVATED"
+                });
+            }
+        }
+
+        ACTIVATE_SAMPLE_TABLE_CELL(msg) {
+            if (msg.cellId == this.elem.id) {
+                this.activate();
+            }
+        }
+
+        SAMPLE_TABLE_CELL_DEACTIVATED() {
+            this.elem.setAttribute("tabindex", -1);
+            this.elem.blur();
+            delete this.elem.dataset.isActive;
+            delete this.elem.dataset.isInActiveColumn;
+        }
+
+        SAMPLE_TABLE_CELL_ACTIVATED(msg) {
+            if (msg.cellId === this.elem.id) {
+                this.elem.dataset.isActive = "";
+                this.elem.setAttribute("tabindex", 0);
+                this.elem.contentEditable = "true";
+                this.elem.focus({});
+                this.elem.contentEditable = "false";
+            } else {
+                delete this.elem.dataset.isActive;
+                this.elem.setAttribute("tabindex", -1);
+            }
+            if (this.matchesColumnIdx(msg.columnIdx)) {
+                this.elem.dataset.isInActiveColumn = "";
+            } else {
+                delete this.elem.dataset.isInActiveColumn;
+            }
+        }
+
+        SAMPLE_COLUMN_SUMMARY_CLOSED() {
+            this.deactivate();
+        }
+
+        COLUMN_FILTER_CHANGED(msg) {
+            if (this.elem.hasAttribute("data-column-idx") && !this
+                .matchesColumnFilter(msg)) {
+                this.deactivate();
+            }
+        }
+    }
+    SkrubTableReport.register(SampleTableCell);
+
+    class SampleTable extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.root = this.elem.getRootNode();
+            this.startI = Number(this.elem.dataset.startI) || 0;
+            this.stopI = Number(this.elem.dataset.stopI) || 0;
+            this.startJ = Number(this.elem.dataset.startJ) || 0;
+            this.stopJ = Number(this.elem.dataset.stopJ) || 0;
+            this.elem.addEventListener('keydown', (e) => this.onKeyDown(e));
+            this.elem.addEventListener('skrub-keydown', (e) => this.onKeyDown(
+                unwrapSkrubKeyDown(e)));
+            this.elem.tabIndex = "0";
+            this.elem.addEventListener('focus', (e) => this.activateFirstCell());
+        }
+
+        onKeyDown(event) {
+            if (hasModifier(event)) {
+                return;
+            }
+            const cell = event.target;
+            let {
+                i,
+                j
+            } = cell.dataset;
+            [i, j] = [Number(i), Number(j)];
+            if (isNaN(i) || isNaN(j)) {
+                return;
+            }
+            let newCellId = null;
+            switch (event.key) {
+                case "ArrowLeft":
+                    newCellId = this.findCellLeft(cell.id, i, j);
+                    break;
+                case "ArrowRight":
+                    newCellId = this.findCellRight(cell.id, i, j);
+                    break;
+                case "ArrowUp":
+                    newCellId = this.findCellUp(cell.id, i, j);
+                    break;
+                case "ArrowDown":
+                    newCellId = this.findCellDown(cell.id, i, j);
+                    break;
+                case "Escape":
+                    this.exchange.send({
+                        kind: "SAMPLE_TABLE_CELL_DEACTIVATED"
+                    });
+                    event.preventDefault();
+                    return;
+                default:
+                    return;
+            }
+            if (newCellId !== null) {
+                this.exchange.send({
+                    kind: "ACTIVATE_SAMPLE_TABLE_CELL",
+                    cellId: newCellId
+                });
+                event.preventDefault();
+                return;
+            }
+        }
+
+        findNextCell(startCellId, i, j, next, stop) {
+            [i, j] = next(i, j);
+            while (!stop(i, j)) {
+                const cell = this.elem.querySelector(\`[data-spans_\_${i}_\_${j}]\`);
+                if (cell !== null && cell.id !== startCellId && !cell.hasAttribute(
+                    "data-excluded-by-column-filter") && cell.dataset.role !==
+                    "padding" && cell.dataset.role !== "ellipsis") {
+                    return cell.id;
+                }
+                [i, j] = next(i, j);
+            }
+            return null;
+        }
+
+        findCellLeft(startCellId, i, j) {
+            return this.findNextCell(startCellId, i, j, (i, j) => [i, j - 1], (i,
+                j) => (j < this
+                    .startJ));
+        }
+        findCellRight(startCellId, i, j) {
+            return this.findNextCell(startCellId, i, j, (i, j) => [i, j + 1], (i,
+                j) => (this
+                    .stopJ <= j));
+        }
+
+        findCellUp(startCellId, i, j) {
+            return this.findNextCell(startCellId, i, j, (i, j) => [i - 1, j], (i,
+                j) => (i < this
+                    .startI));
+        }
+
+        findCellDown(startCellId, i, j) {
+            return this.findNextCell(startCellId, i, j, (i, j) => [i + 1, j], (i,
+                j) => (this
+                    .stopI <= i));
+        }
+
+        /\*
+          When no cell is active, the table itself is sequentially focusable.
+          When it receives focus, it redirects it to the first visible data cell
+          (if any). Once a cell is active, the cell is sequentially focusable
+          and the table is not. If a cell is active but the focus is given to
+          the table (by clicking one of the non-clickable elements such as the
+          ellipsis "..." cells), focus is set on the active cell rather than the
+          first one.
+         \*/
+        activateFirstCell() {
+            const activeCell = this.elem.querySelector("[data-is-active]");
+            if (activeCell) {
+                activeCell.focus();
+                return;
+            }
+            const firstCell = this.elem.querySelector(
+                "[data-role='dataframe-data']:not([data-excluded-by-column-filter])"
+            );
+            if (!firstCell) {
+                return;
+            }
+            // blur immediately to avoid the focus ring flashing before the cell
+            // grabs keyboard focus.
+            this.elem.blur();
+            this.exchange.send({
+                kind: "ACTIVATE_SAMPLE_TABLE_CELL",
+                cellId: firstCell.id
+            });
+        }
+
+        SAMPLE_TABLE_CELL_ACTIVATED() {
+            this.elem.tabIndex = "-1";
+        }
+
+        SAMPLE_TABLE_CELL_DEACTIVATED() {
+            this.elem.tabIndex = "0";
+        }
+
+    }
+    SkrubTableReport.register(SampleTable);
+
+    class SampleTableBar extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.display = elem.querySelector("[data-role='content-display']");
+            this.displayValues = new Map();
+        }
+
+        updateDisplay() {
+            this.display.textContent = this.displayValues.get(this.select.value) ||
+                "";
+        }
+
+        SAMPLE_TABLE_CELL_ACTIVATED(msg) {
+            this.display.textContent = msg.valueStr || "";
+            this.display.dataset.copyText = msg.valueRepr || "";
+        }
+
+        SAMPLE_TABLE_CELL_DEACTIVATED() {
+            this.display.textContent = "";
+            this.display.removeAttribute("data-copy-text");
+        }
+    }
+    SkrubTableReport.register(SampleTableBar);
+
+    class TabList extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.tabs = new Map();
+            let preSelectedTab = null;
+            this.elem.querySelectorAll("button[data-role='tab']").forEach(
+                tab => {
+                    const panel = tab.getRootNode().getElementById(tab.dataset
+                        .targetPanelId);
+                    this.tabs.set(tab, panel);
+                    if (!this.firstTab) {
+                        this.firstTab = tab;
+                    }
+                    this.lastTab = tab;
+                    // Check for pre-selected tab
+                    if (tab.hasAttribute('data-is-selected')) {
+                        preSelectedTab = tab;
+                    }
+                    tab.addEventListener("click", () => this.selectTab(tab));
+                    // See forwardKeyboardEvent for details about captureKeys
+                    tab.dataset.captureKeys = "ArrowRight ArrowLeft";
+                    tab.addEventListener("keydown", (event) => this.onKeyDown(
+                        event));
+                    tab.addEventListener("skrub-keydown", (event) => this
+                        .onKeyDown(
+                            unwrapSkrubKeyDown(event)));
+                });
+            // Select pre-selected tab if exists, otherwise select first tab
+            this.selectTab(preSelectedTab || this.firstTab, false);
+        }
+
+        selectTab(tabToSelect, focus = true) {
+            this.tabs.forEach((tabPanel, tab) => {
+                delete tab.dataset.isSelected;
+                tab.setAttribute("tabindex", -1);
+                tabPanel.dataset.hidden = "";
+            });
+            tabToSelect.dataset.isSelected = "";
+            tabToSelect.removeAttribute("tabindex");
+            if (focus) {
+                tabToSelect.focus();
+            }
+            delete this.tabs.get(tabToSelect).dataset.hidden;
+            this.currentTab = tabToSelect;
+            this.exchange.send({
+                kind: "TAB_SELECTED",
+                targetPanelId: this.currentTab.dataset.targetPanelId
+            });
+        }
+
+        selectPreviousTab() {
+            if (this.currentTab === this.firstTab) {
+                this.selectTab(this.lastTab);
+                return;
+            }
+            const keys = [...this.tabs.keys()];
+            const idx = keys.indexOf(this.currentTab);
+            this.selectTab(keys[idx - 1]);
+        }
+
+        selectNextTab() {
+            if (this.currentTab === this.lastTab) {
+                this.selectTab(this.firstTab);
+                return;
+            }
+            const keys = [...this.tabs.keys()];
+            const idx = keys.indexOf(this.currentTab);
+            this.selectTab(keys[idx + 1]);
+        }
+
+        onKeyDown(event) {
+            if (hasModifier(event)) {
+                return;
+            }
+            switch (event.key) {
+                case "ArrowLeft":
+                    this.selectPreviousTab();
+                    break;
+                case "ArrowRight":
+                    this.selectNextTab();
+                    break;
+                default:
+                    return;
+            }
+            event.stopPropagation();
+            event.preventDefault();
+        }
+    }
+    SkrubTableReport.register(TabList);
+
+    class SortableTable extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.elem.querySelectorAll("button[data-role='sort-button']").forEach(
+                b => b.addEventListener("click", e => this.sort(e)));
+        }
+
+        getVal(row, tableColIdx) {
+            const td = row.querySelectorAll("td")[tableColIdx];
+            if (!td.hasAttribute("data-value")) {
+                return td.textContent;
+            }
+            let value = td.dataset.value;
+            if (td.hasAttribute("data-numeric")) {
+                value = Number(value);
+            }
+            return value;
+        }
+
+        compare(rowA, rowB, tableColIdx, ascending) {
+            let valA = this.getVal(rowA, tableColIdx);
+            let valB = this.getVal(rowB, tableColIdx);
+            // NaNs go at the bottom regardless of sorting order
+            if (typeof (valA) === "number" && typeof (valB) === "number") {
+                if (isNaN(valA) && !isNaN(valB)) {
+                    return 1;
+                }
+                if (isNaN(valB) && !isNaN(valA)) {
+                    return -1;
+                }
+            }
+            // When the values are equal, keep the original dataframe column
+            // order
+            if (!(valA > valB || valB > valA)) {
+                valA = Number(rowA.dataset.dataframeColumnIdx);
+                valB = Number(rowB.dataset.dataframeColumnIdx);
+                return valA - valB;
+            }
+            // Sort
+            if (!ascending) {
+                [valA, valB] = [valB, valA];
+            }
+            return valA > valB ? 1 : -1;
+        }
+
+        sort(event) {
+            const colHeaders = Array.from(this.elem.querySelectorAll(
+                "thead tr th"));
+            const tableColIdx = colHeaders.indexOf(event.target.closest("th"));
+            const body = this.elem.querySelector("tbody");
+            const rows = Array.from(body.querySelectorAll("tr"));
+            const ascending = event.target.dataset.direction === "ascending";
+
+            rows.sort((a, b) => this.compare(a, b, tableColIdx, ascending));
+
+            this.elem.querySelectorAll("button").forEach(b => b.removeAttribute(
+                "data-is-active"));
+            event.target.dataset.isActive = "";
+
+            body.innerHTML = "";
+            for (let r of rows) {
+                body.appendChild(r);
+            }
+        }
+
+    }
+    SkrubTableReport.register(SortableTable);
+
+    /\*
+      Add the "data-is-scrolling" attribute to the scrolling div whenever a
+      given column is partially hidden; used to manage the border of the sticky
+      column in the summary statistics table.
+    \*/
+    class StickyColTableScroller extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.stickyCol = Number(this.elem.dataset.stickyCol) || 1;
+            this.registerObserver();
+        }
+
+        registerObserver() {
+            const options = {
+                root: this.elem,
+                // The first threshold is crossed when the parent becomes
+                // visible (eg when the summary statistics table is loaded, it
+                // is in a hidden tab panel so the intersection is 0). The other
+                // thresholds are crossed when the left border is just past the
+                // edge of the scrollable area.
+                threshold: [0.01, 0.93, 0.97]
+            };
+            const observer = new IntersectionObserver(e => this
+                .intersectionCallback(e), options);
+            this.elem.querySelectorAll(\`:is(th, td):nth-child(${this.stickyCol})\`)
+                .forEach((e) => observer.observe(e));
+        }
+
+        intersectionCallback(entries) {
+            entries.forEach((entry) => {
+                if (!entry.isIntersecting) {
+                    return;
+                }
+                if (entry.intersectionRatio >= 0.95) {
+                    this.elem.removeAttribute("data-is-scrolling");
+                } else {
+                    this.elem.dataset.isScrolling = "";
+                }
+            });
+        }
+
+    }
+    SkrubTableReport.register(StickyColTableScroller);
+
+    class SelectedColumnsDisplay extends Manager {
+
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.COLUMN_SELECTION_CHANGED();
+        }
+
+        COLUMN_SELECTION_CHANGED() {
+            const allColumns = this.elem.getRootNode().querySelectorAll(
+                "[data-role='selectable-column']");
+            const allColumnsRepr = [];
+            for (let col of allColumns) {
+                if (col.querySelector("[data-role='select-column-checkbox']")
+                    .checked) {
+                    allColumnsRepr.push(col.dataset.nameRepr);
+                }
+            }
+            this.elem.textContent = "[" + allColumnsRepr.join(", ") + "]";
+        }
+    }
+    SkrubTableReport.register(SelectedColumnsDisplay);
+
+    class SelectColumnCheckBox extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.elem.addEventListener("change", () => this.exchange.send({
+                kind: "COLUMN_SELECTION_CHANGED"
+            }));
+        }
+
+        DESELECT_ALL_COLUMNS() {
+            this.elem.checked = false;
+        }
+
+        SELECT_ALL_VISIBLE_COLUMNS() {
+            this.elem.checked = !("excludedByColumnFilter" in this.elem.closest(
+                "[data-role='selectable-column']").dataset);
+        }
+    }
+    SkrubTableReport.register(SelectColumnCheckBox);
+
+    class DeselectAllColumns extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.elem.addEventListener("click", () => {
+                this.exchange.send({
+                    kind: "DESELECT_ALL_COLUMNS"
+                });
+                this.exchange.send({
+                    kind: "COLUMN_SELECTION_CHANGED"
+                });
+            });
+        }
+    }
+    SkrubTableReport.register(DeselectAllColumns);
+
+    class SelectAllVisibleColumns extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.elem.addEventListener("click", () => {
+                this.exchange.send({
+                    kind: "SELECT_ALL_VISIBLE_COLUMNS"
+                });
+                this.exchange.send({
+                    kind: "COLUMN_SELECTION_CHANGED"
+                });
+            });
+        }
+    }
+    SkrubTableReport.register(SelectAllVisibleColumns);
+
+
+    class Toggletip extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.elem.querySelector("button").addEventListener("keydown", e => {
+                if (e.key === "Escape") {
+                    e.target.blur();
+                }
+            });
+        }
+    }
+    SkrubTableReport.register(Toggletip);
+
+    class CopyButton extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.elem.addEventListener("click", e => copyButtonClick(e));
+        }
+    }
+    SkrubTableReport.register(CopyButton);
+
+    class AlertDismissable extends Manager {
+        constructor(elem, exchange) {
+            super(elem, exchange);
+            this.elem.querySelector("[data-role='dismiss-button']")
+                .addEventListener("click", (e) => this.hide());
+        }
+
+    }
+
+    SkrubTableReport.register(AlertDismissable);
+
+
+    function detectTheme(refElementId) {
+
+        const shadowRootBody = document.querySelector('body');
+
+        // Check VSCode theme
+        const themeKindAttr = shadowRootBody.getAttribute('data-vscode-theme-kind');
+        const themeNameAttr = shadowRootBody.getAttribute('data-vscode-theme-name');
+
+        if (themeKindAttr && themeNameAttr) {
+            const themeKind = themeKindAttr.toLowerCase();
+            const themeName = themeNameAttr.toLowerCase();
+
+            if (themeKind.includes("dark") || themeName.includes("dark")) {
+                return "dark";
+            }
+            if (themeKind.includes("light") || themeName.includes("light")) {
+                return "light";
+            }
+        }
+
+        // Check Jupyter theme
+        if (shadowRootBody.getAttribute('data-jp-theme-light') === 'false') {
+            return 'dark';
+        } else if (shadowRootBody.getAttribute('data-jp-theme-light') === 'true') {
+            return 'light';
+        }
+
+        // Guess based on a reference element's color
+        const refElement = document.getElementById(refElementId);
+        const color = window.getComputedStyle(refElement, null).getPropertyValue('color');
+        const match = color.match(/^rgb\\s\*\\(\\s\*(\\d+)\\s\*,\\s\*(\\d+)\\s\*,\\s\*(\\d+)\\s\*\\)\\s\*$/i);
+        if(match){
+            const [r, g, b] = [match[1], match[2], match[3]];
+
+            // https://en.wikipedia.org/wiki/HSL_and_HSV#Lightness
+            const luma = 0.299 \* r + 0.587 \* g + 0.114 \* b;
+
+            if (luma > 180) {
+                // If the text is very bright we have a dark theme
+                return 'dark';
+            }
+            if (luma < 75 ) {
+                // If the text is very dark we have a light theme
+                return 'light';
+            }
+            // Otherwise fall back to the next heuristic.
+        }
+
+        // Fallback to system preference
+        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+
+    /\*
+      In the matplotlib svg plots, the labels are stored as text (we want the
+      browser, rather than matplotlib, to choose the font & render the text, and
+      this also makes the plots smaller than letting matplotlib draw the
+      glyphs). As matplotlib may use a different font than the one eventually
+      chosen by the browser, it cannot compute the correct viewbox for the svg.
+
+      When the page loads, we render the svg plot and iterate over all children
+      to compute the correct viewbox. We then adjust the svg element's width and
+      height (otherwise if we put a wider viewbox but don't adjust the size we
+      effectively zoom out and details will appear smaller).
+
+      In the default report view, all plots are hidden (they only show up if we
+      select a column or change the displayed tab panel). Thus when the page
+      loads they are not rendered. To force rendering the svg so that we get
+      correct bounding boxes for all the child elements, we clone it and insert
+      the clone in the DOM (but with absolute positioning and a big offset so it
+      is outside of the viewport and the user does not see it). We insert the
+      clone as a child of the #report element so that we know it is displayed
+      and uses the same font family and size as the actual figure we want to
+      resize. Once we have the viewbox we remove the clone from the DOM.
+    \*/
+
+    /\*
+      Compute a tight viewbox for all elements in an svg document.
+    \*/
+    function computeViewBox(svg) {
+        try {
+            const {
+                width
+            } = svg.getBBox();
+            if (width === 0) {
+                return null;
+            }
+        } catch (e) {
+            return null;
+        }
+        let [xMin, yMin, xMax, yMax] = [null, null, null, null];
+        for (const child of svg.children) {
+            if (typeof child.getBBox !== 'function') {
+                continue;
+            }
+            const {
+                x,
+                y,
+                width,
+                height
+            } = child.getBBox();
+            if (width === 0 || height === 0) {
+                continue;
+            }
+            if (xMin === null) {
+                xMin = x;
+                yMin = y;
+                xMax = x + width;
+                yMax = y + height;
+                continue;
+            }
+            xMin = Math.min(x, xMin);
+            yMin = Math.min(y, yMin);
+            xMax = Math.max(x + width, xMax);
+            yMax = Math.max(y + height, yMax);
+        }
+        if (xMin === null) {
+            return null;
+        }
+        return {
+            x: xMin,
+            y: yMin,
+            width: xMax - xMin,
+            height: yMax - yMin
+        };
+    }
+
+    /\*
+      Adjust the svg element's width and height so that if we need to set a
+      wider viewbox, we get a bigger figure rather than zooming out while
+      keeping the figure size constant.
+    \*/
+    function adjustSvgSize(svg, newViewBox, attribute) {
+        const match = svg.getAttribute(attribute).match(/^([0-9.]+)(.+)$/);
+        if (!match) {
+            return;
+        }
+        const size = Number(match[1]);
+        if (isNaN(size)) {
+            return;
+        }
+        const unit = match[2];
+        const scale = newViewBox[attribute] / svg.viewBox.baseVal[attribute];
+        const newSize = size \* scale;
+        if (isNaN(newSize)) {
+            return;
+        }
+        svg.setAttribute(attribute, \`${newSize}${unit}\`);
+    }
+
+    /\*
+      Adjust the size and viewbox of all svg elements that require it so that
+      their content is not cropped.
+    \*/
+    function adjustAllSvgViewBoxes(reportElem) {
+        const allSvg = Array.from(reportElem.querySelectorAll(
+            '[data-svg-needs-adjust-viewbox] svg'));
+        let svgClones = [];
+        try {
+            for (const svg of allSvg) {
+                // The svg is inside a div with {display: none} in its style. So it
+                // is not rendered and all bounding boxes will have 0 width and
+                // height. We insert a clone higher up the DOM below #report, which
+                // we know is displayed. To avoid the user seeing it flash we position
+                // it outside of the viewport. The column summary cards use the same
+                // font family & size as #report so the computed sizes will be the
+                // same as those of the actual svg when it is rendered.
+
+                const clone = svg.cloneNode(true);
+                clone.style.position = 'absolute';
+                clone.style.left = '-9999px';
+                clone.style.top = '-9999px';
+                clone.style.visibility = 'hidden';
+                reportElem.appendChild(clone);
+                svgClones.push([svg, clone]);
+            }
+
+            // We use 3 separate loops so that we do not modify the document (by
+            // inserting or removing the cloned svg elements) between the
+            // getBBox() computations, to avoid re-computation of styles and
+            // layout.
+            for (const [svg, clone] of svgClones) {
+                const viewBox = clone.getBBox();
+                if (viewBox !== null) {
+                    adjustSvgSize(svg, viewBox, 'width');
+                    adjustSvgSize(svg, viewBox, 'height');
+                    svg.setAttribute('viewBox',
+                        \`${viewBox.x} ${viewBox.y} ${viewBox.width} ${viewBox.height}\`
+                    );
+                }
+            }
+
+        } finally {
+            for (const [_, clone] of svgClones) {
+                reportElem.removeChild(clone);
+            }
+        }
+    }
+
+    function copyButtonClick(event) {
+        const button = event.target;
+        button.dataset.showCheckmark = "";
+        setTimeout(() => button.removeAttribute("data-show-checkmark"), 2000);
+        const textElem = button.getRootNode().getElementById(button.dataset.targetId);
+        copyTextToClipboard(textElem);
+    }
+
+    function copyTextToClipboard(elem) {
+        if (elem.hasAttribute("data-shows-placeholder")) {
+            return;
+        }
+        if (navigator.clipboard) {
+            navigator.clipboard.writeText(elem.dataset.copyText || elem.textContent ||
+                "");
+        } else {
+            // fallback when navigator not available. in this case we just copy
+            // the text content of the element (we could create a hidden one to
+            // fill it with the data-copy-text and select that but this is
+            // probably good enough)
+            const selection = window.getSelection();
+            if (selection == null) {
+                return;
+            }
+            selection.removeAllRanges();
+            const range = document.createRange();
+            range.selectNodeContents(elem);
+            selection.addRange(range);
+            document.execCommand("copy");
+            selection.removeAllRanges();
+        }
+    }
+
+    function hasModifier(event) {
+        return event.ctrlKey || event.metaKey || event.shiftKey || event.altKey;
+    }
+
+    /\* Jupyter notebooks and vscode stop the propagation of some keyboard events
+    during the capture phase to implement their keyboard shortcuts etc. When an
+    element inside the TableReport has the keyboard focus and wants to react on
+    that event (eg in the sample table arrow keys allow selecting a neighbouring
+    cell) we need to override that behavior.
+
+    We do that by adding an event listener on the window that is triggered
+    during the capture phase. If it can make sure the key press is for a report
+    element that will react to it, we stop its propagation (to avoid eg the
+    notebook jumping to the next jupyter code cell) and dispatch an event on the
+    targeted element. To make sure it does not get handled again by the listener
+    on the window and cause infinite recursion, we dispatch a custom event
+    instead of a KeyDown event.
+
+    This capture is only enabled if we detect the report is inserted in a page
+    where it is needed, by checking if there are elements in the page with class
+    names that are used by jupyter or vscode.
+    \*/
+    function forwardKeyboardEvent(e) {
+        if (e.eventPhase !== 1) {
+            return;
+        }
+        if (e.target.tagName !== "SKRUB-TABLE-REPORT") {
+            return;
+        }
+        if (hasModifier(e)) {
+            return;
+        }
+        const target = e.target.shadowRoot.activeElement;
+        // only capture the event if the element lists the key in the keys it
+        // wants to capture ie in captureKeys
+        const wantsKey = target?.dataset.captureKeys?.split(/\\s+/).includes(e.key);
+        if (!wantsKey) {
+            return;
+        }
+        const newEvent = new CustomEvent('skrub-keydown', {
+            bubbles: true,
+            cancelable: true,
+            detail: {
+                key: e.key,
+                code: e.code,
+                shiftKey: e.shiftKey,
+                altKey: e.altKey,
+                ctrlKey: e.ctrlKey,
+                metaKey: e.metaKey,
+            }
+        });
+        target.dispatchEvent(newEvent);
+        e.stopImmediatePropagation();
+        e.preventDefault();
+    }
+
+    /\* Helper to unpack the custom event (see forwardKeyboardEvent above) and
+    make it look like a regular KeyDown event. \*/
+    function unwrapSkrubKeyDown(e) {
+        return {
+            preventDefault: () => { },
+            stopPropagation: () => { },
+            target: e.target,
+            ...e.detail
+        };
+    }
+
+    if (document.querySelector(".jp-Cell, .widgetarea, .reveal")) {
+        window.addEventListener("keydown", forwardKeyboardEvent, true);
+    }
+
+}
+    </script>
+</div>
+
+<div id="report_52606cc9-wrapper-fallback">
+    <h2>Please enable javascript</h2>
+    <p>
+        The skrub table reports need javascript to display correctly. If you are
+        displaying a report in a Jupyter notebook and you see this message, you may need to
+        re-execute the cell or to trust the notebook (button on the top right or
+        "File &gt; Trust notebook").
+    </p>
+</div>
+
+<script>
+ document.getElementById("report_52606cc9-wrapper").removeAttribute("hidden");
+ document.getElementById("report_52606cc9-wrapper-fallback").setAttribute("hidden", "");
 </script>
 </div>
 <br />
 <br />
 
-**Total running time of the script:** (0 minutes 20.221 seconds)
+**Total running time of the script:** (0 minutes 19.307 seconds)
 
-**Estimated memory usage:**  552 MB
+**Estimated memory usage:**  554 MB
 
 <a id="sphx-glr-download-auto-examples-02-data-ops-1140-subsampling-py"></a>
