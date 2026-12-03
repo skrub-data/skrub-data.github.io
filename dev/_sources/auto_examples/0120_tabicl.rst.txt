@@ -64,8 +64,8 @@ and runtime of the example low.
 
     <div class="output_subarea output_html rendered_html output_result">
 
-    <div id="report_0d8f4b76-wrapper" hidden>
-        <template id="report_0d8f4b76-template">
+    <div id="report_2689a7ef-wrapper" hidden>
+        <template id="report_2689a7ef-template">
             <style>
              /*!
     Pure v3.0.0
@@ -1515,7 +1515,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="57186ca9"
+                    id="9c8b3184"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -1545,7 +1545,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="f7e354a2"
+                    id="33d77230"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1579,7 +1579,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="3f5de466"
+                    id="ea666b6d"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1613,7 +1613,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="8c254923"
+                    id="0ba4edc8"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1647,7 +1647,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="64d3712d"
+                    id="1b0a3400"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1681,7 +1681,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="17912df9"
+                    id="da0b0743"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1715,7 +1715,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="6193258c"
+                    id="1efdf097"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1749,7 +1749,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="010e0249"
+                    id="20898bb4"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1783,7 +1783,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="deb59fe3"
+                    id="95c90e19"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1831,7 +1831,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="141aba39"
+                    id="7e822b60"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -1859,7 +1859,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="1ce9fd8f"
+                    id="0b50fd76"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1889,7 +1889,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="56ef7f01"
+                    id="0ee75b94"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1919,7 +1919,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="2f139dab"
+                    id="0e00fbe5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1949,7 +1949,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="8412ee3c"
+                    id="bf33d9bd"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1979,7 +1979,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="b7993290"
+                    id="26cd8bba"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2009,7 +2009,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="611b0a68"
+                    id="52149961"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2039,7 +2039,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="5173c1a0"
+                    id="bb61a949"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2069,7 +2069,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="1b76c269"
+                    id="7ff21958"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2103,7 +2103,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="37bdcbf1"
+                    id="f6a989ca"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2131,7 +2131,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="cdefb0ea"
+                    id="e1435e67"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2161,7 +2161,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="87f4d612"
+                    id="fa0b9826"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2191,7 +2191,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="0c5b37fc"
+                    id="80b38536"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2221,7 +2221,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="2b0ccbc8"
+                    id="f740eb11"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2251,7 +2251,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="855477c9"
+                    id="e19cddd5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2281,7 +2281,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="98d2f8d5"
+                    id="7c7e2138"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2311,7 +2311,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="3fa5fd63"
+                    id="a43b8bfd"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2341,7 +2341,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="4d6317d3"
+                    id="c3f3b160"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2375,7 +2375,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="4264a587"
+                    id="df5841df"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2403,7 +2403,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="7946ffc9"
+                    id="c6529f66"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2433,7 +2433,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="4cce4a56"
+                    id="b2c6b5d5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2463,7 +2463,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="8c34a14c"
+                    id="2fc95d02"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2493,7 +2493,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="dc9c19cf"
+                    id="0324030b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2523,7 +2523,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="a9636553"
+                    id="c2297866"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2553,7 +2553,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="cd76c29f"
+                    id="b7afdf68"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2583,7 +2583,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="ca4dd3e2"
+                    id="3418812d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2613,7 +2613,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="97b04908"
+                    id="e745f4fa"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2647,7 +2647,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="adc103da"
+                    id="20fe920d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2675,7 +2675,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="02544ced"
+                    id="72b6b92e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2705,7 +2705,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="908324b5"
+                    id="7503e556"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2735,7 +2735,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="0658bfbb"
+                    id="d865f701"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2765,7 +2765,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="7b2ee6ff"
+                    id="b4fd1436"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2795,7 +2795,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="fe0d21a9"
+                    id="d283b131"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2825,7 +2825,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="99f08c8f"
+                    id="ce97f892"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2855,7 +2855,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="31e0281a"
+                    id="51b57d43"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2885,7 +2885,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="b4c1fa22"
+                    id="65312000"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2919,7 +2919,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="0bcfce43"
+                    id="ed9f647a"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2947,7 +2947,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="4b10cf43"
+                    id="0d0b9a31"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2977,7 +2977,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="bcdd3633"
+                    id="d226c97f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3007,7 +3007,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="9b98599e"
+                    id="9184fcc1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3037,7 +3037,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="30391509"
+                    id="27268abf"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3067,7 +3067,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="63eadf2d"
+                    id="674174bd"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3097,7 +3097,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="b1f28906"
+                    id="d8c88903"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3127,7 +3127,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="a7526a40"
+                    id="956f8746"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3157,7 +3157,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="034b6505"
+                    id="e003a93a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3291,7 +3291,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="023da3d9"
+                    id="67651f34"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -3319,7 +3319,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="4338b540"
+                    id="e05449f5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3349,7 +3349,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="cd116436"
+                    id="cc38aa22"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3379,7 +3379,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="d04edec6"
+                    id="bc3ef74c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3409,7 +3409,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="0ed0cbbb"
+                    id="c2d65c7b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3439,7 +3439,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="805d0543"
+                    id="adf7d3f2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3469,7 +3469,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="23c805e6"
+                    id="19a07beb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3499,7 +3499,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="41b13e43"
+                    id="0a207dc5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3529,7 +3529,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="40e8ef7d"
+                    id="d31a1c4d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3563,7 +3563,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="9854767b"
+                    id="35bb4b5d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -3591,7 +3591,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="42b72303"
+                    id="bdabdb51"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3621,7 +3621,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="86078fc1"
+                    id="49bf4578"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3651,7 +3651,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="32ec254d"
+                    id="44f4bb85"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3681,7 +3681,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="bd7bea4a"
+                    id="634b85ef"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3711,7 +3711,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="2b4451dd"
+                    id="f1e0c06e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3741,7 +3741,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="4a748640"
+                    id="3be82e38"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3771,7 +3771,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="40f47a1c"
+                    id="45a0657c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3801,7 +3801,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="eaf26fca"
+                    id="4b697a6d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3835,7 +3835,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="92f070d0"
+                    id="82fc96f3"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -3863,7 +3863,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="932fd567"
+                    id="2d0cdec4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3893,7 +3893,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="23a669f5"
+                    id="6fe3ab1b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3923,7 +3923,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="9be8c82a"
+                    id="824a1168"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3953,7 +3953,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="3880c8ea"
+                    id="5f3b830a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3983,7 +3983,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="d6f11236"
+                    id="ad24791f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4013,7 +4013,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="dd5f41b5"
+                    id="f72ec43e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4043,7 +4043,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="ec0b7538"
+                    id="e76f41b9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4073,7 +4073,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="79c6a4d5"
+                    id="e7718e31"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4107,7 +4107,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="511732b6"
+                    id="6851cf8c"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -4135,7 +4135,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="fb6a7d44"
+                    id="f0d8cc83"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4165,7 +4165,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="c0ac0786"
+                    id="b87c7930"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4195,7 +4195,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="aeb12c7d"
+                    id="0fda8626"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4225,7 +4225,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="9713d61c"
+                    id="a3fe1e55"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4255,7 +4255,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="c594a458"
+                    id="5d55e380"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4285,7 +4285,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="d90a6124"
+                    id="1caf99a1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4315,7 +4315,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="c629ca17"
+                    id="6736ed27"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4345,7 +4345,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="5f8123e8"
+                    id="9ba4f163"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4379,7 +4379,7 @@ and runtime of the example low.
                 
                 
                     <th
-                    id="b880415e"
+                    id="8afb793c"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -4407,7 +4407,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="14da5f12"
+                    id="c985e887"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4437,7 +4437,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="287bcf47"
+                    id="ce9fd685"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4467,7 +4467,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="8a86a854"
+                    id="e69b1c83"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4497,7 +4497,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="b58ddb4e"
+                    id="d4ed0839"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4527,7 +4527,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="0a2aa34a"
+                    id="2d8b2ad7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4557,7 +4557,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="1eb45ebc"
+                    id="ba256a4b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4587,7 +4587,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="dea44c1b"
+                    id="7038157a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4617,7 +4617,7 @@ and runtime of the example low.
                 
                 
                     <td
-                    id="d56318e9"
+                    id="db403256"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4754,7 +4754,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:11.235954</dc:date>
+        <dc:date>2026-12-03T10:55:00.594009</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -4784,7 +4784,7 @@ and runtime of the example low.
     L 80.008576 23.054545 
     L 22.828125 23.054545 
     z
-    " clip-path="url(#pc52d2d9b17)" style="fill: #ee854a"/>
+    " clip-path="url(#pcc0d39cadd)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 22.828125 20.145455 
@@ -4792,18 +4792,18 @@ and runtime of the example low.
     L 111.970982 8.509091 
     L 22.828125 8.509091 
     z
-    " clip-path="url(#pc52d2d9b17)" style="fill: #ee854a"/>
+    " clip-path="url(#pcc0d39cadd)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="m7e9fe695aa" d="M 0 0 
+           <path id="m0b80046c7a" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m7e9fe695aa" x="22.828125" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0b80046c7a" x="22.828125" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -4813,7 +4813,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#m7e9fe695aa" x="81.474742" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0b80046c7a" x="81.474742" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -4825,12 +4825,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_3">
           <defs>
-           <path id="m9020107b55" d="M 0 0 
+           <path id="meb8ad3f6dd" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m9020107b55" x="22.828125" y="28.872727" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#meb8ad3f6dd" x="22.828125" y="28.872727" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -4840,7 +4840,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_4">
           <g>
-           <use xlink:href="#m9020107b55" x="22.828125" y="14.327273" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#meb8ad3f6dd" x="22.828125" y="14.327273" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -4887,7 +4887,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="pc52d2d9b17">
+      <clipPath id="pcc0d39cadd">
        <rect x="22.828125" y="7.2" width="93.6" height="28.8"/>
       </clipPath>
      </defs>
@@ -5043,7 +5043,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:11.411629</dc:date>
+        <dc:date>2026-12-03T10:55:00.703473</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -5073,7 +5073,7 @@ and runtime of the example low.
     L 44.657771 149.086214 
     L 36.003125 149.086214 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 36.003125 146.4146 
@@ -5081,7 +5081,7 @@ and runtime of the example low.
     L 45.523236 135.728144 
     L 36.003125 135.728144 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_4">
         <path d="M 36.003125 133.056529 
@@ -5089,7 +5089,7 @@ and runtime of the example low.
     L 50.716024 122.370073 
     L 36.003125 122.370073 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_5">
         <path d="M 36.003125 119.698459 
@@ -5097,7 +5097,7 @@ and runtime of the example low.
     L 52.446953 109.012003 
     L 36.003125 109.012003 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_6">
         <path d="M 36.003125 106.340388 
@@ -5105,7 +5105,7 @@ and runtime of the example low.
     L 58.505205 95.653932 
     L 36.003125 95.653932 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_7">
         <path d="M 36.003125 92.982318 
@@ -5113,7 +5113,7 @@ and runtime of the example low.
     L 68.890781 82.295862 
     L 36.003125 82.295862 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_8">
         <path d="M 36.003125 79.624247 
@@ -5121,7 +5121,7 @@ and runtime of the example low.
     L 85.334609 68.937791 
     L 36.003125 68.937791 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_9">
         <path d="M 36.003125 66.266177 
@@ -5129,7 +5129,7 @@ and runtime of the example low.
     L 97.451114 55.579721 
     L 36.003125 55.579721 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_10">
         <path d="M 36.003125 52.908106 
@@ -5137,7 +5137,7 @@ and runtime of the example low.
     L 106.971225 42.22165 
     L 36.003125 42.22165 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_11">
         <path d="M 36.003125 39.550036 
@@ -5145,18 +5145,18 @@ and runtime of the example low.
     L 125.145982 28.86358 
     L 36.003125 28.86358 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="m15ef4b0534" d="M 0 0 
+           <path id="me7cd1078d0" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m15ef4b0534" x="36.003125" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me7cd1078d0" x="36.003125" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -5166,7 +5166,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#m15ef4b0534" x="79.276357" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me7cd1078d0" x="79.276357" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -5176,7 +5176,7 @@ and runtime of the example low.
         <g id="xtick_3">
          <g id="line2d_3">
           <g>
-           <use xlink:href="#m15ef4b0534" x="122.549588" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me7cd1078d0" x="122.549588" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -5188,12 +5188,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_4">
           <defs>
-           <path id="m953ae32c5a" d="M 0 0 
+           <path id="me5aa65efa3" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -5203,7 +5203,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -5213,7 +5213,7 @@ and runtime of the example low.
         <g id="ytick_3">
          <g id="line2d_6">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_6">
@@ -5223,7 +5223,7 @@ and runtime of the example low.
         <g id="ytick_4">
          <g id="line2d_7">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_7">
@@ -5233,7 +5233,7 @@ and runtime of the example low.
         <g id="ytick_5">
          <g id="line2d_8">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_8">
@@ -5243,7 +5243,7 @@ and runtime of the example low.
         <g id="ytick_6">
          <g id="line2d_9">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_9">
@@ -5253,7 +5253,7 @@ and runtime of the example low.
         <g id="ytick_7">
          <g id="line2d_10">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_10">
@@ -5263,7 +5263,7 @@ and runtime of the example low.
         <g id="ytick_8">
          <g id="line2d_11">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_11">
@@ -5273,7 +5273,7 @@ and runtime of the example low.
         <g id="ytick_9">
          <g id="line2d_12">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_12">
@@ -5283,7 +5283,7 @@ and runtime of the example low.
         <g id="ytick_10">
          <g id="line2d_13">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_13">
@@ -5381,7 +5381,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="p500c3658d6">
+      <clipPath id="p9c2acf0333">
        <rect x="36.003125" y="22.318125" width="93.6" height="144"/>
       </clipPath>
      </defs>
@@ -5721,7 +5721,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:11.576483</dc:date>
+        <dc:date>2026-12-03T10:55:00.836751</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -5751,7 +5751,7 @@ and runtime of the example low.
     L 203.434334 149.086214 
     L 194.779687 149.086214 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 194.779687 146.4146 
@@ -5759,7 +5759,7 @@ and runtime of the example low.
     L 204.299798 135.728144 
     L 194.779687 135.728144 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_4">
         <path d="M 194.779687 133.056529 
@@ -5767,7 +5767,7 @@ and runtime of the example low.
     L 209.492586 122.370073 
     L 194.779687 122.370073 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_5">
         <path d="M 194.779687 119.698459 
@@ -5775,7 +5775,7 @@ and runtime of the example low.
     L 211.223516 109.012003 
     L 194.779687 109.012003 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_6">
         <path d="M 194.779687 106.340388 
@@ -5783,7 +5783,7 @@ and runtime of the example low.
     L 217.281768 95.653932 
     L 194.779687 95.653932 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_7">
         <path d="M 194.779687 92.982318 
@@ -5791,7 +5791,7 @@ and runtime of the example low.
     L 227.667344 82.295862 
     L 194.779687 82.295862 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_8">
         <path d="M 194.779687 79.624247 
@@ -5799,7 +5799,7 @@ and runtime of the example low.
     L 244.111172 68.937791 
     L 194.779687 68.937791 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_9">
         <path d="M 194.779687 66.266177 
@@ -5807,7 +5807,7 @@ and runtime of the example low.
     L 256.227676 55.579721 
     L 194.779687 55.579721 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_10">
         <path d="M 194.779687 52.908106 
@@ -5815,7 +5815,7 @@ and runtime of the example low.
     L 265.747787 42.22165 
     L 194.779687 42.22165 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_11">
         <path d="M 194.779687 39.550036 
@@ -5823,18 +5823,18 @@ and runtime of the example low.
     L 283.922545 28.86358 
     L 194.779687 28.86358 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="m2230c70876" d="M 0 0 
+           <path id="m1ec8ef65aa" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m2230c70876" x="194.779687" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m1ec8ef65aa" x="194.779687" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -5844,7 +5844,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#m2230c70876" x="238.052919" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m1ec8ef65aa" x="238.052919" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -5854,7 +5854,7 @@ and runtime of the example low.
         <g id="xtick_3">
          <g id="line2d_3">
           <g>
-           <use xlink:href="#m2230c70876" x="281.326151" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m1ec8ef65aa" x="281.326151" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -5866,12 +5866,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_4">
           <defs>
-           <path id="m8587b850c4" d="M 0 0 
+           <path id="me9edfa0a07" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -5881,7 +5881,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -5891,7 +5891,7 @@ and runtime of the example low.
         <g id="ytick_3">
          <g id="line2d_6">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_6">
@@ -5901,7 +5901,7 @@ and runtime of the example low.
         <g id="ytick_4">
          <g id="line2d_7">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_7">
@@ -5911,7 +5911,7 @@ and runtime of the example low.
         <g id="ytick_5">
          <g id="line2d_8">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_8">
@@ -5921,7 +5921,7 @@ and runtime of the example low.
         <g id="ytick_6">
          <g id="line2d_9">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_9">
@@ -5931,7 +5931,7 @@ and runtime of the example low.
         <g id="ytick_7">
          <g id="line2d_10">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_10">
@@ -5941,7 +5941,7 @@ and runtime of the example low.
         <g id="ytick_8">
          <g id="line2d_11">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_11">
@@ -5951,7 +5951,7 @@ and runtime of the example low.
         <g id="ytick_9">
          <g id="line2d_12">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_12">
@@ -5961,7 +5961,7 @@ and runtime of the example low.
         <g id="ytick_10">
          <g id="line2d_13">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_13">
@@ -6059,7 +6059,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="pb6d0bef7d0">
+      <clipPath id="p5d351304f9">
        <rect x="194.779687" y="22.318125" width="93.6" height="144"/>
       </clipPath>
      </defs>
@@ -6407,7 +6407,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:11.729325</dc:date>
+        <dc:date>2026-12-03T10:55:00.978573</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -6437,7 +6437,7 @@ and runtime of the example low.
     L 182.65 149.086214 
     L 158.65 149.086214 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 158.65 146.4146 
@@ -6445,7 +6445,7 @@ and runtime of the example low.
     L 186.078571 135.728144 
     L 158.65 135.728144 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_4">
         <path d="M 158.65 133.056529 
@@ -6453,7 +6453,7 @@ and runtime of the example low.
     L 186.078571 122.370073 
     L 158.65 122.370073 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_5">
         <path d="M 158.65 119.698459 
@@ -6461,7 +6461,7 @@ and runtime of the example low.
     L 189.507143 109.012003 
     L 158.65 109.012003 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_6">
         <path d="M 158.65 106.340388 
@@ -6469,7 +6469,7 @@ and runtime of the example low.
     L 199.792857 95.653932 
     L 158.65 95.653932 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_7">
         <path d="M 158.65 92.982318 
@@ -6477,7 +6477,7 @@ and runtime of the example low.
     L 203.221429 82.295862 
     L 158.65 82.295862 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_8">
         <path d="M 158.65 79.624247 
@@ -6485,7 +6485,7 @@ and runtime of the example low.
     L 203.221429 68.937791 
     L 158.65 68.937791 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_9">
         <path d="M 158.65 66.266177 
@@ -6493,7 +6493,7 @@ and runtime of the example low.
     L 213.507143 55.579721 
     L 158.65 55.579721 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_10">
         <path d="M 158.65 52.908106 
@@ -6501,7 +6501,7 @@ and runtime of the example low.
     L 216.935714 42.22165 
     L 158.65 42.22165 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_11">
         <path d="M 158.65 39.550036 
@@ -6509,18 +6509,18 @@ and runtime of the example low.
     L 247.792857 28.86358 
     L 158.65 28.86358 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="m321f42fec8" d="M 0 0 
+           <path id="m495b36941f" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m321f42fec8" x="158.65" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m495b36941f" x="158.65" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -6530,7 +6530,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#m321f42fec8" x="192.935714" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m495b36941f" x="192.935714" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -6540,7 +6540,7 @@ and runtime of the example low.
         <g id="xtick_3">
          <g id="line2d_3">
           <g>
-           <use xlink:href="#m321f42fec8" x="227.221429" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m495b36941f" x="227.221429" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -6552,12 +6552,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_4">
           <defs>
-           <path id="m48e9b48c15" d="M 0 0 
+           <path id="maefb25dc78" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -6567,7 +6567,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -6577,7 +6577,7 @@ and runtime of the example low.
         <g id="ytick_3">
          <g id="line2d_6">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_6">
@@ -6587,7 +6587,7 @@ and runtime of the example low.
         <g id="ytick_4">
          <g id="line2d_7">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_7">
@@ -6597,7 +6597,7 @@ and runtime of the example low.
         <g id="ytick_5">
          <g id="line2d_8">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_8">
@@ -6607,7 +6607,7 @@ and runtime of the example low.
         <g id="ytick_6">
          <g id="line2d_9">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_9">
@@ -6617,7 +6617,7 @@ and runtime of the example low.
         <g id="ytick_7">
          <g id="line2d_10">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_10">
@@ -6627,7 +6627,7 @@ and runtime of the example low.
         <g id="ytick_8">
          <g id="line2d_11">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_11">
@@ -6637,7 +6637,7 @@ and runtime of the example low.
         <g id="ytick_9">
          <g id="line2d_12">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_12">
@@ -6647,7 +6647,7 @@ and runtime of the example low.
         <g id="ytick_10">
          <g id="line2d_13">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_13">
@@ -6745,7 +6745,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="p959813599a">
+      <clipPath id="p13ab247fec">
        <rect x="158.65" y="22.318125" width="93.6" height="144"/>
       </clipPath>
      </defs>
@@ -7085,7 +7085,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:11.811238</dc:date>
+        <dc:date>2026-12-03T10:55:01.056015</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -7115,7 +7115,7 @@ and runtime of the example low.
     L 108.401637 23.054545 
     L 98.496875 23.054545 
     z
-    " clip-path="url(#pdbfb312eab)" style="fill: #ee854a"/>
+    " clip-path="url(#p802c97e051)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 98.496875 20.145455 
@@ -7123,18 +7123,18 @@ and runtime of the example low.
     L 187.639732 8.509091 
     L 98.496875 8.509091 
     z
-    " clip-path="url(#pdbfb312eab)" style="fill: #ee854a"/>
+    " clip-path="url(#p802c97e051)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="m927f0aa773" d="M 0 0 
+           <path id="mac362361f6" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m927f0aa773" x="98.496875" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#mac362361f6" x="98.496875" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -7144,7 +7144,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#m927f0aa773" x="138.115923" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#mac362361f6" x="138.115923" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -7154,7 +7154,7 @@ and runtime of the example low.
         <g id="xtick_3">
          <g id="line2d_3">
           <g>
-           <use xlink:href="#m927f0aa773" x="177.73497" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#mac362361f6" x="177.73497" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -7166,12 +7166,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_4">
           <defs>
-           <path id="m95b5f98eed" d="M 0 0 
+           <path id="m7ebde92e81" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m95b5f98eed" x="98.496875" y="28.872727" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m7ebde92e81" x="98.496875" y="28.872727" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -7181,7 +7181,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#m95b5f98eed" x="98.496875" y="14.327273" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m7ebde92e81" x="98.496875" y="14.327273" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -7228,7 +7228,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="pdbfb312eab">
+      <clipPath id="p802c97e051">
        <rect x="98.496875" y="7.2" width="93.6" height="28.8"/>
       </clipPath>
      </defs>
@@ -7392,7 +7392,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:11.921251</dc:date>
+        <dc:date>2026-12-03T10:55:01.157815</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -7422,7 +7422,7 @@ and runtime of the example low.
     L 208.186384 149.086214 
     L 190.357813 149.086214 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 190.357813 146.4146 
@@ -7430,7 +7430,7 @@ and runtime of the example low.
     L 208.186384 135.728144 
     L 190.357813 135.728144 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_4">
         <path d="M 190.357813 133.056529 
@@ -7438,7 +7438,7 @@ and runtime of the example low.
     L 210.167336 122.370073 
     L 190.357813 122.370073 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_5">
         <path d="M 190.357813 119.698459 
@@ -7446,7 +7446,7 @@ and runtime of the example low.
     L 216.110193 109.012003 
     L 190.357813 109.012003 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_6">
         <path d="M 190.357813 106.340388 
@@ -7454,7 +7454,7 @@ and runtime of the example low.
     L 218.091146 95.653932 
     L 190.357813 95.653932 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_7">
         <path d="M 190.357813 92.982318 
@@ -7462,7 +7462,7 @@ and runtime of the example low.
     L 218.091146 82.295862 
     L 190.357813 82.295862 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_8">
         <path d="M 190.357813 79.624247 
@@ -7470,7 +7470,7 @@ and runtime of the example low.
     L 218.091146 68.937791 
     L 190.357813 68.937791 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_9">
         <path d="M 190.357813 66.266177 
@@ -7478,7 +7478,7 @@ and runtime of the example low.
     L 218.091146 55.579721 
     L 190.357813 55.579721 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_10">
         <path d="M 190.357813 52.908106 
@@ -7486,7 +7486,7 @@ and runtime of the example low.
     L 241.862574 42.22165 
     L 190.357813 42.22165 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_11">
         <path d="M 190.357813 39.550036 
@@ -7494,18 +7494,18 @@ and runtime of the example low.
     L 279.50067 28.86358 
     L 190.357813 28.86358 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="me23ead9346" d="M 0 0 
+           <path id="mfca21a98b5" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#me23ead9346" x="190.357813" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#mfca21a98b5" x="190.357813" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -7515,7 +7515,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#me23ead9346" x="229.97686" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#mfca21a98b5" x="229.97686" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -7525,7 +7525,7 @@ and runtime of the example low.
         <g id="xtick_3">
          <g id="line2d_3">
           <g>
-           <use xlink:href="#me23ead9346" x="269.595908" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#mfca21a98b5" x="269.595908" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -7537,12 +7537,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_4">
           <defs>
-           <path id="mee618b3c3c" d="M 0 0 
+           <path id="m5bd2b170dd" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -7552,7 +7552,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -7562,7 +7562,7 @@ and runtime of the example low.
         <g id="ytick_3">
          <g id="line2d_6">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_6">
@@ -7572,7 +7572,7 @@ and runtime of the example low.
         <g id="ytick_4">
          <g id="line2d_7">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_7">
@@ -7582,7 +7582,7 @@ and runtime of the example low.
         <g id="ytick_5">
          <g id="line2d_8">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_8">
@@ -7592,7 +7592,7 @@ and runtime of the example low.
         <g id="ytick_6">
          <g id="line2d_9">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_9">
@@ -7602,7 +7602,7 @@ and runtime of the example low.
         <g id="ytick_7">
          <g id="line2d_10">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_10">
@@ -7612,7 +7612,7 @@ and runtime of the example low.
         <g id="ytick_8">
          <g id="line2d_11">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_11">
@@ -7622,7 +7622,7 @@ and runtime of the example low.
         <g id="ytick_9">
          <g id="line2d_12">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_12">
@@ -7632,7 +7632,7 @@ and runtime of the example low.
         <g id="ytick_10">
          <g id="line2d_13">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_13">
@@ -7730,7 +7730,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="p66254b2994">
+      <clipPath id="pe8d97d67cf">
        <rect x="190.357813" y="22.318125" width="93.6" height="144"/>
       </clipPath>
      </defs>
@@ -8078,7 +8078,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:12.057703</dc:date>
+        <dc:date>2026-12-03T10:55:01.290923</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -8108,7 +8108,7 @@ and runtime of the example low.
     L 143.151786 149.086214 
     L 71.8375 149.086214 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 71.8375 146.4146 
@@ -8116,7 +8116,7 @@ and runtime of the example low.
     L 143.151786 135.728144 
     L 71.8375 135.728144 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_4">
         <path d="M 71.8375 133.056529 
@@ -8124,7 +8124,7 @@ and runtime of the example low.
     L 143.151786 122.370073 
     L 71.8375 122.370073 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_5">
         <path d="M 71.8375 119.698459 
@@ -8132,7 +8132,7 @@ and runtime of the example low.
     L 143.151786 109.012003 
     L 71.8375 109.012003 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_6">
         <path d="M 71.8375 106.340388 
@@ -8140,7 +8140,7 @@ and runtime of the example low.
     L 143.151786 95.653932 
     L 71.8375 95.653932 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_7">
         <path d="M 71.8375 92.982318 
@@ -8148,7 +8148,7 @@ and runtime of the example low.
     L 143.151786 82.295862 
     L 71.8375 82.295862 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_8">
         <path d="M 71.8375 79.624247 
@@ -8156,7 +8156,7 @@ and runtime of the example low.
     L 143.151786 68.937791 
     L 71.8375 68.937791 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_9">
         <path d="M 71.8375 66.266177 
@@ -8164,7 +8164,7 @@ and runtime of the example low.
     L 143.151786 55.579721 
     L 71.8375 55.579721 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_10">
         <path d="M 71.8375 52.908106 
@@ -8172,7 +8172,7 @@ and runtime of the example low.
     L 160.980357 42.22165 
     L 71.8375 42.22165 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_11">
         <path d="M 71.8375 39.550036 
@@ -8180,18 +8180,18 @@ and runtime of the example low.
     L 160.980357 28.86358 
     L 71.8375 28.86358 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="mdc76d5f077" d="M 0 0 
+           <path id="m36ed36661e" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#mdc76d5f077" x="71.8375" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m36ed36661e" x="71.8375" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -8201,7 +8201,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#mdc76d5f077" x="107.494643" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m36ed36661e" x="107.494643" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -8211,7 +8211,7 @@ and runtime of the example low.
         <g id="xtick_3">
          <g id="line2d_3">
           <g>
-           <use xlink:href="#mdc76d5f077" x="143.151786" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m36ed36661e" x="143.151786" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -8223,12 +8223,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_4">
           <defs>
-           <path id="me25d9a4a15" d="M 0 0 
+           <path id="m0d9694b917" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -8238,7 +8238,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -8248,7 +8248,7 @@ and runtime of the example low.
         <g id="ytick_3">
          <g id="line2d_6">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_6">
@@ -8258,7 +8258,7 @@ and runtime of the example low.
         <g id="ytick_4">
          <g id="line2d_7">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_7">
@@ -8268,7 +8268,7 @@ and runtime of the example low.
         <g id="ytick_5">
          <g id="line2d_8">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_8">
@@ -8278,7 +8278,7 @@ and runtime of the example low.
         <g id="ytick_6">
          <g id="line2d_9">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_9">
@@ -8288,7 +8288,7 @@ and runtime of the example low.
         <g id="ytick_7">
          <g id="line2d_10">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_10">
@@ -8298,7 +8298,7 @@ and runtime of the example low.
         <g id="ytick_8">
          <g id="line2d_11">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_11">
@@ -8308,7 +8308,7 @@ and runtime of the example low.
         <g id="ytick_9">
          <g id="line2d_12">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_12">
@@ -8318,7 +8318,7 @@ and runtime of the example low.
         <g id="ytick_10">
          <g id="line2d_13">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_13">
@@ -8416,7 +8416,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="pc7aeb1f0d0">
+      <clipPath id="p7917d6b132">
        <rect x="71.8375" y="22.318125" width="93.6" height="144"/>
       </clipPath>
      </defs>
@@ -8775,7 +8775,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:12.135320</dc:date>
+        <dc:date>2026-12-03T10:55:01.369673</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -8805,7 +8805,7 @@ and runtime of the example low.
     L 52.923864 76.988018 
     L 39.832955 76.988018 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_3">
         <path d="M 52.923864 79.2 
@@ -8813,7 +8813,7 @@ and runtime of the example low.
     L 66.014773 76.988018 
     L 52.923864 76.988018 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_4">
         <path d="M 66.014773 79.2 
@@ -8821,7 +8821,7 @@ and runtime of the example low.
     L 79.105682 64.269124 
     L 66.014773 64.269124 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_5">
         <path d="M 79.105682 79.2 
@@ -8829,7 +8829,7 @@ and runtime of the example low.
     L 92.196591 67.587097 
     L 79.105682 67.587097 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_6">
         <path d="M 92.196591 79.2 
@@ -8837,7 +8837,7 @@ and runtime of the example low.
     L 105.2875 63.716129 
     L 92.196591 63.716129 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_7">
         <path d="M 105.2875 79.2 
@@ -8845,7 +8845,7 @@ and runtime of the example low.
     L 118.378409 46.573272 
     L 105.2875 46.573272 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_8">
         <path d="M 118.378409 79.2 
@@ -8853,7 +8853,7 @@ and runtime of the example low.
     L 131.469318 43.808295 
     L 118.378409 43.808295 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_9">
         <path d="M 131.469318 79.2 
@@ -8861,7 +8861,7 @@ and runtime of the example low.
     L 144.560227 13.393548 
     L 131.469318 13.393548 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_10">
         <path d="M 144.560227 79.2 
@@ -8869,7 +8869,7 @@ and runtime of the example low.
     L 157.651136 51.55023 
     L 144.560227 51.55023 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_11">
         <path d="M 157.651136 79.2 
@@ -8877,18 +8877,18 @@ and runtime of the example low.
     L 170.742045 10.628571 
     L 157.651136 10.628571 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="m6f7209bc2a" d="M 0 0 
+           <path id="me70713b592" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m6f7209bc2a" x="46.722907" y="79.2" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me70713b592" x="46.722907" y="79.2" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -8898,7 +8898,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#m6f7209bc2a" x="115.622428" y="79.2" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me70713b592" x="115.622428" y="79.2" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -8910,12 +8910,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_3">
           <defs>
-           <path id="m05da55d2a2" d="M 0 0 
+           <path id="ma09626f486" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m05da55d2a2" x="33.2875" y="79.2" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#ma09626f486" x="33.2875" y="79.2" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -8925,7 +8925,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_4">
           <g>
-           <use xlink:href="#m05da55d2a2" x="33.2875" y="51.55023" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#ma09626f486" x="33.2875" y="51.55023" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -8935,7 +8935,7 @@ and runtime of the example low.
         <g id="ytick_3">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#m05da55d2a2" x="33.2875" y="23.900461" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#ma09626f486" x="33.2875" y="23.900461" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -8956,7 +8956,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="p38ed2d0a8b">
+      <clipPath id="p258d3a22fb">
        <rect x="33.2875" y="7.2" width="144" height="72"/>
       </clipPath>
      </defs>
@@ -9694,7 +9694,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:11.235954</dc:date>
+        <dc:date>2026-12-03T10:55:00.594009</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -9724,7 +9724,7 @@ and runtime of the example low.
     L 80.008576 23.054545 
     L 22.828125 23.054545 
     z
-    " clip-path="url(#pc52d2d9b17)" style="fill: #ee854a"/>
+    " clip-path="url(#pcc0d39cadd)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 22.828125 20.145455 
@@ -9732,18 +9732,18 @@ and runtime of the example low.
     L 111.970982 8.509091 
     L 22.828125 8.509091 
     z
-    " clip-path="url(#pc52d2d9b17)" style="fill: #ee854a"/>
+    " clip-path="url(#pcc0d39cadd)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="m7e9fe695aa" d="M 0 0 
+           <path id="m0b80046c7a" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m7e9fe695aa" x="22.828125" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0b80046c7a" x="22.828125" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -9753,7 +9753,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#m7e9fe695aa" x="81.474742" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0b80046c7a" x="81.474742" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -9765,12 +9765,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_3">
           <defs>
-           <path id="m9020107b55" d="M 0 0 
+           <path id="meb8ad3f6dd" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m9020107b55" x="22.828125" y="28.872727" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#meb8ad3f6dd" x="22.828125" y="28.872727" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -9780,7 +9780,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_4">
           <g>
-           <use xlink:href="#m9020107b55" x="22.828125" y="14.327273" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#meb8ad3f6dd" x="22.828125" y="14.327273" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -9827,7 +9827,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="pc52d2d9b17">
+      <clipPath id="pcc0d39cadd">
        <rect x="22.828125" y="7.2" width="93.6" height="28.8"/>
       </clipPath>
      </defs>
@@ -9978,7 +9978,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:11.411629</dc:date>
+        <dc:date>2026-12-03T10:55:00.703473</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -10008,7 +10008,7 @@ and runtime of the example low.
     L 44.657771 149.086214 
     L 36.003125 149.086214 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 36.003125 146.4146 
@@ -10016,7 +10016,7 @@ and runtime of the example low.
     L 45.523236 135.728144 
     L 36.003125 135.728144 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_4">
         <path d="M 36.003125 133.056529 
@@ -10024,7 +10024,7 @@ and runtime of the example low.
     L 50.716024 122.370073 
     L 36.003125 122.370073 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_5">
         <path d="M 36.003125 119.698459 
@@ -10032,7 +10032,7 @@ and runtime of the example low.
     L 52.446953 109.012003 
     L 36.003125 109.012003 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_6">
         <path d="M 36.003125 106.340388 
@@ -10040,7 +10040,7 @@ and runtime of the example low.
     L 58.505205 95.653932 
     L 36.003125 95.653932 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_7">
         <path d="M 36.003125 92.982318 
@@ -10048,7 +10048,7 @@ and runtime of the example low.
     L 68.890781 82.295862 
     L 36.003125 82.295862 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_8">
         <path d="M 36.003125 79.624247 
@@ -10056,7 +10056,7 @@ and runtime of the example low.
     L 85.334609 68.937791 
     L 36.003125 68.937791 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_9">
         <path d="M 36.003125 66.266177 
@@ -10064,7 +10064,7 @@ and runtime of the example low.
     L 97.451114 55.579721 
     L 36.003125 55.579721 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_10">
         <path d="M 36.003125 52.908106 
@@ -10072,7 +10072,7 @@ and runtime of the example low.
     L 106.971225 42.22165 
     L 36.003125 42.22165 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="patch_11">
         <path d="M 36.003125 39.550036 
@@ -10080,18 +10080,18 @@ and runtime of the example low.
     L 125.145982 28.86358 
     L 36.003125 28.86358 
     z
-    " clip-path="url(#p500c3658d6)" style="fill: #ee854a"/>
+    " clip-path="url(#p9c2acf0333)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="m15ef4b0534" d="M 0 0 
+           <path id="me7cd1078d0" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m15ef4b0534" x="36.003125" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me7cd1078d0" x="36.003125" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -10101,7 +10101,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#m15ef4b0534" x="79.276357" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me7cd1078d0" x="79.276357" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -10111,7 +10111,7 @@ and runtime of the example low.
         <g id="xtick_3">
          <g id="line2d_3">
           <g>
-           <use xlink:href="#m15ef4b0534" x="122.549588" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me7cd1078d0" x="122.549588" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -10123,12 +10123,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_4">
           <defs>
-           <path id="m953ae32c5a" d="M 0 0 
+           <path id="me5aa65efa3" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -10138,7 +10138,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -10148,7 +10148,7 @@ and runtime of the example low.
         <g id="ytick_3">
          <g id="line2d_6">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_6">
@@ -10158,7 +10158,7 @@ and runtime of the example low.
         <g id="ytick_4">
          <g id="line2d_7">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_7">
@@ -10168,7 +10168,7 @@ and runtime of the example low.
         <g id="ytick_5">
          <g id="line2d_8">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_8">
@@ -10178,7 +10178,7 @@ and runtime of the example low.
         <g id="ytick_6">
          <g id="line2d_9">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_9">
@@ -10188,7 +10188,7 @@ and runtime of the example low.
         <g id="ytick_7">
          <g id="line2d_10">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_10">
@@ -10198,7 +10198,7 @@ and runtime of the example low.
         <g id="ytick_8">
          <g id="line2d_11">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_11">
@@ -10208,7 +10208,7 @@ and runtime of the example low.
         <g id="ytick_9">
          <g id="line2d_12">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_12">
@@ -10218,7 +10218,7 @@ and runtime of the example low.
         <g id="ytick_10">
          <g id="line2d_13">
           <g>
-           <use xlink:href="#m953ae32c5a" x="36.003125" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me5aa65efa3" x="36.003125" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_13">
@@ -10316,7 +10316,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="p500c3658d6">
+      <clipPath id="p9c2acf0333">
        <rect x="36.003125" y="22.318125" width="93.6" height="144"/>
       </clipPath>
      </defs>
@@ -10651,7 +10651,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:11.576483</dc:date>
+        <dc:date>2026-12-03T10:55:00.836751</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -10681,7 +10681,7 @@ and runtime of the example low.
     L 203.434334 149.086214 
     L 194.779687 149.086214 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 194.779687 146.4146 
@@ -10689,7 +10689,7 @@ and runtime of the example low.
     L 204.299798 135.728144 
     L 194.779687 135.728144 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_4">
         <path d="M 194.779687 133.056529 
@@ -10697,7 +10697,7 @@ and runtime of the example low.
     L 209.492586 122.370073 
     L 194.779687 122.370073 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_5">
         <path d="M 194.779687 119.698459 
@@ -10705,7 +10705,7 @@ and runtime of the example low.
     L 211.223516 109.012003 
     L 194.779687 109.012003 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_6">
         <path d="M 194.779687 106.340388 
@@ -10713,7 +10713,7 @@ and runtime of the example low.
     L 217.281768 95.653932 
     L 194.779687 95.653932 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_7">
         <path d="M 194.779687 92.982318 
@@ -10721,7 +10721,7 @@ and runtime of the example low.
     L 227.667344 82.295862 
     L 194.779687 82.295862 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_8">
         <path d="M 194.779687 79.624247 
@@ -10729,7 +10729,7 @@ and runtime of the example low.
     L 244.111172 68.937791 
     L 194.779687 68.937791 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_9">
         <path d="M 194.779687 66.266177 
@@ -10737,7 +10737,7 @@ and runtime of the example low.
     L 256.227676 55.579721 
     L 194.779687 55.579721 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_10">
         <path d="M 194.779687 52.908106 
@@ -10745,7 +10745,7 @@ and runtime of the example low.
     L 265.747787 42.22165 
     L 194.779687 42.22165 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="patch_11">
         <path d="M 194.779687 39.550036 
@@ -10753,18 +10753,18 @@ and runtime of the example low.
     L 283.922545 28.86358 
     L 194.779687 28.86358 
     z
-    " clip-path="url(#pb6d0bef7d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p5d351304f9)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="m2230c70876" d="M 0 0 
+           <path id="m1ec8ef65aa" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m2230c70876" x="194.779687" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m1ec8ef65aa" x="194.779687" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -10774,7 +10774,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#m2230c70876" x="238.052919" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m1ec8ef65aa" x="238.052919" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -10784,7 +10784,7 @@ and runtime of the example low.
         <g id="xtick_3">
          <g id="line2d_3">
           <g>
-           <use xlink:href="#m2230c70876" x="281.326151" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m1ec8ef65aa" x="281.326151" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -10796,12 +10796,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_4">
           <defs>
-           <path id="m8587b850c4" d="M 0 0 
+           <path id="me9edfa0a07" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -10811,7 +10811,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -10821,7 +10821,7 @@ and runtime of the example low.
         <g id="ytick_3">
          <g id="line2d_6">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_6">
@@ -10831,7 +10831,7 @@ and runtime of the example low.
         <g id="ytick_4">
          <g id="line2d_7">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_7">
@@ -10841,7 +10841,7 @@ and runtime of the example low.
         <g id="ytick_5">
          <g id="line2d_8">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_8">
@@ -10851,7 +10851,7 @@ and runtime of the example low.
         <g id="ytick_6">
          <g id="line2d_9">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_9">
@@ -10861,7 +10861,7 @@ and runtime of the example low.
         <g id="ytick_7">
          <g id="line2d_10">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_10">
@@ -10871,7 +10871,7 @@ and runtime of the example low.
         <g id="ytick_8">
          <g id="line2d_11">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_11">
@@ -10881,7 +10881,7 @@ and runtime of the example low.
         <g id="ytick_9">
          <g id="line2d_12">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_12">
@@ -10891,7 +10891,7 @@ and runtime of the example low.
         <g id="ytick_10">
          <g id="line2d_13">
           <g>
-           <use xlink:href="#m8587b850c4" x="194.779687" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me9edfa0a07" x="194.779687" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_13">
@@ -10989,7 +10989,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="pb6d0bef7d0">
+      <clipPath id="p5d351304f9">
        <rect x="194.779687" y="22.318125" width="93.6" height="144"/>
       </clipPath>
      </defs>
@@ -11332,7 +11332,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:11.729325</dc:date>
+        <dc:date>2026-12-03T10:55:00.978573</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -11362,7 +11362,7 @@ and runtime of the example low.
     L 182.65 149.086214 
     L 158.65 149.086214 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 158.65 146.4146 
@@ -11370,7 +11370,7 @@ and runtime of the example low.
     L 186.078571 135.728144 
     L 158.65 135.728144 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_4">
         <path d="M 158.65 133.056529 
@@ -11378,7 +11378,7 @@ and runtime of the example low.
     L 186.078571 122.370073 
     L 158.65 122.370073 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_5">
         <path d="M 158.65 119.698459 
@@ -11386,7 +11386,7 @@ and runtime of the example low.
     L 189.507143 109.012003 
     L 158.65 109.012003 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_6">
         <path d="M 158.65 106.340388 
@@ -11394,7 +11394,7 @@ and runtime of the example low.
     L 199.792857 95.653932 
     L 158.65 95.653932 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_7">
         <path d="M 158.65 92.982318 
@@ -11402,7 +11402,7 @@ and runtime of the example low.
     L 203.221429 82.295862 
     L 158.65 82.295862 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_8">
         <path d="M 158.65 79.624247 
@@ -11410,7 +11410,7 @@ and runtime of the example low.
     L 203.221429 68.937791 
     L 158.65 68.937791 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_9">
         <path d="M 158.65 66.266177 
@@ -11418,7 +11418,7 @@ and runtime of the example low.
     L 213.507143 55.579721 
     L 158.65 55.579721 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_10">
         <path d="M 158.65 52.908106 
@@ -11426,7 +11426,7 @@ and runtime of the example low.
     L 216.935714 42.22165 
     L 158.65 42.22165 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="patch_11">
         <path d="M 158.65 39.550036 
@@ -11434,18 +11434,18 @@ and runtime of the example low.
     L 247.792857 28.86358 
     L 158.65 28.86358 
     z
-    " clip-path="url(#p959813599a)" style="fill: #ee854a"/>
+    " clip-path="url(#p13ab247fec)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="m321f42fec8" d="M 0 0 
+           <path id="m495b36941f" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m321f42fec8" x="158.65" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m495b36941f" x="158.65" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -11455,7 +11455,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#m321f42fec8" x="192.935714" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m495b36941f" x="192.935714" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -11465,7 +11465,7 @@ and runtime of the example low.
         <g id="xtick_3">
          <g id="line2d_3">
           <g>
-           <use xlink:href="#m321f42fec8" x="227.221429" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m495b36941f" x="227.221429" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -11477,12 +11477,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_4">
           <defs>
-           <path id="m48e9b48c15" d="M 0 0 
+           <path id="maefb25dc78" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -11492,7 +11492,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -11502,7 +11502,7 @@ and runtime of the example low.
         <g id="ytick_3">
          <g id="line2d_6">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_6">
@@ -11512,7 +11512,7 @@ and runtime of the example low.
         <g id="ytick_4">
          <g id="line2d_7">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_7">
@@ -11522,7 +11522,7 @@ and runtime of the example low.
         <g id="ytick_5">
          <g id="line2d_8">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_8">
@@ -11532,7 +11532,7 @@ and runtime of the example low.
         <g id="ytick_6">
          <g id="line2d_9">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_9">
@@ -11542,7 +11542,7 @@ and runtime of the example low.
         <g id="ytick_7">
          <g id="line2d_10">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_10">
@@ -11552,7 +11552,7 @@ and runtime of the example low.
         <g id="ytick_8">
          <g id="line2d_11">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_11">
@@ -11562,7 +11562,7 @@ and runtime of the example low.
         <g id="ytick_9">
          <g id="line2d_12">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_12">
@@ -11572,7 +11572,7 @@ and runtime of the example low.
         <g id="ytick_10">
          <g id="line2d_13">
           <g>
-           <use xlink:href="#m48e9b48c15" x="158.65" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#maefb25dc78" x="158.65" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_13">
@@ -11670,7 +11670,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="p959813599a">
+      <clipPath id="p13ab247fec">
        <rect x="158.65" y="22.318125" width="93.6" height="144"/>
       </clipPath>
      </defs>
@@ -12005,7 +12005,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:11.811238</dc:date>
+        <dc:date>2026-12-03T10:55:01.056015</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -12035,7 +12035,7 @@ and runtime of the example low.
     L 108.401637 23.054545 
     L 98.496875 23.054545 
     z
-    " clip-path="url(#pdbfb312eab)" style="fill: #ee854a"/>
+    " clip-path="url(#p802c97e051)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 98.496875 20.145455 
@@ -12043,18 +12043,18 @@ and runtime of the example low.
     L 187.639732 8.509091 
     L 98.496875 8.509091 
     z
-    " clip-path="url(#pdbfb312eab)" style="fill: #ee854a"/>
+    " clip-path="url(#p802c97e051)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="m927f0aa773" d="M 0 0 
+           <path id="mac362361f6" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m927f0aa773" x="98.496875" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#mac362361f6" x="98.496875" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -12064,7 +12064,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#m927f0aa773" x="138.115923" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#mac362361f6" x="138.115923" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -12074,7 +12074,7 @@ and runtime of the example low.
         <g id="xtick_3">
          <g id="line2d_3">
           <g>
-           <use xlink:href="#m927f0aa773" x="177.73497" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#mac362361f6" x="177.73497" y="36" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -12086,12 +12086,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_4">
           <defs>
-           <path id="m95b5f98eed" d="M 0 0 
+           <path id="m7ebde92e81" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m95b5f98eed" x="98.496875" y="28.872727" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m7ebde92e81" x="98.496875" y="28.872727" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -12101,7 +12101,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#m95b5f98eed" x="98.496875" y="14.327273" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m7ebde92e81" x="98.496875" y="14.327273" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -12148,7 +12148,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="pdbfb312eab">
+      <clipPath id="p802c97e051">
        <rect x="98.496875" y="7.2" width="93.6" height="28.8"/>
       </clipPath>
      </defs>
@@ -12307,7 +12307,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:11.921251</dc:date>
+        <dc:date>2026-12-03T10:55:01.157815</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -12337,7 +12337,7 @@ and runtime of the example low.
     L 208.186384 149.086214 
     L 190.357813 149.086214 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 190.357813 146.4146 
@@ -12345,7 +12345,7 @@ and runtime of the example low.
     L 208.186384 135.728144 
     L 190.357813 135.728144 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_4">
         <path d="M 190.357813 133.056529 
@@ -12353,7 +12353,7 @@ and runtime of the example low.
     L 210.167336 122.370073 
     L 190.357813 122.370073 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_5">
         <path d="M 190.357813 119.698459 
@@ -12361,7 +12361,7 @@ and runtime of the example low.
     L 216.110193 109.012003 
     L 190.357813 109.012003 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_6">
         <path d="M 190.357813 106.340388 
@@ -12369,7 +12369,7 @@ and runtime of the example low.
     L 218.091146 95.653932 
     L 190.357813 95.653932 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_7">
         <path d="M 190.357813 92.982318 
@@ -12377,7 +12377,7 @@ and runtime of the example low.
     L 218.091146 82.295862 
     L 190.357813 82.295862 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_8">
         <path d="M 190.357813 79.624247 
@@ -12385,7 +12385,7 @@ and runtime of the example low.
     L 218.091146 68.937791 
     L 190.357813 68.937791 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_9">
         <path d="M 190.357813 66.266177 
@@ -12393,7 +12393,7 @@ and runtime of the example low.
     L 218.091146 55.579721 
     L 190.357813 55.579721 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_10">
         <path d="M 190.357813 52.908106 
@@ -12401,7 +12401,7 @@ and runtime of the example low.
     L 241.862574 42.22165 
     L 190.357813 42.22165 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="patch_11">
         <path d="M 190.357813 39.550036 
@@ -12409,18 +12409,18 @@ and runtime of the example low.
     L 279.50067 28.86358 
     L 190.357813 28.86358 
     z
-    " clip-path="url(#p66254b2994)" style="fill: #ee854a"/>
+    " clip-path="url(#pe8d97d67cf)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="me23ead9346" d="M 0 0 
+           <path id="mfca21a98b5" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#me23ead9346" x="190.357813" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#mfca21a98b5" x="190.357813" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -12430,7 +12430,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#me23ead9346" x="229.97686" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#mfca21a98b5" x="229.97686" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -12440,7 +12440,7 @@ and runtime of the example low.
         <g id="xtick_3">
          <g id="line2d_3">
           <g>
-           <use xlink:href="#me23ead9346" x="269.595908" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#mfca21a98b5" x="269.595908" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -12452,12 +12452,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_4">
           <defs>
-           <path id="mee618b3c3c" d="M 0 0 
+           <path id="m5bd2b170dd" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -12467,7 +12467,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -12477,7 +12477,7 @@ and runtime of the example low.
         <g id="ytick_3">
          <g id="line2d_6">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_6">
@@ -12487,7 +12487,7 @@ and runtime of the example low.
         <g id="ytick_4">
          <g id="line2d_7">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_7">
@@ -12497,7 +12497,7 @@ and runtime of the example low.
         <g id="ytick_5">
          <g id="line2d_8">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_8">
@@ -12507,7 +12507,7 @@ and runtime of the example low.
         <g id="ytick_6">
          <g id="line2d_9">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_9">
@@ -12517,7 +12517,7 @@ and runtime of the example low.
         <g id="ytick_7">
          <g id="line2d_10">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_10">
@@ -12527,7 +12527,7 @@ and runtime of the example low.
         <g id="ytick_8">
          <g id="line2d_11">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_11">
@@ -12537,7 +12537,7 @@ and runtime of the example low.
         <g id="ytick_9">
          <g id="line2d_12">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_12">
@@ -12547,7 +12547,7 @@ and runtime of the example low.
         <g id="ytick_10">
          <g id="line2d_13">
           <g>
-           <use xlink:href="#mee618b3c3c" x="190.357813" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m5bd2b170dd" x="190.357813" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_13">
@@ -12645,7 +12645,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="p66254b2994">
+      <clipPath id="pe8d97d67cf">
        <rect x="190.357813" y="22.318125" width="93.6" height="144"/>
       </clipPath>
      </defs>
@@ -12988,7 +12988,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:12.057703</dc:date>
+        <dc:date>2026-12-03T10:55:01.290923</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -13018,7 +13018,7 @@ and runtime of the example low.
     L 143.151786 149.086214 
     L 71.8375 149.086214 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_3">
         <path d="M 71.8375 146.4146 
@@ -13026,7 +13026,7 @@ and runtime of the example low.
     L 143.151786 135.728144 
     L 71.8375 135.728144 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_4">
         <path d="M 71.8375 133.056529 
@@ -13034,7 +13034,7 @@ and runtime of the example low.
     L 143.151786 122.370073 
     L 71.8375 122.370073 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_5">
         <path d="M 71.8375 119.698459 
@@ -13042,7 +13042,7 @@ and runtime of the example low.
     L 143.151786 109.012003 
     L 71.8375 109.012003 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_6">
         <path d="M 71.8375 106.340388 
@@ -13050,7 +13050,7 @@ and runtime of the example low.
     L 143.151786 95.653932 
     L 71.8375 95.653932 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_7">
         <path d="M 71.8375 92.982318 
@@ -13058,7 +13058,7 @@ and runtime of the example low.
     L 143.151786 82.295862 
     L 71.8375 82.295862 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_8">
         <path d="M 71.8375 79.624247 
@@ -13066,7 +13066,7 @@ and runtime of the example low.
     L 143.151786 68.937791 
     L 71.8375 68.937791 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_9">
         <path d="M 71.8375 66.266177 
@@ -13074,7 +13074,7 @@ and runtime of the example low.
     L 143.151786 55.579721 
     L 71.8375 55.579721 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_10">
         <path d="M 71.8375 52.908106 
@@ -13082,7 +13082,7 @@ and runtime of the example low.
     L 160.980357 42.22165 
     L 71.8375 42.22165 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="patch_11">
         <path d="M 71.8375 39.550036 
@@ -13090,18 +13090,18 @@ and runtime of the example low.
     L 160.980357 28.86358 
     L 71.8375 28.86358 
     z
-    " clip-path="url(#pc7aeb1f0d0)" style="fill: #ee854a"/>
+    " clip-path="url(#p7917d6b132)" style="fill: #ee854a"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="mdc76d5f077" d="M 0 0 
+           <path id="m36ed36661e" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#mdc76d5f077" x="71.8375" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m36ed36661e" x="71.8375" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -13111,7 +13111,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#mdc76d5f077" x="107.494643" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m36ed36661e" x="107.494643" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -13121,7 +13121,7 @@ and runtime of the example low.
         <g id="xtick_3">
          <g id="line2d_3">
           <g>
-           <use xlink:href="#mdc76d5f077" x="143.151786" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m36ed36661e" x="143.151786" y="166.318125" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -13133,12 +13133,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_4">
           <defs>
-           <path id="me25d9a4a15" d="M 0 0 
+           <path id="m0d9694b917" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="154.429442" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -13148,7 +13148,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="141.071372" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -13158,7 +13158,7 @@ and runtime of the example low.
         <g id="ytick_3">
          <g id="line2d_6">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="127.713301" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_6">
@@ -13168,7 +13168,7 @@ and runtime of the example low.
         <g id="ytick_4">
          <g id="line2d_7">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="114.355231" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_7">
@@ -13178,7 +13178,7 @@ and runtime of the example low.
         <g id="ytick_5">
          <g id="line2d_8">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="100.99716" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_8">
@@ -13188,7 +13188,7 @@ and runtime of the example low.
         <g id="ytick_6">
          <g id="line2d_9">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="87.63909" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_9">
@@ -13198,7 +13198,7 @@ and runtime of the example low.
         <g id="ytick_7">
          <g id="line2d_10">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="74.281019" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_10">
@@ -13208,7 +13208,7 @@ and runtime of the example low.
         <g id="ytick_8">
          <g id="line2d_11">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="60.922949" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_11">
@@ -13218,7 +13218,7 @@ and runtime of the example low.
         <g id="ytick_9">
          <g id="line2d_12">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="47.564878" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_12">
@@ -13228,7 +13228,7 @@ and runtime of the example low.
         <g id="ytick_10">
          <g id="line2d_13">
           <g>
-           <use xlink:href="#me25d9a4a15" x="71.8375" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#m0d9694b917" x="71.8375" y="34.206808" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_13">
@@ -13326,7 +13326,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="pc7aeb1f0d0">
+      <clipPath id="p7917d6b132">
        <rect x="71.8375" y="22.318125" width="93.6" height="144"/>
       </clipPath>
      </defs>
@@ -13680,7 +13680,7 @@ and runtime of the example low.
       <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
        <cc:Work>
         <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-        <dc:date>2026-12-01T11:06:12.135320</dc:date>
+        <dc:date>2026-12-03T10:55:01.369673</dc:date>
         <dc:format>image/svg+xml</dc:format>
         <dc:creator>
          <cc:Agent>
@@ -13710,7 +13710,7 @@ and runtime of the example low.
     L 52.923864 76.988018 
     L 39.832955 76.988018 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_3">
         <path d="M 52.923864 79.2 
@@ -13718,7 +13718,7 @@ and runtime of the example low.
     L 66.014773 76.988018 
     L 52.923864 76.988018 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_4">
         <path d="M 66.014773 79.2 
@@ -13726,7 +13726,7 @@ and runtime of the example low.
     L 79.105682 64.269124 
     L 66.014773 64.269124 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_5">
         <path d="M 79.105682 79.2 
@@ -13734,7 +13734,7 @@ and runtime of the example low.
     L 92.196591 67.587097 
     L 79.105682 67.587097 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_6">
         <path d="M 92.196591 79.2 
@@ -13742,7 +13742,7 @@ and runtime of the example low.
     L 105.2875 63.716129 
     L 92.196591 63.716129 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_7">
         <path d="M 105.2875 79.2 
@@ -13750,7 +13750,7 @@ and runtime of the example low.
     L 118.378409 46.573272 
     L 105.2875 46.573272 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_8">
         <path d="M 118.378409 79.2 
@@ -13758,7 +13758,7 @@ and runtime of the example low.
     L 131.469318 43.808295 
     L 118.378409 43.808295 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_9">
         <path d="M 131.469318 79.2 
@@ -13766,7 +13766,7 @@ and runtime of the example low.
     L 144.560227 13.393548 
     L 131.469318 13.393548 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_10">
         <path d="M 144.560227 79.2 
@@ -13774,7 +13774,7 @@ and runtime of the example low.
     L 157.651136 51.55023 
     L 144.560227 51.55023 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="patch_11">
         <path d="M 157.651136 79.2 
@@ -13782,18 +13782,18 @@ and runtime of the example low.
     L 170.742045 10.628571 
     L 157.651136 10.628571 
     z
-    " clip-path="url(#p38ed2d0a8b)" style="fill: #1f77b4"/>
+    " clip-path="url(#p258d3a22fb)" style="fill: #1f77b4"/>
        </g>
        <g id="matplotlib.axis_1">
         <g id="xtick_1">
          <g id="line2d_1">
           <defs>
-           <path id="m6f7209bc2a" d="M 0 0 
+           <path id="me70713b592" d="M 0 0 
     L 0 3.5 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m6f7209bc2a" x="46.722907" y="79.2" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me70713b592" x="46.722907" y="79.2" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_1">
@@ -13803,7 +13803,7 @@ and runtime of the example low.
         <g id="xtick_2">
          <g id="line2d_2">
           <g>
-           <use xlink:href="#m6f7209bc2a" x="115.622428" y="79.2" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#me70713b592" x="115.622428" y="79.2" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_2">
@@ -13815,12 +13815,12 @@ and runtime of the example low.
         <g id="ytick_1">
          <g id="line2d_3">
           <defs>
-           <path id="m05da55d2a2" d="M 0 0 
+           <path id="ma09626f486" d="M 0 0 
     L -3.5 0 
     " style="stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </defs>
           <g>
-           <use xlink:href="#m05da55d2a2" x="33.2875" y="79.2" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#ma09626f486" x="33.2875" y="79.2" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_3">
@@ -13830,7 +13830,7 @@ and runtime of the example low.
         <g id="ytick_2">
          <g id="line2d_4">
           <g>
-           <use xlink:href="#m05da55d2a2" x="33.2875" y="51.55023" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#ma09626f486" x="33.2875" y="51.55023" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_4">
@@ -13840,7 +13840,7 @@ and runtime of the example low.
         <g id="ytick_3">
          <g id="line2d_5">
           <g>
-           <use xlink:href="#m05da55d2a2" x="33.2875" y="23.900461" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
+           <use xlink:href="#ma09626f486" x="33.2875" y="23.900461" style="fill: var(--color-text-primary); stroke: var(--color-text-primary); stroke-width: 0.8"/>
           </g>
          </g>
          <g id="text_5">
@@ -13861,7 +13861,7 @@ and runtime of the example low.
       </g>
      </g>
      <defs>
-      <clipPath id="p38ed2d0a8b">
+      <clipPath id="p258d3a22fb">
        <rect x="33.2875" y="7.2" width="144" height="72"/>
       </clipPath>
      </defs>
@@ -14215,7 +14215,7 @@ and runtime of the example low.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_0d8f4b76">
+        <skrub-table-report class="report" id="report_2689a7ef">
         </skrub-table-report>
 
         <script type="module">
@@ -15319,7 +15319,7 @@ and runtime of the example low.
         </script>
     </div>
 
-    <div id="report_0d8f4b76-wrapper-fallback">
+    <div id="report_2689a7ef-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -15330,8 +15330,8 @@ and runtime of the example low.
     </div>
 
     <script>
-     document.getElementById("report_0d8f4b76-wrapper").removeAttribute("hidden");
-     document.getElementById("report_0d8f4b76-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_2689a7ef-wrapper").removeAttribute("hidden");
+     document.getElementById("report_2689a7ef-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     <br />
@@ -17140,8 +17140,8 @@ one-line change.
 
  .. code-block:: none
 
-    TabICL  R2 score: 0.761 ± 0.094  (fit + predict time: 5.7 s)
-    HGBT    R2 score: 0.697 ± 0.114  (fit + predict time: 0.6 s)
+    TabICL  R2 score: 0.761 ± 0.094  (fit + predict time: 3.8 s)
+    HGBT    R2 score: 0.697 ± 0.114  (fit + predict time: 0.5 s)
 
 
 
@@ -17202,9 +17202,9 @@ with other models.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 27.489 seconds)
+   **Total running time of the script:** (0 minutes 20.110 seconds)
 
-**Estimated memory usage:**  1282 MB
+**Estimated memory usage:**  1306 MB
 
 
 .. _sphx_glr_download_auto_examples_0120_tabicl.py:

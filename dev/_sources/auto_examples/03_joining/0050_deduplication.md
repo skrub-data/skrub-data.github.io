@@ -198,8 +198,8 @@ carry useful information for our machine learning task.
 Otherwise, we prefer using encoding methods such as [`GapEncoder`](../../reference/generated/skrub.GapEncoderhtml.md#skrub.GapEncoder)
 or [`MinHashEncoder`](../../reference/generated/skrub.MinHashEncoderhtml.md#skrub.MinHashEncoder).
 
-**Total running time of the script:** (0 minutes 6.397 seconds)
+**Total running time of the script:** (0 minutes 6.056 seconds)
 
-**Estimated memory usage:**  535 MB
+**Estimated memory usage:**  521 MB
 
 <a id="sphx-glr-download-auto-examples-03-joining-0050-deduplication-py"></a>

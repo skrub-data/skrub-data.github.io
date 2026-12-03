@@ -627,18 +627,26 @@
 <li><p>Alternatively, you can <a class="reference external" href="https://github.com/skrub-data/skrub/discussions">start a discussion on GitHub</a>.</p></li>
 </ul>
 </section>
-<section id="what-to-know-before-you-begin">
-<h2>What to know before you begin<a class="headerlink" href="#what-to-know-before-you-begin" title="Link to this heading">#</a></h2>
-<p>To understand the purpose and goals behind skrub, please read our
-<a class="reference external" href="https://skrub-data.org/stable/vision.html">vision statement</a>.</p>
-<p>If you’re interested in the research behind skrub,
-we encourage you to explore these papers:</p>
+<section id="policy-about-ai-usage-in-contributions">
+<h2>Policy about AI usage in contributions<a class="headerlink" href="#policy-about-ai-usage-in-contributions" title="Link to this heading">#</a></h2>
+<p>AI agents made writing code and finding bugs cheaper and faster.
+However, reviewing and triaging issues is still a
+very time consuming process for the maintainers. As we want to ensure high code quality and maximize
+maintainability, PRs and issues are reviewed by a <strong>human</strong> maintainer.</p>
+<p>To avoid overwhelming the maintainers, we enforce the following policy on AI usage:</p>
 <ul class="simple">
-<li><p><a class="reference external" href="https://hal.inria.fr/hal-01806175">Similarity Encoding for Learning with Dirty
-Categorical Variables</a></p></li>
-<li><p><a class="reference external" href="https://hal.inria.fr/hal-02171256v4">Encoding High-Cardinality String Categorical
-Variables</a>.</p></li>
+<li><p>It is completely fine to use AI agents to generate code, but the
+contributor must be driving their agent and fully understand and be able to defend
+all the design decisions and implementation details.</p></li>
+<li><p>Opening an issue claiming that a fix is available does not mean that the issue will be
+assigned to the author, nor that the issue will be taken up in the short term.</p></li>
+<li><p>skrub maintainers reserve full discretion over which issues can be taken up, and
+decide the priority of issues. If an issue is deemed to be “low priority”, it may
+sit without feedback from the maintainers for a long time.</p></li>
+<li><p>PRs that are opened without prior agreement with the maintainers will be closed.</p></li>
 </ul>
+<p>The intent of enforcing these rules is to lower the burden on the maintainers
+and ensure that skrub maintains a high level of code quality.</p>
 </section>
 <section id="how-can-i-contribute">
 <h2>How can I contribute?<a class="headerlink" href="#how-can-i-contribute" title="Link to this heading">#</a></h2>
@@ -667,17 +675,21 @@ closed without a fix.</p></li>
 </ol>
 <section id="how-to-submit-a-bug-report">
 <h4>How to submit a bug report?<a class="headerlink" href="#how-to-submit-a-bug-report" title="Link to this heading">#</a></h4>
-<p>To help us resolve the issue quickly, please include:</p>
+<p>To help us assess the priority the issue quickly, please include:</p>
 <ul class="simple">
 <li><p>A <strong>clear and descriptive title</strong>.</p></li>
 <li><p>A <strong>summary of the expected result</strong>.</p></li>
-<li><p>Any <strong>additional details</strong> where the bug might occur or doesn’t occur unexpectedly.</p></li>
+<li><p>Any <strong>additional details</strong> where the bug might occur or doesn’t occur unexpectedly, including
+<strong>how you encountered the bug while using skrub</strong>.</p></li>
 <li><p>A <strong>code snippet</strong> that reproduces the issue, if applicable.</p></li>
 <li><p><strong>Version information</strong> for Python, skrub, and relevant dependencies (e.g., scikit-learn, numpy, pandas).</p></li>
 </ul>
+<p>We prioritize issues that are accompanied by actual skrub use cases over issues
+without a practical example: our goal is to provide value to users
+who actually rely on skrub in their own project.</p>
 </section>
-<section id="how-to-write-an-example">
-<h4>How to write an example?<a class="headerlink" href="#how-to-write-an-example" title="Link to this heading">#</a></h4>
+<section id="how-to-write-an-example-in-the-gallery">
+<h4>How to write an example in the gallery?<a class="headerlink" href="#how-to-write-an-example-in-the-gallery" title="Link to this heading">#</a></h4>
 <p>We highly encourage contributors to add examples to the documentation
 when they add new features, or if they have a use case that is not yet covered
 in the documentation.</p>
@@ -735,12 +747,13 @@ feature your package in the official repository.</p>
 <p>Before writing any code, make sure you have discussed your plans with the maintainers.
 You can do this by opening a new issue to discuss a specific improvement (as
 described above), or by commenting on an existing issue to express your interest in working on it.</p>
-<p>Be sure to get approval from the maintainers before you start coding, and especially
+<p>Be sure to <strong>get approval from the maintainers</strong> before you start coding, and especially
 before opening any new pull requests (PRs). This helps prevent issues such as multiple
 people working on the same problem independently, or working on an issue that is
-not clearly defined. Without prior discussion, your PR may be closed for being out
+not clearly defined. Without prior discussion, <strong>your PR will be closed</strong> for being out
 of scope or unrelated to the problem at hand.</p>
-<p>Every PR should link to the issue it addresses.</p>
+<p>Every PR should link to the issue it addresses by writing <code class="docutils literal notranslate"><span class="pre">Fixes</span> <span class="pre">#ISSUE_NUMBER</span></code>
+in the body of the PR.</p>
 </section>
 <section id="setting-up-the-environment">
 <h4>Setting up the environment<a class="headerlink" href="#setting-up-the-environment" title="Link to this heading">#</a></h4>
@@ -1183,11 +1196,11 @@ merging the PR.</p>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#have-a-question">Have a question?</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-to-know-before-you-begin">What to know before you begin</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#policy-about-ai-usage-in-contributions">Policy about AI usage in contributions</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-can-i-contribute">How can I contribute?</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#reporting-bugs">Reporting bugs</a><ul class="nav section-nav flex-column">
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#how-to-submit-a-bug-report">How to submit a bug report?</a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#how-to-write-an-example">How to write an example?</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#how-to-write-an-example-in-the-gallery">How to write an example in the gallery?</a></li>
 </ul>
 </li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#suggesting-enhancements">Suggesting enhancements</a><ul class="nav section-nav flex-column">
