@@ -17,7 +17,7 @@ built by executing the code and generating additional content from it.
 The name of the file should start with a number, followed by an underscore,
 and then a short description of the example. The number is used to order the examples
 in the documentation. For instance, if your example is about using the
-[`TableVectorizer`](reference/generated/skrub.TableVectorizerhtml.md#skrub.TableVectorizer) class, you might want to name the file `01_table_vectorizer.py`.
+[`TableVectorizer`](reference/generated/skrub.TableVectorizer.md#skrub.TableVectorizer) class, you might want to name the file `01_table_vectorizer.py`.
 
 Note that the `examples/` folder is covered by `pre-commit` hooks, which run
 various checks on your code when you try to commit. These checks may block you from
@@ -109,7 +109,7 @@ information on running interactive Python scripts. For example, VSCode documenta
 is available [here](https://code.visualstudio.com/docs/python/jupyter-support-py).
 
 Once you are happy with your example, you can submit a pull request to the repository,
-following the instructions in the [contributing guide](CONTRIBUTINGhtml.md#contributing).
+following the instructions in the [contributing guide](CONTRIBUTING.md#contributing).
 
 ## Adding cross-references
 
@@ -117,7 +117,7 @@ Adding cross-references to the documentation helps users find more information
 about the concepts and functions used in your example. This step is optional, and
 you may ask the maintainers for help on which cross-references to add. Good
 cross-references include relevant user guide sections, the documentation of the
-objects used in the example (like the [`TableVectorizer`](reference/generated/skrub.TableVectorizerhtml.md#skrub.TableVectorizer)), or other examples.
+objects used in the example (like the [`TableVectorizer`](reference/generated/skrub.TableVectorizer.md#skrub.TableVectorizer)), or other examples.
 
 You can add cross-references in the docstring and comments of your example in several ways:
 
@@ -129,9 +129,9 @@ You can add cross-references in the docstring and comments of your example in se
 - You can also add references to other sections of the documentation using the
   `:ref:`label`` directive, where `label` is the label of the section you want to reference.
 
-For example, if your example uses the [`TableVectorizer`](reference/generated/skrub.TableVectorizerhtml.md#skrub.TableVectorizer) class multiple times, define
+For example, if your example uses the [`TableVectorizer`](reference/generated/skrub.TableVectorizer.md#skrub.TableVectorizer) class multiple times, define
 a replacement at the top of the docstring. You may also want to add a reference
-to the user guide section about the [`TableVectorizer`](reference/generated/skrub.TableVectorizerhtml.md#skrub.TableVectorizer) class. This can be done as follows:
+to the user guide section about the [`TableVectorizer`](reference/generated/skrub.TableVectorizer.md#skrub.TableVectorizer) class. This can be done as follows:
 
 ```python
 """
@@ -215,7 +215,7 @@ To link to your example from other documentation pages, use:
 ## Merging your example
 
 Finally, if everything looks good, commit your changes and submit a pull request
-to the repository. For more information, see the [contributing guide](CONTRIBUTINGhtml.md#contributing).
+to the repository. For more information, see the [contributing guide](CONTRIBUTING.md#contributing).
 
 Your PR will be reviewed by the maintainers, who may suggest changes or improvements.
 Once approved, it will be merged into the main branch, and your example will

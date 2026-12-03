@@ -37,7 +37,7 @@ by raising a `RejectColumn` exception.
 #### NOTE
 A note on using single column transformations
 
-`GapEncoder` is a type of [single column transformation](../../guides/column_operations/advanced_columnwise_operationshtml.md#single-column-transformer) . Unlike most scikit-learn estimators, its `fit`, `transform` and `fit_transform` methods expect a single column (e.g. Series) not a full dataframe. To apply this transformer to one or more columns in a dataframe, use it in a [`ApplyToCols`](skrub.ApplyToColshtml.md#skrub.ApplyToCols) or a [`TableVectorizer`](skrub.TableVectorizerhtml.md#skrub.TableVectorizer).
+`GapEncoder` is a type of [single column transformation](../../guides/column_operations/advanced_columnwise_operations.md#single-column-transformer) . Unlike most scikit-learn estimators, its `fit`, `transform` and `fit_transform` methods expect a single column (e.g. Series) not a full dataframe. To apply this transformer to one or more columns in a dataframe, use it in a [`ApplyToCols`](skrub.ApplyToCols.md#skrub.ApplyToCols) or a [`TableVectorizer`](skrub.TableVectorizer.md#skrub.TableVectorizer).
 
 To apply to all columns:
 
@@ -137,19 +137,19 @@ ApplyToCols(GapEncoder(), cols=['col_name_1', 'col_name_2'])
   : Column names of the data the Gap was fitted on.
 
 #### SEE ALSO
-[`MinHashEncoder`](skrub.MinHashEncoderhtml.md#skrub.MinHashEncoder)
+[`MinHashEncoder`](skrub.MinHashEncoder.md#skrub.MinHashEncoder)
 : Encode string columns as a numeric array with the minhash method.
 
-[`SimilarityEncoder`](skrub.SimilarityEncoderhtml.md#skrub.SimilarityEncoder)
+[`SimilarityEncoder`](skrub.SimilarityEncoder.md#skrub.SimilarityEncoder)
 : Encode string columns as a numeric array with n-gram string similarity.
 
-[`LLMEncoder`](skrub.LLMEncoderhtml.md#skrub.LLMEncoder)
+[`LLMEncoder`](skrub.LLMEncoder.md#skrub.LLMEncoder)
 : Encode string columns with a pretrained language model.
 
-[`StringEncoder`](skrub.StringEncoderhtml.md#skrub.StringEncoder)
+[`StringEncoder`](skrub.StringEncoder.md#skrub.StringEncoder)
 : Fast n-gram encoding of string columns.
 
-[`deduplicate`](skrub.deduplicatehtml.md#skrub.deduplicate)
+[`deduplicate`](skrub.deduplicate.md#skrub.deduplicate)
 : Deduplicate data by hierarchically clustering similar strings.
 
 ### References

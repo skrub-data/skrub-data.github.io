@@ -163,13 +163,13 @@ it 'style' --> <script>
 
 </style>
 
-* [Encoding string and text columns as numeric features](modules/column_level_featurizing/feature_engineering_categoricalhtml.md)
-  * [Choosing the right encoder for the job](modules/column_level_featurizing/feature_engineering_categoricalhtml.md#choosing-the-right-encoder-for-the-job)
-* [Handling datetimes: parsing from strings and encoding as numbers](modules/column_level_featurizing/feature_engineering_datetimeshtml.md)
-  * [Parsing Datetime Strings with `ToDatetime`](modules/column_level_featurizing/feature_engineering_datetimeshtml.md#parsing-datetime-strings-with-todatetime)
-    * [Dealing with Time zones](modules/column_level_featurizing/feature_engineering_datetimeshtml.md#dealing-with-time-zones)
-    * [Caveats when dealing with month first/day first conventions](modules/column_level_featurizing/feature_engineering_datetimeshtml.md#caveats-when-dealing-with-month-first-day-first-conventions)
-  * [Encoding and Feature Engineering with `DatetimeEncoder`](modules/column_level_featurizing/feature_engineering_datetimeshtml.md#encoding-and-feature-engineering-with-datetimeencoder)
-* [Parsing and scaling numeric features](modules/column_level_featurizing/feature_engineering_numericalhtml.md)
-  * [Converting heterogeneous numeric values to uniform float32](modules/column_level_featurizing/feature_engineering_numericalhtml.md#converting-heterogeneous-numeric-values-to-uniform-float32)
-  * [Robust scaling of numeric features using `SquashingScaler`](modules/column_level_featurizing/feature_engineering_numericalhtml.md#robust-scaling-of-numeric-features-using-squashingscaler)
+* [Encoding string and text columns as numeric features](modules/column_level_featurizing/feature_engineering_categorical.md)
+  * [Choosing the right encoder for the job](modules/column_level_featurizing/feature_engineering_categorical.md#choosing-the-right-encoder-for-the-job)
+* [Handling datetimes: parsing from strings and encoding as numbers](modules/column_level_featurizing/feature_engineering_datetimes.md)
+  * [Parsing Datetime Strings with `ToDatetime`](modules/column_level_featurizing/feature_engineering_datetimes.md#parsing-datetime-strings-with-todatetime)
+    * [Dealing with Time zones](modules/column_level_featurizing/feature_engineering_datetimes.md#dealing-with-time-zones)
+    * [Caveats when dealing with month first/day first conventions](modules/column_level_featurizing/feature_engineering_datetimes.md#caveats-when-dealing-with-month-first-day-first-conventions)
+  * [Encoding and Feature Engineering with `DatetimeEncoder`](modules/column_level_featurizing/feature_engineering_datetimes.md#encoding-and-feature-engineering-with-datetimeencoder)
+* [Parsing and scaling numeric features](modules/column_level_featurizing/feature_engineering_numerical.md)
+  * [Converting heterogeneous numeric values to uniform float32](modules/column_level_featurizing/feature_engineering_numerical.md#converting-heterogeneous-numeric-values-to-uniform-float32)
+  * [Robust scaling of numeric features using `SquashingScaler`](modules/column_level_featurizing/feature_engineering_numerical.md#robust-scaling-of-numeric-features-using-squashingscaler)

@@ -17,7 +17,7 @@ extracting numerical features, and fitting a classifier or regressor.
 **Storing state**  Each of those operations may need to be fitted: to learn some
 information from training data and reuse it to apply consistent transformations
 to new data. This is the case for transformers like the
-[`StandardScaler`](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html#sklearn.preprocessing.StandardScaler) and [`TableVectorizer`](reference/generated/skrub.TableVectorizerhtml.md#skrub.TableVectorizer) and
+[`StandardScaler`](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html#sklearn.preprocessing.StandardScaler) and [`TableVectorizer`](reference/generated/skrub.TableVectorizer.md#skrub.TableVectorizer) and
 estimators like [`RandomForestClassifier`](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html#sklearn.ensemble.RandomForestClassifier).
 
 **Tuning**  Moreover, each processing step may involve decisions that need to be
@@ -57,55 +57,55 @@ such as interactive previews and integration with Optuna.
 This tutorial walks through the main components of the DataOps on a simple
 example:
 
-* [Quick overview of DataOps](auto_tutorials/1111_data_ops_quick_tourhtml.md)
+* [Quick overview of DataOps](auto_tutorials/1111_data_ops_quick_tour.md)
 
 ## DataOps basic concepts
 
-* [Basics of DataOps: the DataOps plan, variables, and learners](modules/data_ops/basics/what_are_data_opshtml.md)
-* [Building a simple DataOps plan](modules/data_ops/basics/building_data_ops_planhtml.md)
-* [Using previews for easier development and debugging](modules/data_ops/basics/using_previewshtml.md)
-  * [Defining a default value for a variable](modules/data_ops/basics/using_previewshtml.md#defining-a-default-value-for-a-variable)
-  * [Disabling previews and eager checks](modules/data_ops/basics/using_previewshtml.md#disabling-previews-and-eager-checks)
-* [DataOps allow direct access to methods of the underlying data](modules/data_ops/basics/direct_access_methodshtml.md)
-* [Control flow in DataOps: eager and deferred evaluation](modules/data_ops/basics/control_flowhtml.md)
-  * [Unpacking multiple outputs from deferred functions](modules/data_ops/basics/control_flowhtml.md#unpacking-multiple-outputs-from-deferred-functions)
-* [How do skrub DataOps differ from the alternatives?](modules/data_ops/basics/data_ops_vs_alternativeshtml.md)
-  * [Skrub DataOps and scikit-learn `sklearn.pipeline.Pipeline`](modules/data_ops/basics/data_ops_vs_alternativeshtml.md#skrub-dataops-and-scikit-learn-sklearn-pipeline-pipeline)
-  * [Skrub DataOps and orchestrators like Apache Airflow](modules/data_ops/basics/data_ops_vs_alternativeshtml.md#skrub-dataops-and-orchestrators-like-apache-airflow)
-  * [Skrub DataOps and other skrub objects, like `tabular_pipeline()`](modules/data_ops/basics/data_ops_vs_alternativeshtml.md#skrub-dataops-and-other-skrub-objects-like-tabular-pipeline)
-  * [Can I use library “x” with skrub DataOps?](modules/data_ops/basics/data_ops_vs_alternativeshtml.md#can-i-use-library-x-with-skrub-dataops)
+* [Basics of DataOps: the DataOps plan, variables, and learners](modules/data_ops/basics/what_are_data_ops.md)
+* [Building a simple DataOps plan](modules/data_ops/basics/building_data_ops_plan.md)
+* [Using previews for easier development and debugging](modules/data_ops/basics/using_previews.md)
+  * [Defining a default value for a variable](modules/data_ops/basics/using_previews.md#defining-a-default-value-for-a-variable)
+  * [Disabling previews and eager checks](modules/data_ops/basics/using_previews.md#disabling-previews-and-eager-checks)
+* [DataOps allow direct access to methods of the underlying data](modules/data_ops/basics/direct_access_methods.md)
+* [Control flow in DataOps: eager and deferred evaluation](modules/data_ops/basics/control_flow.md)
+  * [Unpacking multiple outputs from deferred functions](modules/data_ops/basics/control_flow.md#unpacking-multiple-outputs-from-deferred-functions)
+* [How do skrub DataOps differ from the alternatives?](modules/data_ops/basics/data_ops_vs_alternatives.md)
+  * [Skrub DataOps and scikit-learn `sklearn.pipeline.Pipeline`](modules/data_ops/basics/data_ops_vs_alternatives.md#skrub-dataops-and-scikit-learn-sklearn-pipeline-pipeline)
+  * [Skrub DataOps and orchestrators like Apache Airflow](modules/data_ops/basics/data_ops_vs_alternatives.md#skrub-dataops-and-orchestrators-like-apache-airflow)
+  * [Skrub DataOps and other skrub objects, like `tabular_pipeline()`](modules/data_ops/basics/data_ops_vs_alternatives.md#skrub-dataops-and-other-skrub-objects-like-tabular-pipeline)
+  * [Can I use library “x” with skrub DataOps?](modules/data_ops/basics/data_ops_vs_alternatives.md#can-i-use-library-x-with-skrub-dataops)
 
 ## Building a complex pipeline with the skrub DataOps
 
-* [Applying machine-learning estimators](modules/data_ops/ml_pipeline/applying_ml_estimatorshtml.md)
-* [Applying different transformers using skrub selectors and DataOps](modules/data_ops/ml_pipeline/applying_different_transformershtml.md)
-* [Documenting the DataOps plan with node names and descriptions](modules/data_ops/ml_pipeline/documenting_data_ops_planhtml.md)
-* [Evaluating and debugging the DataOps plan with `.skb.report()`](modules/data_ops/ml_pipeline/evaluating_debugging_data_opshtml.md)
-* [Using only a part of a DataOps plan](modules/data_ops/ml_pipeline/using_part_of_data_ops_planhtml.md)
-* [Caching for faster recomputation](modules/data_ops/ml_pipeline/cachinghtml.md)
-  * [Forbidding caching for specific nodes](modules/data_ops/ml_pipeline/cachinghtml.md#forbidding-caching-for-specific-nodes)
-  * [Limiting the cache directory size](modules/data_ops/ml_pipeline/cachinghtml.md#limiting-the-cache-directory-size)
-  * [The cache can be stale](modules/data_ops/ml_pipeline/cachinghtml.md#the-cache-can-be-stale)
-* [Subsampling data for easier development and debugging](modules/data_ops/ml_pipeline/subsampling_datahtml.md)
+* [Applying machine-learning estimators](modules/data_ops/ml_pipeline/applying_ml_estimators.md)
+* [Applying different transformers using skrub selectors and DataOps](modules/data_ops/ml_pipeline/applying_different_transformers.md)
+* [Documenting the DataOps plan with node names and descriptions](modules/data_ops/ml_pipeline/documenting_data_ops_plan.md)
+* [Evaluating and debugging the DataOps plan with `.skb.report()`](modules/data_ops/ml_pipeline/evaluating_debugging_data_ops.md)
+* [Using only a part of a DataOps plan](modules/data_ops/ml_pipeline/using_part_of_data_ops_plan.md)
+* [Caching for faster recomputation](modules/data_ops/ml_pipeline/caching.md)
+  * [Forbidding caching for specific nodes](modules/data_ops/ml_pipeline/caching.md#forbidding-caching-for-specific-nodes)
+  * [Limiting the cache directory size](modules/data_ops/ml_pipeline/caching.md#limiting-the-cache-directory-size)
+  * [The cache can be stale](modules/data_ops/ml_pipeline/caching.md#the-cache-can-be-stale)
+* [Subsampling data for easier development and debugging](modules/data_ops/ml_pipeline/subsampling_data.md)
 
 ## Tuning and validating skrub DataOps plans
 
-* [Tuning and validating skrub DataOps plans](modules/data_ops/validation/tuning_validating_data_opshtml.md)
-* [Improving the confidence in our score through cross-validation](modules/data_ops/validation/tuning_validating_data_opshtml.md#improving-the-confidence-in-our-score-through-cross-validation)
-* [Splitting the data in train and test sets](modules/data_ops/validation/tuning_validating_data_opshtml.md#splitting-the-data-in-train-and-test-sets)
-* [Passing additional arguments to the splitter](modules/data_ops/validation/tuning_validating_data_opshtml.md#passing-additional-arguments-to-the-splitter)
-* [Passing additional arguments to the scorer](modules/data_ops/validation/tuning_validating_data_opshtml.md#passing-additional-arguments-to-the-scorer)
-* [Avoiding computing predictions multiple times](modules/data_ops/validation/tuning_validating_data_opshtml.md#avoiding-computing-predictions-multiple-times)
-* [Using the skrub `choose_*` functions to tune hyperparameters](modules/data_ops/validation/hyperparameter_tuninghtml.md)
-* [Feature selection with skrub `SelectCols` and `DropCols`](modules/data_ops/validation/hyperparameter_tuninghtml.md#feature-selection-with-skrub-selectcols-and-dropcols)
-* [Validating hyperparameter search with nested cross-validation](modules/data_ops/validation/nested_cross_validationhtml.md)
-* [Going beyond estimator hyperparameters: nesting choices and choosing pipelines](modules/data_ops/validation/nesting_choices_choosing_pipelineshtml.md)
-* [Linking choices depending on other choices](modules/data_ops/validation/nesting_choices_choosing_pipelineshtml.md#linking-choices-depending-on-other-choices)
-* [Exporting the DataOps plan as a learner and reusing it](modules/data_ops/validation/exporting_data_opshtml.md)
-  * [Using a learner as a standard scikit-learn estimator](modules/data_ops/validation/exporting_data_opshtml.md#using-a-learner-as-a-standard-scikit-learn-estimator)
-* [Tuning DataOps with Optuna](modules/data_ops/validation/tuning_with_optunahtml.md)
-  * [Using Optuna as a backend for randomized search](modules/data_ops/validation/tuning_with_optunahtml.md#using-optuna-as-a-backend-for-randomized-search)
-  * [Setting a storage for the Optuna study](modules/data_ops/validation/tuning_with_optunahtml.md#setting-a-storage-for-the-optuna-study)
-  * [Using Optuna directly](modules/data_ops/validation/tuning_with_optunahtml.md#using-optuna-directly)
-  * [Parallelism](modules/data_ops/validation/tuning_with_optunahtml.md#parallelism)
-  * [Using the Optuna dashboard](modules/data_ops/validation/tuning_with_optunahtml.md#using-the-optuna-dashboard)
+* [Tuning and validating skrub DataOps plans](modules/data_ops/validation/tuning_validating_data_ops.md)
+* [Improving the confidence in our score through cross-validation](modules/data_ops/validation/tuning_validating_data_ops.md#improving-the-confidence-in-our-score-through-cross-validation)
+* [Splitting the data in train and test sets](modules/data_ops/validation/tuning_validating_data_ops.md#splitting-the-data-in-train-and-test-sets)
+* [Passing additional arguments to the splitter](modules/data_ops/validation/tuning_validating_data_ops.md#passing-additional-arguments-to-the-splitter)
+* [Passing additional arguments to the scorer](modules/data_ops/validation/tuning_validating_data_ops.md#passing-additional-arguments-to-the-scorer)
+* [Avoiding computing predictions multiple times](modules/data_ops/validation/tuning_validating_data_ops.md#avoiding-computing-predictions-multiple-times)
+* [Using the skrub `choose_*` functions to tune hyperparameters](modules/data_ops/validation/hyperparameter_tuning.md)
+* [Feature selection with skrub `SelectCols` and `DropCols`](modules/data_ops/validation/hyperparameter_tuning.md#feature-selection-with-skrub-selectcols-and-dropcols)
+* [Validating hyperparameter search with nested cross-validation](modules/data_ops/validation/nested_cross_validation.md)
+* [Going beyond estimator hyperparameters: nesting choices and choosing pipelines](modules/data_ops/validation/nesting_choices_choosing_pipelines.md)
+* [Linking choices depending on other choices](modules/data_ops/validation/nesting_choices_choosing_pipelines.md#linking-choices-depending-on-other-choices)
+* [Exporting the DataOps plan as a learner and reusing it](modules/data_ops/validation/exporting_data_ops.md)
+  * [Using a learner as a standard scikit-learn estimator](modules/data_ops/validation/exporting_data_ops.md#using-a-learner-as-a-standard-scikit-learn-estimator)
+* [Tuning DataOps with Optuna](modules/data_ops/validation/tuning_with_optuna.md)
+  * [Using Optuna as a backend for randomized search](modules/data_ops/validation/tuning_with_optuna.md#using-optuna-as-a-backend-for-randomized-search)
+  * [Setting a storage for the Optuna study](modules/data_ops/validation/tuning_with_optuna.md#setting-a-storage-for-the-optuna-study)
+  * [Using Optuna directly](modules/data_ops/validation/tuning_with_optuna.md#using-optuna-directly)
+  * [Parallelism](modules/data_ops/validation/tuning_with_optuna.md#parallelism)
+  * [Using the Optuna dashboard](modules/data_ops/validation/tuning_with_optuna.md#using-the-optuna-dashboard)

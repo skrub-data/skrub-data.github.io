@@ -10,7 +10,7 @@ than a threshold, or if they contain one unique value.
 #### NOTE
 A note on using single column transformations
 
-`DropUninformative` is a type of [single column transformation](../../guides/column_operations/advanced_columnwise_operationshtml.md#single-column-transformer) . Unlike most scikit-learn estimators, its `fit`, `transform` and `fit_transform` methods expect a single column (e.g. Series) not a full dataframe. To apply this transformer to one or more columns in a dataframe, use it in a [`ApplyToCols`](skrub.ApplyToColshtml.md#skrub.ApplyToCols) or a [`TableVectorizer`](skrub.TableVectorizerhtml.md#skrub.TableVectorizer).
+`DropUninformative` is a type of [single column transformation](../../guides/column_operations/advanced_columnwise_operations.md#single-column-transformer) . Unlike most scikit-learn estimators, its `fit`, `transform` and `fit_transform` methods expect a single column (e.g. Series) not a full dataframe. To apply this transformer to one or more columns in a dataframe, use it in a [`ApplyToCols`](skrub.ApplyToCols.md#skrub.ApplyToCols) or a [`TableVectorizer`](skrub.TableVectorizer.md#skrub.TableVectorizer).
 
 To apply to all columns:
 
@@ -37,13 +37,13 @@ ApplyToCols(DropUninformative(), cols=['col_name_1', 'col_name_2'])
   : Whether the column was found to be uninformative and should be dropped.
 
 #### SEE ALSO
-[`Cleaner`](skrub.Cleanerhtml.md#skrub.Cleaner)
+[`Cleaner`](skrub.Cleaner.md#skrub.Cleaner)
 : A full-frame transformer (as opposed to single column) that can drop columns with missing values.
 
-[`DropCols`](skrub.DropColshtml.md#skrub.DropCols)
+[`DropCols`](skrub.DropCols.md#skrub.DropCols)
 : Dropping cols by name, dtypes, or general skrub selectors.
 
-[`DropSimilar`](skrub.DropSimilarhtml.md#skrub.DropSimilar)
+[`DropSimilar`](skrub.DropSimilar.md#skrub.DropSimilar)
 : Drops columns too closely correlated to the dataframe’s other columns.
 
 ### Notes

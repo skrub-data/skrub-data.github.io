@@ -73,7 +73,7 @@ We highly encourage contributors to add examples to the documentation
 when they add new features, or if they have a use case that is not yet covered
 in the documentation.
 
-You can find a guide on how to write examples in the [example guide](tutorial_examplehtml.md#tutorial-write-example).
+You can find a guide on how to write examples in the [example guide](tutorial_example.md#tutorial-write-example).
 
 ### Suggesting enhancements
 
@@ -371,7 +371,7 @@ stage the changes made by `pre-commit` and commit again.
 <!-- Inspired by: https://github.com/scikit-learn/scikit-learn/blob/main/doc/developers/contributing.rst -->
 
 First, make sure you have properly installed the development version of skrub.
-You can follow the [Install](installhtml.md#installation-instructions) > “From source” section, if needed.
+You can follow the [Install](install.md#installation-instructions) > “From source” section, if needed.
 
 To build the documentation, you need to be in the `doc` folder:
 
@@ -468,7 +468,7 @@ described above.
 reference**, hence when adding a public function or class, a new entry must be
 added, as detailed just above.
 
-To add a new entry to the [API reference documentation](reference/indexhtml.md#api-ref) or change its
+To add a new entry to the [API reference documentation](reference/index.md#api-ref) or change its
 content, head to `doc/api_reference.py`. This data is then used by `doc/conf.py`
 to render templates located at `doc/reference/*.rst.template`.
 

@@ -10,12 +10,12 @@ that follows the scikit-learn API, making it usable within a scikit-learn pipeli
 #### WARNING
 To use this class, you need to install the optional `transformers`
 dependencies for skrub. See the “deep learning dependencies” section
-in the [Install](../../installhtml.md#installation-instructions) guide for more details.
+in the [Install](../../install.md#installation-instructions) guide for more details.
 
 #### NOTE
 A note on using single column transformations
 
-`LLMEncoder` is a type of [single column transformation](../../guides/column_operations/advanced_columnwise_operationshtml.md#single-column-transformer) . Unlike most scikit-learn estimators, its `fit`, `transform` and `fit_transform` methods expect a single column (e.g. Series) not a full dataframe. To apply this transformer to one or more columns in a dataframe, use it in a [`ApplyToCols`](skrub.ApplyToColshtml.md#skrub.ApplyToCols) or a [`TableVectorizer`](skrub.TableVectorizerhtml.md#skrub.TableVectorizer).
+`LLMEncoder` is a type of [single column transformation](../../guides/column_operations/advanced_columnwise_operations.md#single-column-transformer) . Unlike most scikit-learn estimators, its `fit`, `transform` and `fit_transform` methods expect a single column (e.g. Series) not a full dataframe. To apply this transformer to one or more columns in a dataframe, use it in a [`ApplyToCols`](skrub.ApplyToCols.md#skrub.ApplyToCols) or a [`TableVectorizer`](skrub.TableVectorizer.md#skrub.TableVectorizer).
 
 To apply to all columns:
 
@@ -72,7 +72,7 @@ ApplyToCols(LLMEncoder(), cols=['col_name_1', 'col_name_2'])
 
   **cache_folder**
   : Path to store models. By default `~/skrub_data`.
-    See [`skrub.datasets.get_data_dir()`](skrub.datasets.get_data_dirhtml.md#skrub.datasets.get_data_dir).
+    See [`skrub.datasets.get_data_dir()`](skrub.datasets.get_data_dir.md#skrub.datasets.get_data_dir).
     Note that when unpickling `LLMEncoder` on another machine,
     the `cache_folder` path needs to be accessible to store the downloaded model.
 
@@ -126,16 +126,16 @@ ApplyToCols(LLMEncoder(), cols=['col_name_1', 'col_name_2'])
     reduction.
 
 #### SEE ALSO
-[`MinHashEncoder`](skrub.MinHashEncoderhtml.md#skrub.MinHashEncoder)
+[`MinHashEncoder`](skrub.MinHashEncoder.md#skrub.MinHashEncoder)
 : Encode string columns as a numeric array with the minhash method.
 
-[`GapEncoder`](skrub.GapEncoderhtml.md#skrub.GapEncoder)
+[`GapEncoder`](skrub.GapEncoder.md#skrub.GapEncoder)
 : Encode string columns by constructing latent topics.
 
-[`StringEncoder`](skrub.StringEncoderhtml.md#skrub.StringEncoder)
+[`StringEncoder`](skrub.StringEncoder.md#skrub.StringEncoder)
 : Fast n-gram encoding of string columns.
 
-[`SimilarityEncoder`](skrub.SimilarityEncoderhtml.md#skrub.SimilarityEncoder)
+[`SimilarityEncoder`](skrub.SimilarityEncoder.md#skrub.SimilarityEncoder)
 : Encode string columns as a numeric array with n-gram string similarity.
 
 ### Notes
@@ -151,9 +151,9 @@ and `transform`.
 
 The pre-trained model is loaded only once per process and shared by all the
 `LLMEncoder` instances that use the same `model_name` and `device`, for
-example when a [`TableVectorizer`](skrub.TableVectorizerhtml.md#skrub.TableVectorizer) or [`ApplyToCols`](skrub.ApplyToColshtml.md#skrub.ApplyToCols)
+example when a [`TableVectorizer`](skrub.TableVectorizer.md#skrub.TableVectorizer) or [`ApplyToCols`](skrub.ApplyToCols.md#skrub.ApplyToCols)
 encodes several columns. Be aware that parallelizing this class (e.g., using
-[`TableVectorizer`](skrub.TableVectorizerhtml.md#skrub.TableVectorizer) with `n_jobs` > 1) may be computationally
+[`TableVectorizer`](skrub.TableVectorizer.md#skrub.TableVectorizer) with `n_jobs` > 1) may be computationally
 expensive. This is because with the default joblib backend, each worker is a
 separate process which loads its own copy of the pre-trained model into memory.
 Therefore, we recommend you to let the default n_jobs=None (or set to 1) of the

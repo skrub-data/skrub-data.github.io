@@ -8,13 +8,13 @@
 
 # Interpolation join: infer missing rows when joining two tables
 
-We illustrate the [`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoinerhtml.md#skrub.InterpolationJoiner), which is a type of join where
+We illustrate the [`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoiner.md#skrub.InterpolationJoiner), which is a type of join where
 values from the second table are inferred with machine-learning, rather than looked up
 in the table. It is useful when exact matches are not available but we have rows that
 are close enough to make an educated guess – in this sense it is a generalization of a
-[`fuzzy_join()`](../../reference/generated/skrub.fuzzy_joinhtml.md#skrub.fuzzy_join).
+[`fuzzy_join()`](../../reference/generated/skrub.fuzzy_join.md#skrub.fuzzy_join).
 
-The [`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoinerhtml.md#skrub.InterpolationJoiner) is therefore a transformer that adds the outputs
+The [`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoiner.md#skrub.InterpolationJoiner) is therefore a transformer that adds the outputs
 of one or more machine-learning models as new columns to the table it operates on.
 
 In this example we want our transformer to add weather data (temperature, rain, etc.) to
@@ -27,7 +27,7 @@ We have a table of weather data containing, at many weather stations, measuremen
 as temperature, rain and snow at many time points. Unfortunately, our weather stations
 are not inside the airports, and the measurements are not timed according to the flight
 schedule. Therefore, a simple equi-join would not yield any matching pair of rows from
-our two tables. Instead, we use the [`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoinerhtml.md#skrub.InterpolationJoiner) to *infer* the
+our two tables. Instead, we use the [`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoiner.md#skrub.InterpolationJoiner) to *infer* the
 temperature at the airport at take-off time. We train supervised
 machine-learning models using the weather table, then query them with the times
 and locations in the flights table.
@@ -74,7 +74,7 @@ weather["TMAX"] /= 10
 
 ## InterpolationJoiner with a ground truth: joining the weather table on itself
 
-As a first simple example, we apply the [`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoinerhtml.md#skrub.InterpolationJoiner) in a
+As a first simple example, we apply the [`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoiner.md#skrub.InterpolationJoiner) in a
 situation where the ground truth is known. We split the weather table in half and join
 the second half on the first half. Thus, the values from the right side table of the
 join are inferred, whereas the corresponding columns from the left side contain the
@@ -89,8 +89,8 @@ main_table.head()
 
 <div class="output_subarea output_html rendered_html output_result">
 
-<div id="report_58d87d38-wrapper" hidden>
-    <template id="report_58d87d38-template">
+<div id="report_3d990308-wrapper" hidden>
+    <template id="report_3d990308-template">
         <style>
          /\*!
 Pure v3.0.0
@@ -1517,7 +1517,7 @@ button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
 
 
                 <th
-                id="ddfa8931"
+                id="1e60e06f"
                 class="table-cell elided-short "
 
                 data-role="padding"
@@ -1547,7 +1547,7 @@ data-spans_\_-1_\_-1
 
 
                 <th
-                id="6897d575"
+                id="1a92a4c3"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1581,7 +1581,7 @@ data-spans_\_-1_\_0
 
 
                 <th
-                id="64fd472c"
+                id="41262e16"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1615,7 +1615,7 @@ data-spans_\_-1_\_1
 
 
                 <th
-                id="966a44bf"
+                id="75758382"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1649,7 +1649,7 @@ data-spans_\_-1_\_2
 
 
                 <th
-                id="6b9efc90"
+                id="0db124f6"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1683,7 +1683,7 @@ data-spans_\_-1_\_3
 
 
                 <th
-                id="2857689a"
+                id="1144b328"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1717,7 +1717,7 @@ data-spans_\_-1_\_4
 
 
                 <th
-                id="36244e8c"
+                id="25e31ef0"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -1765,7 +1765,7 @@ data-spans_\_-1_\_5
 
 
                 <th
-                id="9642fc09"
+                id="919ac47e"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -1793,7 +1793,7 @@ data-spans_\_0_\_-1
 
 
                 <td
-                id="356ec61a"
+                id="f5ffd811"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -1823,7 +1823,7 @@ data-spans_\_0_\_0
 
 
                 <td
-                id="431962d8"
+                id="fab8eb9e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -1853,7 +1853,7 @@ data-spans_\_0_\_1
 
 
                 <td
-                id="c4d3ef5a"
+                id="6acf4cfa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -1883,7 +1883,7 @@ data-spans_\_0_\_2
 
 
                 <td
-                id="9aaa9054"
+                id="2497c9e5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -1913,7 +1913,7 @@ data-spans_\_0_\_3
 
 
                 <td
-                id="5adf24ec"
+                id="0dfb81f1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -1943,7 +1943,7 @@ data-spans_\_0_\_4
 
 
                 <td
-                id="a8c2d8cc"
+                id="4b4998d3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -1977,7 +1977,7 @@ data-spans_\_0_\_5
 
 
                 <th
-                id="0a8746c4"
+                id="b93cf641"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -2005,7 +2005,7 @@ data-spans_\_1_\_-1
 
 
                 <td
-                id="ab5b0b3e"
+                id="d053b478"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2035,7 +2035,7 @@ data-spans_\_1_\_0
 
 
                 <td
-                id="3eb3c95e"
+                id="dcce5dae"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2065,7 +2065,7 @@ data-spans_\_1_\_1
 
 
                 <td
-                id="fadf157e"
+                id="e4cc01e5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2095,7 +2095,7 @@ data-spans_\_1_\_2
 
 
                 <td
-                id="686512ca"
+                id="f9095e08"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2125,7 +2125,7 @@ data-spans_\_1_\_3
 
 
                 <td
-                id="cc0cd897"
+                id="e113e1b4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2155,7 +2155,7 @@ data-spans_\_1_\_4
 
 
                 <td
-                id="d80953b6"
+                id="8924fbf3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2189,7 +2189,7 @@ data-spans_\_1_\_5
 
 
                 <th
-                id="ee52b097"
+                id="a910aaa7"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -2217,7 +2217,7 @@ data-spans_\_2_\_-1
 
 
                 <td
-                id="2e512c5c"
+                id="c1887ad1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2247,7 +2247,7 @@ data-spans_\_2_\_0
 
 
                 <td
-                id="0a2d8f06"
+                id="c426fff2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2277,7 +2277,7 @@ data-spans_\_2_\_1
 
 
                 <td
-                id="c9d15286"
+                id="d2d12a75"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2307,7 +2307,7 @@ data-spans_\_2_\_2
 
 
                 <td
-                id="1adcbb13"
+                id="89925636"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2337,7 +2337,7 @@ data-spans_\_2_\_3
 
 
                 <td
-                id="026ffd3a"
+                id="40348c57"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2367,7 +2367,7 @@ data-spans_\_2_\_4
 
 
                 <td
-                id="ca5b11b6"
+                id="339db52e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2401,7 +2401,7 @@ data-spans_\_2_\_5
 
 
                 <th
-                id="ccead0da"
+                id="1545324b"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -2429,7 +2429,7 @@ data-spans_\_3_\_-1
 
 
                 <td
-                id="16d0f691"
+                id="8429e0d1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2459,7 +2459,7 @@ data-spans_\_3_\_0
 
 
                 <td
-                id="0a8c1823"
+                id="4527047d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2489,7 +2489,7 @@ data-spans_\_3_\_1
 
 
                 <td
-                id="e5f93141"
+                id="9d1c3beb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2519,7 +2519,7 @@ data-spans_\_3_\_2
 
 
                 <td
-                id="05e9188a"
+                id="8965ed9b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2549,7 +2549,7 @@ data-spans_\_3_\_3
 
 
                 <td
-                id="fdc37b3d"
+                id="3b930552"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2579,7 +2579,7 @@ data-spans_\_3_\_4
 
 
                 <td
-                id="c6051223"
+                id="ee9224e4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2613,7 +2613,7 @@ data-spans_\_3_\_5
 
 
                 <th
-                id="92aef8bf"
+                id="bc2d5c46"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -2641,7 +2641,7 @@ data-spans_\_4_\_-1
 
 
                 <td
-                id="7f59004a"
+                id="9d255e5f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2671,7 +2671,7 @@ data-spans_\_4_\_0
 
 
                 <td
-                id="7b58cfd6"
+                id="423b17a4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2701,7 +2701,7 @@ data-spans_\_4_\_1
 
 
                 <td
-                id="b6ad129b"
+                id="eac6407d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2731,7 +2731,7 @@ data-spans_\_4_\_2
 
 
                 <td
-                id="cf37a6de"
+                id="4465be62"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2761,7 +2761,7 @@ data-spans_\_4_\_3
 
 
                 <td
-                id="4d829aaf"
+                id="d3f0dd52"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -2791,7 +2791,7 @@ data-spans_\_4_\_4
 
 
                 <td
-                id="c969858c"
+                id="c18f13c0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -3867,7 +3867,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
         </div>
     </template>
 
-    <skrub-table-report class="report" id="report_58d87d38">
+    <skrub-table-report class="report" id="report_3d990308">
     </skrub-table-report>
 
     <script type="module">
@@ -4971,7 +4971,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
     </script>
 </div>
 
-<div id="report_58d87d38-wrapper-fallback">
+<div id="report_3d990308-wrapper-fallback">
     <h2>Please enable javascript</h2>
     <p>
         The skrub table reports need javascript to display correctly. If you are
@@ -4982,8 +4982,8 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 </div>
 
 <script>
- document.getElementById("report_58d87d38-wrapper").removeAttribute("hidden");
- document.getElementById("report_58d87d38-wrapper-fallback").setAttribute("hidden", "");
+ document.getElementById("report_3d990308-wrapper").removeAttribute("hidden");
+ document.getElementById("report_3d990308-wrapper-fallback").setAttribute("hidden", "");
 </script>
 </div>
 <br />
@@ -4996,8 +4996,8 @@ aux_table.head()
 
 <div class="output_subarea output_html rendered_html output_result">
 
-<div id="report_9d0462cb-wrapper" hidden>
-    <template id="report_9d0462cb-template">
+<div id="report_3d228099-wrapper" hidden>
+    <template id="report_3d228099-template">
         <style>
          /\*!
 Pure v3.0.0
@@ -6424,7 +6424,7 @@ button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
 
 
                 <th
-                id="9bdf7241"
+                id="c8fda657"
                 class="table-cell elided-short "
 
                 data-role="padding"
@@ -6454,7 +6454,7 @@ data-spans_\_-1_\_-1
 
 
                 <th
-                id="13c4a281"
+                id="124b93df"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6488,7 +6488,7 @@ data-spans_\_-1_\_0
 
 
                 <th
-                id="c71afeb4"
+                id="891ebb43"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6522,7 +6522,7 @@ data-spans_\_-1_\_1
 
 
                 <th
-                id="41991a55"
+                id="420dc944"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6556,7 +6556,7 @@ data-spans_\_-1_\_2
 
 
                 <th
-                id="9da3565d"
+                id="50ce7034"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6590,7 +6590,7 @@ data-spans_\_-1_\_3
 
 
                 <th
-                id="1db64b82"
+                id="0606f4cd"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6624,7 +6624,7 @@ data-spans_\_-1_\_4
 
 
                 <th
-                id="1c989e74"
+                id="1b16cbfa"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6672,7 +6672,7 @@ data-spans_\_-1_\_5
 
 
                 <th
-                id="375c98ef"
+                id="a3198bbd"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -6700,7 +6700,7 @@ data-spans_\_0_\_-1
 
 
                 <td
-                id="8d14c4bb"
+                id="732b103e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -6730,7 +6730,7 @@ data-spans_\_0_\_0
 
 
                 <td
-                id="341eee9c"
+                id="a9a1c0bc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -6760,7 +6760,7 @@ data-spans_\_0_\_1
 
 
                 <td
-                id="cb98fd73"
+                id="d52b7400"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -6790,7 +6790,7 @@ data-spans_\_0_\_2
 
 
                 <td
-                id="087036f9"
+                id="0ef5372c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -6820,7 +6820,7 @@ data-spans_\_0_\_3
 
 
                 <td
-                id="aa9ea04b"
+                id="a7dfd5b1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -6850,7 +6850,7 @@ data-spans_\_0_\_4
 
 
                 <td
-                id="afce0a8e"
+                id="46e69033"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -6884,7 +6884,7 @@ data-spans_\_0_\_5
 
 
                 <th
-                id="dd3adab3"
+                id="d39e1b4a"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -6912,7 +6912,7 @@ data-spans_\_1_\_-1
 
 
                 <td
-                id="5b7fdc74"
+                id="b791b807"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -6942,7 +6942,7 @@ data-spans_\_1_\_0
 
 
                 <td
-                id="f4180c64"
+                id="76f2d1a7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -6972,7 +6972,7 @@ data-spans_\_1_\_1
 
 
                 <td
-                id="f46ac0a2"
+                id="80367ccb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7002,7 +7002,7 @@ data-spans_\_1_\_2
 
 
                 <td
-                id="5515da55"
+                id="083f9950"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7032,7 +7032,7 @@ data-spans_\_1_\_3
 
 
                 <td
-                id="1da4e09a"
+                id="95779874"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7062,7 +7062,7 @@ data-spans_\_1_\_4
 
 
                 <td
-                id="0b226ac5"
+                id="dcd2ba39"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7096,7 +7096,7 @@ data-spans_\_1_\_5
 
 
                 <th
-                id="62f65c5e"
+                id="0ed2812d"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -7124,7 +7124,7 @@ data-spans_\_2_\_-1
 
 
                 <td
-                id="edc30889"
+                id="af768054"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7154,7 +7154,7 @@ data-spans_\_2_\_0
 
 
                 <td
-                id="ef72576e"
+                id="db28b041"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7184,7 +7184,7 @@ data-spans_\_2_\_1
 
 
                 <td
-                id="e67ec3a8"
+                id="b56efb1e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7214,7 +7214,7 @@ data-spans_\_2_\_2
 
 
                 <td
-                id="c0082f28"
+                id="78dccf6a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7244,7 +7244,7 @@ data-spans_\_2_\_3
 
 
                 <td
-                id="91fd7d9d"
+                id="f2eb21f3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7274,7 +7274,7 @@ data-spans_\_2_\_4
 
 
                 <td
-                id="23718eb9"
+                id="40688356"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7308,7 +7308,7 @@ data-spans_\_2_\_5
 
 
                 <th
-                id="c4b2fee3"
+                id="7e978d6a"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -7336,7 +7336,7 @@ data-spans_\_3_\_-1
 
 
                 <td
-                id="f7df1480"
+                id="33cd40ea"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7366,7 +7366,7 @@ data-spans_\_3_\_0
 
 
                 <td
-                id="a1cfd2e6"
+                id="751a802c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7396,7 +7396,7 @@ data-spans_\_3_\_1
 
 
                 <td
-                id="5bdae34c"
+                id="fac68ac1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7426,7 +7426,7 @@ data-spans_\_3_\_2
 
 
                 <td
-                id="76852076"
+                id="7895a69d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7456,7 +7456,7 @@ data-spans_\_3_\_3
 
 
                 <td
-                id="e9988929"
+                id="c0919e40"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7486,7 +7486,7 @@ data-spans_\_3_\_4
 
 
                 <td
-                id="9b9c35c6"
+                id="d1d4fd19"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7520,7 +7520,7 @@ data-spans_\_3_\_5
 
 
                 <th
-                id="992d68e4"
+                id="5b2f74ef"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -7548,7 +7548,7 @@ data-spans_\_4_\_-1
 
 
                 <td
-                id="a09d1084"
+                id="6ee3a10c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7578,7 +7578,7 @@ data-spans_\_4_\_0
 
 
                 <td
-                id="569e2af8"
+                id="171494a6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7608,7 +7608,7 @@ data-spans_\_4_\_1
 
 
                 <td
-                id="c2656e64"
+                id="603e21e9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7638,7 +7638,7 @@ data-spans_\_4_\_2
 
 
                 <td
-                id="bc675171"
+                id="16520576"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7668,7 +7668,7 @@ data-spans_\_4_\_3
 
 
                 <td
-                id="3f937072"
+                id="d6b5cde0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -7698,7 +7698,7 @@ data-spans_\_4_\_4
 
 
                 <td
-                id="3b743e7e"
+                id="cab47ebb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8764,7 +8764,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
         </div>
     </template>
 
-    <skrub-table-report class="report" id="report_9d0462cb">
+    <skrub-table-report class="report" id="report_3d228099">
     </skrub-table-report>
 
     <script type="module">
@@ -9868,7 +9868,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
     </script>
 </div>
 
-<div id="report_9d0462cb-wrapper-fallback">
+<div id="report_3d228099-wrapper-fallback">
     <h2>Please enable javascript</h2>
     <p>
         The skrub table reports need javascript to display correctly. If you are
@@ -9879,8 +9879,8 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 </div>
 
 <script>
- document.getElementById("report_9d0462cb-wrapper").removeAttribute("hidden");
- document.getElementById("report_9d0462cb-wrapper-fallback").setAttribute("hidden", "");
+ document.getElementById("report_3d228099-wrapper").removeAttribute("hidden");
+ document.getElementById("report_3d228099-wrapper-fallback").setAttribute("hidden", "");
 </script>
 </div>
 <br />
@@ -9889,7 +9889,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 
 ## Joining the tables
 
-Now we join our two tables and check how well the [`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoinerhtml.md#skrub.InterpolationJoiner)
+Now we join our two tables and check how well the [`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoiner.md#skrub.InterpolationJoiner)
 can reconstruct the matching rows that are missing from the right side table. To avoid
 clashes in the column names, we use the `suffix` parameter to append `"predicted"`
 to the right side table column names.
@@ -9909,8 +9909,8 @@ join.head()
 
 <div class="output_subarea output_html rendered_html output_result">
 
-<div id="report_59ca660e-wrapper" hidden>
-    <template id="report_59ca660e-template">
+<div id="report_0147352f-wrapper" hidden>
+    <template id="report_0147352f-template">
         <style>
          /\*!
 Pure v3.0.0
@@ -11337,7 +11337,7 @@ button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
 
 
                 <th
-                id="6c1e722e"
+                id="e980ce19"
                 class="table-cell elided-short "
 
                 data-role="padding"
@@ -11367,7 +11367,7 @@ data-spans_\_-1_\_-1
 
 
                 <th
-                id="32b98d07"
+                id="d5c1973b"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -11401,7 +11401,7 @@ data-spans_\_-1_\_0
 
 
                 <th
-                id="c8ae660c"
+                id="2796c61b"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -11435,7 +11435,7 @@ data-spans_\_-1_\_1
 
 
                 <th
-                id="c067c13e"
+                id="1b71119a"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -11469,7 +11469,7 @@ data-spans_\_-1_\_2
 
 
                 <th
-                id="2f2e4d6d"
+                id="175541cf"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -11503,7 +11503,7 @@ data-spans_\_-1_\_3
 
 
                 <th
-                id="34ff2c2a"
+                id="09f8e186"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -11537,7 +11537,7 @@ data-spans_\_-1_\_4
 
 
                 <th
-                id="231a3a55"
+                id="95d126fb"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -11571,7 +11571,7 @@ data-spans_\_-1_\_5
 
 
                 <th
-                id="b45c14bc"
+                id="f2ebf880"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -11605,7 +11605,7 @@ data-spans_\_-1_\_6
 
 
                 <th
-                id="07d52377"
+                id="07ff9b52"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -11639,7 +11639,7 @@ data-spans_\_-1_\_7
 
 
                 <th
-                id="3d97931f"
+                id="895619f0"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -11687,7 +11687,7 @@ data-spans_\_-1_\_8
 
 
                 <th
-                id="161c7066"
+                id="6e2d9ab0"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -11715,7 +11715,7 @@ data-spans_\_0_\_-1
 
 
                 <td
-                id="f4840cda"
+                id="0b1cfb9c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11745,7 +11745,7 @@ data-spans_\_0_\_0
 
 
                 <td
-                id="e6107b12"
+                id="a4b01353"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11775,7 +11775,7 @@ data-spans_\_0_\_1
 
 
                 <td
-                id="48b88e92"
+                id="5a6db72f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11805,7 +11805,7 @@ data-spans_\_0_\_2
 
 
                 <td
-                id="78ed7d8e"
+                id="97b20164"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11835,7 +11835,7 @@ data-spans_\_0_\_3
 
 
                 <td
-                id="69eb6228"
+                id="7a2eaad9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11865,7 +11865,7 @@ data-spans_\_0_\_4
 
 
                 <td
-                id="7f6a7910"
+                id="a2514bc8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11895,7 +11895,7 @@ data-spans_\_0_\_5
 
 
                 <td
-                id="4763811f"
+                id="e8b4b7ee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11916,16 +11916,16 @@ data-spans_\_0_\_6
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="22.194754434701544"
-                data-value-str="22.194754434701544"
+                data-value-repr="22.121219600875005"
+                data-value-str="22.121219600875005"
 
                 data-column-idx="6"
 
-                >22.2</td>
+                >22.1</td>
 
 
                 <td
-                id="9e232a90"
+                id="ea45e977"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11946,16 +11946,16 @@ data-spans_\_0_\_7
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="10.41384976600833"
-                data-value-str="10.41384976600833"
+                data-value-repr="21.76790772099723"
+                data-value-str="21.76790772099723"
 
                 data-column-idx="7"
 
-                >10.4</td>
+                >21.8</td>
 
 
                 <td
-                id="18138b79"
+                id="24e4dbe3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11976,12 +11976,12 @@ data-spans_\_0_\_8
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="-0.5703526505847271"
-                data-value-str="-0.5703526505847271"
+                data-value-repr="0.005070299242481046"
+                data-value-str="0.005070299242481046"
 
                 data-column-idx="8"
 
-                >-0.570</td>
+                >0.00507</td>
 
             </tr>
 
@@ -11989,7 +11989,7 @@ data-spans_\_0_\_8
 
 
                 <th
-                id="22b9d3c4"
+                id="04478bf2"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -12017,7 +12017,7 @@ data-spans_\_1_\_-1
 
 
                 <td
-                id="6c3efb24"
+                id="00ca4ef9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12047,7 +12047,7 @@ data-spans_\_1_\_0
 
 
                 <td
-                id="a0b90e9a"
+                id="a5887634"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12077,7 +12077,7 @@ data-spans_\_1_\_1
 
 
                 <td
-                id="8cd4703a"
+                id="6f1a3bd5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12107,7 +12107,7 @@ data-spans_\_1_\_2
 
 
                 <td
-                id="dce9af05"
+                id="5c3fb8ed"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12137,7 +12137,7 @@ data-spans_\_1_\_3
 
 
                 <td
-                id="f6f896cc"
+                id="c723834c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12167,7 +12167,7 @@ data-spans_\_1_\_4
 
 
                 <td
-                id="b3e1c828"
+                id="97cfa5ef"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12197,7 +12197,7 @@ data-spans_\_1_\_5
 
 
                 <td
-                id="4eff6fe3"
+                id="fd1227bb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12218,16 +12218,16 @@ data-spans_\_1_\_6
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="28.94551784147833"
-                data-value-str="28.94551784147833"
+                data-value-repr="30.425409307785674"
+                data-value-str="30.425409307785674"
 
                 data-column-idx="6"
 
-                >28.9</td>
+                >30.4</td>
 
 
                 <td
-                id="b113d052"
+                id="41c9812c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12248,16 +12248,16 @@ data-spans_\_1_\_7
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="48.077292940135905"
-                data-value-str="48.077292940135905"
+                data-value-repr="22.237712972953165"
+                data-value-str="22.237712972953165"
 
                 data-column-idx="7"
 
-                >48.1</td>
+                >22.2</td>
 
 
                 <td
-                id="2d822707"
+                id="0ff9874b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12278,12 +12278,12 @@ data-spans_\_1_\_8
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="-0.056210406956101425"
-                data-value-str="-0.056210406956101425"
+                data-value-repr="0.0471856323150456"
+                data-value-str="0.0471856323150456"
 
                 data-column-idx="8"
 
-                >-0.0562</td>
+                >0.0472</td>
 
             </tr>
 
@@ -12291,7 +12291,7 @@ data-spans_\_1_\_8
 
 
                 <th
-                id="85e74a83"
+                id="1617fbe8"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -12319,7 +12319,7 @@ data-spans_\_2_\_-1
 
 
                 <td
-                id="edc119ee"
+                id="f2886d31"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12349,7 +12349,7 @@ data-spans_\_2_\_0
 
 
                 <td
-                id="f8a6b4bf"
+                id="7a2d4e62"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12379,7 +12379,7 @@ data-spans_\_2_\_1
 
 
                 <td
-                id="d7398256"
+                id="87786e2a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12409,7 +12409,7 @@ data-spans_\_2_\_2
 
 
                 <td
-                id="c1923628"
+                id="5b42e1dc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12439,7 +12439,7 @@ data-spans_\_2_\_3
 
 
                 <td
-                id="d2264796"
+                id="7fe59d46"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12469,7 +12469,7 @@ data-spans_\_2_\_4
 
 
                 <td
-                id="006d0ffa"
+                id="d5db77d7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12499,7 +12499,7 @@ data-spans_\_2_\_5
 
 
                 <td
-                id="69edb420"
+                id="1c26985a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12520,16 +12520,16 @@ data-spans_\_2_\_6
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="23.882737604877025"
-                data-value-str="23.882737604877025"
+                data-value-repr="27.27241150974732"
+                data-value-str="27.27241150974732"
 
                 data-column-idx="6"
 
-                >23.9</td>
+                >27.3</td>
 
 
                 <td
-                id="78abf865"
+                id="f829a18a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12550,16 +12550,16 @@ data-spans_\_2_\_7
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="17.293388218655217"
-                data-value-str="17.293388218655217"
+                data-value-repr="16.2080946702272"
+                data-value-str="16.2080946702272"
 
                 data-column-idx="7"
 
-                >17.3</td>
+                >16.2</td>
 
 
                 <td
-                id="514d7396"
+                id="bb7c0521"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12580,12 +12580,12 @@ data-spans_\_2_\_8
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="1.1924875365311878"
-                data-value-str="1.1924875365311878"
+                data-value-repr="0.4523108982049971"
+                data-value-str="0.4523108982049971"
 
                 data-column-idx="8"
 
-                >1.19</td>
+                >0.452</td>
 
             </tr>
 
@@ -12593,7 +12593,7 @@ data-spans_\_2_\_8
 
 
                 <th
-                id="70484db3"
+                id="c1d84d5d"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -12621,7 +12621,7 @@ data-spans_\_3_\_-1
 
 
                 <td
-                id="22ccc5d0"
+                id="5a33306c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12651,7 +12651,7 @@ data-spans_\_3_\_0
 
 
                 <td
-                id="a722302b"
+                id="fb1196d4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12681,7 +12681,7 @@ data-spans_\_3_\_1
 
 
                 <td
-                id="46bb64cd"
+                id="e69bc1cb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12711,7 +12711,7 @@ data-spans_\_3_\_2
 
 
                 <td
-                id="d3935dbb"
+                id="b5571b9e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12741,7 +12741,7 @@ data-spans_\_3_\_3
 
 
                 <td
-                id="89168a6a"
+                id="5ca5cfd2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12771,7 +12771,7 @@ data-spans_\_3_\_4
 
 
                 <td
-                id="f62ecd12"
+                id="654eccd8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12801,7 +12801,7 @@ data-spans_\_3_\_5
 
 
                 <td
-                id="94ddbc60"
+                id="57b35668"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12822,16 +12822,16 @@ data-spans_\_3_\_6
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="28.977446394504323"
-                data-value-str="28.977446394504323"
+                data-value-repr="29.85078937047117"
+                data-value-str="29.85078937047117"
 
                 data-column-idx="6"
 
-                >29.0</td>
+                >29.9</td>
 
 
                 <td
-                id="d65090b7"
+                id="3a644e86"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12852,16 +12852,16 @@ data-spans_\_3_\_7
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="16.13230094371219"
-                data-value-str="16.13230094371219"
+                data-value-repr="29.733536461594756"
+                data-value-str="29.733536461594756"
 
                 data-column-idx="7"
 
-                >16.1</td>
+                >29.7</td>
 
 
                 <td
-                id="5bd7a88d"
+                id="8eb03567"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12882,12 +12882,12 @@ data-spans_\_3_\_8
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="-0.030505258470634657"
-                data-value-str="-0.030505258470634657"
+                data-value-repr="0.031478282739761325"
+                data-value-str="0.031478282739761325"
 
                 data-column-idx="8"
 
-                >-0.0305</td>
+                >0.0315</td>
 
             </tr>
 
@@ -12895,7 +12895,7 @@ data-spans_\_3_\_8
 
 
                 <th
-                id="5ad757ee"
+                id="9eef4523"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -12923,7 +12923,7 @@ data-spans_\_4_\_-1
 
 
                 <td
-                id="c319ba26"
+                id="d7178690"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12953,7 +12953,7 @@ data-spans_\_4_\_0
 
 
                 <td
-                id="78e14684"
+                id="c48f94d3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12983,7 +12983,7 @@ data-spans_\_4_\_1
 
 
                 <td
-                id="e7c8c642"
+                id="8abf8095"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13013,7 +13013,7 @@ data-spans_\_4_\_2
 
 
                 <td
-                id="206f16b2"
+                id="fc70ea6b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13043,7 +13043,7 @@ data-spans_\_4_\_3
 
 
                 <td
-                id="44f7f402"
+                id="c35aee02"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13073,7 +13073,7 @@ data-spans_\_4_\_4
 
 
                 <td
-                id="a48d491b"
+                id="fbfa93d6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13103,7 +13103,7 @@ data-spans_\_4_\_5
 
 
                 <td
-                id="ebef2fed"
+                id="29ce7643"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13124,16 +13124,16 @@ data-spans_\_4_\_6
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="24.329069081611443"
-                data-value-str="24.329069081611443"
+                data-value-repr="26.76441873309682"
+                data-value-str="26.76441873309682"
 
                 data-column-idx="6"
 
-                >24.3</td>
+                >26.8</td>
 
 
                 <td
-                id="8c3f8920"
+                id="754f045c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13154,16 +13154,16 @@ data-spans_\_4_\_7
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="15.838330158746595"
-                data-value-str="15.838330158746595"
+                data-value-repr="23.11111410763471"
+                data-value-str="23.11111410763471"
 
                 data-column-idx="7"
 
-                >15.8</td>
+                >23.1</td>
 
 
                 <td
-                id="d06aad46"
+                id="9bab8db3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13184,12 +13184,12 @@ data-spans_\_4_\_8
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="-0.05765837442218654"
-                data-value-str="-0.05765837442218654"
+                data-value-repr="0.09805257722906957"
+                data-value-str="0.09805257722906957"
 
                 data-column-idx="8"
 
-                >-0.0577</td>
+                >0.0981</td>
 
             </tr>
 
@@ -13705,22 +13705,22 @@ data-spans_\_4_\_8
 
 
                 <dt>Mean ± Std</dt>
-                <dd>25.7 ±
-                    3.11
+                <dd>27.3 ±
+                    3.29
 
                 </dd>
 
 
                 <dt>Median ± IQR</dt>
-                <dd>24.3 ±
-                    5.06
+                <dd>27.3 ±
+                    3.09
 
                 </dd>
 
                 <dt>Min | Max</dt>
                 <dd>
-                    <span class="min-value">22.2</span> |
-                    <span class="max-value">29.0</span>
+                    <span class="min-value">22.1</span> |
+                    <span class="max-value">30.4</span>
 
                 </dd>
 
@@ -13783,22 +13783,22 @@ data-spans_\_4_\_8
 
 
                 <dt>Mean ± Std</dt>
-                <dd>21.6 ±
-                    15.1
+                <dd>22.6 ±
+                    4.82
 
                 </dd>
 
 
                 <dt>Median ± IQR</dt>
-                <dd>16.1 ±
-                    1.46
+                <dd>22.2 ±
+                    1.34
 
                 </dd>
 
                 <dt>Min | Max</dt>
                 <dd>
-                    <span class="min-value">10.4</span> |
-                    <span class="max-value">48.1</span>
+                    <span class="min-value">16.2</span> |
+                    <span class="max-value">29.7</span>
 
                 </dd>
 
@@ -13861,22 +13861,22 @@ data-spans_\_4_\_8
 
 
                 <dt>Mean ± Std</dt>
-                <dd>0.0956 ±
-                    0.654
+                <dd>0.127 ±
+                    0.185
 
                 </dd>
 
 
                 <dt>Median ± IQR</dt>
-                <dd>-0.0562 ±
-                    0.0272
+                <dd>0.0472 ±
+                    0.0666
 
                 </dd>
 
                 <dt>Min | Max</dt>
                 <dd>
-                    <span class="min-value">-0.570</span> |
-                    <span class="max-value">1.19</span>
+                    <span class="min-value">0.00507</span> |
+                    <span class="max-value">0.452</span>
 
                 </dd>
 
@@ -14463,19 +14463,19 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 
 
 
-                    <td data-value="25.66590507143453" data-numeric>
-                        25.7</td>
-                    <td data-value="3.1119876797715795" data-numeric>
-                        3.11</td>
+                    <td data-value="27.286849704395202" data-numeric>
+                        27.3</td>
+                    <td data-value="3.293221065421468" data-numeric>
+                        3.29</td>
 
 
 
-                    <td data-value="22.194754434701544" data-numeric>
-                        22.2</td>
-                    <td data-value="24.329069081611443" data-numeric>
-                        24.3</td>
-                    <td data-value="28.977446394504323" data-numeric>
-                        29.0</td>
+                    <td data-value="22.121219600875005" data-numeric>
+                        22.1</td>
+                    <td data-value="27.27241150974732" data-numeric>
+                        27.3</td>
+                    <td data-value="30.425409307785674" data-numeric>
+                        30.4</td>
 
 
                 </tr>
@@ -14498,19 +14498,19 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 
 
 
-                    <td data-value="21.551032405451643" data-numeric>
-                        21.6</td>
-                    <td data-value="15.064897002083855" data-numeric>
-                        15.1</td>
+                    <td data-value="22.611673186681408" data-numeric>
+                        22.6</td>
+                    <td data-value="4.817363956538081" data-numeric>
+                        4.82</td>
 
 
 
-                    <td data-value="10.41384976600833" data-numeric>
-                        10.4</td>
-                    <td data-value="16.13230094371219" data-numeric>
-                        16.1</td>
-                    <td data-value="48.077292940135905" data-numeric>
-                        48.1</td>
+                    <td data-value="16.2080946702272" data-numeric>
+                        16.2</td>
+                    <td data-value="22.237712972953165" data-numeric>
+                        22.2</td>
+                    <td data-value="29.733536461594756" data-numeric>
+                        29.7</td>
 
 
                 </tr>
@@ -14533,19 +14533,19 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 
 
 
-                    <td data-value="0.09555216921950761" data-numeric>
-                        0.0956</td>
-                    <td data-value="0.6536612758883643" data-numeric>
-                        0.654</td>
+                    <td data-value="0.12681953794627093" data-numeric>
+                        0.127</td>
+                    <td data-value="0.18508549013048603" data-numeric>
+                        0.185</td>
 
 
 
-                    <td data-value="-0.5703526505847271" data-numeric>
-                        -0.570</td>
-                    <td data-value="-0.056210406956101425" data-numeric>
-                        -0.0562</td>
-                    <td data-value="1.1924875365311878" data-numeric>
-                        1.19</td>
+                    <td data-value="0.005070299242481046" data-numeric>
+                        0.00507</td>
+                    <td data-value="0.0471856323150456" data-numeric>
+                        0.0472</td>
+                    <td data-value="0.4523108982049971" data-numeric>
+                        0.452</td>
 
 
                 </tr>
@@ -14578,7 +14578,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
         </div>
     </template>
 
-    <skrub-table-report class="report" id="report_59ca660e">
+    <skrub-table-report class="report" id="report_0147352f">
     </skrub-table-report>
 
     <script type="module">
@@ -15682,7 +15682,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
     </script>
 </div>
 
-<div id="report_59ca660e-wrapper-fallback">
+<div id="report_0147352f-wrapper-fallback">
     <h2>Please enable javascript</h2>
     <p>
         The skrub table reports need javascript to display correctly. If you are
@@ -15693,8 +15693,8 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 </div>
 
 <script>
- document.getElementById("report_59ca660e-wrapper").removeAttribute("hidden");
- document.getElementById("report_59ca660e-wrapper-fallback").setAttribute("hidden", "");
+ document.getElementById("report_0147352f-wrapper").removeAttribute("hidden");
+ document.getElementById("report_0147352f-wrapper-fallback").setAttribute("hidden", "");
 </script>
 </div>
 <br />
@@ -15795,8 +15795,8 @@ join.head()
 
 <div class="output_subarea output_html rendered_html output_result">
 
-<div id="report_7e75c8ea-wrapper" hidden>
-    <template id="report_7e75c8ea-template">
+<div id="report_7c118d95-wrapper" hidden>
+    <template id="report_7c118d95-template">
         <style>
          /\*!
 Pure v3.0.0
@@ -17223,7 +17223,7 @@ button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
 
 
                 <th
-                id="bc15ae27"
+                id="aba51249"
                 class="table-cell elided-short "
 
                 data-role="padding"
@@ -17253,7 +17253,7 @@ data-spans_\_-1_\_-1
 
 
                 <th
-                id="ae53faca"
+                id="5b950368"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -17287,7 +17287,7 @@ data-spans_\_-1_\_0
 
 
                 <th
-                id="44dbc4db"
+                id="02764659"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -17321,7 +17321,7 @@ data-spans_\_-1_\_1
 
 
                 <th
-                id="0c3b51e1"
+                id="4351420c"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -17355,7 +17355,7 @@ data-spans_\_-1_\_2
 
 
                 <th
-                id="69ad33c6"
+                id="0d1ac642"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -17389,7 +17389,7 @@ data-spans_\_-1_\_3
 
 
                 <th
-                id="b66d6d63"
+                id="8715474b"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -17423,7 +17423,7 @@ data-spans_\_-1_\_4
 
 
                 <th
-                id="79a16534"
+                id="1569ba9d"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -17457,7 +17457,7 @@ data-spans_\_-1_\_5
 
 
                 <th
-                id="d538e5e0"
+                id="ea5ef3c9"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -17491,7 +17491,7 @@ data-spans_\_-1_\_6
 
 
                 <th
-                id="80cdab7d"
+                id="e56d56b1"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -17525,7 +17525,7 @@ data-spans_\_-1_\_7
 
 
                 <th
-                id="4fc1fd75"
+                id="270d6231"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -17573,7 +17573,7 @@ data-spans_\_-1_\_8
 
 
                 <th
-                id="c2a66806"
+                id="deb6094c"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -17601,7 +17601,7 @@ data-spans_\_0_\_-1
 
 
                 <td
-                id="6f89a881"
+                id="6517351c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17631,7 +17631,7 @@ data-spans_\_0_\_0
 
 
                 <td
-                id="79be3e52"
+                id="3f931862"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17661,7 +17661,7 @@ data-spans_\_0_\_1
 
 
                 <td
-                id="61761b16"
+                id="1330643f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17691,7 +17691,7 @@ data-spans_\_0_\_2
 
 
                 <td
-                id="f13edd9e"
+                id="bf8aea77"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17721,7 +17721,7 @@ data-spans_\_0_\_3
 
 
                 <td
-                id="3440dc99"
+                id="50efdfab"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17751,7 +17751,7 @@ data-spans_\_0_\_4
 
 
                 <td
-                id="09c0b589"
+                id="a4276818"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17781,7 +17781,7 @@ data-spans_\_0_\_5
 
 
                 <td
-                id="a9b450e2"
+                id="2b7fba50"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17811,7 +17811,7 @@ data-spans_\_0_\_6
 
 
                 <td
-                id="27261aad"
+                id="1fc02672"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17841,7 +17841,7 @@ data-spans_\_0_\_7
 
 
                 <td
-                id="c6838ded"
+                id="f4d8c87c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17862,12 +17862,12 @@ data-spans_\_0_\_8
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="-1.9019125649682826"
-                data-value-str="-1.9019125649682826"
+                data-value-repr="-0.6300712733204328"
+                data-value-str="-0.6300712733204328"
 
                 data-column-idx="8"
 
-                >-1.90</td>
+                >-0.630</td>
 
             </tr>
 
@@ -17875,7 +17875,7 @@ data-spans_\_0_\_8
 
 
                 <th
-                id="4f76d05c"
+                id="9ea20d2f"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -17903,7 +17903,7 @@ data-spans_\_1_\_-1
 
 
                 <td
-                id="41d007b3"
+                id="e584ae0c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17933,7 +17933,7 @@ data-spans_\_1_\_0
 
 
                 <td
-                id="ba76418b"
+                id="0721c63b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17963,7 +17963,7 @@ data-spans_\_1_\_1
 
 
                 <td
-                id="8b25e5c4"
+                id="7f7ceab3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17993,7 +17993,7 @@ data-spans_\_1_\_2
 
 
                 <td
-                id="4abe1f4a"
+                id="4d15be88"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18023,7 +18023,7 @@ data-spans_\_1_\_3
 
 
                 <td
-                id="403b6aac"
+                id="6916832b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18053,7 +18053,7 @@ data-spans_\_1_\_4
 
 
                 <td
-                id="fd31001b"
+                id="7b31041f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18083,7 +18083,7 @@ data-spans_\_1_\_5
 
 
                 <td
-                id="e3deb257"
+                id="b02eb3e1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18113,7 +18113,7 @@ data-spans_\_1_\_6
 
 
                 <td
-                id="506a7e8f"
+                id="517c0e09"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18143,7 +18143,7 @@ data-spans_\_1_\_7
 
 
                 <td
-                id="634e7b86"
+                id="c1ec70ac"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18164,12 +18164,12 @@ data-spans_\_1_\_8
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="14.804403401726692"
-                data-value-str="14.804403401726692"
+                data-value-repr="15.404691880872429"
+                data-value-str="15.404691880872429"
 
                 data-column-idx="8"
 
-                >14.8</td>
+                >15.4</td>
 
             </tr>
 
@@ -18177,7 +18177,7 @@ data-spans_\_1_\_8
 
 
                 <th
-                id="9a126d46"
+                id="2488500c"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -18205,7 +18205,7 @@ data-spans_\_2_\_-1
 
 
                 <td
-                id="3dad44f1"
+                id="ff2dd127"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18235,7 +18235,7 @@ data-spans_\_2_\_0
 
 
                 <td
-                id="531458f8"
+                id="cabaf92b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18265,7 +18265,7 @@ data-spans_\_2_\_1
 
 
                 <td
-                id="27fdc52f"
+                id="b61c5e22"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18295,7 +18295,7 @@ data-spans_\_2_\_2
 
 
                 <td
-                id="aef756f1"
+                id="cd283dfb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18325,7 +18325,7 @@ data-spans_\_2_\_3
 
 
                 <td
-                id="0da12101"
+                id="eb819417"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18355,7 +18355,7 @@ data-spans_\_2_\_4
 
 
                 <td
-                id="f0ffcd87"
+                id="8bc67dea"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18385,7 +18385,7 @@ data-spans_\_2_\_5
 
 
                 <td
-                id="cc50e932"
+                id="51314992"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18415,7 +18415,7 @@ data-spans_\_2_\_6
 
 
                 <td
-                id="f054c34a"
+                id="4a5c596b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18445,7 +18445,7 @@ data-spans_\_2_\_7
 
 
                 <td
-                id="c0c909a9"
+                id="82dd846d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18466,12 +18466,12 @@ data-spans_\_2_\_8
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="17.416148013875837"
-                data-value-str="17.416148013875837"
+                data-value-repr="18.094015455849892"
+                data-value-str="18.094015455849892"
 
                 data-column-idx="8"
 
-                >17.4</td>
+                >18.1</td>
 
             </tr>
 
@@ -18479,7 +18479,7 @@ data-spans_\_2_\_8
 
 
                 <th
-                id="2fd5f237"
+                id="d3631031"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -18507,7 +18507,7 @@ data-spans_\_3_\_-1
 
 
                 <td
-                id="9bdfeb1e"
+                id="f0b06bc5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18537,7 +18537,7 @@ data-spans_\_3_\_0
 
 
                 <td
-                id="ac8b9e4e"
+                id="ede57aee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18567,7 +18567,7 @@ data-spans_\_3_\_1
 
 
                 <td
-                id="8409fe65"
+                id="4db73809"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18597,7 +18597,7 @@ data-spans_\_3_\_2
 
 
                 <td
-                id="2f722d19"
+                id="2227a014"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18627,7 +18627,7 @@ data-spans_\_3_\_3
 
 
                 <td
-                id="477f0df1"
+                id="1398de92"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18657,7 +18657,7 @@ data-spans_\_3_\_4
 
 
                 <td
-                id="9913e157"
+                id="cc4cfeb0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18687,7 +18687,7 @@ data-spans_\_3_\_5
 
 
                 <td
-                id="7e8aaa91"
+                id="8fc24391"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18717,7 +18717,7 @@ data-spans_\_3_\_6
 
 
                 <td
-                id="1dde244a"
+                id="e7ab9dd5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18747,7 +18747,7 @@ data-spans_\_3_\_7
 
 
                 <td
-                id="7b39a876"
+                id="70ae4ac0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18768,12 +18768,12 @@ data-spans_\_3_\_8
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="13.83534233871658"
-                data-value-str="13.83534233871658"
+                data-value-repr="12.301790363339899"
+                data-value-str="12.301790363339899"
 
                 data-column-idx="8"
 
-                >13.8</td>
+                >12.3</td>
 
             </tr>
 
@@ -18781,7 +18781,7 @@ data-spans_\_3_\_8
 
 
                 <th
-                id="016c9934"
+                id="2fd048f0"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -18809,7 +18809,7 @@ data-spans_\_4_\_-1
 
 
                 <td
-                id="f6adbf6d"
+                id="5ec8e07d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18839,7 +18839,7 @@ data-spans_\_4_\_0
 
 
                 <td
-                id="9bf0b1d1"
+                id="64c6f655"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18869,7 +18869,7 @@ data-spans_\_4_\_1
 
 
                 <td
-                id="7cd91a09"
+                id="b74ea3e9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18899,7 +18899,7 @@ data-spans_\_4_\_2
 
 
                 <td
-                id="624a2674"
+                id="ddb63d8d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18929,7 +18929,7 @@ data-spans_\_4_\_3
 
 
                 <td
-                id="974d8cd9"
+                id="c9493469"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18959,7 +18959,7 @@ data-spans_\_4_\_4
 
 
                 <td
-                id="ccb77f67"
+                id="74ac6254"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18989,7 +18989,7 @@ data-spans_\_4_\_5
 
 
                 <td
-                id="6b4c1660"
+                id="b50159c8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19019,7 +19019,7 @@ data-spans_\_4_\_6
 
 
                 <td
-                id="0048cb7c"
+                id="21583b95"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19049,7 +19049,7 @@ data-spans_\_4_\_7
 
 
                 <td
-                id="6cc29571"
+                id="506ef991"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19070,12 +19070,12 @@ data-spans_\_4_\_8
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="4.976382819523533"
-                data-value-str="4.976382819523533"
+                data-value-repr="4.351841318948109"
+                data-value-str="4.351841318948109"
 
                 data-column-idx="8"
 
-                >4.98</td>
+                >4.35</td>
 
             </tr>
 
@@ -19703,22 +19703,22 @@ data-spans_\_4_\_8
 
 
                 <dt>Mean ± Std</dt>
-                <dd>9.83 ±
-                    8.06
+                <dd>9.90 ±
+                    7.82
 
                 </dd>
 
 
                 <dt>Median ± IQR</dt>
-                <dd>13.8 ±
-                    9.83
+                <dd>12.3 ±
+                    11.1
 
                 </dd>
 
                 <dt>Min | Max</dt>
                 <dd>
-                    <span class="min-value">-1.90</span> |
-                    <span class="max-value">17.4</span>
+                    <span class="min-value">-0.630</span> |
+                    <span class="max-value">18.1</span>
 
                 </dd>
 
@@ -20365,19 +20365,19 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 
 
 
-                    <td data-value="9.82607280177487" data-numeric>
-                        9.83</td>
-                    <td data-value="8.055004549876205" data-numeric>
-                        8.06</td>
+                    <td data-value="9.90445354913798" data-numeric>
+                        9.90</td>
+                    <td data-value="7.82426491026988" data-numeric>
+                        7.82</td>
 
 
 
-                    <td data-value="-1.9019125649682826" data-numeric>
-                        -1.90</td>
-                    <td data-value="13.83534233871658" data-numeric>
-                        13.8</td>
-                    <td data-value="17.416148013875837" data-numeric>
-                        17.4</td>
+                    <td data-value="-0.6300712733204328" data-numeric>
+                        -0.630</td>
+                    <td data-value="12.301790363339899" data-numeric>
+                        12.3</td>
+                    <td data-value="18.094015455849892" data-numeric>
+                        18.1</td>
 
 
                 </tr>
@@ -20410,7 +20410,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
         </div>
     </template>
 
-    <skrub-table-report class="report" id="report_7e75c8ea">
+    <skrub-table-report class="report" id="report_7c118d95">
     </skrub-table-report>
 
     <script type="module">
@@ -21514,7 +21514,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
     </script>
 </div>
 
-<div id="report_7e75c8ea-wrapper-fallback">
+<div id="report_7c118d95-wrapper-fallback">
     <h2>Please enable javascript</h2>
     <p>
         The skrub table reports need javascript to display correctly. If you are
@@ -21525,8 +21525,8 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 </div>
 
 <script>
- document.getElementById("report_7e75c8ea-wrapper").removeAttribute("hidden");
- document.getElementById("report_7e75c8ea-wrapper-fallback").setAttribute("hidden", "");
+ document.getElementById("report_7c118d95-wrapper").removeAttribute("hidden");
+ document.getElementById("report_7c118d95-wrapper-fallback").setAttribute("hidden", "");
 </script>
 </div>
 <br />
@@ -21555,11 +21555,11 @@ state_temperatures.head()
 
 ```none
 state
-AK   -3.612028
-MT   -0.247071
-SD    0.377947
-MN    1.070529
-ND    1.282477
+AK   -2.397139
+MT   -0.198220
+SD    1.077679
+MN    1.427037
+WA    1.728030
 Name: TMAX, dtype: float64
 ```
 
@@ -21575,11 +21575,11 @@ state_temperatures.tail()
 
 ```none
 state
-LA    21.913182
-FL    24.748525
-HI    25.987730
-PR    26.989713
-VI    27.526399
+LA    22.026210
+FL    24.431311
+HI    25.433655
+PR    28.337963
+VI    28.715444
 Name: TMAX, dtype: float64
 ```
 
@@ -21616,24 +21616,24 @@ plt.show()
 
 Of course these checks do not guarantee that the inferred values in our `join`
 table’s `'TMAX'` column are accurate. But at least the
-[`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoinerhtml.md#skrub.InterpolationJoiner) seems to have learned a few reasonable trends from
+[`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoiner.md#skrub.InterpolationJoiner) seems to have learned a few reasonable trends from
 its training table.
 
 <!-- GENERATED FROM PYTHON SOURCE LINES 212-222 -->
 
 ## Conclusion
 
-We have seen how to fit an [`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoinerhtml.md#skrub.InterpolationJoiner) transformer: we give it
+We have seen how to fit an [`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoiner.md#skrub.InterpolationJoiner) transformer: we give it
 a table (the weather data) and a set of matching columns (here date, latitude,
 longitude) and it learns to predict the other columns’ values  (such as the max daily
 temperature). Then, it transforms tables by *predicting* values that a matching row
 would contain, rather than by searching for an actual match. It is a generalization of
-the [`fuzzy_join()`](../../reference/generated/skrub.fuzzy_joinhtml.md#skrub.fuzzy_join), as [`fuzzy_join()`](../../reference/generated/skrub.fuzzy_joinhtml.md#skrub.fuzzy_join) is the same thing as an
-[`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoinerhtml.md#skrub.InterpolationJoiner) where the estimators are 1-nearest-neighbor
+the [`fuzzy_join()`](../../reference/generated/skrub.fuzzy_join.md#skrub.fuzzy_join), as [`fuzzy_join()`](../../reference/generated/skrub.fuzzy_join.md#skrub.fuzzy_join) is the same thing as an
+[`InterpolationJoiner`](../../reference/generated/skrub.InterpolationJoiner.md#skrub.InterpolationJoiner) where the estimators are 1-nearest-neighbor
 estimators.
 
-**Total running time of the script:** (0 minutes 20.791 seconds)
+**Total running time of the script:** (0 minutes 19.040 seconds)
 
-**Estimated memory usage:**  560 MB
+**Estimated memory usage:**  534 MB
 
 <a id="sphx-glr-download-auto-examples-03-joining-0080-interpolation-join-py"></a>

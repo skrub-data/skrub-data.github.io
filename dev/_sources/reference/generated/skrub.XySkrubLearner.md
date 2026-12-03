@@ -5,10 +5,10 @@
 Wrapper to expose a standard scikit-learn interface to a skrub learner.
 
 This class is not instantiated manually, but by calling
-[`.with_sklearn_interface()`](skrub.SkrubLearnerhtml.md#skrub.SkrubLearner.with_sklearn_interface)
-on a skrub learner. Skrub learners are created from a [`DataOp`](skrub.DataOphtml.md#skrub.DataOp) with
-[`.skb.make_learner()`](skrub.DataOp.skb.make_learnerhtml.md#skrub.DataOp.skb.make_learner),
-[`.skb.make_randomized_search()`](skrub.DataOp.skb.make_randomized_searchhtml.md#skrub.DataOp.skb.make_randomized_search),
+[`.with_sklearn_interface()`](skrub.SkrubLearner.md#skrub.SkrubLearner.with_sklearn_interface)
+on a skrub learner. Skrub learners are created from a [`DataOp`](skrub.DataOp.md#skrub.DataOp) with
+[`.skb.make_learner()`](skrub.DataOp.skb.make_learner.md#skrub.DataOp.skb.make_learner),
+[`.skb.make_randomized_search()`](skrub.DataOp.skb.make_randomized_search.md#skrub.DataOp.skb.make_randomized_search),
 etc.
 
 The wrapped learner can be retrieved from the `learner` attribute.
@@ -27,13 +27,13 @@ The wrapped learner can be retrieved from the `learner` attribute.
   : Additional environment to which X and y are added before evaluation.
 
 #### SEE ALSO
-[`SkrubLearner.with_sklearn_interface`](skrub.SkrubLearnerhtml.md#skrub.SkrubLearner.with_sklearn_interface)
+[`SkrubLearner.with_sklearn_interface`](skrub.SkrubLearner.md#skrub.SkrubLearner.with_sklearn_interface)
 : Create a `XySkrubLearner`. See this method for all the details.
 
 ### Notes
 
-See the [user guide](../../modules/data_ops/validation/exporting_data_opshtml.md#user-guide-data-ops-sklearn-interface) and this
-[example](../../auto_examples/02_data_ops/1170_sklearn_interface_learnerhtml.md#example-with-sklearn-interface) for more information.
+See the [user guide](../../modules/data_ops/validation/exporting_data_ops.md#user-guide-data-ops-sklearn-interface) and this
+[example](../../auto_examples/02_data_ops/1170_sklearn_interface_learner.md#example-with-sklearn-interface) for more information.
 
 ### Methods
 
@@ -63,15 +63,15 @@ Get a param grid for this learner (use with GridSearchCV, RandomizedSearchCV).
 
 #### NOTE
 The recommended way to tune hyperparameters is to use the skrub
-DataOp methods [`DataOp.skb.make_randomized_search()`](skrub.DataOp.skb.make_randomized_searchhtml.md#skrub.DataOp.skb.make_randomized_search),
-[`DataOp.skb.make_grid_search()`](skrub.DataOp.skb.make_grid_searchhtml.md#skrub.DataOp.skb.make_grid_search) rather than the scikit-learn
+DataOp methods [`DataOp.skb.make_randomized_search()`](skrub.DataOp.skb.make_randomized_search.md#skrub.DataOp.skb.make_randomized_search),
+[`DataOp.skb.make_grid_search()`](skrub.DataOp.skb.make_grid_search.md#skrub.DataOp.skb.make_grid_search) rather than the scikit-learn
 meta-estimators.
 
 This method is meant to be used when the learner is a plain
-[`SkrubLearner`](skrub.SkrubLearnerhtml.md#skrub.SkrubLearner), i.e. it was created with
-[`DataOp.skb.make_learner()`](skrub.DataOp.skb.make_learnerhtml.md#skrub.DataOp.skb.make_learner). When the learner is itself a skrub
+[`SkrubLearner`](skrub.SkrubLearner.md#skrub.SkrubLearner), i.e. it was created with
+[`DataOp.skb.make_learner()`](skrub.DataOp.skb.make_learner.md#skrub.DataOp.skb.make_learner). When the learner is itself a skrub
 hyperparameter search (e.g. created with
-[`DataOp.skb.make_randomized_search()`](skrub.DataOp.skb.make_randomized_searchhtml.md#skrub.DataOp.skb.make_randomized_search)), it does its own internal
+[`DataOp.skb.make_randomized_search()`](skrub.DataOp.skb.make_randomized_search.md#skrub.DataOp.skb.make_randomized_search)), it does its own internal
 tuning and from an external point of view it has no hyperparameters to
 tune, in this case `outer_grid` is returned unchanged.
 
@@ -89,7 +89,7 @@ tune, in this case `outer_grid` is returned unchanged.
 * **Returns:**
   [`list`](https://docs.python.org/3/builtins/stdtypes.html#list) of [`dict`](https://docs.python.org/3/builtins/stdtypes.html#dict)
   : The parameter grid. If the wrapped learner is a hyperparameter
-    search ([`ParamSearch`](skrub.ParamSearchhtml.md#skrub.ParamSearch) or [`OptunaParamSearch`](skrub.OptunaParamSearchhtml.md#skrub.OptunaParamSearch)), it
+    search ([`ParamSearch`](skrub.ParamSearch.md#skrub.ParamSearch) or [`OptunaParamSearch`](skrub.OptunaParamSearch.md#skrub.OptunaParamSearch)), it
     does its own tuning and adds nothing to the provided grid.
 
 ### Examples

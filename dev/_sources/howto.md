@@ -6,9 +6,9 @@ This page is the index of skrub’s How-to guides: these are short guides and ex
 on how to complete specific tasks and address specific circumstances.
 
 For a more long-form discussion on how skrub works and the reasoning behind specific
-design choices, refer to the [User Guide](documentationhtml.md#user-guide). For runnable code, see the
-[Example gallery](auto_examples/indexhtml.md). For class and function details, see
-the [API Reference](reference/indexhtml.md#api-ref).
+design choices, refer to the [User Guide](documentation.md#user-guide). For runnable code, see the
+[Example gallery](auto_examples/index.md). For class and function details, see
+the [API Reference](reference/index.md#api-ref).
 
 <!-- File to ..include in a document with a big table of content, to give
 it 'style' --> <script>
@@ -168,18 +168,18 @@ it 'style' --> <script>
 
 # Exploring dataframes
 
-* [How to tweak the Appearance of the `TableReport`](guides/table_report/01_alter_appearancehtml.md)
-* [How to export and share the `TableReport`](guides/table_report/02_exportinghtml.md)
-* [How to find correlated columns in a dataframe](guides/table_report/03_finding_correlated_columnshtml.md)
-* [How to define custom filters for the TableReport](guides/table_report/04_custom_filtershtml.md)
+* [How to tweak the Appearance of the `TableReport`](guides/table_report/01_alter_appearance.md)
+* [How to export and share the `TableReport`](guides/table_report/02_exporting.md)
+* [How to find correlated columns in a dataframe](guides/table_report/03_finding_correlated_columns.md)
+* [How to define custom filters for the TableReport](guides/table_report/04_custom_filters.md)
 
 # Featurizing dataframes
 
-* [How to define your own column-wise transformer](guides/column_operations/advanced_columnwise_operationshtml.md)
-* [How to display how the `TableVectorizer` modified a dataframe](guides/featurizing/01_describe_transformationshtml.md)
+* [How to define your own column-wise transformer](guides/column_operations/advanced_columnwise_operations.md)
+* [How to display how the `TableVectorizer` modified a dataframe](guides/featurizing/01_describe_transformations.md)
 
 # Utilities
 
-* [How to configure and customize the default behavior of skrub](guides/utilities/customizing_configurationhtml.md)
-* [How to deduplicate categorical data with `deduplicate()`](guides/utilities/deduplicate_categorical_datahtml.md)
-* [Working with the example datasets provided by skrub](guides/utilities/fetching_datasetshtml.md)
+* [How to configure and customize the default behavior of skrub](guides/utilities/customizing_configuration.md)
+* [How to deduplicate categorical data with `deduplicate()`](guides/utilities/deduplicate_categorical_data.md)
+* [Working with the example datasets provided by skrub](guides/utilities/fetching_datasets.md)

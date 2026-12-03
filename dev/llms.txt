@@ -1,5 +1,10 @@
 # skrub
 
+> skrub is a Python library that facilitates machine learning with dataframes.
+> It provides tools to explore, clean, and featurize tables (TableReport,
+> TableVectorizer, column selectors) and DataOps, a declarative
+> API for building and tuning stateful pipelines that accept arbitrary code.
+
 ## Docs
 
 - [Home](https://skrub-data.org/stable/_sources/index.md)
@@ -233,7 +238,6 @@
 - [Spatial join for flight data: Joining across multiple columns](https://skrub-data.org/stable/_sources/auto_examples/03_joining/0060_multiple_key_join.md)
 - [AggJoiner on a credit fraud dataset](https://skrub-data.org/stable/_sources/auto_examples/03_joining/0070_join_aggregation.md)
 - [Interpolation join: infer missing rows when joining two tables](https://skrub-data.org/stable/_sources/auto_examples/03_joining/0080_interpolation_join.md)
-- [Learning Materials](https://skrub-data.org/stable/_sources/learning_materials.md)
 - [Release history](https://skrub-data.org/stable/_sources/CHANGES.md)
 - [Development](https://skrub-data.org/stable/_sources/development.md)
 - [Vision: Where is skrub heading?](https://skrub-data.org/stable/_sources/vision.md)
@@ -241,11 +245,7 @@
 - [How to write an example for the gallery](https://skrub-data.org/stable/_sources/tutorial_example.md)
 - [Release process](https://skrub-data.org/stable/_sources/RELEASE_PROCESS.md)
 - [About](https://skrub-data.org/stable/_sources/about.md)
-- [Computation times](https://skrub-data.org/stable/_sources/auto_examples/01_encoding/sg_execution_times.md)
-- [Computation times](https://skrub-data.org/stable/_sources/auto_examples/02_data_ops/sg_execution_times.md)
-- [Computation times](https://skrub-data.org/stable/_sources/auto_examples/03_joining/sg_execution_times.md)
-- [Computation times](https://skrub-data.org/stable/_sources/auto_examples/sg_execution_times.md)
-- [<no title>](https://skrub-data.org/stable/_sources/auto_tutorials/index.md)
-- [Computation times](https://skrub-data.org/stable/_sources/auto_tutorials/sg_execution_times.md)
-- [<no title>](https://skrub-data.org/stable/_sources/includes/big_toc_css.md)
-- [Computation times](https://skrub-data.org/stable/_sources/sg_execution_times.md)
+
+## External resources
+
+- [Learning materials](https://skrub-data.org/skrub-materials/)

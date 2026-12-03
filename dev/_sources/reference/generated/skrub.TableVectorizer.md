@@ -27,19 +27,19 @@ features are encoded differently depending on their cardinality.
   **high_cardinality**
   : The transformer for string or categorical columns with at least
     `cardinality_threshold` unique values. The default is a
-    [`StringEncoder`](skrub.StringEncoderhtml.md#skrub.StringEncoder) with 30 components (30 output columns for each
+    [`StringEncoder`](skrub.StringEncoder.md#skrub.StringEncoder) with 30 components (30 output columns for each
     input).
     <br/>
     #### Versionchanged
     Changed in version 0.6.0: The default `high_cardinality` encoder has been changed from
-    [`GapEncoder`](skrub.GapEncoderhtml.md#skrub.GapEncoder) to [`StringEncoder`](skrub.StringEncoderhtml.md#skrub.StringEncoder).
+    [`GapEncoder`](skrub.GapEncoder.md#skrub.GapEncoder) to [`StringEncoder`](skrub.StringEncoder.md#skrub.StringEncoder).
 
   **numeric**
   : The transformer for numeric columns (floats, ints, booleans).
 
   **datetime**
   : The transformer for date and datetime columns. By default, we use a
-    [`DatetimeEncoder`](skrub.DatetimeEncoderhtml.md#skrub.DatetimeEncoder).
+    [`DatetimeEncoder`](skrub.DatetimeEncoder.md#skrub.DatetimeEncoder).
 
   **specific_transformers**
   : Override the categories above for the given columns and force using the
@@ -47,9 +47,9 @@ features are encoded differently depending on their cardinality.
     the TableVectorizer; the columns are passed to the transformer without
     any modification. A column is not allowed to appear twice in
     `specific_transformers`.
-    Consider wrapping the `TableVectorizer` in  [`ApplyToCols`](skrub.ApplyToColshtml.md#skrub.ApplyToCols)
+    Consider wrapping the `TableVectorizer` in  [`ApplyToCols`](skrub.ApplyToCols.md#skrub.ApplyToCols)
     to select or exclude specific columns from the processing. Alternatively,
-    the [skrub DataOps](../../data_opshtml.md#user-guide-data-ops-index) allow for more complex
+    the [skrub DataOps](../../data_ops.md#user-guide-data-ops-index) allow for more complex
     pre-processing.
 
   **drop_null_fraction**
@@ -103,7 +103,7 @@ features are encoded differently depending on their cardinality.
   : Maps the name of each column to a list of all the processing steps that were
     applied to it. Those steps may include some pre-processing transformations such
     as converting strings to datetimes or numbers, the main transformer (e.g. the
-    [`DatetimeEncoder`](skrub.DatetimeEncoderhtml.md#skrub.DatetimeEncoder)), and a post-processing step casting the main
+    [`DatetimeEncoder`](skrub.DatetimeEncoder.md#skrub.DatetimeEncoder)), and a post-processing step casting the main
     transformer’s output to [`numpy.float32`](https://numpy.org/doc/stable/reference/arrays.scalars.html#numpy.float32). See the “Examples” section below
     for details.
 
@@ -118,32 +118,32 @@ features are encoded differently depending on their cardinality.
   : The names of the output columns.
 
 #### SEE ALSO
-[`tabular_pipeline`](skrub.tabular_pipelinehtml.md#skrub.tabular_pipeline)
+[`tabular_pipeline`](skrub.tabular_pipeline.md#skrub.tabular_pipeline)
 : A function that accepts a scikit-learn estimator and creates a pipeline combining a `TableVectorizer`, optional missing value imputation and the provided estimator.
 
-[`Cleaner`](skrub.Cleanerhtml.md#skrub.Cleaner)
+[`Cleaner`](skrub.Cleaner.md#skrub.Cleaner)
 : Preprocesses each column of a dataframe with consistency checks and sanitization, e.g., of null values or dates.
 
-[`ApplyToCols`](skrub.ApplyToColshtml.md#skrub.ApplyToCols)
+[`ApplyToCols`](skrub.ApplyToCols.md#skrub.ApplyToCols)
 : Apply a given transformer to each column in a selection of columns. Combine this transformer with the skrub selectors to select columns based on advanced rules.
 
-[`DropUninformative`](skrub.DropUninformativehtml.md#skrub.DropUninformative)
+[`DropUninformative`](skrub.DropUninformative.md#skrub.DropUninformative)
 : Drop columns that are considered uninformative, e.g., containing only null values or a single unique value.
 
 ### Notes
 
 Before encoding, `TableVectorizer` applies to each column the same
-preprocessing steps as [`Cleaner`](skrub.Cleanerhtml.md#skrub.Cleaner) (see its “Notes” section for
+preprocessing steps as [`Cleaner`](skrub.Cleaner.md#skrub.Cleaner) (see its “Notes” section for
 details), with some options always enabled:
 
 - `CleanNullStrings()`: replace strings used to represent missing values
   (such as “N/A”) with actual NULL values.
-- [`DropUninformative`](skrub.DropUninformativehtml.md#skrub.DropUninformative): drop columns that contain only missing values
+- [`DropUninformative`](skrub.DropUninformative.md#skrub.DropUninformative): drop columns that contain only missing values
   (`drop_null_fraction`) or a single constant value (`drop_if_constant`).
-- [`ToDatetime`](skrub.ToDatetimehtml.md#skrub.ToDatetime): parse datetimes represented as strings, using
+- [`ToDatetime`](skrub.ToDatetime.md#skrub.ToDatetime): parse datetimes represented as strings, using
   `datetime_format` if provided.
-- [`DurationToFloat`](skrub.DurationToFloathtml.md#skrub.DurationToFloat): convert duration columns to a number of seconds.
-- [`ToFloat`](skrub.ToFloathtml.md#skrub.ToFloat): convert numeric columns, and string columns whose
+- [`DurationToFloat`](skrub.DurationToFloat.md#skrub.DurationToFloat): convert duration columns to a number of seconds.
+- [`ToFloat`](skrub.ToFloat.md#skrub.ToFloat): convert numeric columns, and string columns whose
   non-missing values can all be parsed as numbers, to `float32`.
 - `CleanCategories()`: force consistent typing of categorical columns.
 - `ToStr()`: convert columns to strings unless they are numerical,
@@ -165,7 +165,7 @@ to the kind of columns:
   that it is not possible to assign a distinct representation to each: the dimension
   would be too large and there would be too few examples of each category.
   Representations designed for text, such as topic modelling
-  ([`GapEncoder`](skrub.GapEncoderhtml.md#skrub.GapEncoder)) or locality-sensitive hashing
+  ([`GapEncoder`](skrub.GapEncoder.md#skrub.GapEncoder)) or locality-sensitive hashing
   (`MinHash`) are more appropriate.
 
 #### NOTE

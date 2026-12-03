@@ -2,7 +2,7 @@
 
 # Computation times
 
-**01:09.858** total execution time for 5 files **from auto_examples**:
+**01:13.488** total execution time for 5 files **from auto_examples**:
 
 <style scoped>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet" />
@@ -17,10 +17,10 @@ $(document).ready( function () {
 } );
 </script>
 
-| Example                                                                                                                                                                                  | Time      |   Mem (MB) |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|------------|
-| [SquashingScaler: Robust numerical preprocessing for neural networks](0100_squashing_scalerhtml.md#sphx-glr-auto-examples-0100-squashing-scaler-py) (`0100_squashing_scaler.py`)         | 00:25.097 |      539.6 |
-| [Skrub as preprocessing for Table Foundation Models](0120_tabiclhtml.md#sphx-glr-auto-examples-0120-tabicl-py) (`0120_tabicl.py`)                                                        | 00:20.337 |     1275.6 |
-| [Hands-On with Column Selection and Transformers](0010_apply_to_colshtml.md#sphx-glr-auto-examples-0010-apply-to-cols-py) (`0010_apply_to_cols.py`)                                      | 00:09.351 |      538.3 |
-| [Sessions in time-based data: Predicting user purchases with the SessionEncoder](0110_session_encoderhtml.md#sphx-glr-auto-examples-0110-session-encoder-py) (`0110_session_encoder.py`) | 00:08.621 |      535.2 |
-| [Exploring a dataframe with the TableReport](0000_table_reporthtml.md#sphx-glr-auto-examples-0000-table-report-py) (`0000_table_report.py`)                                              | 00:06.453 |      534.9 |
+| Example                                                                                                                                                                              | Time      |   Mem (MB) |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|------------|
+| [SquashingScaler: Robust numerical preprocessing for neural networks](0100_squashing_scaler.md#sphx-glr-auto-examples-0100-squashing-scaler-py) (`0100_squashing_scaler.py`)         | 00:27.030 |      535.2 |
+| [Skrub as preprocessing for Table Foundation Models](0120_tabicl.md#sphx-glr-auto-examples-0120-tabicl-py) (`0120_tabicl.py`)                                                        | 00:21.590 |     1375.8 |
+| [Sessions in time-based data: Predicting user purchases with the SessionEncoder](0110_session_encoder.md#sphx-glr-auto-examples-0110-session-encoder-py) (`0110_session_encoder.py`) | 00:09.264 |      531.2 |
+| [Hands-On with Column Selection and Transformers](0010_apply_to_cols.md#sphx-glr-auto-examples-0010-apply-to-cols-py) (`0010_apply_to_cols.py`)                                      | 00:09.139 |      533.9 |
+| [Exploring a dataframe with the TableReport](0000_table_report.md#sphx-glr-auto-examples-0000-table-report-py) (`0000_table_report.py`)                                              | 00:06.464 |      530.7 |

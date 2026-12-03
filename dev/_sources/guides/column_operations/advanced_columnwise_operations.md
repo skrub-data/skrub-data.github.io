@@ -7,10 +7,10 @@
 ## The single column transformer
 
 When you have a transformation that only needs to see one column at a time, you
-can define a transformer that processes a single column, then let [`ApplyToCols`](../../reference/generated/skrub.ApplyToColshtml.md#skrub.ApplyToCols)
+can define a transformer that processes a single column, then let [`ApplyToCols`](../../reference/generated/skrub.ApplyToCols.md#skrub.ApplyToCols)
 take care of mapping it to all the relevant columns in the input dataframe.
 This can be done by defining the transformer as a subclass of
-[`SingleColumnTransformer`](../../reference/generated/skrub.core.SingleColumnTransformerhtml.md#skrub.core.SingleColumnTransformer). Then, the transformer can restrict the set of columns
+[`SingleColumnTransformer`](../../reference/generated/skrub.core.SingleColumnTransformer.md#skrub.core.SingleColumnTransformer). Then, the transformer can restrict the set of columns
 to which it is applied.
 
 For example, consider a situation where we want to identify municipalities in France
@@ -50,7 +50,7 @@ that do not satisfy the format we specify by “rejecting” them.
 A “rejected” column should pass through unchanged, as it cannot be handled
 by this particular transformer.
 
-[`SingleColumnTransformer`](../../reference/generated/skrub.core.SingleColumnTransformerhtml.md#skrub.core.SingleColumnTransformer) and [`RejectColumn`](../../reference/generated/skrub.core.RejectColumnhtml.md#skrub.core.RejectColumn) let us define a transformer that satisfies these
+[`SingleColumnTransformer`](../../reference/generated/skrub.core.SingleColumnTransformer.md#skrub.core.SingleColumnTransformer) and [`RejectColumn`](../../reference/generated/skrub.core.RejectColumn.md#skrub.core.RejectColumn) let us define a transformer that satisfies these
 requirements:
 
 ```pycon
@@ -86,7 +86,7 @@ shape: (3, 2)
 └──────────┴───────────┘
 ```
 
-We can use [`ApplyToCols`](../../reference/generated/skrub.ApplyToColshtml.md#skrub.ApplyToCols) to apply this transformer to the entire dataframe at once,
+We can use [`ApplyToCols`](../../reference/generated/skrub.ApplyToCols.md#skrub.ApplyToCols) to apply this transformer to the entire dataframe at once,
 and set `allow_reject=True` to let rejected columns pass through without changes:
 
 ```pycon
@@ -106,18 +106,18 @@ shape: (3, 5)
 
 Note how the `"notes"` column was rejected and passed through unmodified.
 
-The [`SingleColumnTransformer`](../../reference/generated/skrub.core.SingleColumnTransformerhtml.md#skrub.core.SingleColumnTransformer) is designed to work in conjunction with [`ApplyToCols`](../../reference/generated/skrub.ApplyToColshtml.md#skrub.ApplyToCols)
-and the skrub [selectors](../../modules/multi_column_operations/selectorshtml.md#user-guide-selectors) to provide a high degree of
+The [`SingleColumnTransformer`](../../reference/generated/skrub.core.SingleColumnTransformer.md#skrub.core.SingleColumnTransformer) is designed to work in conjunction with [`ApplyToCols`](../../reference/generated/skrub.ApplyToCols.md#skrub.ApplyToCols)
+and the skrub [selectors](../../modules/multi_column_operations/selectors.md#user-guide-selectors) to provide a high degree of
 control over what columns should be modified.
 
-## How to reject or ignore columns with [`ApplyToCols`](../../reference/generated/skrub.ApplyToColshtml.md#skrub.ApplyToCols) and [`RejectColumn`](../../reference/generated/skrub.core.RejectColumnhtml.md#skrub.core.RejectColumn)
+## How to reject or ignore columns with [`ApplyToCols`](../../reference/generated/skrub.ApplyToCols.md#skrub.ApplyToCols) and [`RejectColumn`](../../reference/generated/skrub.core.RejectColumn.md#skrub.core.RejectColumn)
 
-The combination of [`ApplyToCols`](../../reference/generated/skrub.ApplyToColshtml.md#skrub.ApplyToCols) and [`RejectColumn`](../../reference/generated/skrub.core.RejectColumnhtml.md#skrub.core.RejectColumn) allows flexible manipulation
+The combination of [`ApplyToCols`](../../reference/generated/skrub.ApplyToCols.md#skrub.ApplyToCols) and [`RejectColumn`](../../reference/generated/skrub.core.RejectColumn.md#skrub.core.RejectColumn) allows flexible manipulation
 and error checking of dataframes.
 
-When passed a column that it cannot handle, a [`SingleColumnTransformer`](../../reference/generated/skrub.core.SingleColumnTransformerhtml.md#skrub.core.SingleColumnTransformer) should raise
-a [`RejectColumn`](../../reference/generated/skrub.core.RejectColumnhtml.md#skrub.core.RejectColumn) exception to signal it should not be applied to that column. It
-is then up to [`ApplyToCols`](../../reference/generated/skrub.ApplyToColshtml.md#skrub.ApplyToCols) to decide whether the column should be passed through
+When passed a column that it cannot handle, a [`SingleColumnTransformer`](../../reference/generated/skrub.core.SingleColumnTransformer.md#skrub.core.SingleColumnTransformer) should raise
+a [`RejectColumn`](../../reference/generated/skrub.core.RejectColumn.md#skrub.core.RejectColumn) exception to signal it should not be applied to that column. It
+is then up to [`ApplyToCols`](../../reference/generated/skrub.ApplyToCols.md#skrub.ApplyToCols) to decide whether the column should be passed through
 unchanged or to propagate the exception, based on the `allow_reject` parameter.
 
 ```pycon
@@ -129,7 +129,7 @@ Transformer GeocodeParser.fit_transform failed on column 'notes'. See above for 
 ```
 
 In some cases, we may want to let columns through because we don’t know which
-columns will fail. For example, we may want to use [`ToDatetime`](../../reference/generated/skrub.ToDatetimehtml.md#skrub.ToDatetime) to find datetime
+columns will fail. For example, we may want to use [`ToDatetime`](../../reference/generated/skrub.ToDatetime.md#skrub.ToDatetime) to find datetime
 columns: in this case, we don’t know in advance which columns should be chosen.
 
 ```pycon
@@ -153,7 +153,7 @@ Converting the datetime column works:
 Name: birthday, dtype: datetime64[...]
 ```
 
-While non-datetimes would raise [`RejectColumn`](../../reference/generated/skrub.core.RejectColumnhtml.md#skrub.core.RejectColumn):
+While non-datetimes would raise [`RejectColumn`](../../reference/generated/skrub.core.RejectColumn.md#skrub.core.RejectColumn):
 
 ```pycon
 >>> ToDatetime().fit_transform(df["city"])
@@ -162,10 +162,10 @@ Traceback (most recent call last):
 skrub.core.RejectColumn: Could not find a datetime format for column 'city'.
 ```
 
-The `allow_reject` parameter in [`ApplyToCols`](../../reference/generated/skrub.ApplyToColshtml.md#skrub.ApplyToCols) allows the same transformer
+The `allow_reject` parameter in [`ApplyToCols`](../../reference/generated/skrub.ApplyToCols.md#skrub.ApplyToCols) allows the same transformer
 to be applied to all columns without having to worry about which columns will actually be converted,
 any rejected column is passed through unchanged.
-Here, [`ToDatetime`](../../reference/generated/skrub.ToDatetimehtml.md#skrub.ToDatetime) is applied only to the “birthday” column, while “city” is passed
+Here, [`ToDatetime`](../../reference/generated/skrub.ToDatetime.md#skrub.ToDatetime) is applied only to the “birthday” column, while “city” is passed
 through unchanged and no exception is raised.
 
 ```pycon

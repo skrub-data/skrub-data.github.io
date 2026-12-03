@@ -5,8 +5,8 @@
 Learner that evaluates a skrub DataOp with hyperparameter tuning.
 
 This class is not meant to be instantiated manually, `ParamSearch`
-objects are created by calling [`make_grid_search()`](skrub.DataOp.skb.make_grid_searchhtml.md#skrub.DataOp.skb.make_grid_search) or
-[`make_randomized_search()`](skrub.DataOp.skb.make_randomized_searchhtml.md#skrub.DataOp.skb.make_randomized_search) on a DataOp.
+objects are created by calling [`make_grid_search()`](skrub.DataOp.skb.make_grid_search.md#skrub.DataOp.skb.make_grid_search) or
+[`make_randomized_search()`](skrub.DataOp.skb.make_randomized_search.md#skrub.DataOp.skb.make_randomized_search) on a DataOp.
 
 Its methods accept a dictionary of inputs rather than `X` and `y`. See
 [`ParamSearch.with_sklearn_interface()`](#skrub.ParamSearch.with_sklearn_interface) to obtain an estimator with the
@@ -123,14 +123,14 @@ possible to update each component of a nested object.
 
 Wrap this learner in an estimator exposing the standard scikit-learn interface.
 
-Learners created from a [`DataOp`](skrub.DataOphtml.md#skrub.DataOp) with [`.skb.make_learner()`](skrub.DataOp.skb.make_learnerhtml.md#skrub.DataOp.skb.make_learner), [`.skb.make_randomized_search()`](skrub.DataOp.skb.make_randomized_searchhtml.md#skrub.DataOp.skb.make_randomized_search), etc. accept their inputs as a
+Learners created from a [`DataOp`](skrub.DataOp.md#skrub.DataOp) with [`.skb.make_learner()`](skrub.DataOp.skb.make_learner.md#skrub.DataOp.skb.make_learner), [`.skb.make_randomized_search()`](skrub.DataOp.skb.make_randomized_search.md#skrub.DataOp.skb.make_randomized_search), etc. accept their inputs as a
 dictionary, because there are no restrictions on the number and type of
 inputs they can process:
 `learner.fit({"some_input": ..., "some_other_input": ..., ...})`.
 
 When we need the standard scikit-learn interface `fit(X, y)` we can
-wrap our learner in a [`XySkrubLearner`](skrub.XySkrubLearnerhtml.md#skrub.XySkrubLearner) by calling
-[`SkrubLearner.with_sklearn_interface()`](skrub.SkrubLearnerhtml.md#skrub.SkrubLearner.with_sklearn_interface). The returned estimator
+wrap our learner in a [`XySkrubLearner`](skrub.XySkrubLearner.md#skrub.XySkrubLearner) by calling
+[`SkrubLearner.with_sklearn_interface()`](skrub.SkrubLearner.md#skrub.SkrubLearner.with_sklearn_interface). The returned estimator
 accepts X, y and kwargs and those are put in a dictionary that is
 passed to the wrapped SkrubLearner (or ParamSearch, or OptunaParamSearch).
 
@@ -145,7 +145,7 @@ scikit-learn functions such as
 variables than X and y are accessible. However for learners that we
 want to keep and reuse on new data later and possibly serialize, we
 normally do not want to keep this data attached to it. Either pass no
-`environment` or drop it with [`XySkrubLearner.drop_env()`](skrub.XySkrubLearnerhtml.md#skrub.XySkrubLearner.drop_env), and
+`environment` or drop it with [`XySkrubLearner.drop_env()`](skrub.XySkrubLearner.md#skrub.XySkrubLearner.drop_env), and
 pass the extra data through method kwargs instead.
 
 In case of name collisions, the preference order from highest to lowest
@@ -154,17 +154,17 @@ X and y > kwargs > environment attribute.
 
 * **Parameters:**
   **X**
-  : [`Name`](skrub.DataOp.skb.namehtml.md#skrub.DataOp.skb.name) or [`ID`](skrub.DataOp.skb.idhtml.md#skrub.DataOp.skb.id) of the
-    node (usually a [`variable`](skrub.varhtml.md#skrub.var)) in the DataOp that
+  : [`Name`](skrub.DataOp.skb.name.md#skrub.DataOp.skb.name) or [`ID`](skrub.DataOp.skb.id.md#skrub.DataOp.skb.id) of the
+    node (usually a [`variable`](skrub.var.md#skrub.var)) in the DataOp that
     receives the `X` argument. Can also be “skrub.X” to indicate the
-    node marked with [`DataOp.skb.mark_as_X()`](skrub.DataOp.skb.mark_as_Xhtml.md#skrub.DataOp.skb.mark_as_X).
+    node marked with [`DataOp.skb.mark_as_X()`](skrub.DataOp.skb.mark_as_X.md#skrub.DataOp.skb.mark_as_X).
 
   **y**
-  : [`Name`](skrub.DataOp.skb.namehtml.md#skrub.DataOp.skb.name) or [`ID`](skrub.DataOp.skb.idhtml.md#skrub.DataOp.skb.id) of the
-    node (usually a [`variable`](skrub.varhtml.md#skrub.var)) in the DataOp that
+  : [`Name`](skrub.DataOp.skb.name.md#skrub.DataOp.skb.name) or [`ID`](skrub.DataOp.skb.id.md#skrub.DataOp.skb.id) of the
+    node (usually a [`variable`](skrub.var.md#skrub.var)) in the DataOp that
     receives the `y` argument. Only required if the DataOp uses a `y`.
     Can also be “skrub.y” to indicate the node marked with
-    [`DataOp.skb.mark_as_y()`](skrub.DataOp.skb.mark_as_yhtml.md#skrub.DataOp.skb.mark_as_y).
+    [`DataOp.skb.mark_as_y()`](skrub.DataOp.skb.mark_as_y.md#skrub.DataOp.skb.mark_as_y).
     <br/>
     (Passing `None` explicitly disables passing any `y` even if one
     is provided to the estimator method. Usually leaving the default is
@@ -178,18 +178,18 @@ X and y > kwargs > environment attribute.
     scikit-learn function such as
     [`sklearn.inspection.permutation_importance()`](https://scikit-learn.org/stable/modules/generated/sklearn.inspection.permutation_importance.html#sklearn.inspection.permutation_importance).
 * **Returns:**
-  [`skrub.XySkrubLearner`](skrub.XySkrubLearnerhtml.md#skrub.XySkrubLearner)
+  [`skrub.XySkrubLearner`](skrub.XySkrubLearner.md#skrub.XySkrubLearner)
   : A wrapper that adapts this learner to the standard scikit-learn
     `fit(X, y)` interface.
 
 #### SEE ALSO
-[`XySkrubLearner`](skrub.XySkrubLearnerhtml.md#skrub.XySkrubLearner)
+[`XySkrubLearner`](skrub.XySkrubLearner.md#skrub.XySkrubLearner)
 : The class of the returned estimator.
 
-[`XySkrubLearner.get_param_grid`](skrub.XySkrubLearnerhtml.md#skrub.XySkrubLearner.get_param_grid)
+[`XySkrubLearner.get_param_grid`](skrub.XySkrubLearner.md#skrub.XySkrubLearner.get_param_grid)
 : Param grid for tuning the learner’s choices with scikit-learn’s `GridSearchCV` or `RandomizedSearchCV`.
 
-[`DataOp.skb.make_learner`](skrub.DataOp.skb.make_learnerhtml.md#skrub.DataOp.skb.make_learner)
+[`DataOp.skb.make_learner`](skrub.DataOp.skb.make_learner.md#skrub.DataOp.skb.make_learner)
 : Get a skrub learner for a DataOp.
 
 ### Notes
@@ -197,19 +197,19 @@ X and y > kwargs > environment attribute.
 The returned estimator can be used wherever a scikit-learn estimator is
 expected, for example in a [`Pipeline`](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline), with
 [`sklearn.model_selection.cross_validate()`](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.cross_validate.html#sklearn.model_selection.cross_validate), or as the `estimator`
-in [`DataOp.skb.apply()`](skrub.DataOp.skb.applyhtml.md#skrub.DataOp.skb.apply) to nest the DataOp in another one. Skrub
+in [`DataOp.skb.apply()`](skrub.DataOp.skb.apply.md#skrub.DataOp.skb.apply) to nest the DataOp in another one. Skrub
 functions that expect a skrub learner, such as
-[`skrub.cross_validate()`](skrub.cross_validatehtml.md#skrub.cross_validate), should be given the original learner
+[`skrub.cross_validate()`](skrub.cross_validate.md#skrub.cross_validate), should be given the original learner
 instead.
 
-See also the [user guide](../../modules/data_ops/validation/exporting_data_opshtml.md#user-guide-data-ops-sklearn-interface)
-and this [example](../../auto_examples/02_data_ops/1170_sklearn_interface_learnerhtml.md#example-with-sklearn-interface).
+See also the [user guide](../../modules/data_ops/validation/exporting_data_ops.md#user-guide-data-ops-sklearn-interface)
+and this [example](../../auto_examples/02_data_ops/1170_sklearn_interface_learner.md#example-with-sklearn-interface).
 
 ### Examples
 
-We show examples with [`.skb.make_learner()`](skrub.DataOp.skb.make_learnerhtml.md#skrub.DataOp.skb.make_learner) here, which returns a [`SkrubLearner`](skrub.SkrubLearnerhtml.md#skrub.SkrubLearner),
+We show examples with [`.skb.make_learner()`](skrub.DataOp.skb.make_learner.md#skrub.DataOp.skb.make_learner) here, which returns a [`SkrubLearner`](skrub.SkrubLearner.md#skrub.SkrubLearner),
 but this method works similarly for [`ParamSearch`](#skrub.ParamSearch) and
-[`OptunaParamSearch`](skrub.OptunaParamSearchhtml.md#skrub.OptunaParamSearch) (created by [`.skb.make_grid_search()`](skrub.DataOp.skb.make_grid_searchhtml.md#skrub.DataOp.skb.make_grid_search) and [`.skb.make_randomized_search()`](skrub.DataOp.skb.make_randomized_searchhtml.md#skrub.DataOp.skb.make_randomized_search)).
+[`OptunaParamSearch`](skrub.OptunaParamSearch.md#skrub.OptunaParamSearch) (created by [`.skb.make_grid_search()`](skrub.DataOp.skb.make_grid_search.md#skrub.DataOp.skb.make_grid_search) and [`.skb.make_randomized_search()`](skrub.DataOp.skb.make_randomized_search.md#skrub.DataOp.skb.make_randomized_search)).
 
 ```pycon
 >>> import sklearn
@@ -352,10 +352,10 @@ If the names of our variables are different than `"X"` and
 ```
 
 Moreover, the names to which we map `X` and `y` are not required to
-belong to skrub variables (created with [`var()`](skrub.varhtml.md#skrub.var), shown here).
+belong to skrub variables (created with [`var()`](skrub.var.md#skrub.var), shown here).
 They can be any type of node with a name (set with
-[`.skb.set_name()`](skrub.DataOp.skb.set_namehtml.md#skrub.DataOp.skb.set_name)), or they can also be a
-node ID rather than a string (see [`.skb.id`](skrub.DataOp.skb.idhtml.md#skrub.DataOp.skb.id)).
+[`.skb.set_name()`](skrub.DataOp.skb.set_name.md#skrub.DataOp.skb.set_name)), or they can also be a
+node ID rather than a string (see [`.skb.id`](skrub.DataOp.skb.id.md#skrub.DataOp.skb.id)).
 
 **Additional variables can be passed as kwargs.**
 
