@@ -162,8 +162,8 @@ it 'style' --> <script>
 
 * [Vision: Where is skrub heading?](visionhtml.md)
   * [Vision Statement](visionhtml.md#vision-statement)
+    * [About](visionhtml.md#about)
   * [Roadmap](visionhtml.md#roadmap)
-* [About](abouthtml.md)
 * [Contributing guide](CONTRIBUTINGhtml.md)
   * [Have a question?](CONTRIBUTINGhtml.md#have-a-question)
   * [Policy about AI usage in contributions](CONTRIBUTINGhtml.md#policy-about-ai-usage-in-contributions)
