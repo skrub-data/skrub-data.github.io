@@ -624,6 +624,17 @@ on their grid of <code class="docutils literal notranslate"><span class="pre">n_
 (<code class="docutils literal notranslate"><span class="pre">backend=&quot;optuna&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">make_learner(choose=trial)</span></code>). Previously the
 grid was ignored and any value in the range could be sampled.
 <a class="reference external" href="https://github.com/skrub-data/skrub/pull/2473">#2473</a> by <a class="reference external" href="https://github.com/tomaionescu">Toma Stefan Ionescu</a>.</p></li>
+<li><p><a class="reference internal" href="reference/generated/skrub.GapEncoder.html#skrub.GapEncoder" title="skrub.GapEncoder"><code class="xref py py-class docutils literal notranslate"><span class="pre">GapEncoder</span></code></a> no longer redoes work proportional to its training set on
+every <code class="docutils literal notranslate"><span class="pre">transform</span></code> call: the feature names are now computed once, during
+<code class="docutils literal notranslate"><span class="pre">fit</span></code>, and stored in the new <code class="docutils literal notranslate"><span class="pre">all_outputs_</span></code> attribute, and the activations
+of the strings to encode are initialized without scanning or copying the
+fitted state. Encoding one row with an encoder fitted on 200,000 strings goes
+from minutes to milliseconds, with identical outputs. After <code class="docutils literal notranslate"><span class="pre">partial_fit</span></code>,
+and for encoders pickled with an earlier version, the names are computed on
+every call until <code class="docutils literal notranslate"><span class="pre">all_outputs_</span></code> is set again, for instance with
+<code class="docutils literal notranslate"><span class="pre">enc.all_outputs_</span> <span class="pre">=</span> <span class="pre">enc.get_feature_names_out()</span></code>. Calling <code class="docutils literal notranslate"><span class="pre">score</span></code> no
+longer changes the feature names.
+<a class="reference external" href="https://github.com/skrub-data/skrub/pull/2433">#2433</a> by <a class="reference external" href="https://github.com/TTRh">Pierre Houssin</a>.</p></li>
 </ul>
 </section>
 <section id="deprecations">
