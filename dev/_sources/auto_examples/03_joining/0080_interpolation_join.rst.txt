@@ -129,8 +129,8 @@ ground truth and we can compare them.
 
     <div class="output_subarea output_html rendered_html output_result">
 
-    <div id="report_0b7db193-wrapper" hidden>
-        <template id="report_0b7db193-template">
+    <div id="report_5636a23d-wrapper" hidden>
+        <template id="report_5636a23d-template">
             <style>
              /*!
     Pure v3.0.0
@@ -1557,7 +1557,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="0a6a8159"
+                    id="f2a47ea7"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -1587,7 +1587,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="fc159278"
+                    id="0c8bd32a"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1621,7 +1621,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="be0d69c8"
+                    id="841bf76e"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1655,7 +1655,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="45c0ebda"
+                    id="1d3fe3c1"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1689,7 +1689,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="cb1e86d2"
+                    id="7b093e10"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1723,7 +1723,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="50cfdeb4"
+                    id="acc3f097"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1757,7 +1757,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="50ad2d10"
+                    id="d9e92a8a"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1805,7 +1805,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="b6cfd4a6"
+                    id="bb12304e"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -1833,7 +1833,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="be7137bb"
+                    id="b298482d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1863,7 +1863,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="c14de1ec"
+                    id="02c5573c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1893,7 +1893,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="46b2a8b8"
+                    id="e082fd9a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1923,7 +1923,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="8ec30d08"
+                    id="1e9361f5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1953,7 +1953,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="90bad2bb"
+                    id="bf822065"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1983,7 +1983,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="a41cf7b4"
+                    id="d0660cf2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2017,7 +2017,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="4ac0d5b1"
+                    id="1a81ba04"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2045,7 +2045,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="c022fd51"
+                    id="ebb1a8c7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2075,7 +2075,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="cce1a0df"
+                    id="bb006267"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2105,7 +2105,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="1bb9d46b"
+                    id="360fee38"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2135,7 +2135,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="b6ec69f5"
+                    id="9f52687f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2165,7 +2165,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="03e8e908"
+                    id="afe34cb1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2195,7 +2195,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="1bb859bd"
+                    id="98a56da9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2229,7 +2229,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="ea50e1e7"
+                    id="eff6cdd2"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2257,7 +2257,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="0324f57f"
+                    id="eaf30569"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2287,7 +2287,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="384a7345"
+                    id="e75c5255"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2317,7 +2317,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="06b2acde"
+                    id="4360de95"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2347,7 +2347,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="e8d6f9f3"
+                    id="03316d2e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2377,7 +2377,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="c7eedcbe"
+                    id="1ca0169b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2407,7 +2407,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="3aad1f25"
+                    id="913cb474"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2441,7 +2441,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="fa5b9dad"
+                    id="d022bddf"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2469,7 +2469,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="cfd9bcd8"
+                    id="de0f52fc"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2499,7 +2499,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="2c924b6f"
+                    id="5d8cd33f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2529,7 +2529,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="ee906521"
+                    id="418aa968"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2559,7 +2559,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="28392e14"
+                    id="f14312ca"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2589,7 +2589,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="cdff3865"
+                    id="c1207187"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2619,7 +2619,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="e781c023"
+                    id="094de9b4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2653,7 +2653,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="5b36137a"
+                    id="0e9bd274"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2681,7 +2681,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="c87600cd"
+                    id="0fdc66c6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2711,7 +2711,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="a8a0a576"
+                    id="ba709337"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2741,7 +2741,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="71845202"
+                    id="60abb7f3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2771,7 +2771,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="a7cfe731"
+                    id="a0dec4a6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2801,7 +2801,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="37e4f7e2"
+                    id="a90010f3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2831,7 +2831,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="6983f58d"
+                    id="86b5994e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3907,7 +3907,7 @@ ground truth and we can compare them.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_0b7db193">
+        <skrub-table-report class="report" id="report_5636a23d">
         </skrub-table-report>
 
         <script type="module">
@@ -5011,7 +5011,7 @@ ground truth and we can compare them.
         </script>
     </div>
 
-    <div id="report_0b7db193-wrapper-fallback">
+    <div id="report_5636a23d-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -5022,8 +5022,8 @@ ground truth and we can compare them.
     </div>
 
     <script>
-     document.getElementById("report_0b7db193-wrapper").removeAttribute("hidden");
-     document.getElementById("report_0b7db193-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_5636a23d-wrapper").removeAttribute("hidden");
+     document.getElementById("report_5636a23d-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     <br />
@@ -5046,8 +5046,8 @@ ground truth and we can compare them.
 
     <div class="output_subarea output_html rendered_html output_result">
 
-    <div id="report_8a7c69b3-wrapper" hidden>
-        <template id="report_8a7c69b3-template">
+    <div id="report_ca8e8ffe-wrapper" hidden>
+        <template id="report_ca8e8ffe-template">
             <style>
              /*!
     Pure v3.0.0
@@ -6474,7 +6474,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="5de73325"
+                    id="370cce23"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -6504,7 +6504,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="f93a5f48"
+                    id="27d74d29"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -6538,7 +6538,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="7cff49d0"
+                    id="a280f3b0"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -6572,7 +6572,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="b8398ca3"
+                    id="992219b8"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -6606,7 +6606,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="41fbbc2b"
+                    id="8afb34ca"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -6640,7 +6640,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="9c825160"
+                    id="ffd8cf8e"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -6674,7 +6674,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="5bc77900"
+                    id="091bac98"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -6722,7 +6722,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="8e683509"
+                    id="393ca097"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -6750,7 +6750,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="463b8cc8"
+                    id="aebd116b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6780,7 +6780,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="fb349a5d"
+                    id="ba43fcbb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6810,7 +6810,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="752b0881"
+                    id="4e03a254"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6840,7 +6840,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="c2c038da"
+                    id="1bd94428"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6870,7 +6870,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="7105ff84"
+                    id="fda77711"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6900,7 +6900,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="7b98f55d"
+                    id="6fcd427f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6934,7 +6934,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="65c18b73"
+                    id="ece16391"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -6962,7 +6962,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="02d7ce87"
+                    id="7e3ca399"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -6992,7 +6992,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="4f0552ba"
+                    id="a5623d6e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7022,7 +7022,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="21b6f333"
+                    id="d399fc12"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7052,7 +7052,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="4c162544"
+                    id="5d110d7d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7082,7 +7082,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="ac65fc51"
+                    id="700097e7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7112,7 +7112,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="517ca485"
+                    id="d6d478d8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7146,7 +7146,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="c32d3115"
+                    id="3219a92a"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -7174,7 +7174,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="9f0a49be"
+                    id="49bbe2ff"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7204,7 +7204,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="358d53c4"
+                    id="33b7d3c7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7234,7 +7234,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="3e1eca4b"
+                    id="7ee28500"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7264,7 +7264,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="267f8df8"
+                    id="93d2a464"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7294,7 +7294,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="eb06d03c"
+                    id="61e7606b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7324,7 +7324,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="325c7a21"
+                    id="2f52fe19"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7358,7 +7358,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="8fcd8813"
+                    id="0abca4bb"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -7386,7 +7386,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="a8c28b4d"
+                    id="ac8052c6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7416,7 +7416,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="ca170596"
+                    id="cd6f03d4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7446,7 +7446,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="1ccb258e"
+                    id="17e77c79"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7476,7 +7476,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="5e78b9ae"
+                    id="276f3d86"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7506,7 +7506,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="3ea50797"
+                    id="7e0af885"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7536,7 +7536,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="1dce935c"
+                    id="80b510da"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7570,7 +7570,7 @@ ground truth and we can compare them.
                 
                 
                     <th
-                    id="aba3bfad"
+                    id="dd2de887"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -7598,7 +7598,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="bc5da3c6"
+                    id="c9f6370c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7628,7 +7628,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="1081c778"
+                    id="54c8fed2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7658,7 +7658,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="274af1fd"
+                    id="7650cb04"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7688,7 +7688,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="69b7b116"
+                    id="2b5b0b44"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7718,7 +7718,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="519c8a36"
+                    id="27ab31be"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7748,7 +7748,7 @@ ground truth and we can compare them.
                 
                 
                     <td
-                    id="a3743e82"
+                    id="bdee61e2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8814,7 +8814,7 @@ ground truth and we can compare them.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_8a7c69b3">
+        <skrub-table-report class="report" id="report_ca8e8ffe">
         </skrub-table-report>
 
         <script type="module">
@@ -9918,7 +9918,7 @@ ground truth and we can compare them.
         </script>
     </div>
 
-    <div id="report_8a7c69b3-wrapper-fallback">
+    <div id="report_ca8e8ffe-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -9929,8 +9929,8 @@ ground truth and we can compare them.
     </div>
 
     <script>
-     document.getElementById("report_8a7c69b3-wrapper").removeAttribute("hidden");
-     document.getElementById("report_8a7c69b3-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_ca8e8ffe-wrapper").removeAttribute("hidden");
+     document.getElementById("report_ca8e8ffe-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     <br />
@@ -9969,8 +9969,8 @@ to the right side table column names.
 
     <div class="output_subarea output_html rendered_html output_result">
 
-    <div id="report_59035a72-wrapper" hidden>
-        <template id="report_59035a72-template">
+    <div id="report_7029359f-wrapper" hidden>
+        <template id="report_7029359f-template">
             <style>
              /*!
     Pure v3.0.0
@@ -11397,7 +11397,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="6284bfb4"
+                    id="12086fad"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -11427,7 +11427,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="dc764f23"
+                    id="efce1bb8"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -11461,7 +11461,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="829ae1d7"
+                    id="73cc0fa1"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -11495,7 +11495,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="d8bce770"
+                    id="66dbfed4"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -11529,7 +11529,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="51b7b9c1"
+                    id="29af22b0"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -11563,7 +11563,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="d953a278"
+                    id="17b05376"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -11597,7 +11597,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="2e647db2"
+                    id="b108305d"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -11631,7 +11631,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="3a8eeb69"
+                    id="ad4d3dd0"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -11665,7 +11665,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="f89b2355"
+                    id="a175de63"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -11699,7 +11699,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="083138c2"
+                    id="ef174f94"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -11747,7 +11747,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="6642db25"
+                    id="8f64942d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -11775,7 +11775,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="c6bc9a1f"
+                    id="f65ce856"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11805,7 +11805,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="118fc75a"
+                    id="dd3275a7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11835,7 +11835,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="9f805232"
+                    id="340c10b1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11865,7 +11865,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="3a4b6cf8"
+                    id="049d5e7f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11895,7 +11895,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="eca64c9f"
+                    id="a6fc9120"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11925,7 +11925,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="5f08c410"
+                    id="68630227"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11955,7 +11955,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="1fb227d7"
+                    id="c562fe4c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11976,16 +11976,16 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="22.15945018214132"
-                    data-value-str="22.15945018214132"
+                    data-value-repr="22.746733041079423"
+                    data-value-str="22.746733041079423"
                 
                     data-column-idx="6"
                 
-                    >22.2</td>
+                    >22.7</td>
                 
                 
                     <td
-                    id="06d445cf"
+                    id="1dbf72cb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12006,16 +12006,16 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="18.502891562628292"
-                    data-value-str="18.502891562628292"
+                    data-value-repr="13.412256008541625"
+                    data-value-str="13.412256008541625"
                 
                     data-column-idx="7"
                 
-                    >18.5</td>
+                    >13.4</td>
                 
                 
                     <td
-                    id="67b08e9c"
+                    id="22d113f4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12036,12 +12036,12 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.05021298672146285"
-                    data-value-str="0.05021298672146285"
+                    data-value-repr="-0.10227427020209735"
+                    data-value-str="-0.10227427020209735"
                 
                     data-column-idx="8"
                 
-                    >0.0502</td>
+                    >-0.102</td>
                 
                 </tr>
             
@@ -12049,7 +12049,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="ff2764f1"
+                    id="25dd956a"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -12077,7 +12077,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="5f797022"
+                    id="467f3af6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12107,7 +12107,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="47aded28"
+                    id="9cd820aa"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12137,7 +12137,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="c24160e6"
+                    id="549f0a61"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12167,7 +12167,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="f7cc62cc"
+                    id="d6dc0093"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12197,7 +12197,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="df627a92"
+                    id="c6695285"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12227,7 +12227,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="30ca94bf"
+                    id="e912b592"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12257,7 +12257,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="1c6f5df4"
+                    id="96268e07"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12278,16 +12278,16 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="27.782186439382993"
-                    data-value-str="27.782186439382993"
+                    data-value-repr="29.00774626160856"
+                    data-value-str="29.00774626160856"
                 
                     data-column-idx="6"
                 
-                    >27.8</td>
+                    >29.0</td>
                 
                 
                     <td
-                    id="9c326585"
+                    id="4b3713d7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12308,16 +12308,16 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="32.62687482298756"
-                    data-value-str="32.62687482298756"
+                    data-value-repr="55.312758960437044"
+                    data-value-str="55.312758960437044"
                 
                     data-column-idx="7"
                 
-                    >32.6</td>
+                    >55.3</td>
                 
                 
                     <td
-                    id="09aa406a"
+                    id="2eebc561"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12338,12 +12338,12 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.0548535626137044"
-                    data-value-str="0.0548535626137044"
+                    data-value-repr="-0.046740955126223525"
+                    data-value-str="-0.046740955126223525"
                 
                     data-column-idx="8"
                 
-                    >0.0549</td>
+                    >-0.0467</td>
                 
                 </tr>
             
@@ -12351,7 +12351,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="ea2ce2c5"
+                    id="63460ba4"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -12379,7 +12379,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="d4375cbb"
+                    id="8754b816"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12409,7 +12409,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="1384588d"
+                    id="66ee8cd8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12439,7 +12439,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="b32f2cbc"
+                    id="ddfdb045"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12469,7 +12469,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="ac1f6106"
+                    id="d4f16337"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12499,7 +12499,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="8c104362"
+                    id="da778b3f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12529,7 +12529,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="6a253655"
+                    id="fb0d9499"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12559,7 +12559,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="ed90c585"
+                    id="d26a1af7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12580,16 +12580,16 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="24.53654342630844"
-                    data-value-str="24.53654342630844"
+                    data-value-repr="26.001989948543205"
+                    data-value-str="26.001989948543205"
                 
                     data-column-idx="6"
                 
-                    >24.5</td>
+                    >26.0</td>
                 
                 
                     <td
-                    id="80c0f103"
+                    id="f8c48b70"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12610,16 +12610,16 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="27.18530906156723"
-                    data-value-str="27.18530906156723"
+                    data-value-repr="22.133650081528003"
+                    data-value-str="22.133650081528003"
                 
                     data-column-idx="7"
                 
-                    >27.2</td>
+                    >22.1</td>
                 
                 
                     <td
-                    id="747fcd36"
+                    id="a82837f1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12640,12 +12640,12 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.2099897680841396"
-                    data-value-str="0.2099897680841396"
+                    data-value-repr="0.2910818274764245"
+                    data-value-str="0.2910818274764245"
                 
                     data-column-idx="8"
                 
-                    >0.210</td>
+                    >0.291</td>
                 
                 </tr>
             
@@ -12653,7 +12653,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="34b7af44"
+                    id="ac37ade2"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -12681,7 +12681,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="eacc4d66"
+                    id="59c91d7e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12711,7 +12711,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="cd6d38d7"
+                    id="e3eafb3d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12741,7 +12741,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="2858c200"
+                    id="08912592"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12771,7 +12771,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="c0453be0"
+                    id="117f00af"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12801,7 +12801,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="be63c3ff"
+                    id="3f7c50f7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12831,7 +12831,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="8066d957"
+                    id="c51d87c6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12861,7 +12861,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="c4e303ab"
+                    id="2c253e61"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12882,16 +12882,16 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="28.289142737203345"
-                    data-value-str="28.289142737203345"
+                    data-value-repr="29.615706370999177"
+                    data-value-str="29.615706370999177"
                 
                     data-column-idx="6"
                 
-                    >28.3</td>
+                    >29.6</td>
                 
                 
                     <td
-                    id="6378e020"
+                    id="db2955fd"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12912,16 +12912,16 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="32.09395387582602"
-                    data-value-str="32.09395387582602"
+                    data-value-repr="53.71752596563485"
+                    data-value-str="53.71752596563485"
                 
                     data-column-idx="7"
                 
-                    >32.1</td>
+                    >53.7</td>
                 
                 
                     <td
-                    id="c2d996cb"
+                    id="d1087b78"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12942,12 +12942,12 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.0548535626137044"
-                    data-value-str="0.0548535626137044"
+                    data-value-repr="-0.046740955126223525"
+                    data-value-str="-0.046740955126223525"
                 
                     data-column-idx="8"
                 
-                    >0.0549</td>
+                    >-0.0467</td>
                 
                 </tr>
             
@@ -12955,7 +12955,7 @@ to the right side table column names.
                 
                 
                     <th
-                    id="ee09bf75"
+                    id="c6aecddb"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -12983,7 +12983,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="1c100ecc"
+                    id="b7fd5507"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13013,7 +13013,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="470c21e6"
+                    id="d3c1be29"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13043,7 +13043,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="b6a89148"
+                    id="226463ba"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13073,7 +13073,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="cc95dfce"
+                    id="42ec6893"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13103,7 +13103,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="bbd78ac9"
+                    id="6c8b3f7c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13133,7 +13133,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="47328b18"
+                    id="7dcd9e25"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13163,7 +13163,7 @@ to the right side table column names.
                 
                 
                     <td
-                    id="985be711"
+                    id="da1456cb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13184,16 +13184,16 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="24.482368497158976"
-                    data-value-str="24.482368497158976"
+                    data-value-repr="26.28157697659138"
+                    data-value-str="26.28157697659138"
                 
                     data-column-idx="6"
                 
-                    >24.5</td>
+                    >26.3</td>
                 
                 
                     <td
-                    id="b2b86733"
+                    id="5dbeda85"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13214,16 +13214,16 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="17.2120947479107"
-                    data-value-str="17.2120947479107"
+                    data-value-repr="21.934075962719717"
+                    data-value-str="21.934075962719717"
                 
                     data-column-idx="7"
                 
-                    >17.2</td>
+                    >21.9</td>
                 
                 
                     <td
-                    id="a562c0ad"
+                    id="27498fd4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13244,12 +13244,12 @@ to the right side table column names.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="0.10497432792885318"
-                    data-value-str="0.10497432792885318"
+                    data-value-repr="0.05475779913979358"
+                    data-value-str="0.05475779913979358"
                 
                     data-column-idx="8"
                 
-                    >0.105</td>
+                    >0.0548</td>
                 
                 </tr>
             
@@ -13765,22 +13765,22 @@ to the right side table column names.
 
                 
                     <dt>Mean ± Std</dt>
-                    <dd>25.4 ±
-                        2.55
+                    <dd>26.7 ±
+                        2.74
                     
                     </dd>
                 
                 
                     <dt>Median ± IQR</dt>
-                    <dd>24.5 ±
-                        3.30
+                    <dd>26.3 ±
+                        3.01
                     
                     </dd>
 
                     <dt>Min | Max</dt>
                     <dd>
-                        <span class="min-value">22.2</span> |
-                        <span class="max-value">28.3</span>
+                        <span class="min-value">22.7</span> |
+                        <span class="max-value">29.6</span>
                     
                     </dd>
                 
@@ -13843,22 +13843,22 @@ to the right side table column names.
 
                 
                     <dt>Mean ± Std</dt>
-                    <dd>25.5 ±
-                        7.33
+                    <dd>33.3 ±
+                        19.7
                     
                     </dd>
                 
                 
                     <dt>Median ± IQR</dt>
-                    <dd>27.2 ±
-                        13.6
+                    <dd>22.1 ±
+                        31.8
                     
                     </dd>
 
                     <dt>Min | Max</dt>
                     <dd>
-                        <span class="min-value">17.2</span> |
-                        <span class="max-value">32.6</span>
+                        <span class="min-value">13.4</span> |
+                        <span class="max-value">55.3</span>
                     
                     </dd>
                 
@@ -13921,22 +13921,22 @@ to the right side table column names.
 
                 
                     <dt>Mean ± Std</dt>
-                    <dd>0.0950 ±
-                        0.0681
+                    <dd>0.0300 ±
+                        0.157
                     
                     </dd>
                 
                 
                     <dt>Median ± IQR</dt>
-                    <dd>0.0549 ±
-                        0.0501
+                    <dd>-0.0467 ±
+                        0.101
                     
                     </dd>
 
                     <dt>Min | Max</dt>
                     <dd>
-                        <span class="min-value">0.0502</span> |
-                        <span class="max-value">0.210</span>
+                        <span class="min-value">-0.102</span> |
+                        <span class="max-value">0.291</span>
                     
                     </dd>
                 
@@ -14523,19 +14523,19 @@ to the right side table column names.
                     
 
                     
-                        <td data-value="25.449938256439015" data-numeric>
-                            25.4</td>
-                        <td data-value="2.554322649564635" data-numeric>
-                            2.55</td>
+                        <td data-value="26.73075051976435" data-numeric>
+                            26.7</td>
+                        <td data-value="2.7437621974430866" data-numeric>
+                            2.74</td>
                     
 
                     
-                        <td data-value="22.15945018214132" data-numeric>
-                            22.2</td>
-                        <td data-value="24.53654342630844" data-numeric>
-                            24.5</td>
-                        <td data-value="28.289142737203345" data-numeric>
-                            28.3</td>
+                        <td data-value="22.746733041079423" data-numeric>
+                            22.7</td>
+                        <td data-value="26.28157697659138" data-numeric>
+                            26.3</td>
+                        <td data-value="29.615706370999177" data-numeric>
+                            29.6</td>
                     
 
                     </tr>
@@ -14558,19 +14558,19 @@ to the right side table column names.
                     
 
                     
-                        <td data-value="25.52422481418396" data-numeric>
-                            25.5</td>
-                        <td data-value="7.327325651898721" data-numeric>
-                            7.33</td>
+                        <td data-value="33.30205339577225" data-numeric>
+                            33.3</td>
+                        <td data-value="19.69029496552983" data-numeric>
+                            19.7</td>
                     
 
                     
-                        <td data-value="17.2120947479107" data-numeric>
-                            17.2</td>
-                        <td data-value="27.18530906156723" data-numeric>
-                            27.2</td>
-                        <td data-value="32.62687482298756" data-numeric>
-                            32.6</td>
+                        <td data-value="13.412256008541625" data-numeric>
+                            13.4</td>
+                        <td data-value="22.133650081528003" data-numeric>
+                            22.1</td>
+                        <td data-value="55.312758960437044" data-numeric>
+                            55.3</td>
                     
 
                     </tr>
@@ -14593,19 +14593,19 @@ to the right side table column names.
                     
 
                     
-                        <td data-value="0.09497684159237288" data-numeric>
-                            0.0950</td>
-                        <td data-value="0.0681019102671736" data-numeric>
-                            0.0681</td>
+                        <td data-value="0.03001668923233474" data-numeric>
+                            0.0300</td>
+                        <td data-value="0.156565879751058" data-numeric>
+                            0.157</td>
                     
 
                     
-                        <td data-value="0.05021298672146285" data-numeric>
-                            0.0502</td>
-                        <td data-value="0.0548535626137044" data-numeric>
-                            0.0549</td>
-                        <td data-value="0.2099897680841396" data-numeric>
-                            0.210</td>
+                        <td data-value="-0.10227427020209735" data-numeric>
+                            -0.102</td>
+                        <td data-value="-0.046740955126223525" data-numeric>
+                            -0.0467</td>
+                        <td data-value="0.2910818274764245" data-numeric>
+                            0.291</td>
                     
 
                     </tr>
@@ -14638,7 +14638,7 @@ to the right side table column names.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_59035a72">
+        <skrub-table-report class="report" id="report_7029359f">
         </skrub-table-report>
 
         <script type="module">
@@ -15742,7 +15742,7 @@ to the right side table column names.
         </script>
     </div>
 
-    <div id="report_59035a72-wrapper-fallback">
+    <div id="report_7029359f-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -15753,8 +15753,8 @@ to the right side table column names.
     </div>
 
     <script>
-     document.getElementById("report_59035a72-wrapper").removeAttribute("hidden");
-     document.getElementById("report_59035a72-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_7029359f-wrapper").removeAttribute("hidden");
+     document.getElementById("report_7029359f-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     <br />
@@ -15901,8 +15901,8 @@ maximum daily temperature.
 
     <div class="output_subarea output_html rendered_html output_result">
 
-    <div id="report_68d04608-wrapper" hidden>
-        <template id="report_68d04608-template">
+    <div id="report_51e2f164-wrapper" hidden>
+        <template id="report_51e2f164-template">
             <style>
              /*!
     Pure v3.0.0
@@ -17329,7 +17329,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="1441342d"
+                    id="39d33bed"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -17359,7 +17359,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="4f64fe3a"
+                    id="e0167877"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -17393,7 +17393,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="d153594c"
+                    id="fef06e5b"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -17427,7 +17427,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="2c6384c9"
+                    id="a25d7b87"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -17461,7 +17461,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="daa06921"
+                    id="a10c8c49"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -17495,7 +17495,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="75d0ca39"
+                    id="37792603"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -17529,7 +17529,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="a0bf5133"
+                    id="7a3d8a7c"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -17563,7 +17563,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="def9412c"
+                    id="21cf0605"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -17597,7 +17597,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="68c5d154"
+                    id="7c5347e6"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -17631,7 +17631,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="37eae8a3"
+                    id="d1889112"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -17679,7 +17679,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="1b4a3c6c"
+                    id="af087879"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -17707,7 +17707,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="8385b89e"
+                    id="cb26909f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17737,7 +17737,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="11329b83"
+                    id="4d12431b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17767,7 +17767,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="b34a0980"
+                    id="abb790ac"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17797,7 +17797,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="40dd17c7"
+                    id="2579a4c7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17827,7 +17827,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="1a5728c3"
+                    id="49e66520"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17857,7 +17857,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="2923f3d6"
+                    id="1582dd95"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17887,7 +17887,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="d5a48c75"
+                    id="528e49cb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17917,7 +17917,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="989d11cf"
+                    id="ccfd8666"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17947,7 +17947,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="fdd8e2fa"
+                    id="d0a86626"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17968,12 +17968,12 @@ maximum daily temperature.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="-1.8961657836794654"
-                    data-value-str="-1.8961657836794654"
+                    data-value-repr="-2.8098078609296304"
+                    data-value-str="-2.8098078609296304"
                 
                     data-column-idx="8"
                 
-                    >-1.90</td>
+                    >-2.81</td>
                 
                 </tr>
             
@@ -17981,7 +17981,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="bac59eb0"
+                    id="7cb81509"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -18009,7 +18009,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="d27a3f73"
+                    id="589c2568"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18039,7 +18039,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="6991facb"
+                    id="0f15a928"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18069,7 +18069,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="743e9c17"
+                    id="bb4d5a29"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18099,7 +18099,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="8f20cb20"
+                    id="14d01662"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18129,7 +18129,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="563c1401"
+                    id="1b129a62"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18159,7 +18159,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="3b6bb0ce"
+                    id="dd3949e7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18189,7 +18189,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="7a647357"
+                    id="ba1ea91c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18219,7 +18219,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="139648b7"
+                    id="928c94ea"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18249,7 +18249,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="af19a6db"
+                    id="4bd69dca"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18270,12 +18270,12 @@ maximum daily temperature.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="15.720257104276225"
-                    data-value-str="15.720257104276225"
+                    data-value-repr="14.735462871815855"
+                    data-value-str="14.735462871815855"
                 
                     data-column-idx="8"
                 
-                    >15.7</td>
+                    >14.7</td>
                 
                 </tr>
             
@@ -18283,7 +18283,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="1a1b7c1f"
+                    id="52689043"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -18311,7 +18311,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="6345903f"
+                    id="a10fc93d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18341,7 +18341,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="d5fc0af5"
+                    id="ac4ef92f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18371,7 +18371,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="63dd459c"
+                    id="87f0f0b5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18401,7 +18401,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="ee4a11ad"
+                    id="878aef33"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18431,7 +18431,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="49323baf"
+                    id="142fa0b6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18461,7 +18461,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="a932b7eb"
+                    id="535a2619"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18491,7 +18491,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="cdbe05e7"
+                    id="e4b0bd8c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18521,7 +18521,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="3c5fd6fa"
+                    id="2a133be9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18551,7 +18551,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="44598f9b"
+                    id="c7f3cb75"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18572,12 +18572,12 @@ maximum daily temperature.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="16.565614151320226"
-                    data-value-str="16.565614151320226"
+                    data-value-repr="17.70734592381888"
+                    data-value-str="17.70734592381888"
                 
                     data-column-idx="8"
                 
-                    >16.6</td>
+                    >17.7</td>
                 
                 </tr>
             
@@ -18585,7 +18585,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="d9b450e9"
+                    id="054efe30"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -18613,7 +18613,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="ef9e6eb4"
+                    id="a0b3259c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18643,7 +18643,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="4d5044bd"
+                    id="46014e5e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18673,7 +18673,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="61b271c9"
+                    id="74ccd310"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18703,7 +18703,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="99afaf71"
+                    id="80da1e23"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18733,7 +18733,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="e75c731b"
+                    id="e9ea09e9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18763,7 +18763,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="694dd7d7"
+                    id="0b704c78"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18793,7 +18793,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="a3b0eb24"
+                    id="8f362a5f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18823,7 +18823,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="2f1eea41"
+                    id="873e8dda"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18853,7 +18853,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="f26b5c5a"
+                    id="6797b4a2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18874,12 +18874,12 @@ maximum daily temperature.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="13.491245422882084"
-                    data-value-str="13.491245422882084"
+                    data-value-repr="12.717137172190046"
+                    data-value-str="12.717137172190046"
                 
                     data-column-idx="8"
                 
-                    >13.5</td>
+                    >12.7</td>
                 
                 </tr>
             
@@ -18887,7 +18887,7 @@ maximum daily temperature.
                 
                 
                     <th
-                    id="a719d201"
+                    id="6447ca9d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -18915,7 +18915,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="1b46dd49"
+                    id="10217543"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18945,7 +18945,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="cf765879"
+                    id="609b6400"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -18975,7 +18975,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="235b86b8"
+                    id="51bba1f4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -19005,7 +19005,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="e3f5fa78"
+                    id="c4ae89ea"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -19035,7 +19035,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="a9b543b3"
+                    id="5d98cd19"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -19065,7 +19065,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="f4d46ee3"
+                    id="2f76366d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -19095,7 +19095,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="8e4aad2f"
+                    id="32c64c61"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -19125,7 +19125,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="4ad3cb20"
+                    id="9adb1dde"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -19155,7 +19155,7 @@ maximum daily temperature.
                 
                 
                     <td
-                    id="d30c3c11"
+                    id="6a26c963"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -19176,12 +19176,12 @@ maximum daily temperature.
 
                     rowspan="1"
                     colspan="1"
-                    data-value-repr="6.804170701296705"
-                    data-value-str="6.804170701296705"
+                    data-value-repr="5.206859124776066"
+                    data-value-str="5.206859124776066"
                 
                     data-column-idx="8"
                 
-                    >6.80</td>
+                    >5.21</td>
                 
                 </tr>
             
@@ -19809,22 +19809,22 @@ maximum daily temperature.
 
                 
                     <dt>Mean ± Std</dt>
-                    <dd>10.1 ±
-                        7.74
+                    <dd>9.51 ±
+                        8.29
                     
                     </dd>
                 
                 
                     <dt>Median ± IQR</dt>
-                    <dd>13.5 ±
-                        8.92
+                    <dd>12.7 ±
+                        9.53
                     
                     </dd>
 
                     <dt>Min | Max</dt>
                     <dd>
-                        <span class="min-value">-1.90</span> |
-                        <span class="max-value">16.6</span>
+                        <span class="min-value">-2.81</span> |
+                        <span class="max-value">17.7</span>
                     
                     </dd>
                 
@@ -20471,19 +20471,19 @@ maximum daily temperature.
                     
 
                     
-                        <td data-value="10.137024319219154" data-numeric>
-                            10.1</td>
-                        <td data-value="7.740407483859995" data-numeric>
-                            7.74</td>
+                        <td data-value="9.511399446334243" data-numeric>
+                            9.51</td>
+                        <td data-value="8.29280333467995" data-numeric>
+                            8.29</td>
                     
 
                     
-                        <td data-value="-1.8961657836794654" data-numeric>
-                            -1.90</td>
-                        <td data-value="13.491245422882084" data-numeric>
-                            13.5</td>
-                        <td data-value="16.565614151320226" data-numeric>
-                            16.6</td>
+                        <td data-value="-2.8098078609296304" data-numeric>
+                            -2.81</td>
+                        <td data-value="12.717137172190046" data-numeric>
+                            12.7</td>
+                        <td data-value="17.70734592381888" data-numeric>
+                            17.7</td>
                     
 
                     </tr>
@@ -20516,7 +20516,7 @@ maximum daily temperature.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_68d04608">
+        <skrub-table-report class="report" id="report_51e2f164">
         </skrub-table-report>
 
         <script type="module">
@@ -21620,7 +21620,7 @@ maximum daily temperature.
         </script>
     </div>
 
-    <div id="report_68d04608-wrapper-fallback">
+    <div id="report_51e2f164-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -21631,8 +21631,8 @@ maximum daily temperature.
     </div>
 
     <script>
-     document.getElementById("report_68d04608-wrapper").removeAttribute("hidden");
-     document.getElementById("report_68d04608-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_51e2f164-wrapper").removeAttribute("hidden");
+     document.getElementById("report_51e2f164-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     <br />
@@ -21680,11 +21680,11 @@ Washington, Minnesota.
 
 
     state
-    AK   -6.433009
-    MT   -1.109762
-    WA   -0.258799
-    ND    0.694766
-    MN    0.810175
+    AK   -3.219159
+    MT   -0.046406
+    SD    0.526438
+    MN    1.261532
+    ND    1.644803
     Name: TMAX, dtype: float64
 
 
@@ -21710,11 +21710,11 @@ Florida, Louisiana.
 
 
     state
-    LA    21.892286
-    FL    24.975286
-    HI    26.924376
-    PR    27.821987
-    VI    28.126600
+    LA    21.776837
+    FL    24.576885
+    HI    25.874249
+    PR    29.144824
+    VI    29.451879
     Name: TMAX, dtype: float64
 
 
@@ -21799,9 +21799,9 @@ estimators.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 19.528 seconds)
+   **Total running time of the script:** (0 minutes 19.215 seconds)
 
-**Estimated memory usage:**  534 MB
+**Estimated memory usage:**  525 MB
 
 
 .. _sphx_glr_download_auto_examples_03_joining_0080_interpolation_join.py:
