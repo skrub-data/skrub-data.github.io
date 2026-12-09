@@ -103,14 +103,14 @@ aggregation instead.
 
 ### Methods
 
-| [`fit`](#skrub.AggJoiner.fit)(X[, y])                               | Aggregate auxiliary table based on the main keys.   |
-|---------------------------------------------------------------------|-----------------------------------------------------|
-| [`fit_transform`](#skrub.AggJoiner.fit_transform)(X[, y])           | Aggregate auxiliary table based on the main keys.   |
-| [`get_feature_names_out`](#skrub.AggJoiner.get_feature_names_out)() | Get output feature names for transformation.        |
-| [`get_params`](#skrub.AggJoiner.get_params)([deep])                 | Get parameters for this estimator.                  |
-| [`set_output`](#skrub.AggJoiner.set_output)(\*[, transform])        | Set output container.                               |
-| [`set_params`](#skrub.AggJoiner.set_params)(\*\*params)             | Set the parameters of this estimator.               |
-| [`transform`](#skrub.AggJoiner.transform)(X)                        | Left-join pre-aggregated table on `X`.              |
+| [`fit`](#skrub.AggJoiner.fit)(X[, y])                                               | Aggregate auxiliary table based on the main keys.   |
+|-------------------------------------------------------------------------------------|-----------------------------------------------------|
+| [`fit_transform`](#skrub.AggJoiner.fit_transform)(X[, y])                           | Aggregate auxiliary table based on the main keys.   |
+| [`get_feature_names_out`](#skrub.AggJoiner.get_feature_names_out)([input_features]) | Get output feature names for transformation.        |
+| [`get_params`](#skrub.AggJoiner.get_params)([deep])                                 | Get parameters for this estimator.                  |
+| [`set_output`](#skrub.AggJoiner.set_output)(\*[, transform])                        | Set output container.                               |
+| [`set_params`](#skrub.AggJoiner.set_params)(\*\*params)                             | Set the parameters of this estimator.               |
+| [`transform`](#skrub.AggJoiner.transform)(X)                                        | Left-join pre-aggregated table on `X`.              |
 <!-- !! processed by numpydoc !! -->
 
 #### fit(X, y=None)
@@ -147,10 +147,13 @@ Aggregate auxiliary table based on the main keys.
 
 <!-- !! processed by numpydoc !! -->
 
-#### get_feature_names_out()
+#### get_feature_names_out(input_features=None)
 
 Get output feature names for transformation.
 
+* **Parameters:**
+  **input_features**
+  : Ignored.
 * **Returns:**
   List of [`str`](https://docs.python.org/3/builtins/stdtypes.html#str)
   : Transformed feature names.

@@ -43,6 +43,12 @@
   `enc.all_outputs_ = enc.get_feature_names_out()`. Calling `score` no
   longer changes the feature names.
   [#2433](https://github.com/skrub-data/skrub/pull/2433) by [Pierre Houssin](https://github.com/TTRh).
+- [`DropSimilar.get_feature_names_out()`](reference/generated/skrub.DropSimilar.md#skrub.DropSimilar.get_feature_names_out),
+  [`AggJoiner.get_feature_names_out()`](reference/generated/skrub.AggJoiner.md#skrub.AggJoiner.get_feature_names_out) and
+  [`AggTarget.get_feature_names_out()`](reference/generated/skrub.AggTarget.md#skrub.AggTarget.get_feature_names_out) now accept an `input_features`
+  parameter, so that calling `get_feature_names_out` on a scikit-learn
+  [`Pipeline`](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline) containing them no longer fails.
+  [#2492](https://github.com/skrub-data/skrub/pull/2492) by [Mann](https://github.com/m4nn2609-dot).
 
 ### Deprecations
 

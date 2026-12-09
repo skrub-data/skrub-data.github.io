@@ -635,6 +635,12 @@ every call until <code class="docutils literal notranslate"><span class="pre">al
 <code class="docutils literal notranslate"><span class="pre">enc.all_outputs_</span> <span class="pre">=</span> <span class="pre">enc.get_feature_names_out()</span></code>. Calling <code class="docutils literal notranslate"><span class="pre">score</span></code> no
 longer changes the feature names.
 <a class="reference external" href="https://github.com/skrub-data/skrub/pull/2433">#2433</a> by <a class="reference external" href="https://github.com/TTRh">Pierre Houssin</a>.</p></li>
+<li><p><a class="reference internal" href="reference/generated/skrub.DropSimilar.html#skrub.DropSimilar.get_feature_names_out" title="skrub.DropSimilar.get_feature_names_out"><code class="xref py py-meth docutils literal notranslate"><span class="pre">DropSimilar.get_feature_names_out()</span></code></a>,
+<a class="reference internal" href="reference/generated/skrub.AggJoiner.html#skrub.AggJoiner.get_feature_names_out" title="skrub.AggJoiner.get_feature_names_out"><code class="xref py py-meth docutils literal notranslate"><span class="pre">AggJoiner.get_feature_names_out()</span></code></a> and
+<a class="reference internal" href="reference/generated/skrub.AggTarget.html#skrub.AggTarget.get_feature_names_out" title="skrub.AggTarget.get_feature_names_out"><code class="xref py py-meth docutils literal notranslate"><span class="pre">AggTarget.get_feature_names_out()</span></code></a> now accept an <code class="docutils literal notranslate"><span class="pre">input_features</span></code>
+parameter, so that calling <code class="docutils literal notranslate"><span class="pre">get_feature_names_out</span></code> on a scikit-learn
+<a class="reference external" href="https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline" title="(in scikit-learn v1.9)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Pipeline</span></code></a> containing them no longer fails.
+<a class="reference external" href="https://github.com/skrub-data/skrub/pull/2492">#2492</a> by <a class="reference external" href="https://github.com/m4nn2609-dot">Mann</a>.</p></li>
 </ul>
 </section>
 <section id="deprecations">

@@ -57,10 +57,10 @@ the given threshold, one of the two columns is dropped.
 ```
 
 `ds` has now removed a column for each pair with association above 0.8.
-These associations are stored in the `table_associations_` attribute:
+These associations are stored in the `column_associations_` attribute:
 
 ```pycon
->>> ds.table_associations_.head()
+>>> ds.column_associations_.head()
   left_column_name right_column_name  cramer_v
 0           cities    encoded_cities  1.000000
 1              uid            cities  0.052979
@@ -93,16 +93,16 @@ This leaves us with the shortened dataframe:
 
 ### Methods
 
-| [`fit_transform`](#skrub.DropSimilar.fit_transform)(X[, y])    | Fit to data, then transform it.       |
-|----------------------------------------------------------------|---------------------------------------|
-| [`get_params`](#skrub.DropSimilar.get_params)([deep])          | Get parameters for this estimator.    |
-| [`set_output`](#skrub.DropSimilar.set_output)(\*[, transform]) | Set output container.                 |
-| [`set_params`](#skrub.DropSimilar.set_params)(\*\*params)      | Set the parameters of this estimator. |
+| [`fit_transform`](#skrub.DropSimilar.fit_transform)(X[, y])                           | Fit to data, then transform it.              |
+|---------------------------------------------------------------------------------------|----------------------------------------------|
+| [`get_feature_names_out`](#skrub.DropSimilar.get_feature_names_out)([input_features]) | Get output feature names for transformation. |
+| [`get_params`](#skrub.DropSimilar.get_params)([deep])                                 | Get parameters for this estimator.           |
+| [`set_output`](#skrub.DropSimilar.set_output)(\*[, transform])                        | Set output container.                        |
+| [`set_params`](#skrub.DropSimilar.set_params)(\*\*params)                             | Set the parameters of this estimator.        |
 
-| **fit**                   |    |
-|---------------------------|----|
-| **get_feature_names_out** |    |
-| **transform**             |    |
+| **fit**       |    |
+|---------------|----|
+| **transform** |    |
 <!-- !! processed by numpydoc !! -->
 
 #### fit_transform(X, y=None)
@@ -125,6 +125,19 @@ and returns a transformed version of `X`.
 * **Returns:**
   **X_new**
   : Transformed array.
+
+<!-- !! processed by numpydoc !! -->
+
+#### get_feature_names_out(input_features=None)
+
+Get output feature names for transformation.
+
+* **Parameters:**
+  **input_features**
+  : Ignored.
+* **Returns:**
+  [`list`](https://docs.python.org/3/builtins/stdtypes.html#list) of [`str`](https://docs.python.org/3/builtins/stdtypes.html#str)
+  : The names of the columns that are kept.
 
 <!-- !! processed by numpydoc !! -->
 

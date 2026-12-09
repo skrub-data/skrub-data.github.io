@@ -64,14 +64,14 @@ Accepts [`pandas.DataFrame`](http://pandas.pydata.org/pandas-docs/stable/referen
 
 ### Methods
 
-| [`fit`](#skrub.AggTarget.fit)(X, y)                                 | Aggregate the target `y` based on keys from `X`.   |
-|---------------------------------------------------------------------|----------------------------------------------------|
-| [`fit_transform`](#skrub.AggTarget.fit_transform)(X, y)             | Aggregate the target `y` based on keys from `X`.   |
-| [`get_feature_names_out`](#skrub.AggTarget.get_feature_names_out)() | Get output feature names for transformation.       |
-| [`get_params`](#skrub.AggTarget.get_params)([deep])                 | Get parameters for this estimator.                 |
-| [`set_output`](#skrub.AggTarget.set_output)(\*[, transform])        | Set output container.                              |
-| [`set_params`](#skrub.AggTarget.set_params)(\*\*params)             | Set the parameters of this estimator.              |
-| [`transform`](#skrub.AggTarget.transform)(X)                        | Left-join pre-aggregated target on `X`.            |
+| [`fit`](#skrub.AggTarget.fit)(X, y)                                                 | Aggregate the target `y` based on keys from `X`.   |
+|-------------------------------------------------------------------------------------|----------------------------------------------------|
+| [`fit_transform`](#skrub.AggTarget.fit_transform)(X, y)                             | Aggregate the target `y` based on keys from `X`.   |
+| [`get_feature_names_out`](#skrub.AggTarget.get_feature_names_out)([input_features]) | Get output feature names for transformation.       |
+| [`get_params`](#skrub.AggTarget.get_params)([deep])                                 | Get parameters for this estimator.                 |
+| [`set_output`](#skrub.AggTarget.set_output)(\*[, transform])                        | Set output container.                              |
+| [`set_params`](#skrub.AggTarget.set_params)(\*\*params)                             | Set the parameters of this estimator.              |
+| [`transform`](#skrub.AggTarget.transform)(X)                                        | Left-join pre-aggregated target on `X`.            |
 <!-- !! processed by numpydoc !! -->
 
 #### fit(X, y)
@@ -108,10 +108,13 @@ Aggregate the target `y` based on keys from `X`.
 
 <!-- !! processed by numpydoc !! -->
 
-#### get_feature_names_out()
+#### get_feature_names_out(input_features=None)
 
 Get output feature names for transformation.
 
+* **Parameters:**
+  **input_features**
+  : Ignored.
 * **Returns:**
   List of [`str`](https://docs.python.org/3/builtins/stdtypes.html#str)
   : Transformed feature names.

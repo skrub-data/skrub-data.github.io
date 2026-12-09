@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**19:08.761** total execution time for 22 files **from all galleries**:
+**19:45.098** total execution time for 22 files **from all galleries**:
 
 .. container::
 
@@ -32,69 +32,69 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_auto_tutorials_1111_data_ops_quick_tour.py` (``tutorials/1111_data_ops_quick_tour.py``)
-     - 03:04.329
-     - 560.8
-   * - :ref:`sphx_glr_auto_examples_02_data_ops_1120_multiple_tables.py` (``../skrub/_docs/examples/02_data_ops/1120_multiple_tables.py``)
-     - 02:56.995
-     - 682.2
-   * - :ref:`sphx_glr_auto_examples_01_encoding_0020_text_with_string_encoders.py` (``../skrub/_docs/examples/01_encoding/0020_text_with_string_encoders.py``)
-     - 02:45.371
-     - 827.6
    * - :ref:`sphx_glr_auto_examples_03_joining_0070_join_aggregation.py` (``../skrub/_docs/examples/03_joining/0070_join_aggregation.py``)
-     - 02:19.219
-     - 1016.0
-   * - :ref:`sphx_glr_auto_examples_02_data_ops_1170_sklearn_interface_learner.py` (``../skrub/_docs/examples/02_data_ops/1170_sklearn_interface_learner.py``)
-     - 01:14.860
-     - 532.7
+     - 04:15.288
+     - 983.5
+   * - :ref:`sphx_glr_auto_tutorials_1111_data_ops_quick_tour.py` (``tutorials/1111_data_ops_quick_tour.py``)
+     - 02:56.043
+     - 536.7
+   * - :ref:`sphx_glr_auto_examples_02_data_ops_1120_multiple_tables.py` (``../skrub/_docs/examples/02_data_ops/1120_multiple_tables.py``)
+     - 02:43.674
+     - 656.9
+   * - :ref:`sphx_glr_auto_examples_01_encoding_0020_text_with_string_encoders.py` (``../skrub/_docs/examples/01_encoding/0020_text_with_string_encoders.py``)
+     - 02:13.249
+     - 773.9
    * - :ref:`sphx_glr_auto_examples_02_data_ops_1131_optuna_choices.py` (``../skrub/_docs/examples/02_data_ops/1131_optuna_choices.py``)
-     - 01:10.944
-     - 597.2
+     - 01:17.148
+     - 533.5
+   * - :ref:`sphx_glr_auto_examples_02_data_ops_1170_sklearn_interface_learner.py` (``../skrub/_docs/examples/02_data_ops/1170_sklearn_interface_learner.py``)
+     - 01:04.931
+     - 535.4
    * - :ref:`sphx_glr_auto_examples_01_encoding_0010_encodings.py` (``../skrub/_docs/examples/01_encoding/0010_encodings.py``)
-     - 00:58.616
-     - 533.9
+     - 00:50.226
+     - 539.8
    * - :ref:`sphx_glr_auto_examples_03_joining_0040_fuzzy_joining.py` (``../skrub/_docs/examples/03_joining/0040_fuzzy_joining.py``)
-     - 00:35.467
-     - 544.1
+     - 00:35.932
+     - 531.7
    * - :ref:`sphx_glr_auto_examples_02_data_ops_1130_choices.py` (``../skrub/_docs/examples/02_data_ops/1130_choices.py``)
-     - 00:32.888
-     - 526.3
+     - 00:31.151
+     - 531.6
    * - :ref:`sphx_glr_auto_examples_0100_squashing_scaler.py` (``../skrub/_docs/examples/0100_squashing_scaler.py``)
-     - 00:29.580
-     - 529.2
+     - 00:24.011
+     - 535.9
    * - :ref:`sphx_glr_auto_examples_0120_tabicl.py` (``../skrub/_docs/examples/0120_tabicl.py``)
-     - 00:24.818
-     - 1280.9
-   * - :ref:`sphx_glr_auto_examples_02_data_ops_1160_pytorch.py` (``../skrub/_docs/examples/02_data_ops/1160_pytorch.py``)
-     - 00:22.133
-     - 540.9
-   * - :ref:`sphx_glr_auto_examples_03_joining_0060_multiple_key_join.py` (``../skrub/_docs/examples/03_joining/0060_multiple_key_join.py``)
-     - 00:19.902
-     - 1116.2
+     - 00:21.573
+     - 1320.9
    * - :ref:`sphx_glr_auto_tutorials_0000_getting_started.py` (``tutorials/0000_getting_started.py``)
-     - 00:19.254
-     - 525.4
+     - 00:21.469
+     - 531.3
+   * - :ref:`sphx_glr_auto_examples_02_data_ops_1160_pytorch.py` (``../skrub/_docs/examples/02_data_ops/1160_pytorch.py``)
+     - 00:21.362
+     - 540.9
    * - :ref:`sphx_glr_auto_examples_03_joining_0080_interpolation_join.py` (``../skrub/_docs/examples/03_joining/0080_interpolation_join.py``)
-     - 00:19.215
-     - 524.9
+     - 00:20.552
+     - 532.2
+   * - :ref:`sphx_glr_auto_examples_03_joining_0060_multiple_key_join.py` (``../skrub/_docs/examples/03_joining/0060_multiple_key_join.py``)
+     - 00:19.255
+     - 1084.7
    * - :ref:`sphx_glr_auto_examples_02_data_ops_1140_subsampling.py` (``../skrub/_docs/examples/02_data_ops/1140_subsampling.py``)
-     - 00:18.593
-     - 529.9
+     - 00:17.787
+     - 536.9
    * - :ref:`sphx_glr_auto_examples_01_encoding_0030_datetime_encoder.py` (``../skrub/_docs/examples/01_encoding/0030_datetime_encoder.py``)
-     - 00:13.085
-     - 527.1
-   * - :ref:`sphx_glr_auto_examples_0010_apply_to_cols.py` (``../skrub/_docs/examples/0010_apply_to_cols.py``)
-     - 00:10.715
-     - 530.0
-   * - :ref:`sphx_glr_auto_examples_0110_session_encoder.py` (``../skrub/_docs/examples/0110_session_encoder.py``)
-     - 00:10.345
-     - 525.6
+     - 00:12.393
+     - 535.3
    * - :ref:`sphx_glr_auto_examples_02_data_ops_1150_use_case.py` (``../skrub/_docs/examples/02_data_ops/1150_use_case.py``)
-     - 00:10.043
-     - 656.5
+     - 00:09.986
+     - 665.1
+   * - :ref:`sphx_glr_auto_examples_0010_apply_to_cols.py` (``../skrub/_docs/examples/0010_apply_to_cols.py``)
+     - 00:08.470
+     - 534.6
+   * - :ref:`sphx_glr_auto_examples_0110_session_encoder.py` (``../skrub/_docs/examples/0110_session_encoder.py``)
+     - 00:08.324
+     - 531.6
    * - :ref:`sphx_glr_auto_examples_0000_table_report.py` (``../skrub/_docs/examples/0000_table_report.py``)
-     - 00:07.013
-     - 525.0
+     - 00:06.707
+     - 531.2
    * - :ref:`sphx_glr_auto_examples_03_joining_0050_deduplication.py` (``../skrub/_docs/examples/03_joining/0050_deduplication.py``)
-     - 00:05.376
-     - 525.3
+     - 00:05.567
+     - 531.6
