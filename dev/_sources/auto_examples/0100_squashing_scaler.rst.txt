@@ -287,13 +287,13 @@ cross-validation.
  .. code-block:: none
 
     Cross-validation R2 scores for StandardScaler (higher is better):
-    [0.84811861 0.83734719 0.8524514 ]
+    [0.84706296 0.83902829 0.85563235]
 
     Cross-validation R2 scores for QuantileTransformer (higher is better):
-    [0.764244   0.77955363 0.77038068]
+    [0.76346201 0.77824368 0.77592081]
 
     Cross-validation R2 scores for SquashingScaler (higher is better):
-    [0.8884262  0.8950734  0.90801739]
+    [0.88754876 0.89510504 0.90689605]
 
 
 
@@ -308,9 +308,9 @@ cross-validation folds.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 24.011 seconds)
+   **Total running time of the script:** (0 minutes 23.728 seconds)
 
-**Estimated memory usage:**  536 MB
+**Estimated memory usage:**  538 MB
 
 
 .. _sphx_glr_download_auto_examples_0100_squashing_scaler.py:

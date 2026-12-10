@@ -730,7 +730,7 @@ by a user.</p>
 <p>Caution! Aggregation can introduce data leakage. Records should only be aggregated from
 within the training set at training time, and the test set at predict time. To
 ensure this is the case, any code that performs aggregation can be wrapped in a
-scikit-learn <a class="reference external" href="https://scikit-learn.org/stable/modules/generated/sklearn.base.BaseEstimator.html#sklearn.base.BaseEstimator" title="(in scikit-learn v1.9)"><code class="xref py py-class docutils literal notranslate"><span class="pre">BaseEstimator</span></code></a> (as shown in the
+scikit-learn <a class="reference external" href="https://scikit-learn.org/stable/modules/generated/sklearn.base.BaseEstimator.html#sklearn.base.BaseEstimator" title="(in scikit-learn v1.10)"><code class="xref py py-class docutils literal notranslate"><span class="pre">BaseEstimator</span></code></a> (as shown in the
 <a class="reference internal" href="../../auto_examples/0110_session_encoder.html#sphx-glr-auto-examples-0110-session-encoder-py"><span class="std std-ref">SessionEncoder example</span></a>),
 otherwise the pipeline should use the skrub <a class="reference internal" href="../data_ops/basics/building_data_ops_plan.html#user-guide-data-ops-plan"><span class="std std-ref">DataOps framework</span></a>.</p>
 <p>The <a class="reference internal" href="../../reference/generated/skrub.SessionEncoder.html#skrub.SessionEncoder" title="skrub.SessionEncoder"><code class="xref py py-class docutils literal notranslate"><span class="pre">SessionEncoder</span></code></a> includes the <code class="docutils literal notranslate"><span class="pre">suffix</span></code> parameter (by default
