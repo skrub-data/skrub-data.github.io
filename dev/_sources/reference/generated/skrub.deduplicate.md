@@ -51,8 +51,8 @@ Depending on the use case, this assumption may not always hold true.
   **n_jobs**
   : The number of jobs to run in parallel.
 * **Returns:**
-  [`list`](https://docs.python.org/3/builtins/stdtypes.html#list) of [`str`](https://docs.python.org/3/builtins/stdtypes.html#str)
-  : The deduplicated data.
+  pandas.Series
+  : The deduplicated values, indexed by the original values.
 
 #### SEE ALSO
 [`GapEncoder`](skrub.GapEncoder.md#skrub.GapEncoder)
