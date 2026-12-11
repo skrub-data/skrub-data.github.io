@@ -2312,8 +2312,8 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
     </details>
     <strong><samp>Result:</samp></strong>
 
-    <div id="report_818c22d7-wrapper" hidden>
-        <template id="report_818c22d7-template">
+    <div id="report_834f9049-wrapper" hidden>
+        <template id="report_834f9049-template">
             <style>
              /*!
     Pure v3.0.0
@@ -3740,7 +3740,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="2415fc5d"
+                    id="6b9d3dd9"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -3770,7 +3770,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="a6241a05"
+                    id="2226f5b8"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -3818,7 +3818,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="3d1d577f"
+                    id="c18d9115"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -3846,7 +3846,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="692d7ed6"
+                    id="cf677e69"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3880,7 +3880,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="88db9cad"
+                    id="6e32ad5d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -3908,7 +3908,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="f82ea446"
+                    id="0a924aa3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3942,7 +3942,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="06d5bb9a"
+                    id="d4e7519d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -3970,7 +3970,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="2fc3980f"
+                    id="672ad6c1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4004,7 +4004,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="5e062977"
+                    id="79880283"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -4032,7 +4032,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="74165a31"
+                    id="e6d8122f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4066,7 +4066,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="da5a85e9"
+                    id="7954b2d1"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -4094,7 +4094,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="aca9ef10"
+                    id="90619e68"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4158,7 +4158,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="9b17cb20"
+                    id="a5cefdd1"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -4186,7 +4186,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="a6773be1"
+                    id="d9707356"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4220,7 +4220,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="f0add44d"
+                    id="55f73d10"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -4248,7 +4248,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="017ad9b0"
+                    id="27755bd8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4282,7 +4282,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="c3a1cedf"
+                    id="42f143e8"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -4310,7 +4310,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="1edc889c"
+                    id="8830f899"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4344,7 +4344,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="7756cabc"
+                    id="3f56672b"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -4372,7 +4372,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="c2f32d15"
+                    id="2d8d161d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4414,7 +4414,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="73d679bb"
+                    id="3ef36232"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -4442,7 +4442,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="c925fdc3"
+                    id="22237b8d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -4994,7 +4994,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_818c22d7">
+        <skrub-table-report class="report" id="report_834f9049">
         </skrub-table-report>
 
         <script type="module">
@@ -6098,7 +6098,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
         </script>
     </div>
 
-    <div id="report_818c22d7-wrapper-fallback">
+    <div id="report_834f9049-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -6109,8 +6109,8 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
     </div>
 
     <script>
-     document.getElementById("report_818c22d7-wrapper").removeAttribute("hidden");
-     document.getElementById("report_818c22d7-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_834f9049-wrapper").removeAttribute("hidden");
+     document.getElementById("report_834f9049-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     </div>
@@ -6162,8 +6162,8 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
     </details>
     <strong><samp>Result:</samp></strong>
 
-    <div id="report_21a20601-wrapper" hidden>
-        <template id="report_21a20601-template">
+    <div id="report_53dad3fb-wrapper" hidden>
+        <template id="report_53dad3fb-template">
             <style>
              /*!
     Pure v3.0.0
@@ -7590,7 +7590,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="047d4bb2"
+                    id="01cb5ce6"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -7620,7 +7620,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="eb7eb5a8"
+                    id="c71548b6"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -7668,7 +7668,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="5fc130dc"
+                    id="a62aa8d5"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -7696,7 +7696,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="68cc7736"
+                    id="d18491c3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7730,7 +7730,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="ea92d0ff"
+                    id="07f58201"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -7758,7 +7758,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="36b02a72"
+                    id="b20e390b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7792,7 +7792,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="3dcc83c6"
+                    id="a2d5062c"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -7820,7 +7820,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="b119df74"
+                    id="88bd74e4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7854,7 +7854,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="a4c2b9cf"
+                    id="cbb4f06e"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -7882,7 +7882,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="b3143025"
+                    id="f3c08133"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -7916,7 +7916,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="d20d18e6"
+                    id="9c343a59"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -7944,7 +7944,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="b03cb000"
+                    id="1b1eaf55"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8008,7 +8008,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="ecd4902b"
+                    id="23db4f36"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -8036,7 +8036,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="bed2a16b"
+                    id="a00e42fb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8070,7 +8070,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="69a03139"
+                    id="850cbc67"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -8098,7 +8098,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="6775be83"
+                    id="0e2f7f7e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8132,7 +8132,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="26fbf915"
+                    id="6ac68b8c"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -8160,7 +8160,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="2ce5b8f1"
+                    id="f18354a3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8194,7 +8194,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="fa0ec7dd"
+                    id="7408e74d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -8222,7 +8222,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="2b9879cd"
+                    id="3330f8a0"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8256,7 +8256,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <th
-                    id="b59bffba"
+                    id="0454c0bd"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -8284,7 +8284,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
                 
                 
                     <td
-                    id="e3c0750d"
+                    id="104eed51"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -8828,7 +8828,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_21a20601">
+        <skrub-table-report class="report" id="report_53dad3fb">
         </skrub-table-report>
 
         <script type="module">
@@ -9932,7 +9932,7 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
         </script>
     </div>
 
-    <div id="report_21a20601-wrapper-fallback">
+    <div id="report_53dad3fb-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -9943,8 +9943,8 @@ We then encode the text with a :class:`~skrub.MinHashEncoder` and fit a
     </div>
 
     <script>
-     document.getElementById("report_21a20601-wrapper").removeAttribute("hidden");
-     document.getElementById("report_21a20601-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_53dad3fb-wrapper").removeAttribute("hidden");
+     document.getElementById("report_53dad3fb-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     </div>
@@ -10048,8 +10048,8 @@ when initializing our pipeline's variables.
 
     <div class="output_subarea output_html rendered_html output_result">
 
-    <div id="report_3b657e76-wrapper" hidden>
-        <template id="report_3b657e76-template">
+    <div id="report_3b76fb8c-wrapper" hidden>
+        <template id="report_3b76fb8c-template">
             <style>
              /*!
     Pure v3.0.0
@@ -11476,7 +11476,7 @@ when initializing our pipeline's variables.
                 
                 
                     <th
-                    id="35d57251"
+                    id="f4776e99"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -11506,7 +11506,7 @@ when initializing our pipeline's variables.
                 
                 
                     <th
-                    id="f972791c"
+                    id="dca42c28"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -11540,7 +11540,7 @@ when initializing our pipeline's variables.
                 
                 
                     <th
-                    id="9962df9b"
+                    id="229ce824"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -11574,7 +11574,7 @@ when initializing our pipeline's variables.
                 
                 
                     <th
-                    id="5399a8fb"
+                    id="63e04d56"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -11622,7 +11622,7 @@ when initializing our pipeline's variables.
                 
                 
                     <th
-                    id="416dc680"
+                    id="23a559d5"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -11650,7 +11650,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="2b1f2700"
+                    id="7518ce90"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11680,7 +11680,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="d1b39164"
+                    id="41ac689c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11710,7 +11710,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="a2de47cb"
+                    id="8f9c0256"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11744,7 +11744,7 @@ when initializing our pipeline's variables.
                 
                 
                     <th
-                    id="5410148f"
+                    id="9184d044"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -11772,7 +11772,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="9d53649b"
+                    id="7e270b94"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11802,7 +11802,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="42a44ed8"
+                    id="ed8d4a6a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11832,7 +11832,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="650313fc"
+                    id="cb98ba46"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11866,7 +11866,7 @@ when initializing our pipeline's variables.
                 
                 
                     <th
-                    id="bf4f00cd"
+                    id="4957f224"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -11894,7 +11894,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="73e6b378"
+                    id="42b49ba0"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11924,7 +11924,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="7858be5f"
+                    id="5e3f3f23"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11954,7 +11954,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="d03b752b"
+                    id="fb959fd2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -11988,7 +11988,7 @@ when initializing our pipeline's variables.
                 
                 
                     <th
-                    id="e15e3e43"
+                    id="f6195130"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -12016,7 +12016,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="02861308"
+                    id="2d1a49a3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12046,7 +12046,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="c2607c0b"
+                    id="128c18da"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12076,7 +12076,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="194eb232"
+                    id="8d41b7dd"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12110,7 +12110,7 @@ when initializing our pipeline's variables.
                 
                 
                     <th
-                    id="ebaf3cf9"
+                    id="123beec0"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -12138,7 +12138,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="02aa3daa"
+                    id="3627e824"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12168,7 +12168,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="16d21048"
+                    id="f53add7f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12198,7 +12198,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="68a36bc4"
+                    id="b6775e98"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12232,7 +12232,7 @@ when initializing our pipeline's variables.
                 
                 
                     <th
-                    id="0514ab6f"
+                    id="c0129f09"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -12260,7 +12260,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="fd479d40"
+                    id="74450db0"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12290,7 +12290,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="056ca635"
+                    id="2ad51995"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12320,7 +12320,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="96b13de0"
+                    id="a507ed81"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12354,7 +12354,7 @@ when initializing our pipeline's variables.
                 
                 
                     <th
-                    id="70511fb4"
+                    id="2d4c972a"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -12382,7 +12382,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="2ebf70d9"
+                    id="e5cd6c29"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12412,7 +12412,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="11181710"
+                    id="78668ae7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12442,7 +12442,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="d2616594"
+                    id="6ef7f1eb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12476,7 +12476,7 @@ when initializing our pipeline's variables.
                 
                 
                     <th
-                    id="1eb5cbd8"
+                    id="6919805a"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -12504,7 +12504,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="5e02a7a1"
+                    id="68f569fb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12534,7 +12534,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="1ec9f435"
+                    id="6acc4680"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -12564,7 +12564,7 @@ when initializing our pipeline's variables.
                 
                 
                     <td
-                    id="fbc9361e"
+                    id="6b2b5838"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -13358,7 +13358,7 @@ when initializing our pipeline's variables.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_3b657e76">
+        <skrub-table-report class="report" id="report_3b76fb8c">
         </skrub-table-report>
 
         <script type="module">
@@ -14462,7 +14462,7 @@ when initializing our pipeline's variables.
         </script>
     </div>
 
-    <div id="report_3b657e76-wrapper-fallback">
+    <div id="report_3b76fb8c-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -14473,8 +14473,8 @@ when initializing our pipeline's variables.
     </div>
 
     <script>
-     document.getElementById("report_3b657e76-wrapper").removeAttribute("hidden");
-     document.getElementById("report_3b657e76-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_3b76fb8c-wrapper").removeAttribute("hidden");
+     document.getElementById("report_3b76fb8c-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     <br />
@@ -14513,7 +14513,7 @@ impact on the score.
 
     <div class="output_subarea output_html rendered_html output_result">
     <div style="height:100%; width:100%;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
-            <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="0793f13b-7b70-466b-880c-7cdd00f9b873" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("0793f13b-7b70-466b-880c-7cdd00f9b873")) {                    Plotly.newPlot(                        "0793f13b-7b70-466b-880c-7cdd00f9b873",                        [{"dimensions":[{"label":"N components","ticktext":["5","6","7","8","9","11","12","13","14","15"],"tickvals":[5,6,7,8,9,11,12,13,14,15],"values":{"dtype":"f8","bdata":"nAmLaDX4H0AAAAAAAAAuQAAAAAAAAC5AAAAAAAAAFECW1KhT1ecjQAAAAAAAAC5ARyOxZZzwI0DRejpegA0oQA=="}},{"label":"lr","ticktext":["0.015","0.022","0.033","0.049","0.073","0.108","0.160","0.237","0.351","0.520"],"tickvals":[-4.189664084302747,-3.796791280939163,-3.403918477575579,-3.0110456742119958,-2.6181728708484115,-2.2253000674848282,-1.8324272641212445,-1.4395544607576607,-1.046681657394077,-0.6538088540304932],"values":{"dtype":"f8","bdata":"ckcUbu\u002f7CcC4rbyLAOzkvwbFWhUv\u002fgbAbjk9TTfCEMACop8CAOUBwHY9QGeWngbAdclFsgk\u002f6b8WcmB7Vpf1vw=="}},{"label":"score time","ticktext":["0.028","0.034","0.040","0.045","0.051","0.057","0.063","0.069","0.075","0.080"],"tickvals":[0.027965784072875977,0.03380125363667806,0.039636723200480145,0.04547219276428222,0.05130766232808431,0.05714313189188639,0.06297860145568847,0.06881407101949055,0.07464954058329264,0.08048501014709472],"values":{"dtype":"f8","bdata":"6euWLhNhsD+Fr\u002fAuhceuP1\u002fTTSQcD7Q\u002fAAAAABCjnD96DS80Zi6xP2ZmZmaqmrQ\u002foZcEMBrKsT\u002fA1Olu2VOtPw=="}},{"label":"fit time","ticktext":["0.26","0.28","0.30","0.32","0.34","0.36","0.38","0.40","0.41","0.43"],"tickvals":[0.2636122703552246,0.2824076811472575,0.30120309193929035,0.31999850273132324,0.33879391352335614,0.35758932431538903,0.3763847351074219,0.39518014589945477,0.41397555669148767,0.4327709674835205],"values":{"dtype":"f8","bdata":"sPjQKXOH1D+b+yAZ7u7YPwAAAACFsts\u002fAAAAAAbf0D+k66ZY5ebUP9zGAxLPaNo\u002fSEbWec\u002fh1D9OV1aY9NTWPw=="}},{"label":"score","ticktext":["0.542","0.546","0.551","0.555","0.560","0.564","0.569","0.573","0.578","0.582"],"tickvals":[0.542,0.5464444444444445,0.550888888888889,0.5553333333333333,0.5597777777777778,0.5642222222222223,0.5686666666666668,0.5731111111111111,0.5775555555555556,0.5820000000000001],"values":{"dtype":"f8","bdata":"OrTIdr6f4j+6SQwCK4fiP2ZmZmZmZuI\u002f6Pup8dJN4j+TGARWDi3iP5ZDi2zn++E\u002fmpmZmZmZ4T\u002fy0k1iEFjhPw=="}}],"labelangle":15,"labelside":"top","line":{"color":{"dtype":"f8","bdata":"OrTIdr6f4j+6SQwCK4fiP2ZmZmZmZuI\u002f6Pup8dJN4j+TGARWDi3iP5ZDi2zn++E\u002fmpmZmZmZ4T\u002fy0k1iEFjhPw=="},"colorbar":{"title":{"text":"score"}},"colorscale":[[0.0,"rgb(0,0,255)"],[1.0,"rgb(255,0,0)"]],"showscale":true},"type":"parcoords"}],                        {"font":{"size":18},"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05}}}},                        {"responsive": true}                    )                };            </script>        </div>
+            <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="e89ef515-8624-44af-b3b8-b2840e51ac08" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("e89ef515-8624-44af-b3b8-b2840e51ac08")) {                    Plotly.newPlot(                        "e89ef515-8624-44af-b3b8-b2840e51ac08",                        [{"dimensions":[{"label":"N components","ticktext":["5","6","7","8","9","11","12","13","14","15"],"tickvals":[5,6,7,8,9,11,12,13,14,15],"values":{"dtype":"f8","bdata":"WNZfxSjZH0AAAAAAAAAuQHjs3h0R9S1AAAAAAAAAFEBXCoIzf\u002fIjQHw7fX8A6C1AcDNfh3kQJED+c6BQRPonQA=="}},{"label":"lr","ticktext":["0.015","0.022","0.033","0.049","0.073","0.108","0.160","0.237","0.351","0.520"],"tickvals":[-4.189664084302747,-3.796791280939163,-3.403918477575579,-3.0110456742119958,-2.6181728708484115,-2.2253000674848282,-1.8324272641212445,-1.4395544607576607,-1.046681657394077,-0.6538088540304932],"values":{"dtype":"f8","bdata":"dWqdSN7TCcC4rbyLAOzkvyN3J\u002fPI+gbAbjk9TTfCEMCiZXE29eABwEQK8V92hwbAxjMVWW0z6b9juIrlC5\u002f1vw=="}},{"label":"score time","ticktext":["0.045","0.050","0.056","0.061","0.066","0.072","0.077","0.082","0.087","0.093"],"tickvals":[0.04496922492980957,0.0502770741780599,0.055584923426310225,0.060892772674560544,0.06620062192281087,0.0715084711710612,0.07681632041931152,0.08212416966756185,0.08743201891581218,0.0927398681640625],"values":{"dtype":"f8","bdata":"DcZUmj+xrz\u002ffISCQEi61P4HKkQ1VirM\u002fzczMzDQGpz\u002fsNTSkYgW2P83MzMzMvbc\u002fcYOfJDxCtT9TpiVGQimwPw=="}},{"label":"fit time","ticktext":["0.28","0.31","0.33","0.36","0.38","0.40","0.43","0.45","0.48","0.50"],"tickvals":[0.2806330680847168,0.30548391342163084,0.3303347587585449,0.35518560409545896,0.380036449432373,0.4048872947692871,0.42973814010620115,0.4545889854431152,0.4794398307800293,0.5042906761169433],"values":{"dtype":"f8","bdata":"ojnl+puZ1T8zMzMzJiPgP2VN0CSe890\u002fZmZmZuT10T8hmQiHn7bdP\u002fjd+noGP98\u002fV4coZZi13T+c\u002fyl7O9DaPw=="}},{"label":"score","ticktext":["0.542","0.546","0.551","0.555","0.560","0.564","0.569","0.573","0.578","0.582"],"tickvals":[0.542,0.5464444444444445,0.550888888888889,0.5553333333333333,0.5597777777777778,0.5642222222222223,0.5686666666666668,0.5731111111111111,0.5775555555555556,0.5820000000000001],"values":{"dtype":"f8","bdata":"OrTIdr6f4j+6SQwCK4fiP2ZmZmZmZuI\u002f6Pup8dJN4j+TGARWDi3iP5ZDi2zn++E\u002fmpmZmZmZ4T\u002fy0k1iEFjhPw=="}}],"labelangle":15,"labelside":"top","line":{"color":{"dtype":"f8","bdata":"OrTIdr6f4j+6SQwCK4fiP2ZmZmZmZuI\u002f6Pup8dJN4j+TGARWDi3iP5ZDi2zn++E\u002fmpmZmZmZ4T\u002fy0k1iEFjhPw=="},"colorbar":{"title":{"text":"score"}},"colorscale":[[0.0,"rgb(0,0,255)"],[1.0,"rgb(255,0,0)"]],"showscale":true},"type":"parcoords"}],                        {"font":{"size":18},"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05}}}},                        {"responsive": true}                    )                };            </script>        </div>
     </div>
     <br />
     <br />
@@ -14773,8 +14773,8 @@ in words:
     </details>
     <strong><samp>Result:</samp></strong>
 
-    <div id="report_1e25c15a-wrapper" hidden>
-        <template id="report_1e25c15a-template">
+    <div id="report_e792bf57-wrapper" hidden>
+        <template id="report_e792bf57-template">
             <style>
              /*!
     Pure v3.0.0
@@ -16201,7 +16201,7 @@ in words:
                 
                 
                     <th
-                    id="180d29e6"
+                    id="459ad54a"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -16231,7 +16231,7 @@ in words:
                 
                 
                     <th
-                    id="39b61d85"
+                    id="e024bb7b"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -16265,7 +16265,7 @@ in words:
                 
                 
                     <th
-                    id="38bf446a"
+                    id="3ab3de63"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -16313,7 +16313,7 @@ in words:
                 
                 
                     <th
-                    id="f7cb2eb2"
+                    id="fdb220ab"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -16341,7 +16341,7 @@ in words:
                 
                 
                     <td
-                    id="cade2348"
+                    id="afcdf8f9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16371,7 +16371,7 @@ in words:
                 
                 
                     <td
-                    id="d6b19748"
+                    id="03e2f78a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16405,7 +16405,7 @@ in words:
                 
                 
                     <th
-                    id="47ceb6d2"
+                    id="b4e186cc"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -16433,7 +16433,7 @@ in words:
                 
                 
                     <td
-                    id="535e74e7"
+                    id="22398bdf"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16463,7 +16463,7 @@ in words:
                 
                 
                     <td
-                    id="5225fc4f"
+                    id="d938e35a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16497,7 +16497,7 @@ in words:
                 
                 
                     <th
-                    id="d65489c9"
+                    id="f784329e"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -16525,7 +16525,7 @@ in words:
                 
                 
                     <td
-                    id="9bf3f21a"
+                    id="3ba49919"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16555,7 +16555,7 @@ in words:
                 
                 
                     <td
-                    id="13956be6"
+                    id="f7da9e9c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16589,7 +16589,7 @@ in words:
                 
                 
                     <th
-                    id="c3b90f7b"
+                    id="9b01265e"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -16617,7 +16617,7 @@ in words:
                 
                 
                     <td
-                    id="40aa1fbd"
+                    id="e1d72bcc"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16647,7 +16647,7 @@ in words:
                 
                 
                     <td
-                    id="df1a4d75"
+                    id="7b8cdab7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16681,7 +16681,7 @@ in words:
                 
                 
                     <th
-                    id="3aaa7532"
+                    id="07a60f21"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -16709,7 +16709,7 @@ in words:
                 
                 
                     <td
-                    id="7425803d"
+                    id="ec1fccb3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16739,7 +16739,7 @@ in words:
                 
                 
                     <td
-                    id="72184c52"
+                    id="3b9002b8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16813,7 +16813,7 @@ in words:
                 
                 
                     <th
-                    id="4126352f"
+                    id="8a01b8c9"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -16841,7 +16841,7 @@ in words:
                 
                 
                     <td
-                    id="282f6110"
+                    id="02c0bdf1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16871,7 +16871,7 @@ in words:
                 
                 
                     <td
-                    id="9b0ef319"
+                    id="91982ebf"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16905,7 +16905,7 @@ in words:
                 
                 
                     <th
-                    id="f76eb037"
+                    id="17d775a6"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -16933,7 +16933,7 @@ in words:
                 
                 
                     <td
-                    id="dffa7113"
+                    id="d3e8b1ca"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16963,7 +16963,7 @@ in words:
                 
                 
                     <td
-                    id="c3e7f165"
+                    id="63996ef2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -16997,7 +16997,7 @@ in words:
                 
                 
                     <th
-                    id="b7ba1fdb"
+                    id="9394a3fd"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -17025,7 +17025,7 @@ in words:
                 
                 
                     <td
-                    id="cf9a3a3e"
+                    id="0da06b50"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17055,7 +17055,7 @@ in words:
                 
                 
                     <td
-                    id="33bbd392"
+                    id="abcd0476"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17089,7 +17089,7 @@ in words:
                 
                 
                     <th
-                    id="15cfa787"
+                    id="c0d5a229"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -17117,7 +17117,7 @@ in words:
                 
                 
                     <td
-                    id="45d44167"
+                    id="01c55b38"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17155,7 +17155,7 @@ in words:
                 
                 
                     <td
-                    id="ed1baa57"
+                    id="00539e02"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17189,7 +17189,7 @@ in words:
                 
                 
                     <th
-                    id="88371385"
+                    id="3d48f3ff"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -17217,7 +17217,7 @@ in words:
                 
                 
                     <td
-                    id="333e9756"
+                    id="83f959fd"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17247,7 +17247,7 @@ in words:
                 
                 
                     <td
-                    id="76231e68"
+                    id="db9e17a6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -17922,7 +17922,7 @@ in words:
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_1e25c15a">
+        <skrub-table-report class="report" id="report_e792bf57">
         </skrub-table-report>
 
         <script type="module">
@@ -19026,7 +19026,7 @@ in words:
         </script>
     </div>
 
-    <div id="report_1e25c15a-wrapper-fallback">
+    <div id="report_e792bf57-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -19037,8 +19037,8 @@ in words:
     </div>
 
     <script>
-     document.getElementById("report_1e25c15a-wrapper").removeAttribute("hidden");
-     document.getElementById("report_1e25c15a-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_e792bf57-wrapper").removeAttribute("hidden");
+     document.getElementById("report_e792bf57-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     </div>
@@ -19127,8 +19127,8 @@ the number of components.
     </details>
     <strong><samp>Result:</samp></strong>
 
-    <div id="report_3d3ef5ed-wrapper" hidden>
-        <template id="report_3d3ef5ed-template">
+    <div id="report_e3674fc3-wrapper" hidden>
+        <template id="report_e3674fc3-template">
             <style>
              /*!
     Pure v3.0.0
@@ -20555,7 +20555,7 @@ the number of components.
                 
                 
                     <th
-                    id="7085c8e7"
+                    id="99bf6207"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -20585,7 +20585,7 @@ the number of components.
                 
                 
                     <th
-                    id="27f656ce"
+                    id="f1561e1c"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -20619,7 +20619,7 @@ the number of components.
                 
                 
                     <th
-                    id="6f5f4b7b"
+                    id="98371a1b"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -20653,7 +20653,7 @@ the number of components.
                 
                 
                     <th
-                    id="a6a6b9e9"
+                    id="5d282cff"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -20687,7 +20687,7 @@ the number of components.
                 
                 
                     <th
-                    id="32f6a7d0"
+                    id="858b6d34"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -20721,7 +20721,7 @@ the number of components.
                 
                 
                     <th
-                    id="e21977a6"
+                    id="2fe77217"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -20755,7 +20755,7 @@ the number of components.
                 
                 
                     <th
-                    id="a712898a"
+                    id="70ae5d2d"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -20789,7 +20789,7 @@ the number of components.
                 
                 
                     <th
-                    id="c9ab1c3e"
+                    id="ad03971c"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -20823,7 +20823,7 @@ the number of components.
                 
                 
                     <th
-                    id="8968b2d3"
+                    id="168a1e92"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -20857,7 +20857,7 @@ the number of components.
                 
                 
                     <th
-                    id="4f4c82d2"
+                    id="8e6f67cb"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -20891,7 +20891,7 @@ the number of components.
                 
                 
                     <th
-                    id="c88ac4e3"
+                    id="3ba78d2e"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -20939,7 +20939,7 @@ the number of components.
                 
                 
                     <th
-                    id="df85b65a"
+                    id="8b951137"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -20967,7 +20967,7 @@ the number of components.
                 
                 
                     <td
-                    id="51de2b50"
+                    id="4b6c1032"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -20997,7 +20997,7 @@ the number of components.
                 
                 
                     <td
-                    id="14a19d6c"
+                    id="020fe26e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21027,7 +21027,7 @@ the number of components.
                 
                 
                     <td
-                    id="974e47c4"
+                    id="c49500c1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21057,7 +21057,7 @@ the number of components.
                 
                 
                     <td
-                    id="3bfe3607"
+                    id="4b0892f5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21087,7 +21087,7 @@ the number of components.
                 
                 
                     <td
-                    id="4e2923a7"
+                    id="13e4673f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21117,7 +21117,7 @@ the number of components.
                 
                 
                     <td
-                    id="d53a04f3"
+                    id="823a123f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21147,7 +21147,7 @@ the number of components.
                 
                 
                     <td
-                    id="02888ebc"
+                    id="d841ad60"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21177,7 +21177,7 @@ the number of components.
                 
                 
                     <td
-                    id="a5dd543d"
+                    id="b29d2347"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21207,7 +21207,7 @@ the number of components.
                 
                 
                     <td
-                    id="301d6a9b"
+                    id="2fe312e4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21237,7 +21237,7 @@ the number of components.
                 
                 
                     <td
-                    id="edea1642"
+                    id="2dee4073"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21271,7 +21271,7 @@ the number of components.
                 
                 
                     <th
-                    id="8430ce97"
+                    id="02a4f6f5"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -21299,7 +21299,7 @@ the number of components.
                 
                 
                     <td
-                    id="128fb4ed"
+                    id="57d6b86d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21329,7 +21329,7 @@ the number of components.
                 
                 
                     <td
-                    id="74f2f7cd"
+                    id="7edf97e7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21359,7 +21359,7 @@ the number of components.
                 
                 
                     <td
-                    id="96b31c37"
+                    id="06ef8a08"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21389,7 +21389,7 @@ the number of components.
                 
                 
                     <td
-                    id="a125bf3c"
+                    id="34a528a1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21419,7 +21419,7 @@ the number of components.
                 
                 
                     <td
-                    id="0ad65f61"
+                    id="d630eac7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21449,7 +21449,7 @@ the number of components.
                 
                 
                     <td
-                    id="e6e47e5c"
+                    id="94f21b85"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21479,7 +21479,7 @@ the number of components.
                 
                 
                     <td
-                    id="55d695b8"
+                    id="6fa06f83"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21509,7 +21509,7 @@ the number of components.
                 
                 
                     <td
-                    id="dc154b2a"
+                    id="9a45697d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21539,7 +21539,7 @@ the number of components.
                 
                 
                     <td
-                    id="a11b687e"
+                    id="0901a0c3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21569,7 +21569,7 @@ the number of components.
                 
                 
                     <td
-                    id="2cfb5ef5"
+                    id="6f676874"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21603,7 +21603,7 @@ the number of components.
                 
                 
                     <th
-                    id="1af33c9f"
+                    id="3afb75b5"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -21631,7 +21631,7 @@ the number of components.
                 
                 
                     <td
-                    id="08965020"
+                    id="b895aada"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21661,7 +21661,7 @@ the number of components.
                 
                 
                     <td
-                    id="2399bab7"
+                    id="c8dc718f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21691,7 +21691,7 @@ the number of components.
                 
                 
                     <td
-                    id="84f1d18b"
+                    id="3a8fb835"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21721,7 +21721,7 @@ the number of components.
                 
                 
                     <td
-                    id="4e864cc7"
+                    id="41332793"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21751,7 +21751,7 @@ the number of components.
                 
                 
                     <td
-                    id="3da5811a"
+                    id="9a86a279"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21781,7 +21781,7 @@ the number of components.
                 
                 
                     <td
-                    id="c6e2561a"
+                    id="d4c1b59b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21811,7 +21811,7 @@ the number of components.
                 
                 
                     <td
-                    id="8695021d"
+                    id="b8570526"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21841,7 +21841,7 @@ the number of components.
                 
                 
                     <td
-                    id="542da362"
+                    id="1284f1aa"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21871,7 +21871,7 @@ the number of components.
                 
                 
                     <td
-                    id="785415dd"
+                    id="d196e5c2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21901,7 +21901,7 @@ the number of components.
                 
                 
                     <td
-                    id="b12d5c07"
+                    id="28aba1db"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21935,7 +21935,7 @@ the number of components.
                 
                 
                     <th
-                    id="9ef38e53"
+                    id="fcd5c5bf"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -21963,7 +21963,7 @@ the number of components.
                 
                 
                     <td
-                    id="07803a18"
+                    id="f211b702"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -21993,7 +21993,7 @@ the number of components.
                 
                 
                     <td
-                    id="3a7454bf"
+                    id="68acae62"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22023,7 +22023,7 @@ the number of components.
                 
                 
                     <td
-                    id="522fef4c"
+                    id="7dd500a5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22053,7 +22053,7 @@ the number of components.
                 
                 
                     <td
-                    id="d605839d"
+                    id="72debda8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22083,7 +22083,7 @@ the number of components.
                 
                 
                     <td
-                    id="c00e0963"
+                    id="5217ab86"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22113,7 +22113,7 @@ the number of components.
                 
                 
                     <td
-                    id="8b605618"
+                    id="12ba78cf"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22143,7 +22143,7 @@ the number of components.
                 
                 
                     <td
-                    id="388b146d"
+                    id="c574ecf4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22173,7 +22173,7 @@ the number of components.
                 
                 
                     <td
-                    id="f3733204"
+                    id="58e756ac"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22203,7 +22203,7 @@ the number of components.
                 
                 
                     <td
-                    id="f56114d3"
+                    id="47d6cbf6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22233,7 +22233,7 @@ the number of components.
                 
                 
                     <td
-                    id="4148f4ba"
+                    id="49c64a54"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22267,7 +22267,7 @@ the number of components.
                 
                 
                     <th
-                    id="c8529824"
+                    id="338fdc0d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -22295,7 +22295,7 @@ the number of components.
                 
                 
                     <td
-                    id="cdf6b23b"
+                    id="0ac20532"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22325,7 +22325,7 @@ the number of components.
                 
                 
                     <td
-                    id="79b8f934"
+                    id="01bbb87c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22355,7 +22355,7 @@ the number of components.
                 
                 
                     <td
-                    id="7176738b"
+                    id="96c08e71"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22385,7 +22385,7 @@ the number of components.
                 
                 
                     <td
-                    id="3d7e39f4"
+                    id="217d4d9c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22415,7 +22415,7 @@ the number of components.
                 
                 
                     <td
-                    id="42257aac"
+                    id="842c7662"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22445,7 +22445,7 @@ the number of components.
                 
                 
                     <td
-                    id="681798e1"
+                    id="b2fcbf45"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22475,7 +22475,7 @@ the number of components.
                 
                 
                     <td
-                    id="84cc1624"
+                    id="0e323c90"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22505,7 +22505,7 @@ the number of components.
                 
                 
                     <td
-                    id="1f5acc25"
+                    id="e7c50545"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22535,7 +22535,7 @@ the number of components.
                 
                 
                     <td
-                    id="32d542f3"
+                    id="157f4306"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22565,7 +22565,7 @@ the number of components.
                 
                 
                     <td
-                    id="a778348d"
+                    id="96b67149"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22719,7 +22719,7 @@ the number of components.
                 
                 
                     <th
-                    id="2763e411"
+                    id="701a12cb"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -22747,7 +22747,7 @@ the number of components.
                 
                 
                     <td
-                    id="3c0646fd"
+                    id="94cd9e06"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22777,7 +22777,7 @@ the number of components.
                 
                 
                     <td
-                    id="eef6088a"
+                    id="9b262f30"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22807,7 +22807,7 @@ the number of components.
                 
                 
                     <td
-                    id="112b9d69"
+                    id="baf48321"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22837,7 +22837,7 @@ the number of components.
                 
                 
                     <td
-                    id="acad2b5d"
+                    id="b007e6fc"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22867,7 +22867,7 @@ the number of components.
                 
                 
                     <td
-                    id="2481f913"
+                    id="ea5290e3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22897,7 +22897,7 @@ the number of components.
                 
                 
                     <td
-                    id="a4bb021f"
+                    id="74e6aefa"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22927,7 +22927,7 @@ the number of components.
                 
                 
                     <td
-                    id="b473c354"
+                    id="dba75e13"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22957,7 +22957,7 @@ the number of components.
                 
                 
                     <td
-                    id="f7d34f3a"
+                    id="8c6aae2e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -22987,7 +22987,7 @@ the number of components.
                 
                 
                     <td
-                    id="a7850b69"
+                    id="d30b3303"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23017,7 +23017,7 @@ the number of components.
                 
                 
                     <td
-                    id="8dbf4244"
+                    id="3e5e55d7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23051,7 +23051,7 @@ the number of components.
                 
                 
                     <th
-                    id="203347ef"
+                    id="eb93be40"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -23079,7 +23079,7 @@ the number of components.
                 
                 
                     <td
-                    id="77412cc2"
+                    id="1d54e6d3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23109,7 +23109,7 @@ the number of components.
                 
                 
                     <td
-                    id="b19efba2"
+                    id="3ba2a33d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23139,7 +23139,7 @@ the number of components.
                 
                 
                     <td
-                    id="518270a1"
+                    id="99043527"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23169,7 +23169,7 @@ the number of components.
                 
                 
                     <td
-                    id="73b8460e"
+                    id="cfc3a3d8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23199,7 +23199,7 @@ the number of components.
                 
                 
                     <td
-                    id="55e21bbb"
+                    id="b609d50a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23229,7 +23229,7 @@ the number of components.
                 
                 
                     <td
-                    id="02e8b3a1"
+                    id="087611f8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23259,7 +23259,7 @@ the number of components.
                 
                 
                     <td
-                    id="e69d3a8a"
+                    id="ff74255d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23289,7 +23289,7 @@ the number of components.
                 
                 
                     <td
-                    id="869c9972"
+                    id="24b7470d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23319,7 +23319,7 @@ the number of components.
                 
                 
                     <td
-                    id="751a3123"
+                    id="a60dc792"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23349,7 +23349,7 @@ the number of components.
                 
                 
                     <td
-                    id="b84158c0"
+                    id="cafd5f5a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23383,7 +23383,7 @@ the number of components.
                 
                 
                     <th
-                    id="5e41e7be"
+                    id="f349724d"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -23411,7 +23411,7 @@ the number of components.
                 
                 
                     <td
-                    id="018ca805"
+                    id="996ca091"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23441,7 +23441,7 @@ the number of components.
                 
                 
                     <td
-                    id="7ad433bc"
+                    id="d5050d9e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23471,7 +23471,7 @@ the number of components.
                 
                 
                     <td
-                    id="2be14c91"
+                    id="09a4d1c7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23501,7 +23501,7 @@ the number of components.
                 
                 
                     <td
-                    id="7849d275"
+                    id="0fc11d29"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23531,7 +23531,7 @@ the number of components.
                 
                 
                     <td
-                    id="7f60134b"
+                    id="aa19df51"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23561,7 +23561,7 @@ the number of components.
                 
                 
                     <td
-                    id="02b861aa"
+                    id="c57c44cf"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23591,7 +23591,7 @@ the number of components.
                 
                 
                     <td
-                    id="25ae777a"
+                    id="04f6aa3a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23621,7 +23621,7 @@ the number of components.
                 
                 
                     <td
-                    id="b25c41a1"
+                    id="29c0196d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23651,7 +23651,7 @@ the number of components.
                 
                 
                     <td
-                    id="0540003c"
+                    id="6a13a452"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23681,7 +23681,7 @@ the number of components.
                 
                 
                     <td
-                    id="a7d67843"
+                    id="e92a094b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23715,7 +23715,7 @@ the number of components.
                 
                 
                     <th
-                    id="f2da213c"
+                    id="3c816dfd"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -23743,7 +23743,7 @@ the number of components.
                 
                 
                     <td
-                    id="f307800a"
+                    id="f0de9201"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23773,7 +23773,7 @@ the number of components.
                 
                 
                     <td
-                    id="f2821ed0"
+                    id="910b94cb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23803,7 +23803,7 @@ the number of components.
                 
                 
                     <td
-                    id="0d60e522"
+                    id="89384e6c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23833,7 +23833,7 @@ the number of components.
                 
                 
                     <td
-                    id="a019bda5"
+                    id="aa5bf7bc"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23863,7 +23863,7 @@ the number of components.
                 
                 
                     <td
-                    id="6c3439d1"
+                    id="1c282792"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23893,7 +23893,7 @@ the number of components.
                 
                 
                     <td
-                    id="09095f43"
+                    id="68b569fb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23923,7 +23923,7 @@ the number of components.
                 
                 
                     <td
-                    id="57b658c8"
+                    id="476b1458"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23953,7 +23953,7 @@ the number of components.
                 
                 
                     <td
-                    id="f084a07a"
+                    id="74c75703"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -23983,7 +23983,7 @@ the number of components.
                 
                 
                     <td
-                    id="6ec11281"
+                    id="b3596363"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24013,7 +24013,7 @@ the number of components.
                 
                 
                     <td
-                    id="ff8ce470"
+                    id="885665a6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24047,7 +24047,7 @@ the number of components.
                 
                 
                     <th
-                    id="6c6d885c"
+                    id="f81164cd"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -24075,7 +24075,7 @@ the number of components.
                 
                 
                     <td
-                    id="4590b217"
+                    id="474223eb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24105,7 +24105,7 @@ the number of components.
                 
                 
                     <td
-                    id="1a666c3c"
+                    id="b14dab7e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24135,7 +24135,7 @@ the number of components.
                 
                 
                     <td
-                    id="f0df7b93"
+                    id="a9797de9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24165,7 +24165,7 @@ the number of components.
                 
                 
                     <td
-                    id="58e9eb5c"
+                    id="f6373543"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24195,7 +24195,7 @@ the number of components.
                 
                 
                     <td
-                    id="7388354f"
+                    id="e39b166f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24225,7 +24225,7 @@ the number of components.
                 
                 
                     <td
-                    id="3d2e4cbc"
+                    id="99739ada"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24255,7 +24255,7 @@ the number of components.
                 
                 
                     <td
-                    id="76aa8e4d"
+                    id="65894f71"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24285,7 +24285,7 @@ the number of components.
                 
                 
                     <td
-                    id="414f548e"
+                    id="8ce192b5"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24315,7 +24315,7 @@ the number of components.
                 
                 
                     <td
-                    id="da3ee0f1"
+                    id="ef5a3b20"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -24345,7 +24345,7 @@ the number of components.
                 
                 
                     <td
-                    id="aa095c25"
+                    id="a1539fd1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -26030,7 +26030,7 @@ the number of components.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_3d3ef5ed">
+        <skrub-table-report class="report" id="report_e3674fc3">
         </skrub-table-report>
 
         <script type="module">
@@ -27134,7 +27134,7 @@ the number of components.
         </script>
     </div>
 
-    <div id="report_3d3ef5ed-wrapper-fallback">
+    <div id="report_e3674fc3-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -27145,8 +27145,8 @@ the number of components.
     </div>
 
     <script>
-     document.getElementById("report_3d3ef5ed-wrapper").removeAttribute("hidden");
-     document.getElementById("report_3d3ef5ed-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_e3674fc3-wrapper").removeAttribute("hidden");
+     document.getElementById("report_e3674fc3-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     </div>
@@ -27258,8 +27258,8 @@ hyperparameters of each classifier.
     </details>
     <strong><samp>Result:</samp></strong>
 
-    <div id="report_12a1aed8-wrapper" hidden>
-        <template id="report_12a1aed8-template">
+    <div id="report_fe6c7946-wrapper" hidden>
+        <template id="report_fe6c7946-template">
             <style>
              /*!
     Pure v3.0.0
@@ -28686,7 +28686,7 @@ hyperparameters of each classifier.
                 
                 
                     <th
-                    id="1c75cc23"
+                    id="5b734239"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -28716,7 +28716,7 @@ hyperparameters of each classifier.
                 
                 
                     <th
-                    id="0600a828"
+                    id="8e56b081"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -28764,7 +28764,7 @@ hyperparameters of each classifier.
                 
                 
                     <th
-                    id="fc090b6e"
+                    id="9a41d60f"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -28792,7 +28792,7 @@ hyperparameters of each classifier.
                 
                 
                     <td
-                    id="57b6a846"
+                    id="9b7be00b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -28826,7 +28826,7 @@ hyperparameters of each classifier.
                 
                 
                     <th
-                    id="0608e07a"
+                    id="46fd1ece"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -28854,7 +28854,7 @@ hyperparameters of each classifier.
                 
                 
                     <td
-                    id="8c6ed798"
+                    id="33e65a27"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -28888,7 +28888,7 @@ hyperparameters of each classifier.
                 
                 
                     <th
-                    id="6dbda53e"
+                    id="d5e44872"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -28916,7 +28916,7 @@ hyperparameters of each classifier.
                 
                 
                     <td
-                    id="d4b28c6a"
+                    id="67cef937"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -28950,7 +28950,7 @@ hyperparameters of each classifier.
                 
                 
                     <th
-                    id="9ea1877f"
+                    id="0a663626"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -28978,7 +28978,7 @@ hyperparameters of each classifier.
                 
                 
                     <td
-                    id="29d58f8a"
+                    id="0a1a3b36"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -29012,7 +29012,7 @@ hyperparameters of each classifier.
                 
                 
                     <th
-                    id="95c45a2f"
+                    id="1e04d8f5"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -29040,7 +29040,7 @@ hyperparameters of each classifier.
                 
                 
                     <td
-                    id="79fd4cdb"
+                    id="b6822fcb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -29104,7 +29104,7 @@ hyperparameters of each classifier.
                 
                 
                     <th
-                    id="af3686ad"
+                    id="762f22b2"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -29132,7 +29132,7 @@ hyperparameters of each classifier.
                 
                 
                     <td
-                    id="9b18f111"
+                    id="9f183d3a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -29166,7 +29166,7 @@ hyperparameters of each classifier.
                 
                 
                     <th
-                    id="d7a4c487"
+                    id="deb2db08"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -29194,7 +29194,7 @@ hyperparameters of each classifier.
                 
                 
                     <td
-                    id="bede3d9b"
+                    id="3e4304f7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -29228,7 +29228,7 @@ hyperparameters of each classifier.
                 
                 
                     <th
-                    id="fa22d023"
+                    id="22c47934"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -29256,7 +29256,7 @@ hyperparameters of each classifier.
                 
                 
                     <td
-                    id="dbfaa6cf"
+                    id="725d2096"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -29290,7 +29290,7 @@ hyperparameters of each classifier.
                 
                 
                     <th
-                    id="5d764cc8"
+                    id="b2a3a7f2"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -29318,7 +29318,7 @@ hyperparameters of each classifier.
                 
                 
                     <td
-                    id="694d2d77"
+                    id="f7d9f30b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -29352,7 +29352,7 @@ hyperparameters of each classifier.
                 
                 
                     <th
-                    id="dc81748d"
+                    id="09421ad2"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -29380,7 +29380,7 @@ hyperparameters of each classifier.
                 
                 
                     <td
-                    id="4a2fef0f"
+                    id="a10e49de"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -29924,7 +29924,7 @@ hyperparameters of each classifier.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_12a1aed8">
+        <skrub-table-report class="report" id="report_fe6c7946">
         </skrub-table-report>
 
         <script type="module">
@@ -31028,7 +31028,7 @@ hyperparameters of each classifier.
         </script>
     </div>
 
-    <div id="report_12a1aed8-wrapper-fallback">
+    <div id="report_fe6c7946-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -31039,8 +31039,8 @@ hyperparameters of each classifier.
     </div>
 
     <script>
-     document.getElementById("report_12a1aed8-wrapper").removeAttribute("hidden");
-     document.getElementById("report_12a1aed8-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_fe6c7946-wrapper").removeAttribute("hidden");
+     document.getElementById("report_fe6c7946-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     </div>
@@ -31100,7 +31100,7 @@ hyperparameters of each classifier.
 
     <div class="output_subarea output_html rendered_html output_result">
     <div style="height:100%; width:100%;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
-            <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="c9daebaf-98da-4493-b793-6fcbd930c2bc" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("c9daebaf-98da-4493-b793-6fcbd930c2bc")) {                    Plotly.newPlot(                        "c9daebaf-98da-4493-b793-6fcbd930c2bc",                        [{"dimensions":[{"label":"N components","ticktext":["5","6","7","8","9","11","12","13","14","15"],"tickvals":[5,6,7,8,9,11,12,13,14,15],"values":{"dtype":"f8","bdata":"AAAAAAAALkBcZwWY6QoYQCwgGojp7x9AsefBUVv8JUD+BdOyN\u002fMrQNCqcAow7SFA\u002fUztjqsBLEBgcogZoAEiQAAAAAAAABRAAAAAAAAALkDN9eP5tQgkQFF6gfgkFxhAKqzTVzn0F0CCoun8jAkgQJB2mjxmAChAt7DMP9sOKEA="}},{"label":"encoder","ticktext":["lse","minhash"],"tickvals":[0,1],"values":{"dtype":"f8","bdata":"AAAAAAAAAAAmkQI4coZqP4nFgp9TSXQ\u002fVhwmTAEyaT8AAAAAAADwP7vuyJML3u8\u002fv0GUhlL97z9MnRTG6+7vP4FirDzC++8\u002f3isG3mfy7z8AAAAAAADwPwAAAAAAAPA\u002fue0hZAD87z8faKgqs97vPwAAAAAAAPA\u002ffOnRcpfn7z8="}},{"label":"lr","ticktext":["NaN","0.011","0.017","0.025","0.038","0.056","0.084","0.126","0.187","0.280","0.418"],"tickvals":[-4.842913055511124,-4.481931229268992,-4.080840311222178,-3.6797493931753644,-3.278658475128551,-2.877567557081737,-2.4764766390349235,-2.07538572098811,-1.6742948029412963,-1.2732038848944827,-0.872112966847669],"values":{"dtype":"f8","bdata":"2l4EMG5lBMC2KpuZJF8TwJF64dqkDwLA3qJHWCl5+b8EJsI\u002f490RwN4vgZ0k9QbAmOfgc1no6795ZevGfZIBwD79PkdA3PO\u002ftiqbmSRfE8CpIoEwQVMTwMsg4AHmVxPAtiqbmSRfE8C2KpuZJF8TwLYqm5kkXxPAtiqbmSRfE8A="}},{"label":"\u03b1","ticktext":["NaN","0.04","0.09","0.19","0.43","0.96","2.15","4.81","10.76","24.04","53.73"],"tickvals":[-3.9772483789581226,-3.253498479969906,-2.449331925538554,-1.6451653711072027,-0.8409988166758513,-0.036832262244499425,0.7673342921868525,1.5715008466182034,2.3756674010495553,3.179833955480907,3.984000509912259],"values":{"dtype":"f8","bdata":"n40dmWfRD8BWGTBXxo8LQPNlNW11og\u002fAn40dmWfRD8Dz6WwDhZEPwJ+NHZln0Q\u002fAn40dmWfRD8CfjR2ZZ9EPwJ+NHZln0Q\u002fAVpDKqDvfD0DgGQQAYsn8P2fVihZpXAbA2e1ZUaifBECFYht90EUKwG0C3OX3GwZA8Sjw8CKFC0A="}},{"label":"classifier","ticktext":["hgb","ridge"],"tickvals":[0,1],"values":{"dtype":"f8","bdata":"AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAA+35fPAs4cz+gD7LH2HVXPwAAAAAAAAAAAAAAAAAAAADOyebPnWNuPwAAAAAAAAAAmSBHj6H57z8AAAAAAADwPwAAAAAAAPA\u002fS+31Jfb57z8AAAAAAADwPy8FmkxS6e8\u002fAAAAAAAA8D8="}},{"label":"score time","ticktext":["0.049","0.054","0.059","0.063","0.068","0.073","0.078","0.082","0.087","0.092"],"tickvals":[0.049028539657592775,0.053810098436143664,0.05859165721469456,0.06337321599324544,0.06815477477179634,0.07293633355034723,0.07771789232889811,0.08249945110744901,0.0872810098859999,0.09206256866455079],"values":{"dtype":"f8","bdata":"mpmZmWmRtz+amCXKyayzP6t0rOCT5bQ\u002feRHIxzZGtD94xWnYPH+3P05McUZZ9LQ\u002fmiLBgqBttz9IDcaGo9ewPyIoBvyIkqs\u002fJpt4FyMrtz+YZgCBwh20P7\u002fYZQrBv6s\u002fzczMzEQaqT9Rnq8aVemwP3p9\u002fhxwLLQ\u002fwuVhRUo1tT8="}},{"label":"fit time","ticktext":["0.11","0.16","0.20","0.25","0.29","0.33","0.38","0.42","0.47","0.51"],"tickvals":[0.11229953765869141,0.15668019718594023,0.20106085671318905,0.24544151624043786,0.28982217576768665,0.3342028352949355,0.37858349482218434,0.42296415434943313,0.4673448138766819,0.5117254734039307],"values":{"dtype":"f8","bdata":"mpmZGQ5g4D+XeogjsFXNP1TdZwz23ds\u002fb96jU36c3j+C8ERefxjcP7M9nqFLJ9Y\u002flSHfP0YX3D9GpICDsZPWP59a\u002fmTAQdA\u002f87M8Mj29yj8k16Eu1d\u002fFP5qZmZmpv7w\u002fTiDQbFekwj891VTaOffEP2ACTK2Rccg\u002fWSnafetyyT8="}},{"label":"score","ticktext":["0.50","0.53","0.56","0.60","0.63","0.66","0.69","0.73","0.76","0.79"],"tickvals":[0.499,0.5315555555555556,0.5641111111111111,0.5966666666666667,0.6292222222222222,0.6617777777777778,0.6943333333333334,0.7268888888888889,0.7594444444444445,0.792],"values":{"dtype":"f8","bdata":"8tJNYhBY6T92kxgEVg7pP\u002fyp8dJNYug\u002fKVyPwvUo6D+\u002fnxov3STiP76fGi\u002fdJOI\u002farx0kxgE4j\u002fsUbgehevhP0SLbOf7qeE\u002fdpMYBFYO4T\u002fP91PjpZvgPyUGgZVDi+A\u002fJQaBlUOL4D\u002fTTWIQWDngP1YOLbKd798\u002fVg4tsp3v3z8="}}],"labelangle":15,"labelside":"top","line":{"color":{"dtype":"f8","bdata":"8tJNYhBY6T92kxgEVg7pP\u002fyp8dJNYug\u002fKVyPwvUo6D+\u002fnxov3STiP76fGi\u002fdJOI\u002farx0kxgE4j\u002fsUbgehevhP0SLbOf7qeE\u002fdpMYBFYO4T\u002fP91PjpZvgPyUGgZVDi+A\u002fJQaBlUOL4D\u002fTTWIQWDngP1YOLbKd798\u002fVg4tsp3v3z8="},"colorbar":{"title":{"text":"score"}},"colorscale":[[0.0,"rgb(0,0,255)"],[1.0,"rgb(255,0,0)"]],"showscale":true},"type":"parcoords"}],                        {"font":{"size":18},"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05}}}},                        {"responsive": true}                    )                };            </script>        </div>
+            <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="0d49694a-000e-4634-8e4e-2a239c299c3b" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("0d49694a-000e-4634-8e4e-2a239c299c3b")) {                    Plotly.newPlot(                        "0d49694a-000e-4634-8e4e-2a239c299c3b",                        [{"dimensions":[{"label":"N components","ticktext":["5","6","7","8","9","11","12","13","14","15"],"tickvals":[5,6,7,8,9,11,12,13,14,15],"values":{"dtype":"f8","bdata":"6mdHEw77F0AAAAAAAAAuQJq8l1dhCiZAdaNVCgngH0Aqf4T9VBUsQFi0K5TC8CFAATMGdK0DLEAhEuYm8v4hQAAAAAAAABRAAAAAAAAALkAhuhpYvgAkQD2KX8wSIxhAQtt0SaH7F0CSgKu\u002f5fkfQEhT3g+eBChAmCTJeZvnJ0A="}},{"label":"encoder","ticktext":["lse","minhash"],"tickvals":[0,1],"values":{"dtype":"f8","bdata":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwP55+C1dy6e8\u002fAAAAAAAA8D8AAAAAAADwPzfVUown++8\u002fELZ21dzk7z9hfNauPNzvPwAAAAAAAPA\u002fA4Nt21Dg7z8AAAAAAADwPwAAAAAAAPA\u002fZlvfL2387z8="}},{"label":"lr","ticktext":["NaN","0.011","0.017","0.025","0.038","0.056","0.084","0.126","0.187","0.280","0.418"],"tickvals":[-4.842913055511124,-4.481931229268992,-4.080840311222178,-3.6797493931753644,-3.278658475128551,-2.877567557081737,-2.4764766390349235,-2.07538572098811,-1.6742948029412963,-1.2732038848944827,-0.872112966847669],"values":{"dtype":"f8","bdata":"tiqbmSRfE8AFg8uIJFYEwHaA8SEIIfm\u002fwT7Q+JQaAsBXxVCkWOMRwFhG6gYs1AbAmOfgc1no67+nQ+yUF3wBwLCYEK\u002fjk\u002fO\u002fHMFRzG5YE8C2KpuZJF8TwCWf7QuGVxPABicrwo9bE8C2KpuZJF8TwLYqm5kkXxPALhdFZ2JXE8A="}},{"label":"\u03b1","ticktext":["NaN","0.04","0.09","0.19","0.43","0.96","2.15","4.81","10.76","24.04","53.73"],"tickvals":[-3.9772483789581226,-3.253498479969906,-2.449331925538554,-1.6451653711072027,-0.8409988166758513,-0.036832262244499425,0.7673342921868525,1.5715008466182034,2.3756674010495553,3.179833955480907,3.984000509912259],"values":{"dtype":"f8","bdata":"CblFz2rgC0CfjR2ZZ9EPwGxyWNP5uw\u002fARvTfPNWqD8CfjR2ZZ9EPwGJdxvYLgQ\u002fAn40dmWfRD8B7eKN06b8PwFE8qO3xvw\u002fAVpDKqDvfD0CkVD\u002fe8F38P3ZiITwmTgbAq9re1tvMBEBnrp82k88JwAZ1ke+2bwZAHku+E6EDDEA="}},{"label":"classifier","ticktext":["hgb","ridge"],"tickvals":[0,1],"values":{"dtype":"f8","bdata":"AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAjHedJL5nVj8+Cam6K9BuPwAAAAAAAAAAAAAAAAAAAADEewPBEY9UP9Zy7zog7Ww\u002fgiXG8VXY7z\u002fn2e2B2eHvPwAAAAAAAPA\u002fHe4Jb\u002f7x7z\u002fb3aJeN+rvPwAAAAAAAPA\u002fLDNbYH7g7z8="}},{"label":"score time","ticktext":["0.059","0.065","0.071","0.077","0.083","0.088","0.094","0.100","0.106","0.112"],"tickvals":[0.05901026725769043,0.06490645408630372,0.07080264091491699,0.07669882774353028,0.08259501457214355,0.08849120140075684,0.09438738822937012,0.1002835750579834,0.10617976188659667,0.11207594871520996],"values":{"dtype":"f8","bdata":"AYRwrqJgtj+YL\u002fFiGci2PyfjbobourU\u002fS68hEf06tT+\u002fplsFLT66P4h90maehbc\u002fZmZmZgKxvD+gnQwOCS61PwAAAACYNq4\u002fH3efcvkJuj8WH\u002feB1IC1PxOjsanUI7Y\u002fOIIPVynWsz\u002f\u002fww2C7GOzP9qAiWTvgLg\u002fZmZmZgKxvD8="}},{"label":"fit time","ticktext":["0.13","0.18","0.23","0.28","0.34","0.39","0.44","0.49","0.54","0.60"],"tickvals":[0.12639970779418946,0.1786012437608507,0.23080277972751195,0.28300431569417317,0.3352058516608344,0.38740738762749566,0.4396089235941569,0.49181045956081815,0.5440119955274794,0.5962135314941406],"values":{"dtype":"f8","bdata":"LB+AwMXk0T9mZmZmLhTjP2aUTA6FReE\u002f6FCmvYBZ4D8YOsCX6F3gP3lL4ttzQto\u002f\u002f4RWl7jb3j+HEAF9hS\u002faP3iScrXxxdI\u002fYLz9wBNn0D\u002fjlKp3iJPIP5qZmZndLcA\u002fXnZM7BuuxD\u002f2JOuJe\u002ffIP7xCXgp\u002fjM8\u002f0R3qmKU+0D8="}},{"label":"score","ticktext":["0.50","0.53","0.56","0.59","0.63","0.66","0.69","0.72","0.75","0.78"],"tickvals":[0.499,0.5307777777777778,0.5625555555555555,0.5943333333333333,0.6261111111111111,0.6578888888888889,0.6896666666666667,0.7214444444444443,0.7532222222222221,0.7849999999999999],"values":{"dtype":"f8","bdata":"HoXrUbge6T8hsHJoke3oPycxCKwcWug\u002fVOOlm8Qg6D+\u002fnxov3STiP76fGi\u002fdJOI\u002farx0kxgE4j\u002fsUbgehevhP0SLbOf7qeE\u002fdpMYBFYO4T\u002fP91PjpZvgPyUGgZVDi+A\u002fJQaBlUOL4D\u002fTTWIQWDngP1YOLbKd798\u002fVg4tsp3v3z8="}}],"labelangle":15,"labelside":"top","line":{"color":{"dtype":"f8","bdata":"HoXrUbge6T8hsHJoke3oPycxCKwcWug\u002fVOOlm8Qg6D+\u002fnxov3STiP76fGi\u002fdJOI\u002farx0kxgE4j\u002fsUbgehevhP0SLbOf7qeE\u002fdpMYBFYO4T\u002fP91PjpZvgPyUGgZVDi+A\u002fJQaBlUOL4D\u002fTTWIQWDngP1YOLbKd798\u002fVg4tsp3v3z8="},"colorbar":{"title":{"text":"score"}},"colorscale":[[0.0,"rgb(0,0,255)"],[1.0,"rgb(255,0,0)"]],"showscale":true},"type":"parcoords"}],                        {"font":{"size":18},"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05}}}},                        {"responsive": true}                    )                };            </script>        </div>
     </div>
     <br />
     <br />
@@ -31140,7 +31140,7 @@ the fitting time:
 
     <div class="output_subarea output_html rendered_html output_result">
     <div style="height:100%; width:100%;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
-            <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="12ab3578-934d-4c50-9d6f-e0278d095369" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("12ab3578-934d-4c50-9d6f-e0278d095369")) {                    Plotly.newPlot(                        "12ab3578-934d-4c50-9d6f-e0278d095369",                        [{"dimensions":[{"label":"encoder","ticktext":["lse","minhash"],"tickvals":[0,1],"values":{"dtype":"f8","bdata":"AAAAAAAAAAAAAAAAAAAAACDfBDRjl1Y\u002fAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA\u002fcghWLQj07z9ZV04reNjvPwAAAAAAAPA\u002fAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA\u002fAAAAAAAA8D\u002fhccr7ct3vPxg2FMzk8+8\u002fAAAAAAAA8D8="}},{"label":"classifier","ticktext":["hgb","ridge"],"tickvals":[0,1],"values":{"dtype":"f8","bdata":"AAAAAAAAAAAAAAAAAADwPzMZMQrUg3A\u002fAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMFg0894cUD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA\u002fGq9w4Zf57z8AAAAAAADwPwAAAAAAAPA\u002fMsUvB6Ll7z8="}},{"label":"score time","ticktext":["0.049","0.054","0.059","0.063","0.068","0.073","0.078","0.082","0.087","0.092"],"tickvals":[0.049028539657592775,0.053810098436143664,0.05859165721469456,0.06337321599324544,0.06815477477179634,0.07293633355034723,0.07771789232889811,0.08249945110744901,0.0872810098859999,0.09206256866455079],"values":{"dtype":"f8","bdata":"mpmZmWmRtz9q55lyZ7azP3IUde\u002fH7bQ\u002f+BHlEpJMtD9l22NSini3P7ByoD6z\u002fLQ\u002f11YBE1lstz+63iIAq86wP9n\u002faX8tpqs\u002faSbJNf0btz9FPzV\u002fjzC0P51gGnb97Ks\u002fzczMzEQaqT\u002fHI5o47f2wP+Aa0lsHObQ\u002fvwA4La09tT8="}},{"label":"score","ticktext":["0.50","0.53","0.56","0.60","0.63","0.66","0.69","0.73","0.76","0.79"],"tickvals":[0.499,0.5315555555555556,0.5641111111111111,0.5966666666666667,0.6292222222222222,0.6617777777777778,0.6943333333333334,0.7268888888888889,0.7594444444444445,0.792],"values":{"dtype":"f8","bdata":"8tJNYhBY6T92kxgEVg7pP\u002fyp8dJNYug\u002fKVyPwvUo6D+\u002fnxov3STiP76fGi\u002fdJOI\u002farx0kxgE4j\u002fsUbgehevhP0SLbOf7qeE\u002fdpMYBFYO4T\u002fP91PjpZvgPyUGgZVDi+A\u002fJQaBlUOL4D\u002fTTWIQWDngP1YOLbKd798\u002fVg4tsp3v3z8="}}],"labelangle":15,"labelside":"top","line":{"color":{"dtype":"f8","bdata":"8tJNYhBY6T92kxgEVg7pP\u002fyp8dJNYug\u002fKVyPwvUo6D+\u002fnxov3STiP76fGi\u002fdJOI\u002farx0kxgE4j\u002fsUbgehevhP0SLbOf7qeE\u002fdpMYBFYO4T\u002fP91PjpZvgPyUGgZVDi+A\u002fJQaBlUOL4D\u002fTTWIQWDngP1YOLbKd798\u002fVg4tsp3v3z8="},"colorbar":{"title":{"text":"score"}},"colorscale":[[0.0,"rgb(0,0,255)"],[1.0,"rgb(255,0,0)"]],"showscale":true},"type":"parcoords"}],                        {"font":{"size":18},"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05}}}},                        {"responsive": true}                    )                };            </script>        </div>
+            <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="631f01bc-3541-42a5-9686-f07c32aa2a92" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("631f01bc-3541-42a5-9686-f07c32aa2a92")) {                    Plotly.newPlot(                        "631f01bc-3541-42a5-9686-f07c32aa2a92",                        [{"dimensions":[{"label":"encoder","ticktext":["lse","minhash"],"tickvals":[0,1],"values":{"dtype":"f8","bdata":"AAAAAAAAAAAAAAAAAAAAAAB3IkriJic\u002fAAAAAAAAAAAAAAAAAADwP2wSqD4l9+8\u002fAAAAAAAA8D+UoJdQD\u002fHvP7QzrQE15+8\u002fAAAAAAAA8D8AAAAAAADwP5RLRkZD5O8\u002fN3ckEfPq7z8AAAAAAADwP0Yw+tqg2u8\u002fAAAAAAAA8D8="}},{"label":"classifier","ticktext":["hgb","ridge"],"tickvals":[0,1],"values":{"dtype":"f8","bdata":"AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAATYBtLbMndD9cZzE02LJgPwAAAAAAAAAAmPYWiNDeRj8AAAAAAAAAAAAAAAAAAAAAk9ZXwez07z8fBYrDK+7vP5UhfzjD3+8\u002f+rF0vmP57z8AAAAAAADwPwAAAAAAAPA\u002fAAAAAAAA8D8="}},{"label":"score time","ticktext":["0.059","0.065","0.071","0.077","0.083","0.088","0.094","0.100","0.106","0.112"],"tickvals":[0.05901026725769043,0.06490645408630372,0.07080264091491699,0.07669882774353028,0.08259501457214355,0.08849120140075684,0.09438738822937012,0.1002835750579834,0.10617976188659667,0.11207594871520996],"values":{"dtype":"f8","bdata":"2kK8MUJ7tj+ywhOA7re2P6rRQdFBrbU\u002f4OYOF7tJtT\u002fHbT0KBE+6P5p6i1pxerc\u002fZmZmZgKxvD\u002faMNY9Jjy1PwAAAACYNq4\u002fCuSpR6YBuj+TrNZf64i1P7uQiql0GbY\u002fWNck1FPAsz+LdaqRamOzPzho7W7Zjbg\u002f3TwgleOwvD8="}},{"label":"score","ticktext":["0.50","0.53","0.56","0.59","0.63","0.66","0.69","0.72","0.75","0.78"],"tickvals":[0.499,0.5307777777777778,0.5625555555555555,0.5943333333333333,0.6261111111111111,0.6578888888888889,0.6896666666666667,0.7214444444444443,0.7532222222222221,0.7849999999999999],"values":{"dtype":"f8","bdata":"HoXrUbge6T8hsHJoke3oPycxCKwcWug\u002fVOOlm8Qg6D+\u002fnxov3STiP76fGi\u002fdJOI\u002farx0kxgE4j\u002fsUbgehevhP0SLbOf7qeE\u002fdpMYBFYO4T\u002fP91PjpZvgPyUGgZVDi+A\u002fJQaBlUOL4D\u002fTTWIQWDngP1YOLbKd798\u002fVg4tsp3v3z8="}}],"labelangle":15,"labelside":"top","line":{"color":{"dtype":"f8","bdata":"HoXrUbge6T8hsHJoke3oPycxCKwcWug\u002fVOOlm8Qg6D+\u002fnxov3STiP76fGi\u002fdJOI\u002farx0kxgE4j\u002fsUbgehevhP0SLbOf7qeE\u002fdpMYBFYO4T\u002fP91PjpZvgPyUGgZVDi+A\u002fJQaBlUOL4D\u002fTTWIQWDngP1YOLbKd798\u002fVg4tsp3v3z8="},"colorbar":{"title":{"text":"score"}},"colorscale":[[0.0,"rgb(0,0,255)"],[1.0,"rgb(255,0,0)"]],"showscale":true},"type":"parcoords"}],                        {"font":{"size":18},"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05}}}},                        {"responsive": true}                    )                };            </script>        </div>
     </div>
     <br />
     <br />
@@ -31162,9 +31162,9 @@ inter-dependent. Find more information in the :ref:`user guide
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 28.480 seconds)
+   **Total running time of the script:** (0 minutes 33.560 seconds)
 
-**Estimated memory usage:**  532 MB
+**Estimated memory usage:**  531 MB
 
 
 .. _sphx_glr_download_auto_examples_02_data_ops_1130_choices.py:

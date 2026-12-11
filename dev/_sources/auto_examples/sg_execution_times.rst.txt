@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**01:09.342** total execution time for 5 files **from auto_examples**:
+**01:06.277** total execution time for 5 files **from auto_examples**:
 
 .. container::
 
@@ -33,17 +33,17 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_0100_squashing_scaler.py` (``0100_squashing_scaler.py``)
-     - 00:24.495
-     - 535.6
+     - 00:23.549
+     - 533.1
    * - :ref:`sphx_glr_auto_examples_0120_tabicl.py` (``0120_tabicl.py``)
-     - 00:20.906
-     - 1359.7
-   * - :ref:`sphx_glr_auto_examples_0010_apply_to_cols.py` (``0010_apply_to_cols.py``)
-     - 00:08.947
-     - 533.9
+     - 00:20.303
+     - 1307.3
    * - :ref:`sphx_glr_auto_examples_0110_session_encoder.py` (``0110_session_encoder.py``)
-     - 00:08.752
-     - 531.1
+     - 00:08.225
+     - 529.6
+   * - :ref:`sphx_glr_auto_examples_0010_apply_to_cols.py` (``0010_apply_to_cols.py``)
+     - 00:07.985
+     - 532.6
    * - :ref:`sphx_glr_auto_examples_0000_table_report.py` (``0000_table_report.py``)
-     - 00:06.242
-     - 530.7
+     - 00:06.214
+     - 528.9

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**05:31.133** total execution time for 7 files **from auto_examples/02_data_ops**:
+**06:49.679** total execution time for 7 files **from auto_examples/02_data_ops**:
 
 .. container::
 
@@ -33,23 +33,23 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_02_data_ops_1120_multiple_tables.py` (``1120_multiple_tables.py``)
-     - 02:22.580
-     - 656.9
-   * - :ref:`sphx_glr_auto_examples_02_data_ops_1170_sklearn_interface_learner.py` (``1170_sklearn_interface_learner.py``)
-     - 00:58.456
-     - 534.8
+     - 02:57.178
+     - 657.0
    * - :ref:`sphx_glr_auto_examples_02_data_ops_1131_optuna_choices.py` (``1131_optuna_choices.py``)
-     - 00:58.049
-     - 533.0
+     - 01:20.047
+     - 531.1
+   * - :ref:`sphx_glr_auto_examples_02_data_ops_1170_sklearn_interface_learner.py` (``1170_sklearn_interface_learner.py``)
+     - 01:06.610
+     - 532.0
    * - :ref:`sphx_glr_auto_examples_02_data_ops_1130_choices.py` (``1130_choices.py``)
-     - 00:28.480
-     - 532.1
+     - 00:33.560
+     - 530.5
    * - :ref:`sphx_glr_auto_examples_02_data_ops_1160_pytorch.py` (``1160_pytorch.py``)
-     - 00:18.564
-     - 539.8
+     - 00:23.404
+     - 537.0
    * - :ref:`sphx_glr_auto_examples_02_data_ops_1140_subsampling.py` (``1140_subsampling.py``)
-     - 00:16.186
-     - 530.8
+     - 00:18.986
+     - 528.8
    * - :ref:`sphx_glr_auto_examples_02_data_ops_1150_use_case.py` (``1150_use_case.py``)
-     - 00:08.818
-     - 663.1
+     - 00:09.892
+     - 630.9
