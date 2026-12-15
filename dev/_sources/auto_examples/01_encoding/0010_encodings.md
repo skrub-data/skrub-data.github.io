@@ -99,6 +99,9 @@ model
   --sklearn-color-fitted-level-1: #d4ebff;
   --sklearn-color-fitted-level-2: #b3dbfd;
   --sklearn-color-fitted-level-3: cornflowerblue;
+  /\* Chosen to keep at least 3:1 contrast (WCAG 1.4.11) against every
+  background (in both light and dark themes). \*/
+  --sklearn-color-focus: #8f3ce0;
 }
 
 .sk-global.light {
@@ -124,15 +127,20 @@ model
   padding: 0;
 }
 
-.sk-global input.sk-hidden--visually {
-  border: 0;
-  clip-path: inset(100%);
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  padding: 0;
-  position: absolute;
-  width: 1px;
+/\* The first selector is the scrollable container itself which is focusable. \*/
+.sk-global:focus-visible,
+.sk-global :focus-visible {
+  outline: 2px solid var(--sklearn-color-focus);
+  outline-offset: -2px;
+  border-radius: 0.25em;
+}
+
+/\* Focus ring sits outside copy-paste icon.
+   The outline is repeated because notebooks sets it. We need
+   a more specific selector than the generic rule above. \*/
+.sk-global .copy-paste-icon:focus-visible {
+    outline: 2px solid var(--sklearn-color-focus);
+    outline-offset: 2px;
 }
 
 .sk-global div.sk-dashed-wrapped {
@@ -230,35 +238,42 @@ clickable and can be expanded/collapsed.
 }
 
 /\* Toggleable label \*/
-.sk-global label.sk-toggleable_\_label {
+.sk-global summary.sk-toggleable_\_label {
   cursor: pointer;
-  display: flex;
+  text-align: center;
   width: 100%;
   margin-bottom: 0;
   padding: 0.5em;
   box-sizing: border-box;
-  text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
 }
 
-.sk-global label.sk-toggleable_\_label .caption {
+.sk-global summary::marker {
+  color: var(--sklearn-color-icon)
+}
+
+.sk-global summary.sk-toggleable_\_label--no-marker {
+  list-style: none;
+}
+
+/\* Lay out the label content (name + doc link) in a row next to the marker. \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-left: 0.5em;
+}
+
+/\* Stack the estimator name/caption with flex, since they are spans.
+  <summary> only accepts phrasing content \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-name {
+  display: flex;
+  flex-direction: column;
+}
+
+.sk-global summary.sk-toggleable_\_label .caption {
   font-size: 0.6rem;
   font-weight: lighter;
   color: var(--sklearn-color-text-muted);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:before {
-  /\* Arrow on the left of the label \*/
-  content: "▸";
-  float: left;
-  margin-right: 0.25em;
-  color: var(--sklearn-color-icon);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:hover:before {
-  color: var(--sklearn-color-text);
 }
 
 /\* Toggleable content - dropdown \*/
@@ -288,65 +303,57 @@ clickable and can be expanded/collapsed.
   background-color: var(--sklearn-color-fitted-level-0);
 }
 
-.sk-global input.sk-toggleable_\_control:checked~div.sk-toggleable_\_content {
+.sk-global details[open] > div.sk-toggleable_\_content {
   /\* Expand drop-down \*/
   display: block;
   width: 100%;
   overflow: visible;
 }
 
-.sk-global input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label-arrow:before {
-  content: "▾";
-}
-
 /\* Pipeline/ColumnTransformer-specific style \*/
 
-.sk-global div.sk-label input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label details[open] > summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-label.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label.fitted details[open] > summary.sk-toggleable_\_label {
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
 /\* Estimator-specific style \*/
 
 /\* Colorize estimator box \*/
-.sk-global div.sk-estimator input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator details[open] > summary.sk-toggleable_\_label {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-estimator.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator.fitted details[open] > summary.sk-toggleable_\_label {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
-.sk-global div.sk-label label.sk-toggleable_\_label,
+/\* Estimator label \*/
+.sk-global div.sk-label summary.sk-toggleable_\_label,
 .sk-global div.sk-label label {
   /\* The background is the default theme color \*/
   color: var(--sklearn-color-text-on-default-background);
+  font-family: monospace;
+  font-weight: bold;
+  line-height: 1.2em;
 }
 
 /\* On hover, darken the color of the background \*/
-.sk-global div.sk-label:hover label.sk-toggleable_\_label {
+.sk-global div.sk-label:hover summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
 /\* Label box, darken color on hover, fitted \*/
-.sk-global div.sk-label.fitted:hover label.sk-toggleable_\_label.fitted {
+.sk-global div.sk-label.fitted:hover summary.sk-toggleable_\_label.fitted {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-fitted-level-2);
-}
-
-/\* Estimator label \*/
-
-.sk-global div.sk-label label {
-  font-family: monospace;
-  font-weight: bold;
-  line-height: 1.2em;
 }
 
 .sk-global div.sk-label-container {
@@ -400,7 +407,7 @@ a:visited.sk-estimator-doc-link {
   text-align: center;
   /\* unfitted \*/
   border: var(--sklearn-color-unfitted-level-3) 1pt solid;
-  color: var(--sklearn-color-unfitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
 .sk-estimator-doc-link.fitted,
@@ -409,14 +416,15 @@ a:visited.sk-estimator-doc-link.fitted {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-0);
   border: var(--sklearn-color-fitted-level-3) 1pt solid;
-  color: var(--sklearn-color-fitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
-/\* On hover \*/
+/\* On hover.
+   The descendant selectors are needed to outrank \`a:link.sk-estimator-doc-link\`
+   above, which is more specific than a bare \`.sk-estimator-doc-link:hover\`. \*/
 div.sk-estimator:hover .sk-estimator-doc-link:hover,
 .sk-estimator-doc-link:hover,
-div.sk-label-container:hover .sk-estimator-doc-link:hover,
-.sk-estimator-doc-link:hover {
+div.sk-label-container:hover .sk-estimator-doc-link:hover {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -426,8 +434,7 @@ div.sk-label-container:hover .sk-estimator-doc-link:hover,
 
 div.sk-estimator.fitted:hover .sk-estimator-doc-link.fitted:hover,
 .sk-estimator-doc-link.fitted:hover,
-div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
-.sk-estimator-doc-link.fitted:hover {
+div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -460,45 +467,15 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
   border: var(--sklearn-color-fitted-level-3);
 }
 
-.sk-estimator-doc-link:hover span {
+.sk-estimator-doc-link:hover span,
+.sk-estimator-doc-link:focus-visible span {
   display: block;
 }
 
-/\* "?"-specific style due to the \`<a>\` HTML tag \*/
-
-.sk-global a.estimator_doc_link {
-  float: right;
-  font-size: 1rem;
-  line-height: 1em;
-  font-family: monospace;
-  background-color: var(--sklearn-color-unfitted-level-0);
-  border-radius: 1rem;
-  height: 1rem;
-  width: 1rem;
-  text-decoration: none;
-  /\* unfitted \*/
-  color: var(--sklearn-color-unfitted-level-1);
-  border: var(--sklearn-color-unfitted-level-1) 1pt solid;
-}
-
-.sk-global a.estimator_doc_link.fitted {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-0);
-  border: var(--sklearn-color-fitted-level-1) 1pt solid;
-  color: var(--sklearn-color-fitted-level-1);
-}
-
-/\* On hover \*/
-.sk-global a.estimator_doc_link:hover {
-  /\* unfitted \*/
-  background-color: var(--sklearn-color-unfitted-level-3);
-  color: var(--sklearn-color-background);
-  text-decoration: none;
-}
-
-.sk-global a.estimator_doc_link.fitted:hover {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-3);
+/\* Focus ring round and outside of the small circular icon \*/
+.sk-global .sk-estimator-doc-link:focus-visible {
+  border-radius: 1em;
+  outline-offset: 1px;
 }
 
 .sk-top-container.sk-global {
@@ -553,10 +530,19 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
 /\*
     \`table td\`is set in notebook with right text-align.
     We need to overwrite it.
+    Padding added here so params without a doc link look like params
+    with a link.
 \*/
 .estimator-table table td.param {
     text-align: left;
     position: relative;
+    padding: .5em;
+}
+
+/\*
+    When the cell holds a link, the link brings its own padding
+\*/
+.estimator-table table td.param:has(a.param-doc-link) {
     padding: 0;
 }
 
@@ -575,11 +561,6 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
     text-align: left !important;
 }
 
-.user-set td i,
-.default td i {
-    color: black;
-}
-
 td.fitted-att-type {
     white-space: preserve nowrap;
 }
@@ -596,14 +577,6 @@ a.param-doc-link:visited {
     color: inherit;
     display: block;
     padding: .5em;
-}
-
-@supports(anchor-name: --doc-link) {
-    a.param-doc-link,
-    a.param-doc-link:link,
-    a.param-doc-link:visited {
-    anchor-name: --doc-link;
-    }
 }
 
 /\* "hack" to make the entire area of the cell containing the link clickable \*/
@@ -647,7 +620,9 @@ a.param-doc-link::before {
     border: thin solid var(--sklearn-color-fitted-level-3);
 }
 
-.param-doc-link:hover .param-doc-description {
+/\* The tooltip is shown on hover and when the link takes keyboard focus. \*/
+.param-doc-link:hover .param-doc-description,
+.param-doc-link:focus .param-doc-description {
     display: block;
 }
 
@@ -665,14 +640,8 @@ a.param-doc-link::before {
     background-color: transparent;
 }
 
-.copy-paste-icon:focus-visible {
-    outline: 1px solid currentColor;
-    outline-offset: 1px;
-}
-
 .features {
   font-family: monospace;
-  cursor: pointer;
   background-color: var(--sklearn-color-unfitted-level-0);
   border: 1px dotted var(--sklearn-color-border-box);
   border-radius: .20em;
@@ -686,13 +655,15 @@ a.param-doc-link::before {
 
 .features summary {
   cursor: pointer;
-  display: flex;
   margin-bottom: 0;
   text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
   padding: .25em;
+}
+
+.features summary .features-summary-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
 }
 
 .features details[open] > summary {
@@ -704,15 +675,6 @@ a.param-doc-link::before {
 .features.fitted details[open] > summary {
   background-color: var(--sklearn-color-fitted-level-2);
   border-radius: .20em 0 0 0;
-}
-
-.features details > summary .arrow::before {
-  content: "▸";
-  color: grey;
-}
-
-.features details[open] > summary .arrow::before {
-  content: "▾";
 }
 
 .features details:hover > summary {
@@ -755,9 +717,16 @@ a.param-doc-link::before {
   filter: grayscale(100%) opacity(60%);
 }
 
+/\* The grayscale filter above also applies to the focus ring. Reset it.
+  The copy-paste buttons ring's style lives in estimator.css. \*/
+.features .copy-paste-icon:focus-visible {
+  filter: none;
+}
+
 .features .features-container table {
   width: 100%;
   margin: 0.01em;
+  table-layout: inherit;
 }
 
 .features .features-container table tr:nth-child(odd) {
@@ -770,10 +739,6 @@ a.param-doc-link::before {
 
 .features .features-container table tr:hover {
   background-color: #e0e0e0;
-}
-
-.features .features-container table {
-  table-layout: inherit;
 }
 
 .features .features-container table td {
@@ -789,10 +754,10 @@ a.param-doc-link::before {
   justify-content: center;
   margin-top: 0.5em;
 }
-</style><body><div id="sk-container-id-9" tabindex="0" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>Pipeline(steps=[(&#x27;tablevectorizer&#x27;,
+</style><body><div id="sk-container-id-9" tabindex="0" role="region" aria-label="Pipeline estimator diagram" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>Pipeline(steps=[(&#x27;tablevectorizer&#x27;,
                  TableVectorizer(low_cardinality=ToCategorical())),
                 (&#x27;histgradientboostingregressor&#x27;,
-                 HistGradientBoostingRegressor())])</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-46" type="checkbox" ><label for="sk-estimator-id-46" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>Pipeline</div></div><div><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html">?<span>Documentation for Pipeline</span></a><span class="sk-estimator-doc-link ">i<span>Not fitted</span></span></div></label><div class="sk-toggleable_\_content " data-param-prefix="">
+                 HistGradientBoostingRegressor())])</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>Pipeline</span></span><span><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html">?<span>Documentation for Pipeline</span></a><span class="sk-estimator-doc-link ">i<span>Not fitted</span></span></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -808,9 +773,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-steps;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=steps,-list%20of%20tuples">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=steps,-list%20of%20tuples">
             steps
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-steps;">
             steps: list of tuples<br><br>List of (name of step, estimator) tuples that are to be chained in<br>sequential order. To be compatible with the scikit-learn API, all steps<br>must define \`fit\`. All non-last steps must also define \`transform\`. See<br>:ref:\`Combining Estimators &lt;combining_estimators&gt;\` for more details.</span>
         </a>
@@ -828,14 +793,14 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-transform_input;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=transform_input,-list%20of%20str%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=transform_input,-tuple%20or%20list%20of%20str%2C%20default%3D%28%22X_val%22%2C%29">
             transform_input
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-transform_input;">
-            transform_input: list of str, default=None<br><br>The names of the :term:\`metadata\` parameters that should be transformed by the<br>pipeline before passing it to the step consuming it.<br><br>This enables transforming some input arguments to \`\`fit\`\` (other than \`\`X\`\`)<br>to be transformed by the steps of the pipeline up to the step which requires<br>them. Requirement is defined via :ref:\`metadata routing &lt;metadata_routing&gt;\`.<br>For instance, this can be used to pass a validation set through the pipeline.<br><br>You can only set this if metadata routing is enabled, which you<br>can enable using \`\`sklearn.set_config(enable_metadata_routing=True)\`\`.<br><br>.. versionadded:: 1.6</span>
+            transform_input: tuple or list of str, default=(&quot;X_val&quot;,)<br><br>The names of the :term:\`metadata\` parameters that should be transformed by the<br>pipeline before passing it to the step consuming it.<br><br>This enables transforming some input arguments to \`\`fit\`\` (other than \`\`X\`\`)<br>to be transformed by the steps of the pipeline up to the step which requires<br>them. Requirement is defined via :ref:\`metadata routing &lt;metadata_routing&gt;\`.<br>For instance, this can be used to pass a validation set through the pipeline.<br><br>By default, the validation set \`X_val\` is always transformed.<br><br>You can only use this if metadata routing is enabled, which you<br>can enable using \`\`sklearn.set_config(enable_metadata_routing=True)\`\`.<br><br>.. versionadded:: 1.6<br><br>.. versionchanged:: 1.10<br>    The default changed from \`None\` to \`(&quot;X_val&quot;,)\`.</span>
         </a>
     </td>
-            <td class="value">None</td>
+            <td class="value">(&#x27;X_val&#x27;,)</td>
         </tr>
 
 
@@ -848,9 +813,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-memory;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=memory,-str%20or%20object%20with%20the%20joblib.Memory%20interface%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=memory,-str%20or%20object%20with%20the%20joblib.Memory%20interface%2C%20default%3DNone">
             memory
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-memory;">
             memory: str or object with the joblib.Memory interface, default=None<br><br>Used to cache the fitted transformers of the pipeline. The last step<br>will never be cached, even if it is a transformer. By default, no<br>caching is performed. If a string is given, it is the path to the<br>caching directory. Enabling caching triggers a clone of the transformers<br>before fitting. Therefore, the transformer instance given to the<br>pipeline cannot be inspected directly. Use the attribute \`\`named_steps\`\`<br>or \`\`steps\`\` to inspect estimators within the pipeline. Caching the<br>transformers is advantageous when fitting is time consuming. See<br>:ref:\`sphx_glr_auto_examples_neighbors_plot_caching_nearest_neighbors.py\`<br>for an example on how to enable caching.</span>
         </a>
@@ -868,9 +833,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-verbose;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=verbose,-bool%2C%20default%3DFalse">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=verbose,-bool%2C%20default%3DFalse">
             verbose
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-verbose;">
             verbose: bool, default=False<br><br>If True, the time elapsed while fitting each step will be printed as it<br>is completed.</span>
         </a>
@@ -882,7 +847,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div><div class="sk-serial"><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-47" type="checkbox" ><label for="sk-estimator-id-47" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>tablevectorizer: TableVectorizer</div></div><div><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html">?<span>Documentation for tablevectorizer: TableVectorizer</span></a></div></label><div class="sk-toggleable_\_content " data-param-prefix="tablevectorizer_\_">
+    </div></details></div></div><div class="sk-serial"><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>tablevectorizer: TableVectorizer</span></span><span><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html">?<span>Documentation for tablevectorizer: TableVectorizer</span></a></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="tablevectorizer_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -900,7 +865,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-low_cardinality;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=low_cardinality,-transformer%2C%20%22passthrough%22%20or%20%22drop%22%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3DOneHotEncoder%20instance">
             low_cardinality
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-low_cardinality;">
             low_cardinality: transformer, &quot;passthrough&quot; or &quot;drop&quot;,             default=OneHotEncoder instance<br><br>The transformer for string or categorical columns with strictly fewer than<br>\`\`cardinality_threshold\`\` unique values. By default, we use a<br>:class:\`~sklearn.preprocessing.OneHotEncoder\` that ignores unknown categories<br>and drop one of the transformed columns if the feature contains only 2<br>categories.</span>
         </a>
@@ -920,7 +885,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-high_cardinality;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=high_cardinality,-transformer%2C%20%22passthrough%22%20or%20%22drop%22%2C%20default%3DStringEncoder%20instance">
             high_cardinality
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-high_cardinality;">
             high_cardinality: transformer, &quot;passthrough&quot; or &quot;drop&quot;, default=StringEncoder instance<br><br>The transformer for string or categorical columns with at least<br>\`\`cardinality_threshold\`\` unique values. The default is a<br>:class:\`~skrub.StringEncoder\` with 30 components (30 output columns for each<br>input).<br><br>.. versionchanged:: 0.6.0<br>   The default \`\`high_cardinality\`\` encoder has been changed from<br>   :class:\`~skrub.GapEncoder\` to :class:\`~skrub.StringEncoder\`.</span>
         </a>
@@ -940,7 +905,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-numeric;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=numeric,-transformer%2C%20%22passthrough%22%20or%20%22drop%22%2C%20default%3D%22passthrough%22">
             numeric
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-numeric;">
             numeric: transformer, &quot;passthrough&quot; or &quot;drop&quot;, default=&quot;passthrough&quot;<br><br>The transformer for numeric columns (floats, ints, booleans).</span>
         </a>
@@ -960,7 +925,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-datetime;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=datetime,-transformer%2C%20%22passthrough%22%20or%20%22drop%22%2C%20default%3DDatetimeEncoder%20instance">
             datetime
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-datetime;">
             datetime: transformer, &quot;passthrough&quot; or &quot;drop&quot;, default=DatetimeEncoder instance<br><br>The transformer for date and datetime columns. By default, we use a<br>:class:\`~skrub.DatetimeEncoder\`.</span>
         </a>
@@ -980,7 +945,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-cardinality_threshold;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=cardinality_threshold,-int%2C%20default%3D40">
             cardinality_threshold
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-cardinality_threshold;">
             cardinality_threshold: int, default=40<br><br>String and categorical columns with a number of unique values strictly smaller<br>than this threshold are handled by the transformer \`\`low_cardinality\`\`, the rest<br>are handled by the transformer \`\`high_cardinality\`\`.</span>
         </a>
@@ -1000,7 +965,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-specific_transformers;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=specific_transformers,-list%20of%20%28transformer%2C%20list%20of%20column%20names%29%20pairs%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%28%29">
             specific_transformers
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-specific_transformers;">
             specific_transformers: list of (transformer, list of column names) pairs,             default=()<br><br>Override the categories above for the given columns and force using the<br>specified transformer. This disables any preprocessing usually done by<br>the TableVectorizer; the columns are passed to the transformer without<br>any modification. A column is not allowed to appear twice in<br>\`\`specific_transformers\`\`.<br>Consider wrapping the \`\`TableVectorizer\`\` in  :class:\`~skrub.ApplyToCols\`<br>to select or exclude specific columns from the processing. Alternatively,<br>the :ref:\`skrub DataOps &lt;user_guide_data_ops_index&gt;\` allow for more complex<br>pre-processing.</span>
         </a>
@@ -1020,7 +985,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-drop_null_fraction;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=drop_null_fraction,-float%20or%20None%2C%20default%3D1.0">
             drop_null_fraction
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-drop_null_fraction;">
             drop_null_fraction: float or None, default=1.0<br><br>Fraction of null above which the column is dropped. If \`drop_null_fraction\` is<br>set to \`\`1.0\`\`, the column is dropped if it contains only<br>nulls or NaNs (this is the default behavior). If \`drop_null_fraction\` is a<br>number in \`\`[0.0, 1.0)\`\`, the column is dropped if the fraction of nulls<br>is strictly larger than \`drop_null_fraction\`. If \`drop_null_fraction\` is \`\`None\`\`,<br>this selection is disabled: no columns are dropped based on the number<br>of null values they contain.</span>
         </a>
@@ -1040,7 +1005,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-drop_if_constant;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=drop_if_constant,-bool%2C%20default%3DFalse">
             drop_if_constant
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-drop_if_constant;">
             drop_if_constant: bool, default=False<br><br>If set to true, drop columns that contain a single unique value. Note that<br>missing values are considered as one additional distinct value.</span>
         </a>
@@ -1060,7 +1025,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-datetime_format;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=datetime_format,-str%2C%20default%3DNone">
             datetime_format
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-datetime_format;">
             datetime_format: str, default=None<br><br>The format to use when parsing dates. If None, the format is inferred.</span>
         </a>
@@ -1080,7 +1045,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-null_strings;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=null_strings,-str%20or%20sequence%20of%20str%2C%20default%3DNone">
             null_strings
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-null_strings;">
             null_strings: str or sequence of str, default=None<br><br>Additional strings to consider as null values, beyond the default list.</span>
         </a>
@@ -1100,7 +1065,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-n_jobs;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=n_jobs,-int%2C%20default%3DNone">
             n_jobs
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_jobs;">
             n_jobs: int, default=None<br><br>Number of jobs to run in parallel.<br>\`\`None\`\` means 1 unless in a joblib \`\`parallel_backend\`\` context.<br>\`\`-1\`\` means using all processors.</span>
         </a>
@@ -1112,7 +1077,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div><div class="sk-parallel"><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><label>numeric</label></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-48" type="checkbox" ><label for="sk-estimator-id-48" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>PassThrough</div></div></label><div class="sk-toggleable_\_content " data-param-prefix="tablevectorizer_\_numeric_\_">
+    </div></details></div></div><div class="sk-parallel"><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><label>numeric</label></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>PassThrough</span></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="tablevectorizer_\_numeric_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -1123,7 +1088,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><label>datetime</label></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-49" type="checkbox" ><label for="sk-estimator-id-49" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>DatetimeEncoder</div></div><div><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html">?<span>Documentation for DatetimeEncoder</span></a></div></label><div class="sk-toggleable_\_content " data-param-prefix="tablevectorizer_\_datetime_\_">
+    </div></details></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><label>datetime</label></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>DatetimeEncoder</span></span><span><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html">?<span>Documentation for DatetimeEncoder</span></a></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="tablevectorizer_\_datetime_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -1141,7 +1106,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-resolution;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=resolution,-str%20or%20None%2C%20default%3D%22hour%22">
             resolution
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-resolution;">
             resolution: str or None, default=&quot;hour&quot;<br><br>If a string, extract up to this resolution. Must be &quot;year&quot;, &quot;month&quot;,<br>&quot;day&quot;, &quot;hour&quot;, &quot;minute&quot;, &quot;second&quot;, &quot;microsecond&quot;, or &quot;nanosecond&quot;. For<br>example, \`\`resolution=&quot;day&quot;\`\` generates the features &quot;year&quot;, &quot;month&quot;,<br>and &quot;day&quot; only. If the input column contains dates with no time<br>information, time features (&quot;hour&quot;, &quot;minute&quot;, … ) and no timezone are<br>never extracted.<br>If \`\`None\`\`, the features listed above are not extracted (but day of<br>the week and total seconds may still be extracted, see below).</span>
         </a>
@@ -1161,7 +1126,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-add_weekday;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=add_weekday,-bool%2C%20default%3DFalse">
             add_weekday
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-add_weekday;">
             add_weekday: bool, default=False<br><br>Extract the day of the week as a numerical feature from 1 (Monday) to 7<br>(Sunday).</span>
         </a>
@@ -1181,7 +1146,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-add_total_seconds;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=add_total_seconds,-bool%2C%20default%3DTrue">
             add_total_seconds
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-add_total_seconds;">
             add_total_seconds: bool, default=True<br><br>Add the total number of seconds since the Unix epoch (00:00:00 UTC on 1<br>January 1970).</span>
         </a>
@@ -1201,7 +1166,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-add_day_of_year;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=add_day_of_year,-bool%2C%20default%3DFalse">
             add_day_of_year
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-add_day_of_year;">
             add_day_of_year: bool, default=False<br><br>Add the day of year (ordinal day) as an integer in the range 1 to 365 (or<br>366 in the case of leap years). January 1st will be day 1, December 31st<br>will be day 365 on non-leap years.</span>
         </a>
@@ -1221,7 +1186,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-periodic_encoding;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=periodic_encoding,-%27circular%27%2C%20%27spline%27%2C%20or%20None%2C%20default%3DNone">
             periodic_encoding
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-periodic_encoding;">
             periodic_encoding: &#x27;circular&#x27;, &#x27;spline&#x27;, or None, default=None<br><br>Add periodic features with different granularities. Add periodic features<br>using either trigonometric (\`\`circular\`\`) or \`\`spline\`\` encoding.<br>If \`\`None\`\`, no periodic encoding is applied.</span>
         </a>
@@ -1244,7 +1209,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><label>low_cardinality</label></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-50" type="checkbox" ><label for="sk-estimator-id-50" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>ToCategorical</div></div><div><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.ToCategorical.html">?<span>Documentation for ToCategorical</span></a></div></label><div class="sk-toggleable_\_content " data-param-prefix="tablevectorizer_\_low_cardinality_\_">
+    </div></details></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><label>low_cardinality</label></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>ToCategorical</span></span><span><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.ToCategorical.html">?<span>Documentation for ToCategorical</span></a></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="tablevectorizer_\_low_cardinality_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -1262,7 +1227,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-accept_int;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.ToCategorical.html#:~:text=accept_int,-bool%2C%20default%3DFalse">
             accept_int
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-accept_int;">
             accept_int: bool, default=False<br><br>How to handle numeric columns. If \`\`False\`\`, no numeric<br>columns will be accepted. If \`\`True\`\`, will convert integer<br>columns to categorical.</span>
         </a>
@@ -1274,7 +1239,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><label>high_cardinality</label></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-51" type="checkbox" ><label for="sk-estimator-id-51" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>StringEncoder</div></div><div><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html">?<span>Documentation for StringEncoder</span></a></div></label><div class="sk-toggleable_\_content " data-param-prefix="tablevectorizer_\_high_cardinality_\_">
+    </div></details></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><label>high_cardinality</label></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>StringEncoder</span></span><span><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html">?<span>Documentation for StringEncoder</span></a></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="tablevectorizer_\_high_cardinality_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -1292,7 +1257,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-n_components;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=n_components,-int%2C%20default%3D30">
             n_components
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_components;">
             n_components: int, default=30<br><br>Number of components to be used for the singular value decomposition (SVD).<br>Must be a positive integer.</span>
         </a>
@@ -1312,7 +1277,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-vectorizer;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=vectorizer,-str%2C%20%22tfidf%22%20or%20%22hashing%22%2C%20default%3D%22tfidf%22">
             vectorizer
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-vectorizer;">
             vectorizer: str, &quot;tfidf&quot; or &quot;hashing&quot;, default=&quot;tfidf&quot;<br><br>Vectorizer to apply to the strings, either \`tfidf\` or \`hashing\` for<br>scikit-learn TfidfVectorizer or HashingVectorizer respectively.</span>
         </a>
@@ -1332,7 +1297,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-ngram_range;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=ngram_range,-tuple%20of%20%28int%2C%20int%29%20pairs%2C%20default%3D%283%2C4%29">
             ngram_range
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-ngram_range;">
             ngram_range: tuple of (int, int) pairs, default=(3,4)<br><br>The lower and upper boundary of the range of n-values for different<br>n-grams to be extracted. All values of n such that min_n &lt;= n &lt;= max_n<br>will be used. For example an \`\`ngram_range\`\` of \`\`(1, 1)\`\` means only unigrams,<br>\`\`(1, 2)\`\` means unigrams and bigrams, and \`\`(2, 2)\`\` means only bigrams.</span>
         </a>
@@ -1352,7 +1317,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-analyzer;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=analyzer,-str%2C%20%22char%22%2C%20%22word%22%20or%20%22char_wb%22%2C%20default%3D%22char_wb%22">
             analyzer
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-analyzer;">
             analyzer: str, &quot;char&quot;, &quot;word&quot; or &quot;char_wb&quot;, default=&quot;char_wb&quot;<br><br>Whether the feature should be made of word or character n-grams.<br>Option \`\`char_wb\`\` creates character n-grams only from text inside word<br>boundaries; n-grams at the edges of words are padded with space.</span>
         </a>
@@ -1372,7 +1337,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-stop_words;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=stop_words,-%7B%27english%27%7D%2C%20list%2C%20default%3DNone">
             stop_words
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-stop_words;">
             stop_words: {&#x27;english&#x27;}, list, default=None<br><br>If &#x27;english&#x27;, a built-in stop word list for English is used. There are several<br>known issues with &#x27;english&#x27; and you should consider an alternative (see \`Using<br>stop words &lt;https://scikit-learn.org/stable/modules/feature_extraction.html#using-stop-words&gt;\`_).<br><br>If a list, that list is assumed to contain stop words, all of which will be<br>removed from the resulting tokens. Only applies if \`\`analyzer == &#x27;word&#x27;\`\`.<br><br>If None, no stop words will be used.</span>
         </a>
@@ -1392,7 +1357,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-random_state;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
             random_state
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-random_state;">
             random_state: int, RandomState instance or None, default=None<br><br>Used during randomized svd. Pass an int for reproducible results across<br>multiple function calls.</span>
         </a>
@@ -1412,7 +1377,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-vocabulary;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=vocabulary,-Mapping%20or%20iterable%2C%20default%3DNone">
             vocabulary
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-vocabulary;">
             vocabulary: Mapping or iterable, default=None<br><br>In case of &quot;tfidf&quot; vectorizer, the vocabulary mapping passed to the vectorizer.<br>Either a Mapping (e.g., a dict) where keys are terms and values are<br>indices in the feature matrix, or an iterable over terms.</span>
         </a>
@@ -1424,7 +1389,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div></div></div><div class="sk-item"><div class="sk-estimator  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-52" type="checkbox" ><label for="sk-estimator-id-52" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>HistGradientBoostingRegressor</div></div><div><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html">?<span>Documentation for HistGradientBoostingRegressor</span></a></div></label><div class="sk-toggleable_\_content " data-param-prefix="histgradientboostingregressor_\_">
+    </div></details></div></div></div></div></div></div></div><div class="sk-item"><div class="sk-estimator  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>HistGradientBoostingRegressor</span></span><span><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html">?<span>Documentation for HistGradientBoostingRegressor</span></a></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="histgradientboostingregressor_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -1440,11 +1405,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-loss;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=loss,-%7B%27squared_error%27%2C%20%27absolute_error%27%2C%20%27gamma%27%2C%20%27poisson%27%2C%20%27quantile%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27squared_error%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=loss,-%7B%27squared_error%27%2C%20%27absolute_error%27%2C%20%27gamma%27%2C%20%27poisson%27%2C%20%27quantile%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27squared_error%27">
             loss
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-loss;">
-            loss: {&#x27;squared_error&#x27;, &#x27;absolute_error&#x27;, &#x27;gamma&#x27;, &#x27;poisson&#x27;, &#x27;quantile&#x27;},             default=&#x27;squared_error&#x27;<br><br>The loss function to use in the boosting process. Note that the<br>&quot;squared error&quot;, &quot;gamma&quot; and &quot;poisson&quot; losses actually implement<br>&quot;half least squares loss&quot;, &quot;half gamma deviance&quot; and &quot;half poisson<br>deviance&quot; to simplify the computation of the gradient. Furthermore,<br>&quot;gamma&quot; and &quot;poisson&quot; losses internally use a log-link, &quot;gamma&quot;<br>requires \`\`y &gt; 0\`\` and &quot;poisson&quot; requires \`\`y &gt;= 0\`\`.<br>&quot;quantile&quot; uses the pinball loss.<br><br>.. versionchanged:: 0.23<br>   Added option &#x27;poisson&#x27;.<br><br>.. versionchanged:: 1.1<br>   Added option &#x27;quantile&#x27;.<br><br>.. versionchanged:: 1.3<br>   Added option &#x27;gamma&#x27;.</span>
+            loss: {&#x27;squared_error&#x27;, &#x27;absolute_error&#x27;, &#x27;gamma&#x27;, &#x27;poisson&#x27;, &#x27;quantile&#x27;},             default=&#x27;squared_error&#x27;<br><br>The loss function to use in the boosting process. Note that the<br>&quot;squared error&quot;, &quot;gamma&quot; and &quot;poisson&quot; losses actually implement<br>&quot;half least squares loss&quot;, &quot;half gamma deviance&quot; and &quot;half poisson<br>deviance&quot; to simplify the computation of the gradient. Furthermore,<br>&quot;gamma&quot; and &quot;poisson&quot; losses internally use a log-link, &quot;gamma&quot;<br>requires \`\`y &gt; 0\`\` and &quot;poisson&quot; requires \`\`y &gt;= 0\`\`.<br>&quot;quantile&quot; uses the pinball loss.<br><br>.. versionchanged:: 1.1<br>   Added option &#x27;quantile&#x27;.<br><br>.. versionchanged:: 1.3<br>   Added option &#x27;gamma&#x27;.</span>
         </a>
     </td>
             <td class="value">&#x27;squared_error&#x27;</td>
@@ -1460,9 +1425,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-quantile;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=quantile,-float%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=quantile,-float%2C%20default%3DNone">
             quantile
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-quantile;">
             quantile: float, default=None<br><br>If loss is &quot;quantile&quot;, this parameter specifies which quantile to be estimated<br>and must be between 0 and 1.</span>
         </a>
@@ -1480,9 +1445,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-learning_rate;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=learning_rate,-float%2C%20default%3D0.1">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=learning_rate,-float%2C%20default%3D0.1">
             learning_rate
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-learning_rate;">
             learning_rate: float, default=0.1<br><br>The learning rate, also known as \*shrinkage\*. This is used as a<br>multiplicative factor for the leaves values. Use \`\`1\`\` for no<br>shrinkage.</span>
         </a>
@@ -1500,9 +1465,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_iter;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_iter,-int%2C%20default%3D100">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_iter,-int%2C%20default%3D100">
             max_iter
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_iter;">
             max_iter: int, default=100<br><br>The maximum number of iterations of the boosting process, i.e. the<br>maximum number of trees.</span>
         </a>
@@ -1520,9 +1485,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_leaf_nodes;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_leaf_nodes,-int%20or%20None%2C%20default%3D31">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_leaf_nodes,-int%20or%20None%2C%20default%3D31">
             max_leaf_nodes
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_leaf_nodes;">
             max_leaf_nodes: int or None, default=31<br><br>The maximum number of leaves for each tree. Must be strictly greater<br>than 1. If None, there is no maximum limit.</span>
         </a>
@@ -1540,9 +1505,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_depth;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_depth,-int%20or%20None%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_depth,-int%20or%20None%2C%20default%3DNone">
             max_depth
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_depth;">
             max_depth: int or None, default=None<br><br>The maximum depth of each tree. The depth of a tree is the number of<br>edges to go from the root to the deepest leaf.<br>Depth isn&#x27;t constrained by default.</span>
         </a>
@@ -1560,11 +1525,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-min_samples_leaf;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=min_samples_leaf,-int%2C%20default%3D20">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=min_samples_leaf,-int%2C%20default%3D20">
             min_samples_leaf
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-min_samples_leaf;">
-            min_samples_leaf: int, default=20<br><br>The minimum number of samples per leaf. For small datasets with less<br>than a few hundred samples, it is recommended to lower this value<br>since only very shallow trees would be built.</span>
+            min_samples_leaf: int, default=20<br><br>The minimum number of samples per leaf. For small datasets with less<br>than a few hundred samples, it is recommended to lower this value<br>since only very shallow trees would be built.<br><br>This constraint is applied to the sample count (number of data rows),<br>not the sum of sample weights.</span>
         </a>
     </td>
             <td class="value">20</td>
@@ -1580,9 +1545,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-l2_regularization;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=l2_regularization,-float%2C%20default%3D0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=l2_regularization,-float%2C%20default%3D0">
             l2_regularization
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-l2_regularization;">
             l2_regularization: float, default=0<br><br>The L2 regularization parameter penalizing leaves with small hessians.<br>Use \`\`0\`\` for no regularization (default).</span>
         </a>
@@ -1600,9 +1565,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_features;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_features,-float%2C%20default%3D1.0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_features,-float%2C%20default%3D1.0">
             max_features
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_features;">
             max_features: float, default=1.0<br><br>Proportion of randomly chosen features in each and every node split.<br>This is a form of regularization, smaller values make the trees weaker<br>learners and might prevent overfitting.<br>If interaction constraints from \`interaction_cst\` are present, only allowed<br>features are taken into account for the subsampling.<br><br>.. versionadded:: 1.4</span>
         </a>
@@ -1620,9 +1585,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_bins;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_bins,-int%2C%20default%3D255">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_bins,-int%2C%20default%3D255">
             max_bins
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_bins;">
             max_bins: int, default=255<br><br>The maximum number of bins to use for non-missing values. Before<br>training, each feature of the input array \`X\` is binned into<br>integer-valued bins, which allows for a much faster training stage.<br>Features with a small number of unique values may use less than<br>\`\`max_bins\`\` bins. In addition to the \`\`max_bins\`\` bins, one more bin<br>is always reserved for missing values. Must be no larger than 255.</span>
         </a>
@@ -1640,11 +1605,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-categorical_features;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=categorical_features,-array-like%20of%20%7Bbool%2C%20int%2C%20str%7D%20of%20shape%20%28n_features%29%20%20%20%20%20%20%20%20%20%20%20%20%20or%20shape%20%28n_categorical_features%2C%29%2C%20default%3D%27from_dtype%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=categorical_features,-array-like%20of%20%7Bbool%2C%20int%2C%20str%7D%20of%20shape%20%28n_features%29%20%20%20%20%20%20%20%20%20%20%20%20%20or%20shape%20%28n_categorical_features%2C%29%2C%20default%3D%27from_dtype%27">
             categorical_features
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-categorical_features;">
-            categorical_features: array-like of {bool, int, str} of shape (n_features)             or shape (n_categorical_features,), default=&#x27;from_dtype&#x27;<br><br>Indicates the categorical features.<br><br>- None : no feature will be considered categorical.<br>- boolean array-like : boolean mask indicating categorical features.<br>- integer array-like : integer indices indicating categorical<br>  features.<br>- str array-like: names of categorical features (assuming the training<br>  data has feature names).<br>- \`&quot;from_dtype&quot;\`: dataframe columns with dtype &quot;Categorical&quot; and &quot;Enum&quot; are<br>  considered to be categorical features. The input must be a dataframe that<br>  is supported by narwhals (or supports it): :func:\`narwhals.from_native\` must<br>  work. This is the case, for instance, for pandas and polars DataFrames.<br><br>For each categorical feature, there must be at most \`max_bins\` unique<br>categories. Negative values for categorical features encoded as numeric<br>dtypes are treated as missing values. All categorical values are<br>converted to floating point numbers. This means that categorical values<br>of 1.0 and 1 are treated as the same category.<br><br>Read more in the :ref:\`User Guide &lt;categorical_support_gbdt&gt;\` and<br>:ref:\`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_categorical.py\`.<br><br>.. versionadded:: 0.24<br><br>.. versionchanged:: 1.2<br>   Added support for feature names.<br><br>.. versionchanged:: 1.4<br>   Added \`&quot;from_dtype&quot;\` option.<br><br>.. versionchanged:: 1.6<br>   The default value changed from \`None\` to \`&quot;from_dtype&quot;\`.</span>
+            categorical_features: array-like of {bool, int, str} of shape (n_features)             or shape (n_categorical_features,), default=&#x27;from_dtype&#x27;<br><br>Indicates the categorical features.<br><br>- None : no feature will be considered categorical.<br>- boolean array-like : boolean mask indicating categorical features.<br>- integer array-like : integer indices indicating categorical<br>  features.<br>- str array-like: names of categorical features (assuming the training<br>  data has feature names).<br>- \`&quot;from_dtype&quot;\`: dataframe columns with dtype &quot;Categorical&quot; and &quot;Enum&quot; are<br>  considered to be categorical features. The input must be a dataframe<br>  supported by narwhals, meaning :func:\`narwhals.from_native\` must work.<br>  This is the case, for instance, for pandas and polars DataFrames.<br><br>For each categorical feature, there must be at most \`max_bins\` unique<br>categories. Missing values for categorical features should be<br>represented by \`\`np.nan\`\`; unknown categories at prediction time are<br>also treated as missing values.<br><br>Read more in the :ref:\`User Guide &lt;categorical_support_gbdt&gt;\` and<br>:ref:\`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_categorical.py\`.<br><br>.. versionchanged:: 1.2<br>   Added support for feature names.<br><br>.. versionchanged:: 1.4<br>   Added \`&quot;from_dtype&quot;\` option.<br><br>.. versionchanged:: 1.6<br>   The default value changed from \`None\` to \`&quot;from_dtype&quot;\`.</span>
         </a>
     </td>
             <td class="value">&#x27;from_dtype&#x27;</td>
@@ -1660,11 +1625,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-monotonic_cst;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=monotonic_cst,-array-like%20of%20int%20of%20shape%20%28n_features%29%20or%20dict%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=monotonic_cst,-array-like%20of%20int%20of%20shape%20%28n_features%29%20or%20dict%2C%20default%3DNone">
             monotonic_cst
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-monotonic_cst;">
-            monotonic_cst: array-like of int of shape (n_features) or dict, default=None<br><br>Monotonic constraint to enforce on each feature are specified using the<br>following integer values:<br><br>- 1: monotonic increase<br>- 0: no constraint<br>- -1: monotonic decrease<br><br>If a dict with str keys, map feature to monotonic constraints by name.<br>If an array, the features are mapped to constraints by position. See<br>:ref:\`monotonic_cst_features_names\` for a usage example.<br><br>Read more in the :ref:\`User Guide &lt;monotonic_cst_gbdt&gt;\`.<br><br>.. versionadded:: 0.23<br><br>.. versionchanged:: 1.2<br>   Accept dict of constraints with feature names as keys.</span>
+            monotonic_cst: array-like of int of shape (n_features) or dict, default=None<br><br>Monotonic constraint to enforce on each feature are specified using the<br>following integer values:<br><br>- 1: monotonic increase<br>- 0: no constraint<br>- -1: monotonic decrease<br><br>If a dict with str keys, map feature to monotonic constraints by name.<br>If an array, the features are mapped to constraints by position. See<br>:ref:\`monotonic_cst_features_names\` for a usage example.<br><br>Read more in the :ref:\`User Guide &lt;monotonic_cst_gbdt&gt;\`.<br><br>.. versionchanged:: 1.2<br>   Accept dict of constraints with feature names as keys.</span>
         </a>
     </td>
             <td class="value">None</td>
@@ -1680,9 +1645,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-interaction_cst;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=interaction_cst,-%7B%22pairwise%22%2C%20%22no_interactions%22%7D%20or%20sequence%20of%20lists/tuples/sets%20%20%20%20%20%20%20%20%20%20%20%20%20of%20int%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=interaction_cst,-%7B%22pairwise%22%2C%20%22no_interactions%22%7D%20or%20sequence%20of%20lists/tuples/sets%20%20%20%20%20%20%20%20%20%20%20%20%20of%20int%2C%20default%3DNone">
             interaction_cst
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-interaction_cst;">
             interaction_cst: {&quot;pairwise&quot;, &quot;no_interactions&quot;} or sequence of lists/tuples/sets             of int, default=None<br><br>Specify interaction constraints, the sets of features which can<br>interact with each other in child node splits.<br><br>Each item specifies the set of feature indices that are allowed<br>to interact with each other. If there are more features than<br>specified in these constraints, they are treated as if they were<br>specified as an additional set.<br><br>The strings &quot;pairwise&quot; and &quot;no_interactions&quot; are shorthands for<br>allowing only pairwise or no interactions, respectively.<br><br>For instance, with 5 features in total, \`interaction_cst=[{0, 1}]\`<br>is equivalent to \`interaction_cst=[{0, 1}, {2, 3, 4}]\`,<br>and specifies that each branch of a tree will either only split<br>on features 0 and 1 or only split on features 2, 3 and 4.<br><br>See :ref:\`this example&lt;ice-vs-pdp&gt;\` on how to use \`interaction_cst\`.<br><br>.. versionadded:: 1.2</span>
         </a>
@@ -1700,9 +1665,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-warm_start;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=warm_start,-bool%2C%20default%3DFalse">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=warm_start,-bool%2C%20default%3DFalse">
             warm_start
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-warm_start;">
             warm_start: bool, default=False<br><br>When set to \`\`True\`\`, reuse the solution of the previous call to fit<br>and add more estimators to the ensemble. For results to be valid, the<br>estimator should be re-trained on the same data only.<br>See :term:\`the Glossary &lt;warm_start&gt;\`.</span>
         </a>
@@ -1720,11 +1685,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-early_stopping;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=early_stopping,-%27auto%27%20or%20bool%2C%20default%3D%27auto%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=early_stopping,-%27auto%27%20or%20bool%2C%20default%3D%27auto%27">
             early_stopping
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-early_stopping;">
-            early_stopping: &#x27;auto&#x27; or bool, default=&#x27;auto&#x27;<br><br>If &#x27;auto&#x27;, early stopping is enabled if the sample size is larger than<br>10000 or if \`X_val\` and \`y_val\` are passed to \`fit\`. If True, early stopping<br>is enabled, otherwise early stopping is disabled.<br><br>.. versionadded:: 0.23</span>
+            early_stopping: &#x27;auto&#x27; or bool, default=&#x27;auto&#x27;<br><br>If &#x27;auto&#x27;, early stopping is enabled if the sample size is larger than<br>10000 or if \`X_val\` and \`y_val\` are passed to \`fit\`. If True, early stopping<br>is enabled, otherwise early stopping is disabled.</span>
         </a>
     </td>
             <td class="value">&#x27;auto&#x27;</td>
@@ -1740,9 +1705,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-scoring;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=scoring,-str%20or%20callable%20or%20None%2C%20default%3D%27loss%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=scoring,-str%20or%20callable%20or%20None%2C%20default%3D%27loss%27">
             scoring
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-scoring;">
             scoring: str or callable or None, default=&#x27;loss&#x27;<br><br>Scoring method to use for early stopping. Only used if \`early_stopping\`<br>is enabled. Options:<br><br>- str: see :ref:\`scoring_string_names\` for options.<br>- callable: a scorer callable object (e.g., function) with signature<br>  \`\`scorer(estimator, X, y)\`\`. See :ref:\`scoring_callable\` for details.<br>- \`None\`: the :ref:\`coefficient of determination &lt;r2_score&gt;\`<br>  (:math:\`R^2\`) is used.<br>- &#x27;loss&#x27;: early stopping is checked w.r.t the loss value.</span>
         </a>
@@ -1760,9 +1725,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-validation_fraction;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=validation_fraction,-int%20or%20float%20or%20None%2C%20default%3D0.1">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=validation_fraction,-int%20or%20float%20or%20None%2C%20default%3D0.1">
             validation_fraction
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-validation_fraction;">
             validation_fraction: int or float or None, default=0.1<br><br>Proportion (or absolute size) of training data to set aside as<br>validation data for early stopping. If None, early stopping is done on<br>the training data.<br>The value is ignored if either early stopping is not performed, e.g.<br>\`early_stopping=False\`, or if \`X_val\` and \`y_val\` are passed to fit.</span>
         </a>
@@ -1780,9 +1745,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-n_iter_no_change;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=n_iter_no_change,-int%2C%20default%3D10">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=n_iter_no_change,-int%2C%20default%3D10">
             n_iter_no_change
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_iter_no_change;">
             n_iter_no_change: int, default=10<br><br>Used to determine when to &quot;early stop&quot;. The fitting process is<br>stopped when none of the last \`\`n_iter_no_change\`\` scores are better<br>than the \`\`n_iter_no_change - 1\`\` -th-to-last one, up to some<br>tolerance. Only used if early stopping is performed.</span>
         </a>
@@ -1800,9 +1765,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-tol;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=tol,-float%2C%20default%3D1e-7">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=tol,-float%2C%20default%3D1e-7">
             tol
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-tol;">
             tol: float, default=1e-7<br><br>The absolute tolerance to use when comparing scores during early<br>stopping. The higher the tolerance, the more likely we are to early<br>stop: higher tolerance means that it will be harder for subsequent<br>iterations to be considered an improvement upon the reference score.</span>
         </a>
@@ -1820,9 +1785,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-verbose;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=verbose,-int%2C%20default%3D0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=verbose,-int%2C%20default%3D0">
             verbose
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-verbose;">
             verbose: int, default=0<br><br>The verbosity level. If not zero, print some information about the<br>fitting process. \`\`1\`\` prints only summary info, \`\`2\`\` prints info per<br>iteration.</span>
         </a>
@@ -1840,9 +1805,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-random_state;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
             random_state
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-random_state;">
             random_state: int, RandomState instance or None, default=None<br><br>Pseudo-random number generator to control the subsampling in the<br>binning process, and the train/validation data split if early stopping<br>is enabled.<br>Pass an int for reproducible output across multiple function calls.<br>See :term:\`Glossary &lt;random_state&gt;\`.</span>
         </a>
@@ -1854,7 +1819,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div></div><script>/\*  Authors: The scikit-learn developers
+    </div></details></div></div></div></div></div></div><script>/\*  Authors: The scikit-learn developers
  SPDX-License-Identifier: BSD-3-Clause
 \*/
 
@@ -1934,12 +1899,15 @@ function copyFeatureNamesToClipboard(element) {
 
     navigator.clipboard.writeText(formattedText)
         .then(() => {
-            element.style.display = 'none';
-            element.parentElement.appendChild(copyMark);
+            /\* Hide only the icon image: display none would remove the
+             \* focused button and drop keyboard focus to the page body. \*/
+            element.style.backgroundImage = 'none';
+            element.appendChild(copyMark);
 
             setTimeout(() => {
                 copyMark.remove();
                 element.innerHTML = originalHTML;
+                element.style.backgroundImage = '';
                 element.style = originalStyle;
             }, 1000);
         })
@@ -1954,6 +1922,39 @@ function copyFeatureNamesToClipboard(element) {
         });
     return false;
 }
+
+/\* Prevent keys pressed inside a diagram from triggering notebook actions
+ \* (entering edit mode, moving the cell selection, scrolling the notebook).
+ \* The listener is on \`window\` in the capture phase because the notebook
+ \* processes its shortcuts on the document during capture, before any
+ \* listener attached inside the page body would run.
+ \*/
+if (!window.skEstimatorKeydownGuard) {
+    window.skEstimatorKeydownGuard = true;
+    window.addEventListener('keydown', function(event) {
+        const container = event.target instanceof Element
+            ? event.target.closest('.sk-top-container') : null;
+        if (container === null) {
+            return;
+        }
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.stopPropagation();
+            /\* Space only has a native action on summaries and buttons.
+             \* Anywhere else its default is to scroll the notebook, which
+             \* moves the focused element out of view. \*/
+            if (event.key === ' ' && !event.target.matches('summary, button')) {
+                event.preventDefault();
+            }
+        } else if (event.key === 'Escape') {
+            /\* Step back out to the diagram itself, so the keyboard position
+             \* stays inside it instead of dropping to the page body. \*/
+            event.target.blur();
+            container.focus();
+            event.stopPropagation();
+        }
+    }, true);
+}
+
 /\*\*
  \* Adapted from Skrub
  \* https://github.com/skrub-data/skrub/blob/403466d1d5d4dc76a7ef569b3f8228db59a31dc3/skrub/_reporting/_data/templates/report.js#L789
@@ -2013,7 +2014,6 @@ function detectTheme(element) {
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
 
-
 function forceTheme(elementId) {
     const estimatorElement = document.querySelector(\`#${elementId}\`);
     if (estimatorElement === null) {
@@ -2049,8 +2049,8 @@ vectorized_X
 
 <div class="output_subarea output_html rendered_html output_result">
 
-<div id="report_0f84b673-wrapper" hidden>
-    <template id="report_0f84b673-template">
+<div id="report_dd0d4e35-wrapper" hidden>
+    <template id="report_dd0d4e35-template">
         <style>
          /\*!
 Pure v3.0.0
@@ -3480,7 +3480,7 @@ button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
 
 
                 <th
-                id="404d542e"
+                id="40cc1b70"
                 class="table-cell elided-short "
 
                 data-role="padding"
@@ -3510,7 +3510,7 @@ data-spans_\_-1_\_-1
 
 
                 <th
-                id="638b7cdf"
+                id="896d504a"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3544,7 +3544,7 @@ data-spans_\_-1_\_0
 
 
                 <th
-                id="74968285"
+                id="215b1030"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3578,7 +3578,7 @@ data-spans_\_-1_\_1
 
 
                 <th
-                id="ed2c59b1"
+                id="0cc0175e"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3612,7 +3612,7 @@ data-spans_\_-1_\_2
 
 
                 <th
-                id="6db0ec3b"
+                id="d2c16b30"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3646,7 +3646,7 @@ data-spans_\_-1_\_3
 
 
                 <th
-                id="972f5b31"
+                id="9131f88f"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3680,7 +3680,7 @@ data-spans_\_-1_\_4
 
 
                 <th
-                id="735cbcf0"
+                id="c53adaa0"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3714,7 +3714,7 @@ data-spans_\_-1_\_5
 
 
                 <th
-                id="254d50b2"
+                id="8c8329b1"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3748,7 +3748,7 @@ data-spans_\_-1_\_6
 
 
                 <th
-                id="9413ee9d"
+                id="dd1fbba1"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3782,7 +3782,7 @@ data-spans_\_-1_\_7
 
 
                 <th
-                id="7251c0c6"
+                id="0f6038eb"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3816,7 +3816,7 @@ data-spans_\_-1_\_8
 
 
                 <th
-                id="f27a1281"
+                id="7f068b2a"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3850,7 +3850,7 @@ data-spans_\_-1_\_9
 
 
                 <th
-                id="c37ea384"
+                id="2eee8a85"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3884,7 +3884,7 @@ data-spans_\_-1_\_10
 
 
                 <th
-                id="d1618443"
+                id="d81aa644"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3918,7 +3918,7 @@ data-spans_\_-1_\_11
 
 
                 <th
-                id="ead2aa8e"
+                id="408a73ed"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3952,7 +3952,7 @@ data-spans_\_-1_\_12
 
 
                 <th
-                id="d095119a"
+                id="557b8efd"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -3986,7 +3986,7 @@ data-spans_\_-1_\_13
 
 
                 <th
-                id="0f2ffc24"
+                id="f01727a9"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4020,7 +4020,7 @@ data-spans_\_-1_\_14
 
 
                 <th
-                id="12c7b8c3"
+                id="e1e47407"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4054,7 +4054,7 @@ data-spans_\_-1_\_15
 
 
                 <th
-                id="867ca796"
+                id="ed26b17e"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4088,7 +4088,7 @@ data-spans_\_-1_\_16
 
 
                 <th
-                id="453c6005"
+                id="e698f56d"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4122,7 +4122,7 @@ data-spans_\_-1_\_17
 
 
                 <th
-                id="662fdb0a"
+                id="9a1cb478"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4156,7 +4156,7 @@ data-spans_\_-1_\_18
 
 
                 <th
-                id="53be460e"
+                id="f801787d"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4190,7 +4190,7 @@ data-spans_\_-1_\_19
 
 
                 <th
-                id="8b489974"
+                id="e9c79fd3"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4224,7 +4224,7 @@ data-spans_\_-1_\_20
 
 
                 <th
-                id="4e523a2c"
+                id="6c525bab"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4258,7 +4258,7 @@ data-spans_\_-1_\_21
 
 
                 <th
-                id="f0bd772b"
+                id="d310c0a7"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4292,7 +4292,7 @@ data-spans_\_-1_\_22
 
 
                 <th
-                id="53880882"
+                id="3bce87db"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4326,7 +4326,7 @@ data-spans_\_-1_\_23
 
 
                 <th
-                id="8661800e"
+                id="ec8744eb"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4360,7 +4360,7 @@ data-spans_\_-1_\_24
 
 
                 <th
-                id="675a3d46"
+                id="ad0d19f3"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4394,7 +4394,7 @@ data-spans_\_-1_\_25
 
 
                 <th
-                id="ad4c7383"
+                id="3986ab9d"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4428,7 +4428,7 @@ data-spans_\_-1_\_26
 
 
                 <th
-                id="c587d875"
+                id="eced4e19"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4462,7 +4462,7 @@ data-spans_\_-1_\_27
 
 
                 <th
-                id="c9c08194"
+                id="045f211b"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4496,7 +4496,7 @@ data-spans_\_-1_\_28
 
 
                 <th
-                id="29e0f1af"
+                id="163eda42"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4530,7 +4530,7 @@ data-spans_\_-1_\_29
 
 
                 <th
-                id="d722091c"
+                id="836e1c0c"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4564,7 +4564,7 @@ data-spans_\_-1_\_30
 
 
                 <th
-                id="122ccc8a"
+                id="8f7b1037"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4598,7 +4598,7 @@ data-spans_\_-1_\_31
 
 
                 <th
-                id="40708d0d"
+                id="021dab3e"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4632,7 +4632,7 @@ data-spans_\_-1_\_32
 
 
                 <th
-                id="456c09e5"
+                id="dcde1c3f"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4666,7 +4666,7 @@ data-spans_\_-1_\_33
 
 
                 <th
-                id="38e1af51"
+                id="6dac33e0"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4700,7 +4700,7 @@ data-spans_\_-1_\_34
 
 
                 <th
-                id="6a104ea4"
+                id="4f06f78e"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4734,7 +4734,7 @@ data-spans_\_-1_\_35
 
 
                 <th
-                id="9fd8891b"
+                id="66475178"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4768,7 +4768,7 @@ data-spans_\_-1_\_36
 
 
                 <th
-                id="8c72b0fa"
+                id="244752fc"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4802,7 +4802,7 @@ data-spans_\_-1_\_37
 
 
                 <th
-                id="017d152a"
+                id="58796e68"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4836,7 +4836,7 @@ data-spans_\_-1_\_38
 
 
                 <th
-                id="9f9a6231"
+                id="5164b408"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4870,7 +4870,7 @@ data-spans_\_-1_\_39
 
 
                 <th
-                id="4cb494b5"
+                id="5860bc92"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4904,7 +4904,7 @@ data-spans_\_-1_\_40
 
 
                 <th
-                id="2ba7aef5"
+                id="e42d30a8"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4938,7 +4938,7 @@ data-spans_\_-1_\_41
 
 
                 <th
-                id="f0e76fd4"
+                id="2be07328"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4972,7 +4972,7 @@ data-spans_\_-1_\_42
 
 
                 <th
-                id="62591c41"
+                id="3fb6d510"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5006,7 +5006,7 @@ data-spans_\_-1_\_43
 
 
                 <th
-                id="2d49dbb6"
+                id="178945b9"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5040,7 +5040,7 @@ data-spans_\_-1_\_44
 
 
                 <th
-                id="7f295f8d"
+                id="fa7a4f25"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5074,7 +5074,7 @@ data-spans_\_-1_\_45
 
 
                 <th
-                id="a43a30b6"
+                id="8a53119e"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5108,7 +5108,7 @@ data-spans_\_-1_\_46
 
 
                 <th
-                id="3ce22215"
+                id="8950c9c8"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5142,7 +5142,7 @@ data-spans_\_-1_\_47
 
 
                 <th
-                id="2067ae8a"
+                id="7262fbef"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5176,7 +5176,7 @@ data-spans_\_-1_\_48
 
 
                 <th
-                id="ce634837"
+                id="caf3a35a"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5210,7 +5210,7 @@ data-spans_\_-1_\_49
 
 
                 <th
-                id="14ad9b0b"
+                id="a14af08d"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5244,7 +5244,7 @@ data-spans_\_-1_\_50
 
 
                 <th
-                id="0ab37ff2"
+                id="e74116e4"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5278,7 +5278,7 @@ data-spans_\_-1_\_51
 
 
                 <th
-                id="7f8690e1"
+                id="639e3645"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5312,7 +5312,7 @@ data-spans_\_-1_\_52
 
 
                 <th
-                id="5467810a"
+                id="d09dbb0a"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5346,7 +5346,7 @@ data-spans_\_-1_\_53
 
 
                 <th
-                id="c618d474"
+                id="9f7abbc6"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5380,7 +5380,7 @@ data-spans_\_-1_\_54
 
 
                 <th
-                id="2911e32e"
+                id="c5408869"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5414,7 +5414,7 @@ data-spans_\_-1_\_55
 
 
                 <th
-                id="9b44191a"
+                id="75d2ff34"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5448,7 +5448,7 @@ data-spans_\_-1_\_56
 
 
                 <th
-                id="1dd82036"
+                id="c84cbbc8"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5482,7 +5482,7 @@ data-spans_\_-1_\_57
 
 
                 <th
-                id="03bf5bca"
+                id="511aef3c"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5516,7 +5516,7 @@ data-spans_\_-1_\_58
 
 
                 <th
-                id="6794ba11"
+                id="e6fce1e3"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5550,7 +5550,7 @@ data-spans_\_-1_\_59
 
 
                 <th
-                id="11852d5f"
+                id="e7badf9d"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5584,7 +5584,7 @@ data-spans_\_-1_\_60
 
 
                 <th
-                id="03cc1969"
+                id="ee590022"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5618,7 +5618,7 @@ data-spans_\_-1_\_61
 
 
                 <th
-                id="364656aa"
+                id="f4e01eec"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5652,7 +5652,7 @@ data-spans_\_-1_\_62
 
 
                 <th
-                id="0ca94b5b"
+                id="91b2e26c"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5686,7 +5686,7 @@ data-spans_\_-1_\_63
 
 
                 <th
-                id="f68c9d1c"
+                id="ec45d0a3"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5720,7 +5720,7 @@ data-spans_\_-1_\_64
 
 
                 <th
-                id="825f318f"
+                id="7993af85"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5754,7 +5754,7 @@ data-spans_\_-1_\_65
 
 
                 <th
-                id="fb23695e"
+                id="43ad6983"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5788,7 +5788,7 @@ data-spans_\_-1_\_66
 
 
                 <th
-                id="a5efe03f"
+                id="c735ee32"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5822,7 +5822,7 @@ data-spans_\_-1_\_67
 
 
                 <th
-                id="f0d0f631"
+                id="bc282720"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5856,7 +5856,7 @@ data-spans_\_-1_\_68
 
 
                 <th
-                id="81b3b160"
+                id="8fd8e9c0"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5890,7 +5890,7 @@ data-spans_\_-1_\_69
 
 
                 <th
-                id="e79edbb8"
+                id="42893d36"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5924,7 +5924,7 @@ data-spans_\_-1_\_70
 
 
                 <th
-                id="fc7e3f46"
+                id="016abe1b"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5958,7 +5958,7 @@ data-spans_\_-1_\_71
 
 
                 <th
-                id="09a6a0f9"
+                id="ec919238"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5992,7 +5992,7 @@ data-spans_\_-1_\_72
 
 
                 <th
-                id="60bae4e4"
+                id="0beaa72c"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6026,7 +6026,7 @@ data-spans_\_-1_\_73
 
 
                 <th
-                id="f9d643c9"
+                id="98e64565"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6060,7 +6060,7 @@ data-spans_\_-1_\_74
 
 
                 <th
-                id="c5254cd5"
+                id="105c2f37"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6094,7 +6094,7 @@ data-spans_\_-1_\_75
 
 
                 <th
-                id="4a97b16f"
+                id="f1809e4b"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6128,7 +6128,7 @@ data-spans_\_-1_\_76
 
 
                 <th
-                id="4e898ddd"
+                id="d01024f1"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6162,7 +6162,7 @@ data-spans_\_-1_\_77
 
 
                 <th
-                id="c64c9e16"
+                id="37bb2803"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6196,7 +6196,7 @@ data-spans_\_-1_\_78
 
 
                 <th
-                id="8527b6aa"
+                id="a54b9aa2"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6230,7 +6230,7 @@ data-spans_\_-1_\_79
 
 
                 <th
-                id="3978837d"
+                id="cafa131d"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6264,7 +6264,7 @@ data-spans_\_-1_\_80
 
 
                 <th
-                id="589a80e5"
+                id="75a368f5"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6298,7 +6298,7 @@ data-spans_\_-1_\_81
 
 
                 <th
-                id="315b76e9"
+                id="6753e0d7"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6332,7 +6332,7 @@ data-spans_\_-1_\_82
 
 
                 <th
-                id="e5fd906d"
+                id="8c308a39"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6366,7 +6366,7 @@ data-spans_\_-1_\_83
 
 
                 <th
-                id="47fce5db"
+                id="e8e745c2"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6400,7 +6400,7 @@ data-spans_\_-1_\_84
 
 
                 <th
-                id="47ab011b"
+                id="868aba93"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6434,7 +6434,7 @@ data-spans_\_-1_\_85
 
 
                 <th
-                id="2d0d134f"
+                id="b4b2112c"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6468,7 +6468,7 @@ data-spans_\_-1_\_86
 
 
                 <th
-                id="c5a55f2f"
+                id="e018921f"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6502,7 +6502,7 @@ data-spans_\_-1_\_87
 
 
                 <th
-                id="773b7dc8"
+                id="385c0bd0"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6536,7 +6536,7 @@ data-spans_\_-1_\_88
 
 
                 <th
-                id="07a5201b"
+                id="34758be7"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6570,7 +6570,7 @@ data-spans_\_-1_\_89
 
 
                 <th
-                id="598d133c"
+                id="c8ac09ed"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6604,7 +6604,7 @@ data-spans_\_-1_\_90
 
 
                 <th
-                id="9e31dddd"
+                id="bdf69ce6"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6638,7 +6638,7 @@ data-spans_\_-1_\_91
 
 
                 <th
-                id="9ae0b420"
+                id="2cb90605"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6672,7 +6672,7 @@ data-spans_\_-1_\_92
 
 
                 <th
-                id="ea7b33a1"
+                id="8ebf35f3"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6706,7 +6706,7 @@ data-spans_\_-1_\_93
 
 
                 <th
-                id="d5dcf28a"
+                id="21958d96"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6740,7 +6740,7 @@ data-spans_\_-1_\_94
 
 
                 <th
-                id="3127c220"
+                id="7d891833"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6774,7 +6774,7 @@ data-spans_\_-1_\_95
 
 
                 <th
-                id="78fe14cf"
+                id="7331bda8"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6808,7 +6808,7 @@ data-spans_\_-1_\_96
 
 
                 <th
-                id="4135f612"
+                id="6105d638"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6842,7 +6842,7 @@ data-spans_\_-1_\_97
 
 
                 <th
-                id="4d076c3b"
+                id="8e869c3b"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6876,7 +6876,7 @@ data-spans_\_-1_\_98
 
 
                 <th
-                id="65c59189"
+                id="0c4d5c04"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6910,7 +6910,7 @@ data-spans_\_-1_\_99
 
 
                 <th
-                id="b15ff15e"
+                id="e3967757"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6944,7 +6944,7 @@ data-spans_\_-1_\_100
 
 
                 <th
-                id="5908e851"
+                id="e4d436c2"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -6978,7 +6978,7 @@ data-spans_\_-1_\_101
 
 
                 <th
-                id="d305c633"
+                id="f0325370"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7012,7 +7012,7 @@ data-spans_\_-1_\_102
 
 
                 <th
-                id="3ffd3580"
+                id="442ea6bb"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7046,7 +7046,7 @@ data-spans_\_-1_\_103
 
 
                 <th
-                id="15130b06"
+                id="13d8fd94"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7080,7 +7080,7 @@ data-spans_\_-1_\_104
 
 
                 <th
-                id="19b79fd4"
+                id="21a1168b"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7114,7 +7114,7 @@ data-spans_\_-1_\_105
 
 
                 <th
-                id="b6593391"
+                id="ca6271cc"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7148,7 +7148,7 @@ data-spans_\_-1_\_106
 
 
                 <th
-                id="719aaaf1"
+                id="cf8f0e19"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7182,7 +7182,7 @@ data-spans_\_-1_\_107
 
 
                 <th
-                id="e15577f2"
+                id="07fb3fe6"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7216,7 +7216,7 @@ data-spans_\_-1_\_108
 
 
                 <th
-                id="707e038d"
+                id="8309efc5"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7250,7 +7250,7 @@ data-spans_\_-1_\_109
 
 
                 <th
-                id="337f5db0"
+                id="35b96b16"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7284,7 +7284,7 @@ data-spans_\_-1_\_110
 
 
                 <th
-                id="9a4925be"
+                id="e9904574"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7318,7 +7318,7 @@ data-spans_\_-1_\_111
 
 
                 <th
-                id="9a0d500a"
+                id="d8ecfeb5"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7352,7 +7352,7 @@ data-spans_\_-1_\_112
 
 
                 <th
-                id="e1011754"
+                id="284ff8fc"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7386,7 +7386,7 @@ data-spans_\_-1_\_113
 
 
                 <th
-                id="bddf79ae"
+                id="207d910f"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7420,7 +7420,7 @@ data-spans_\_-1_\_114
 
 
                 <th
-                id="e1448948"
+                id="015b2168"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7454,7 +7454,7 @@ data-spans_\_-1_\_115
 
 
                 <th
-                id="b807adaf"
+                id="e60032ab"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7488,7 +7488,7 @@ data-spans_\_-1_\_116
 
 
                 <th
-                id="06b3c6ce"
+                id="99e282c4"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7522,7 +7522,7 @@ data-spans_\_-1_\_117
 
 
                 <th
-                id="4df13723"
+                id="5b0ea5f1"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7556,7 +7556,7 @@ data-spans_\_-1_\_118
 
 
                 <th
-                id="74731152"
+                id="9473f291"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7590,7 +7590,7 @@ data-spans_\_-1_\_119
 
 
                 <th
-                id="14458610"
+                id="de331f6f"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7624,7 +7624,7 @@ data-spans_\_-1_\_120
 
 
                 <th
-                id="44ed09bf"
+                id="745dc6c1"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7658,7 +7658,7 @@ data-spans_\_-1_\_121
 
 
                 <th
-                id="8b1da437"
+                id="b1d77dd1"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7692,7 +7692,7 @@ data-spans_\_-1_\_122
 
 
                 <th
-                id="0a4d80f8"
+                id="729b1854"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7726,7 +7726,7 @@ data-spans_\_-1_\_123
 
 
                 <th
-                id="4c7b362d"
+                id="4b0b9a9b"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7760,7 +7760,7 @@ data-spans_\_-1_\_124
 
 
                 <th
-                id="e630444d"
+                id="ac455ee7"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7794,7 +7794,7 @@ data-spans_\_-1_\_125
 
 
                 <th
-                id="fe25938a"
+                id="03231a4c"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7828,7 +7828,7 @@ data-spans_\_-1_\_126
 
 
                 <th
-                id="53d859db"
+                id="09c760a2"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7862,7 +7862,7 @@ data-spans_\_-1_\_127
 
 
                 <th
-                id="2364551d"
+                id="cbd09203"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7896,7 +7896,7 @@ data-spans_\_-1_\_128
 
 
                 <th
-                id="2ab56b66"
+                id="1dfcdbcd"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7930,7 +7930,7 @@ data-spans_\_-1_\_129
 
 
                 <th
-                id="5bb7c2d2"
+                id="6b376dc3"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7964,7 +7964,7 @@ data-spans_\_-1_\_130
 
 
                 <th
-                id="1a2b1aec"
+                id="062170bb"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -7998,7 +7998,7 @@ data-spans_\_-1_\_131
 
 
                 <th
-                id="da08da61"
+                id="da68d692"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8032,7 +8032,7 @@ data-spans_\_-1_\_132
 
 
                 <th
-                id="62b97c5d"
+                id="e4fa844b"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8066,7 +8066,7 @@ data-spans_\_-1_\_133
 
 
                 <th
-                id="f3426841"
+                id="79341718"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8100,7 +8100,7 @@ data-spans_\_-1_\_134
 
 
                 <th
-                id="a866e819"
+                id="4f0b5445"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8134,7 +8134,7 @@ data-spans_\_-1_\_135
 
 
                 <th
-                id="590da9b7"
+                id="00166902"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8168,7 +8168,7 @@ data-spans_\_-1_\_136
 
 
                 <th
-                id="a0d2a1cc"
+                id="df36f43d"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8202,7 +8202,7 @@ data-spans_\_-1_\_137
 
 
                 <th
-                id="761e384d"
+                id="5772dcdb"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8236,7 +8236,7 @@ data-spans_\_-1_\_138
 
 
                 <th
-                id="da514c90"
+                id="470cf16c"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8270,7 +8270,7 @@ data-spans_\_-1_\_139
 
 
                 <th
-                id="a2745a11"
+                id="fd54b7da"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8304,7 +8304,7 @@ data-spans_\_-1_\_140
 
 
                 <th
-                id="30ff04e3"
+                id="7c8e80d3"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8338,7 +8338,7 @@ data-spans_\_-1_\_141
 
 
                 <th
-                id="57b62a87"
+                id="f52762ab"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -8386,7 +8386,7 @@ data-spans_\_-1_\_142
 
 
                 <th
-                id="6f3796e1"
+                id="d01b1165"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -8414,7 +8414,7 @@ data-spans_\_0_\_-1
 
 
                 <td
-                id="78c22e74"
+                id="6b0225d0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8444,7 +8444,7 @@ data-spans_\_0_\_0
 
 
                 <td
-                id="50ac4c5b"
+                id="0b822543"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8474,7 +8474,7 @@ data-spans_\_0_\_1
 
 
                 <td
-                id="130f03c7"
+                id="7f7ad549"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8504,7 +8504,7 @@ data-spans_\_0_\_2
 
 
                 <td
-                id="9ed9f229"
+                id="8bfcefb2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8534,7 +8534,7 @@ data-spans_\_0_\_3
 
 
                 <td
-                id="289e791c"
+                id="2768ee27"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8564,7 +8564,7 @@ data-spans_\_0_\_4
 
 
                 <td
-                id="5ec41a2e"
+                id="e981fe62"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8594,7 +8594,7 @@ data-spans_\_0_\_5
 
 
                 <td
-                id="550abd0b"
+                id="19a8f0b9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8624,7 +8624,7 @@ data-spans_\_0_\_6
 
 
                 <td
-                id="9012c794"
+                id="f95ff5b0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8654,7 +8654,7 @@ data-spans_\_0_\_7
 
 
                 <td
-                id="516e587a"
+                id="a99bf588"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8684,7 +8684,7 @@ data-spans_\_0_\_8
 
 
                 <td
-                id="30f58b03"
+                id="365db036"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8714,7 +8714,7 @@ data-spans_\_0_\_9
 
 
                 <td
-                id="df1d2b20"
+                id="d61a5937"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8744,7 +8744,7 @@ data-spans_\_0_\_10
 
 
                 <td
-                id="d1f7fafe"
+                id="cc1a5872"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8774,7 +8774,7 @@ data-spans_\_0_\_11
 
 
                 <td
-                id="75df4b2e"
+                id="983434ee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8804,7 +8804,7 @@ data-spans_\_0_\_12
 
 
                 <td
-                id="38fef140"
+                id="c3ad57a9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8834,7 +8834,7 @@ data-spans_\_0_\_13
 
 
                 <td
-                id="1fae0ad3"
+                id="69835ae4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8864,7 +8864,7 @@ data-spans_\_0_\_14
 
 
                 <td
-                id="4120b4a6"
+                id="2324adc1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8894,7 +8894,7 @@ data-spans_\_0_\_15
 
 
                 <td
-                id="51d2e5af"
+                id="fe5c92a6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8924,7 +8924,7 @@ data-spans_\_0_\_16
 
 
                 <td
-                id="9c2270eb"
+                id="6f08a923"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8954,7 +8954,7 @@ data-spans_\_0_\_17
 
 
                 <td
-                id="d30c7c38"
+                id="2d50c61a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -8984,7 +8984,7 @@ data-spans_\_0_\_18
 
 
                 <td
-                id="cbf9adfa"
+                id="1d0bf252"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9014,7 +9014,7 @@ data-spans_\_0_\_19
 
 
                 <td
-                id="616e093f"
+                id="7f2982ba"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9044,7 +9044,7 @@ data-spans_\_0_\_20
 
 
                 <td
-                id="5ddd8681"
+                id="3824e128"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9074,7 +9074,7 @@ data-spans_\_0_\_21
 
 
                 <td
-                id="15c08357"
+                id="45bd3d2c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9104,7 +9104,7 @@ data-spans_\_0_\_22
 
 
                 <td
-                id="3560f597"
+                id="1dc2cede"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9134,7 +9134,7 @@ data-spans_\_0_\_23
 
 
                 <td
-                id="843aa84e"
+                id="da4092f0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9164,7 +9164,7 @@ data-spans_\_0_\_24
 
 
                 <td
-                id="c97d78e8"
+                id="e2fdf22b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9194,7 +9194,7 @@ data-spans_\_0_\_25
 
 
                 <td
-                id="01effec5"
+                id="3b9adeb6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9224,7 +9224,7 @@ data-spans_\_0_\_26
 
 
                 <td
-                id="d923ab1e"
+                id="dfb01b93"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9254,7 +9254,7 @@ data-spans_\_0_\_27
 
 
                 <td
-                id="0e8cff1e"
+                id="862aaa9c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9284,7 +9284,7 @@ data-spans_\_0_\_28
 
 
                 <td
-                id="9d752e37"
+                id="601cb600"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9314,7 +9314,7 @@ data-spans_\_0_\_29
 
 
                 <td
-                id="187884ea"
+                id="6eecc142"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9344,7 +9344,7 @@ data-spans_\_0_\_30
 
 
                 <td
-                id="9af94af6"
+                id="2e9b00ce"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9374,7 +9374,7 @@ data-spans_\_0_\_31
 
 
                 <td
-                id="5d92144a"
+                id="217d29b1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9404,7 +9404,7 @@ data-spans_\_0_\_32
 
 
                 <td
-                id="a52bb156"
+                id="19e20d2b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9434,7 +9434,7 @@ data-spans_\_0_\_33
 
 
                 <td
-                id="a907007b"
+                id="035cf1b9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9464,7 +9464,7 @@ data-spans_\_0_\_34
 
 
                 <td
-                id="4e2fe4ea"
+                id="a767ce98"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9494,7 +9494,7 @@ data-spans_\_0_\_35
 
 
                 <td
-                id="00dda62b"
+                id="78445a9a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9524,7 +9524,7 @@ data-spans_\_0_\_36
 
 
                 <td
-                id="b8009fd1"
+                id="5c799735"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9554,7 +9554,7 @@ data-spans_\_0_\_37
 
 
                 <td
-                id="9ee71478"
+                id="e805f920"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9584,7 +9584,7 @@ data-spans_\_0_\_38
 
 
                 <td
-                id="fc2304f8"
+                id="0b4397eb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9614,7 +9614,7 @@ data-spans_\_0_\_39
 
 
                 <td
-                id="a7e36ddf"
+                id="28ab8604"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9644,7 +9644,7 @@ data-spans_\_0_\_40
 
 
                 <td
-                id="cd242563"
+                id="e94cc385"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9674,7 +9674,7 @@ data-spans_\_0_\_41
 
 
                 <td
-                id="164415dc"
+                id="e8857d6e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9704,7 +9704,7 @@ data-spans_\_0_\_42
 
 
                 <td
-                id="070a9998"
+                id="f93a4d19"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9734,7 +9734,7 @@ data-spans_\_0_\_43
 
 
                 <td
-                id="1e9a36a7"
+                id="822f8d7c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9764,7 +9764,7 @@ data-spans_\_0_\_44
 
 
                 <td
-                id="86600bdd"
+                id="d6567ff1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9794,7 +9794,7 @@ data-spans_\_0_\_45
 
 
                 <td
-                id="4a1ef562"
+                id="a501a044"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9824,7 +9824,7 @@ data-spans_\_0_\_46
 
 
                 <td
-                id="76f2b717"
+                id="80b064e8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9854,7 +9854,7 @@ data-spans_\_0_\_47
 
 
                 <td
-                id="6a7ea412"
+                id="6cf80f30"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9884,7 +9884,7 @@ data-spans_\_0_\_48
 
 
                 <td
-                id="6d7493d8"
+                id="8e8b114a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9914,7 +9914,7 @@ data-spans_\_0_\_49
 
 
                 <td
-                id="727f1684"
+                id="7b255ca1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9944,7 +9944,7 @@ data-spans_\_0_\_50
 
 
                 <td
-                id="b32b1132"
+                id="aa0cd056"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -9974,7 +9974,7 @@ data-spans_\_0_\_51
 
 
                 <td
-                id="61de737a"
+                id="39fdcde6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10004,7 +10004,7 @@ data-spans_\_0_\_52
 
 
                 <td
-                id="2901f91d"
+                id="097c3d3a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10034,7 +10034,7 @@ data-spans_\_0_\_53
 
 
                 <td
-                id="3b7b8f06"
+                id="74a75fd5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10064,7 +10064,7 @@ data-spans_\_0_\_54
 
 
                 <td
-                id="916dfc5e"
+                id="d279823c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10094,7 +10094,7 @@ data-spans_\_0_\_55
 
 
                 <td
-                id="c0cdad90"
+                id="a4f5970f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10124,7 +10124,7 @@ data-spans_\_0_\_56
 
 
                 <td
-                id="dfaca18e"
+                id="fbc35a7d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10154,7 +10154,7 @@ data-spans_\_0_\_57
 
 
                 <td
-                id="c6d36b10"
+                id="85d74eef"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10184,7 +10184,7 @@ data-spans_\_0_\_58
 
 
                 <td
-                id="aaa68139"
+                id="24d306e1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10214,7 +10214,7 @@ data-spans_\_0_\_59
 
 
                 <td
-                id="52a4d7bb"
+                id="77ac75b7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10244,7 +10244,7 @@ data-spans_\_0_\_60
 
 
                 <td
-                id="4992b34b"
+                id="0041a655"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10274,7 +10274,7 @@ data-spans_\_0_\_61
 
 
                 <td
-                id="ab11b769"
+                id="ee89168c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10304,7 +10304,7 @@ data-spans_\_0_\_62
 
 
                 <td
-                id="611c7ed1"
+                id="42e02335"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10334,7 +10334,7 @@ data-spans_\_0_\_63
 
 
                 <td
-                id="98bb330d"
+                id="ae09e5a1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10364,7 +10364,7 @@ data-spans_\_0_\_64
 
 
                 <td
-                id="77d4c685"
+                id="752168ac"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10394,7 +10394,7 @@ data-spans_\_0_\_65
 
 
                 <td
-                id="5ea20e02"
+                id="95209561"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10424,7 +10424,7 @@ data-spans_\_0_\_66
 
 
                 <td
-                id="1b3182e9"
+                id="a2f6c8bb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10454,7 +10454,7 @@ data-spans_\_0_\_67
 
 
                 <td
-                id="9d88930a"
+                id="a3f3d5c2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10484,7 +10484,7 @@ data-spans_\_0_\_68
 
 
                 <td
-                id="abf29efe"
+                id="3c0f9b56"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10514,7 +10514,7 @@ data-spans_\_0_\_69
 
 
                 <td
-                id="db9d7402"
+                id="e8ccd2bc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10544,7 +10544,7 @@ data-spans_\_0_\_70
 
 
                 <td
-                id="4c846bfe"
+                id="12e3aa74"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10574,7 +10574,7 @@ data-spans_\_0_\_71
 
 
                 <td
-                id="9d2cdc2e"
+                id="f0fc1f38"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10604,7 +10604,7 @@ data-spans_\_0_\_72
 
 
                 <td
-                id="e9f28138"
+                id="22a1e4b2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10634,7 +10634,7 @@ data-spans_\_0_\_73
 
 
                 <td
-                id="c057d224"
+                id="4f1904a3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10664,7 +10664,7 @@ data-spans_\_0_\_74
 
 
                 <td
-                id="8420f860"
+                id="98b70981"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10694,7 +10694,7 @@ data-spans_\_0_\_75
 
 
                 <td
-                id="393275c8"
+                id="d5368faa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10724,7 +10724,7 @@ data-spans_\_0_\_76
 
 
                 <td
-                id="0dce6beb"
+                id="780ff5a0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10754,7 +10754,7 @@ data-spans_\_0_\_77
 
 
                 <td
-                id="9ea99034"
+                id="72d563e2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10784,7 +10784,7 @@ data-spans_\_0_\_78
 
 
                 <td
-                id="71259cea"
+                id="0008a86a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10814,7 +10814,7 @@ data-spans_\_0_\_79
 
 
                 <td
-                id="d2385b4d"
+                id="3a080092"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10844,7 +10844,7 @@ data-spans_\_0_\_80
 
 
                 <td
-                id="f1160690"
+                id="91ea5875"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10874,7 +10874,7 @@ data-spans_\_0_\_81
 
 
                 <td
-                id="17126d99"
+                id="d4c87d8a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10904,7 +10904,7 @@ data-spans_\_0_\_82
 
 
                 <td
-                id="61f66184"
+                id="d2050e88"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10934,7 +10934,7 @@ data-spans_\_0_\_83
 
 
                 <td
-                id="2855af62"
+                id="d66445a1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10964,7 +10964,7 @@ data-spans_\_0_\_84
 
 
                 <td
-                id="38c8c1f2"
+                id="b09bc58e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -10994,7 +10994,7 @@ data-spans_\_0_\_85
 
 
                 <td
-                id="41f4c98b"
+                id="147977a1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11024,7 +11024,7 @@ data-spans_\_0_\_86
 
 
                 <td
-                id="c3180906"
+                id="e2c3c554"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11054,7 +11054,7 @@ data-spans_\_0_\_87
 
 
                 <td
-                id="b1c95ada"
+                id="eae59930"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11084,7 +11084,7 @@ data-spans_\_0_\_88
 
 
                 <td
-                id="4d58a424"
+                id="4ded8714"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11114,7 +11114,7 @@ data-spans_\_0_\_89
 
 
                 <td
-                id="9114e5dd"
+                id="460289d2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11144,7 +11144,7 @@ data-spans_\_0_\_90
 
 
                 <td
-                id="793e2004"
+                id="3bc5ffae"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11174,7 +11174,7 @@ data-spans_\_0_\_91
 
 
                 <td
-                id="fd326b1e"
+                id="a0074885"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11204,7 +11204,7 @@ data-spans_\_0_\_92
 
 
                 <td
-                id="8acc87bc"
+                id="2b009f67"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11234,7 +11234,7 @@ data-spans_\_0_\_93
 
 
                 <td
-                id="7678519c"
+                id="12187727"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11264,7 +11264,7 @@ data-spans_\_0_\_94
 
 
                 <td
-                id="dd4a1278"
+                id="efb8f8b9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11294,7 +11294,7 @@ data-spans_\_0_\_95
 
 
                 <td
-                id="88e4ecc4"
+                id="a1782e57"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11324,7 +11324,7 @@ data-spans_\_0_\_96
 
 
                 <td
-                id="8d4b15f2"
+                id="b08acb54"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11354,7 +11354,7 @@ data-spans_\_0_\_97
 
 
                 <td
-                id="c8bf1800"
+                id="494c700f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11384,7 +11384,7 @@ data-spans_\_0_\_98
 
 
                 <td
-                id="35e9b5d4"
+                id="d821ab5d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11414,7 +11414,7 @@ data-spans_\_0_\_99
 
 
                 <td
-                id="65c7291e"
+                id="938129f4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11444,7 +11444,7 @@ data-spans_\_0_\_100
 
 
                 <td
-                id="e901d182"
+                id="52936c55"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11474,7 +11474,7 @@ data-spans_\_0_\_101
 
 
                 <td
-                id="95fcc643"
+                id="80a66b67"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11504,7 +11504,7 @@ data-spans_\_0_\_102
 
 
                 <td
-                id="5cbd1a5f"
+                id="2f3ddd50"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11534,7 +11534,7 @@ data-spans_\_0_\_103
 
 
                 <td
-                id="a43fcdca"
+                id="4d369892"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11564,7 +11564,7 @@ data-spans_\_0_\_104
 
 
                 <td
-                id="2f42b7aa"
+                id="36ca24cf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11594,7 +11594,7 @@ data-spans_\_0_\_105
 
 
                 <td
-                id="0aa55b52"
+                id="80c01df1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11624,7 +11624,7 @@ data-spans_\_0_\_106
 
 
                 <td
-                id="7b487142"
+                id="64a40132"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11654,7 +11654,7 @@ data-spans_\_0_\_107
 
 
                 <td
-                id="e31e3b62"
+                id="623971d8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11684,7 +11684,7 @@ data-spans_\_0_\_108
 
 
                 <td
-                id="bd148634"
+                id="c3100b9c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11714,7 +11714,7 @@ data-spans_\_0_\_109
 
 
                 <td
-                id="dd4ba607"
+                id="40225621"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11744,7 +11744,7 @@ data-spans_\_0_\_110
 
 
                 <td
-                id="25792b3a"
+                id="eba49b95"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11774,7 +11774,7 @@ data-spans_\_0_\_111
 
 
                 <td
-                id="78341587"
+                id="e92beca1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11804,7 +11804,7 @@ data-spans_\_0_\_112
 
 
                 <td
-                id="38e3c0c8"
+                id="6ab4ffdb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11834,7 +11834,7 @@ data-spans_\_0_\_113
 
 
                 <td
-                id="fcb17da3"
+                id="cfe4299c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11864,7 +11864,7 @@ data-spans_\_0_\_114
 
 
                 <td
-                id="c29749e0"
+                id="f4cbd19c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11894,7 +11894,7 @@ data-spans_\_0_\_115
 
 
                 <td
-                id="dab92b51"
+                id="c86477e6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11924,7 +11924,7 @@ data-spans_\_0_\_116
 
 
                 <td
-                id="8d6361a4"
+                id="542e25c6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11954,7 +11954,7 @@ data-spans_\_0_\_117
 
 
                 <td
-                id="a2c44caf"
+                id="608e7d37"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -11984,7 +11984,7 @@ data-spans_\_0_\_118
 
 
                 <td
-                id="adf2f5dc"
+                id="43064d80"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12014,7 +12014,7 @@ data-spans_\_0_\_119
 
 
                 <td
-                id="6baae9bc"
+                id="eff35275"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12044,7 +12044,7 @@ data-spans_\_0_\_120
 
 
                 <td
-                id="5bc90442"
+                id="b92498cc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12074,7 +12074,7 @@ data-spans_\_0_\_121
 
 
                 <td
-                id="709060b8"
+                id="5f8c2f0e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12104,7 +12104,7 @@ data-spans_\_0_\_122
 
 
                 <td
-                id="30bab219"
+                id="f5565e5d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12134,7 +12134,7 @@ data-spans_\_0_\_123
 
 
                 <td
-                id="4ef23458"
+                id="4a62d1e9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12164,7 +12164,7 @@ data-spans_\_0_\_124
 
 
                 <td
-                id="f049b001"
+                id="f54e6231"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12194,7 +12194,7 @@ data-spans_\_0_\_125
 
 
                 <td
-                id="fafdff29"
+                id="52fb03af"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12224,7 +12224,7 @@ data-spans_\_0_\_126
 
 
                 <td
-                id="7030dc4c"
+                id="2a6114ed"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12254,7 +12254,7 @@ data-spans_\_0_\_127
 
 
                 <td
-                id="2ca675a4"
+                id="83b44ea5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12284,7 +12284,7 @@ data-spans_\_0_\_128
 
 
                 <td
-                id="7b37794b"
+                id="b07683a1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12314,7 +12314,7 @@ data-spans_\_0_\_129
 
 
                 <td
-                id="f49f1486"
+                id="24ab8af9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12344,7 +12344,7 @@ data-spans_\_0_\_130
 
 
                 <td
-                id="4ea0ec5a"
+                id="c431be0c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12374,7 +12374,7 @@ data-spans_\_0_\_131
 
 
                 <td
-                id="45ea3c54"
+                id="9342f0de"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12404,7 +12404,7 @@ data-spans_\_0_\_132
 
 
                 <td
-                id="53512e0e"
+                id="c2016b51"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12434,7 +12434,7 @@ data-spans_\_0_\_133
 
 
                 <td
-                id="665e6f11"
+                id="262c69b9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12464,7 +12464,7 @@ data-spans_\_0_\_134
 
 
                 <td
-                id="c2301417"
+                id="484904a5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12494,7 +12494,7 @@ data-spans_\_0_\_135
 
 
                 <td
-                id="d055ab6d"
+                id="e4242a96"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12524,7 +12524,7 @@ data-spans_\_0_\_136
 
 
                 <td
-                id="42383e56"
+                id="99ddb4e0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12554,7 +12554,7 @@ data-spans_\_0_\_137
 
 
                 <td
-                id="2ce077ad"
+                id="7d3e2bee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12584,7 +12584,7 @@ data-spans_\_0_\_138
 
 
                 <td
-                id="65b19585"
+                id="1e991174"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12614,7 +12614,7 @@ data-spans_\_0_\_139
 
 
                 <td
-                id="818eefd1"
+                id="75db5f0a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12644,7 +12644,7 @@ data-spans_\_0_\_140
 
 
                 <td
-                id="184aa2bc"
+                id="99517968"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12674,7 +12674,7 @@ data-spans_\_0_\_141
 
 
                 <td
-                id="cc0563e2"
+                id="ae736f05"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12708,7 +12708,7 @@ data-spans_\_0_\_142
 
 
                 <th
-                id="3d592fd3"
+                id="4c206539"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -12736,7 +12736,7 @@ data-spans_\_1_\_-1
 
 
                 <td
-                id="b723bd92"
+                id="efc83b26"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12766,7 +12766,7 @@ data-spans_\_1_\_0
 
 
                 <td
-                id="220d6e29"
+                id="2ce6bc0f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12796,7 +12796,7 @@ data-spans_\_1_\_1
 
 
                 <td
-                id="73a66b37"
+                id="6798c5a2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12826,7 +12826,7 @@ data-spans_\_1_\_2
 
 
                 <td
-                id="3e1263a8"
+                id="a073e858"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12856,7 +12856,7 @@ data-spans_\_1_\_3
 
 
                 <td
-                id="5da719fe"
+                id="e83b501b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12886,7 +12886,7 @@ data-spans_\_1_\_4
 
 
                 <td
-                id="b6abfac0"
+                id="cbfb49bf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12916,7 +12916,7 @@ data-spans_\_1_\_5
 
 
                 <td
-                id="1957fda6"
+                id="d8c672fb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12946,7 +12946,7 @@ data-spans_\_1_\_6
 
 
                 <td
-                id="54cd2bc6"
+                id="1abbd027"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -12976,7 +12976,7 @@ data-spans_\_1_\_7
 
 
                 <td
-                id="c253c4b5"
+                id="4879b5af"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13006,7 +13006,7 @@ data-spans_\_1_\_8
 
 
                 <td
-                id="f7f7db6b"
+                id="c641c9af"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13036,7 +13036,7 @@ data-spans_\_1_\_9
 
 
                 <td
-                id="57058da8"
+                id="8ace8399"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13066,7 +13066,7 @@ data-spans_\_1_\_10
 
 
                 <td
-                id="559878e0"
+                id="bcd8a789"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13096,7 +13096,7 @@ data-spans_\_1_\_11
 
 
                 <td
-                id="4a0db1f9"
+                id="83abb1b5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13126,7 +13126,7 @@ data-spans_\_1_\_12
 
 
                 <td
-                id="59d0c240"
+                id="e0753058"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13156,7 +13156,7 @@ data-spans_\_1_\_13
 
 
                 <td
-                id="02eab2d1"
+                id="d44339c1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13186,7 +13186,7 @@ data-spans_\_1_\_14
 
 
                 <td
-                id="8a45e3ef"
+                id="0a0fea00"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13216,7 +13216,7 @@ data-spans_\_1_\_15
 
 
                 <td
-                id="90f82414"
+                id="5f441688"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13246,7 +13246,7 @@ data-spans_\_1_\_16
 
 
                 <td
-                id="c8829916"
+                id="94426cf4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13276,7 +13276,7 @@ data-spans_\_1_\_17
 
 
                 <td
-                id="f4a8e257"
+                id="11645136"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13306,7 +13306,7 @@ data-spans_\_1_\_18
 
 
                 <td
-                id="cd55439d"
+                id="8b86a98e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13336,7 +13336,7 @@ data-spans_\_1_\_19
 
 
                 <td
-                id="933926f1"
+                id="3f9e9f13"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13366,7 +13366,7 @@ data-spans_\_1_\_20
 
 
                 <td
-                id="86e2df7b"
+                id="77a3d097"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13396,7 +13396,7 @@ data-spans_\_1_\_21
 
 
                 <td
-                id="3268a74a"
+                id="8e9569b4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13426,7 +13426,7 @@ data-spans_\_1_\_22
 
 
                 <td
-                id="f10acc9c"
+                id="0667f28a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13456,7 +13456,7 @@ data-spans_\_1_\_23
 
 
                 <td
-                id="1af2f322"
+                id="5c415af1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13486,7 +13486,7 @@ data-spans_\_1_\_24
 
 
                 <td
-                id="fde74412"
+                id="e36d2ec0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13516,7 +13516,7 @@ data-spans_\_1_\_25
 
 
                 <td
-                id="148c20ac"
+                id="fbd5bf6b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13546,7 +13546,7 @@ data-spans_\_1_\_26
 
 
                 <td
-                id="3ce45867"
+                id="87805524"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13576,7 +13576,7 @@ data-spans_\_1_\_27
 
 
                 <td
-                id="147a4310"
+                id="5eb66494"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13606,7 +13606,7 @@ data-spans_\_1_\_28
 
 
                 <td
-                id="35d199af"
+                id="f57be931"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13636,7 +13636,7 @@ data-spans_\_1_\_29
 
 
                 <td
-                id="08c4a78a"
+                id="3899a073"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13666,7 +13666,7 @@ data-spans_\_1_\_30
 
 
                 <td
-                id="d9f19e90"
+                id="0b26890e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13696,7 +13696,7 @@ data-spans_\_1_\_31
 
 
                 <td
-                id="33d433f4"
+                id="70b884fb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13726,7 +13726,7 @@ data-spans_\_1_\_32
 
 
                 <td
-                id="8a74a9b2"
+                id="43957fa8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13756,7 +13756,7 @@ data-spans_\_1_\_33
 
 
                 <td
-                id="722fce2c"
+                id="3b7d7df3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13786,7 +13786,7 @@ data-spans_\_1_\_34
 
 
                 <td
-                id="e10e48f8"
+                id="9cc10f5b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13816,7 +13816,7 @@ data-spans_\_1_\_35
 
 
                 <td
-                id="debfd8f0"
+                id="7f0ce873"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13846,7 +13846,7 @@ data-spans_\_1_\_36
 
 
                 <td
-                id="a3db919d"
+                id="6c4b9a89"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13876,7 +13876,7 @@ data-spans_\_1_\_37
 
 
                 <td
-                id="f2bf67b4"
+                id="730aa154"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13906,7 +13906,7 @@ data-spans_\_1_\_38
 
 
                 <td
-                id="2e039e39"
+                id="ff7c94c7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13936,7 +13936,7 @@ data-spans_\_1_\_39
 
 
                 <td
-                id="e9231bfb"
+                id="cd0e0c9b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13966,7 +13966,7 @@ data-spans_\_1_\_40
 
 
                 <td
-                id="82d1aa0c"
+                id="b1bee203"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -13996,7 +13996,7 @@ data-spans_\_1_\_41
 
 
                 <td
-                id="7ae0902e"
+                id="2f7c5a23"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14026,7 +14026,7 @@ data-spans_\_1_\_42
 
 
                 <td
-                id="e4cf75fa"
+                id="7c713c84"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14056,7 +14056,7 @@ data-spans_\_1_\_43
 
 
                 <td
-                id="20a4028c"
+                id="8ddc52dd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14086,7 +14086,7 @@ data-spans_\_1_\_44
 
 
                 <td
-                id="f43a1891"
+                id="f9bebd42"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14116,7 +14116,7 @@ data-spans_\_1_\_45
 
 
                 <td
-                id="fa6c61f1"
+                id="4fdf453d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14146,7 +14146,7 @@ data-spans_\_1_\_46
 
 
                 <td
-                id="7065afbf"
+                id="2255e594"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14176,7 +14176,7 @@ data-spans_\_1_\_47
 
 
                 <td
-                id="6cf7bb1b"
+                id="b581a48b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14206,7 +14206,7 @@ data-spans_\_1_\_48
 
 
                 <td
-                id="ba341d90"
+                id="a51a9f37"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14236,7 +14236,7 @@ data-spans_\_1_\_49
 
 
                 <td
-                id="7832bcbe"
+                id="e49e6533"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14266,7 +14266,7 @@ data-spans_\_1_\_50
 
 
                 <td
-                id="f7f8ea9e"
+                id="7bc73b88"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14296,7 +14296,7 @@ data-spans_\_1_\_51
 
 
                 <td
-                id="dabaa239"
+                id="4179dd9e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14326,7 +14326,7 @@ data-spans_\_1_\_52
 
 
                 <td
-                id="0fda31db"
+                id="0909fadc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14356,7 +14356,7 @@ data-spans_\_1_\_53
 
 
                 <td
-                id="30bc047e"
+                id="136b16db"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14386,7 +14386,7 @@ data-spans_\_1_\_54
 
 
                 <td
-                id="c9ba0928"
+                id="6b2d412e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14416,7 +14416,7 @@ data-spans_\_1_\_55
 
 
                 <td
-                id="c489d2c8"
+                id="3699deec"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14446,7 +14446,7 @@ data-spans_\_1_\_56
 
 
                 <td
-                id="4309163a"
+                id="ee8afbb9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14476,7 +14476,7 @@ data-spans_\_1_\_57
 
 
                 <td
-                id="6fdf9f0b"
+                id="1521a1aa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14506,7 +14506,7 @@ data-spans_\_1_\_58
 
 
                 <td
-                id="669ed435"
+                id="9e8d4a6d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14536,7 +14536,7 @@ data-spans_\_1_\_59
 
 
                 <td
-                id="5557d638"
+                id="b1bef9fe"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14566,7 +14566,7 @@ data-spans_\_1_\_60
 
 
                 <td
-                id="218978ac"
+                id="1025bff3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14596,7 +14596,7 @@ data-spans_\_1_\_61
 
 
                 <td
-                id="d421554c"
+                id="fd02f58f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14626,7 +14626,7 @@ data-spans_\_1_\_62
 
 
                 <td
-                id="739c3b3c"
+                id="6530433f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14656,7 +14656,7 @@ data-spans_\_1_\_63
 
 
                 <td
-                id="138f8186"
+                id="68612545"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14686,7 +14686,7 @@ data-spans_\_1_\_64
 
 
                 <td
-                id="fdc2fbcf"
+                id="25d38b18"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14716,7 +14716,7 @@ data-spans_\_1_\_65
 
 
                 <td
-                id="55726db4"
+                id="60d58275"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14746,7 +14746,7 @@ data-spans_\_1_\_66
 
 
                 <td
-                id="d5dd986c"
+                id="e5cc9671"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14776,7 +14776,7 @@ data-spans_\_1_\_67
 
 
                 <td
-                id="41059656"
+                id="3a9ba62b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14806,7 +14806,7 @@ data-spans_\_1_\_68
 
 
                 <td
-                id="86e6d4f6"
+                id="0e0c49a2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14836,7 +14836,7 @@ data-spans_\_1_\_69
 
 
                 <td
-                id="af54c43e"
+                id="7b126acb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14866,7 +14866,7 @@ data-spans_\_1_\_70
 
 
                 <td
-                id="3a9075b1"
+                id="949e929a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14896,7 +14896,7 @@ data-spans_\_1_\_71
 
 
                 <td
-                id="78e8a39c"
+                id="51335fc1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14926,7 +14926,7 @@ data-spans_\_1_\_72
 
 
                 <td
-                id="72b3fe31"
+                id="3c276935"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14956,7 +14956,7 @@ data-spans_\_1_\_73
 
 
                 <td
-                id="8a2d626c"
+                id="e341b64d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -14986,7 +14986,7 @@ data-spans_\_1_\_74
 
 
                 <td
-                id="79a14234"
+                id="8e33192c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15016,7 +15016,7 @@ data-spans_\_1_\_75
 
 
                 <td
-                id="c4c86802"
+                id="5f52222d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15046,7 +15046,7 @@ data-spans_\_1_\_76
 
 
                 <td
-                id="60fb0989"
+                id="fee2d8b6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15076,7 +15076,7 @@ data-spans_\_1_\_77
 
 
                 <td
-                id="7ef742c6"
+                id="74a7e1ac"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15106,7 +15106,7 @@ data-spans_\_1_\_78
 
 
                 <td
-                id="4ee07100"
+                id="1ef7c07a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15136,7 +15136,7 @@ data-spans_\_1_\_79
 
 
                 <td
-                id="fe120f7d"
+                id="dcf43f80"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15166,7 +15166,7 @@ data-spans_\_1_\_80
 
 
                 <td
-                id="499fe991"
+                id="f03e9796"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15196,7 +15196,7 @@ data-spans_\_1_\_81
 
 
                 <td
-                id="4e7254a2"
+                id="a8c359e4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15226,7 +15226,7 @@ data-spans_\_1_\_82
 
 
                 <td
-                id="e1035cbd"
+                id="769d2960"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15256,7 +15256,7 @@ data-spans_\_1_\_83
 
 
                 <td
-                id="5bdc69ba"
+                id="f887a905"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15286,7 +15286,7 @@ data-spans_\_1_\_84
 
 
                 <td
-                id="f506be72"
+                id="90202443"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15316,7 +15316,7 @@ data-spans_\_1_\_85
 
 
                 <td
-                id="7e0ff457"
+                id="9b26b608"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15346,7 +15346,7 @@ data-spans_\_1_\_86
 
 
                 <td
-                id="dd6a9508"
+                id="19c871ac"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15376,7 +15376,7 @@ data-spans_\_1_\_87
 
 
                 <td
-                id="3e9d4f90"
+                id="d78587cb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15406,7 +15406,7 @@ data-spans_\_1_\_88
 
 
                 <td
-                id="367f4933"
+                id="c3d6526e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15436,7 +15436,7 @@ data-spans_\_1_\_89
 
 
                 <td
-                id="3a4c1bce"
+                id="b9f16056"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15466,7 +15466,7 @@ data-spans_\_1_\_90
 
 
                 <td
-                id="0c075e90"
+                id="53f4ebd1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15496,7 +15496,7 @@ data-spans_\_1_\_91
 
 
                 <td
-                id="eb119a6c"
+                id="af0c78da"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15526,7 +15526,7 @@ data-spans_\_1_\_92
 
 
                 <td
-                id="6511417e"
+                id="0d3b2216"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15556,7 +15556,7 @@ data-spans_\_1_\_93
 
 
                 <td
-                id="c710fccc"
+                id="91ad718e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15586,7 +15586,7 @@ data-spans_\_1_\_94
 
 
                 <td
-                id="be494875"
+                id="8e23be09"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15616,7 +15616,7 @@ data-spans_\_1_\_95
 
 
                 <td
-                id="d249bd16"
+                id="a6a023e3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15646,7 +15646,7 @@ data-spans_\_1_\_96
 
 
                 <td
-                id="b91a8099"
+                id="34995057"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15676,7 +15676,7 @@ data-spans_\_1_\_97
 
 
                 <td
-                id="f6e248bb"
+                id="fc37afdd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15706,7 +15706,7 @@ data-spans_\_1_\_98
 
 
                 <td
-                id="c763e11a"
+                id="1375223a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15736,7 +15736,7 @@ data-spans_\_1_\_99
 
 
                 <td
-                id="731e9eb2"
+                id="f5cf1a2b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15766,7 +15766,7 @@ data-spans_\_1_\_100
 
 
                 <td
-                id="1410b1a5"
+                id="c8f2f1f5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15796,7 +15796,7 @@ data-spans_\_1_\_101
 
 
                 <td
-                id="8bbafcd4"
+                id="ef1f422a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15826,7 +15826,7 @@ data-spans_\_1_\_102
 
 
                 <td
-                id="f435a62f"
+                id="418e7fad"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15856,7 +15856,7 @@ data-spans_\_1_\_103
 
 
                 <td
-                id="ac8987d8"
+                id="119673d3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15886,7 +15886,7 @@ data-spans_\_1_\_104
 
 
                 <td
-                id="cff94b60"
+                id="4c6922ee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15916,7 +15916,7 @@ data-spans_\_1_\_105
 
 
                 <td
-                id="222b958e"
+                id="0073f919"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15946,7 +15946,7 @@ data-spans_\_1_\_106
 
 
                 <td
-                id="cc039306"
+                id="c6f680fa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -15976,7 +15976,7 @@ data-spans_\_1_\_107
 
 
                 <td
-                id="45c82e1d"
+                id="701e9fff"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16006,7 +16006,7 @@ data-spans_\_1_\_108
 
 
                 <td
-                id="b4dbc591"
+                id="a4b7ebf6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16036,7 +16036,7 @@ data-spans_\_1_\_109
 
 
                 <td
-                id="0a949894"
+                id="6ec4c127"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16066,7 +16066,7 @@ data-spans_\_1_\_110
 
 
                 <td
-                id="25c5be4f"
+                id="d78672c9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16096,7 +16096,7 @@ data-spans_\_1_\_111
 
 
                 <td
-                id="876f818e"
+                id="46f70e15"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16126,7 +16126,7 @@ data-spans_\_1_\_112
 
 
                 <td
-                id="338483f8"
+                id="c8ed5884"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16156,7 +16156,7 @@ data-spans_\_1_\_113
 
 
                 <td
-                id="ee8f8a0a"
+                id="613f5758"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16186,7 +16186,7 @@ data-spans_\_1_\_114
 
 
                 <td
-                id="b9cdb799"
+                id="2b874ff3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16216,7 +16216,7 @@ data-spans_\_1_\_115
 
 
                 <td
-                id="9200412b"
+                id="979152c1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16246,7 +16246,7 @@ data-spans_\_1_\_116
 
 
                 <td
-                id="841dc38d"
+                id="7512807a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16276,7 +16276,7 @@ data-spans_\_1_\_117
 
 
                 <td
-                id="f82718b9"
+                id="ac64f796"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16306,7 +16306,7 @@ data-spans_\_1_\_118
 
 
                 <td
-                id="70a3ddf6"
+                id="261dc4e5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16336,7 +16336,7 @@ data-spans_\_1_\_119
 
 
                 <td
-                id="898041b7"
+                id="39bbb723"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16366,7 +16366,7 @@ data-spans_\_1_\_120
 
 
                 <td
-                id="b1e47d09"
+                id="6652a835"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16396,7 +16396,7 @@ data-spans_\_1_\_121
 
 
                 <td
-                id="85b4db19"
+                id="007e28b9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16426,7 +16426,7 @@ data-spans_\_1_\_122
 
 
                 <td
-                id="28b1933c"
+                id="c891dc10"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16456,7 +16456,7 @@ data-spans_\_1_\_123
 
 
                 <td
-                id="c11729ec"
+                id="406ea5a2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16486,7 +16486,7 @@ data-spans_\_1_\_124
 
 
                 <td
-                id="975ba5a0"
+                id="c19eb630"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16516,7 +16516,7 @@ data-spans_\_1_\_125
 
 
                 <td
-                id="5fa41d6c"
+                id="fe615975"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16546,7 +16546,7 @@ data-spans_\_1_\_126
 
 
                 <td
-                id="f949018e"
+                id="4344ffcb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16576,7 +16576,7 @@ data-spans_\_1_\_127
 
 
                 <td
-                id="0de2119d"
+                id="1565f55a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16606,7 +16606,7 @@ data-spans_\_1_\_128
 
 
                 <td
-                id="4472a747"
+                id="f11f12af"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16636,7 +16636,7 @@ data-spans_\_1_\_129
 
 
                 <td
-                id="a5f1789c"
+                id="5dd1d962"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16666,7 +16666,7 @@ data-spans_\_1_\_130
 
 
                 <td
-                id="c79a3510"
+                id="c86a9a7f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16696,7 +16696,7 @@ data-spans_\_1_\_131
 
 
                 <td
-                id="dd87abb4"
+                id="ca8752b6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16726,7 +16726,7 @@ data-spans_\_1_\_132
 
 
                 <td
-                id="ac1d239e"
+                id="6cf014b9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16756,7 +16756,7 @@ data-spans_\_1_\_133
 
 
                 <td
-                id="19bc50a8"
+                id="be47f60d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16786,7 +16786,7 @@ data-spans_\_1_\_134
 
 
                 <td
-                id="0ff6952f"
+                id="386a13b7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16816,7 +16816,7 @@ data-spans_\_1_\_135
 
 
                 <td
-                id="0bcdadd8"
+                id="11a411ae"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16846,7 +16846,7 @@ data-spans_\_1_\_136
 
 
                 <td
-                id="7dbc688a"
+                id="412366a0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16876,7 +16876,7 @@ data-spans_\_1_\_137
 
 
                 <td
-                id="46c1fb50"
+                id="3ab29211"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16906,7 +16906,7 @@ data-spans_\_1_\_138
 
 
                 <td
-                id="adfd2806"
+                id="7a01e73b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16936,7 +16936,7 @@ data-spans_\_1_\_139
 
 
                 <td
-                id="39b068a1"
+                id="70b74b9d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16966,7 +16966,7 @@ data-spans_\_1_\_140
 
 
                 <td
-                id="14c9b278"
+                id="0b3b8fdd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -16996,7 +16996,7 @@ data-spans_\_1_\_141
 
 
                 <td
-                id="5191ebcb"
+                id="8936d89d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17030,7 +17030,7 @@ data-spans_\_1_\_142
 
 
                 <th
-                id="d92c4491"
+                id="2f4fdb6e"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -17058,7 +17058,7 @@ data-spans_\_2_\_-1
 
 
                 <td
-                id="c2c7a1d5"
+                id="64dc295c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17088,7 +17088,7 @@ data-spans_\_2_\_0
 
 
                 <td
-                id="e77e9c46"
+                id="d829c633"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17118,7 +17118,7 @@ data-spans_\_2_\_1
 
 
                 <td
-                id="024cb5f8"
+                id="b69fc393"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17148,7 +17148,7 @@ data-spans_\_2_\_2
 
 
                 <td
-                id="e052cf0f"
+                id="3d2f12c0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17178,7 +17178,7 @@ data-spans_\_2_\_3
 
 
                 <td
-                id="c8f2ba89"
+                id="1d734e93"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17208,7 +17208,7 @@ data-spans_\_2_\_4
 
 
                 <td
-                id="b760d268"
+                id="fffe6fd3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17238,7 +17238,7 @@ data-spans_\_2_\_5
 
 
                 <td
-                id="b2d3e371"
+                id="6991cb7f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17268,7 +17268,7 @@ data-spans_\_2_\_6
 
 
                 <td
-                id="c2902148"
+                id="45407aeb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17298,7 +17298,7 @@ data-spans_\_2_\_7
 
 
                 <td
-                id="a9f5a6e3"
+                id="fb9d312a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17328,7 +17328,7 @@ data-spans_\_2_\_8
 
 
                 <td
-                id="1b2da9d9"
+                id="23673d4e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17358,7 +17358,7 @@ data-spans_\_2_\_9
 
 
                 <td
-                id="6b2a9ae8"
+                id="125b66e1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17388,7 +17388,7 @@ data-spans_\_2_\_10
 
 
                 <td
-                id="e5942493"
+                id="da03a65a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17418,7 +17418,7 @@ data-spans_\_2_\_11
 
 
                 <td
-                id="c700bb75"
+                id="5fda33bd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17448,7 +17448,7 @@ data-spans_\_2_\_12
 
 
                 <td
-                id="e1d04d8e"
+                id="9fbb6d41"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17478,7 +17478,7 @@ data-spans_\_2_\_13
 
 
                 <td
-                id="aad57649"
+                id="52f76598"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17508,7 +17508,7 @@ data-spans_\_2_\_14
 
 
                 <td
-                id="689b0f48"
+                id="b5864489"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17538,7 +17538,7 @@ data-spans_\_2_\_15
 
 
                 <td
-                id="1ec493fe"
+                id="fc8a5149"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17568,7 +17568,7 @@ data-spans_\_2_\_16
 
 
                 <td
-                id="cd93925b"
+                id="5f191da3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17598,7 +17598,7 @@ data-spans_\_2_\_17
 
 
                 <td
-                id="894a0409"
+                id="5bc39f14"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17628,7 +17628,7 @@ data-spans_\_2_\_18
 
 
                 <td
-                id="20c79b38"
+                id="a26be1c2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17658,7 +17658,7 @@ data-spans_\_2_\_19
 
 
                 <td
-                id="c4e45953"
+                id="8c9b4703"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17688,7 +17688,7 @@ data-spans_\_2_\_20
 
 
                 <td
-                id="9b9d945e"
+                id="1cc49b60"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17718,7 +17718,7 @@ data-spans_\_2_\_21
 
 
                 <td
-                id="271ccd9d"
+                id="fc89d1b2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17748,7 +17748,7 @@ data-spans_\_2_\_22
 
 
                 <td
-                id="41e6f2a6"
+                id="f28bff3a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17778,7 +17778,7 @@ data-spans_\_2_\_23
 
 
                 <td
-                id="5c05eac2"
+                id="52edcefb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17808,7 +17808,7 @@ data-spans_\_2_\_24
 
 
                 <td
-                id="84a6ac4a"
+                id="7cf6a25c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17838,7 +17838,7 @@ data-spans_\_2_\_25
 
 
                 <td
-                id="ac2a6d50"
+                id="73d7feca"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17868,7 +17868,7 @@ data-spans_\_2_\_26
 
 
                 <td
-                id="6fa6800a"
+                id="22b207b5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17898,7 +17898,7 @@ data-spans_\_2_\_27
 
 
                 <td
-                id="f27fec01"
+                id="720e3d1b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17928,7 +17928,7 @@ data-spans_\_2_\_28
 
 
                 <td
-                id="f8de708b"
+                id="6b84f3d5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17958,7 +17958,7 @@ data-spans_\_2_\_29
 
 
                 <td
-                id="3ced25f6"
+                id="f24e0b77"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -17988,7 +17988,7 @@ data-spans_\_2_\_30
 
 
                 <td
-                id="23c4ecea"
+                id="3abb7543"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18018,7 +18018,7 @@ data-spans_\_2_\_31
 
 
                 <td
-                id="8c60378a"
+                id="c1a5fa67"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18048,7 +18048,7 @@ data-spans_\_2_\_32
 
 
                 <td
-                id="df146558"
+                id="242c6550"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18078,7 +18078,7 @@ data-spans_\_2_\_33
 
 
                 <td
-                id="6aaa4659"
+                id="a8c16c3d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18108,7 +18108,7 @@ data-spans_\_2_\_34
 
 
                 <td
-                id="0a5f1803"
+                id="9a751ff8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18138,7 +18138,7 @@ data-spans_\_2_\_35
 
 
                 <td
-                id="45f6c6e2"
+                id="95e33f44"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18168,7 +18168,7 @@ data-spans_\_2_\_36
 
 
                 <td
-                id="8b205b0f"
+                id="9c2de5d8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18198,7 +18198,7 @@ data-spans_\_2_\_37
 
 
                 <td
-                id="483c734e"
+                id="7cad8f72"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18228,7 +18228,7 @@ data-spans_\_2_\_38
 
 
                 <td
-                id="6cab7f83"
+                id="4bc7e6af"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18258,7 +18258,7 @@ data-spans_\_2_\_39
 
 
                 <td
-                id="e2652cf7"
+                id="4e197b90"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18288,7 +18288,7 @@ data-spans_\_2_\_40
 
 
                 <td
-                id="be3592b3"
+                id="272bde32"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18318,7 +18318,7 @@ data-spans_\_2_\_41
 
 
                 <td
-                id="b672f345"
+                id="8baa1e67"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18348,7 +18348,7 @@ data-spans_\_2_\_42
 
 
                 <td
-                id="06f670fc"
+                id="6eb674c9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18378,7 +18378,7 @@ data-spans_\_2_\_43
 
 
                 <td
-                id="2e8bd03e"
+                id="29579f73"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18408,7 +18408,7 @@ data-spans_\_2_\_44
 
 
                 <td
-                id="6a94b3c7"
+                id="b2c9fb91"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18438,7 +18438,7 @@ data-spans_\_2_\_45
 
 
                 <td
-                id="e5f64f54"
+                id="6d5f8f58"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18468,7 +18468,7 @@ data-spans_\_2_\_46
 
 
                 <td
-                id="6800fe1c"
+                id="0b27b0ac"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18498,7 +18498,7 @@ data-spans_\_2_\_47
 
 
                 <td
-                id="8303a3d9"
+                id="981daf6a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18528,7 +18528,7 @@ data-spans_\_2_\_48
 
 
                 <td
-                id="7be1fe2a"
+                id="aeac90d7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18558,7 +18558,7 @@ data-spans_\_2_\_49
 
 
                 <td
-                id="1e877ec5"
+                id="e2a92562"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18588,7 +18588,7 @@ data-spans_\_2_\_50
 
 
                 <td
-                id="40d82d9a"
+                id="94e6a5cd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18618,7 +18618,7 @@ data-spans_\_2_\_51
 
 
                 <td
-                id="0fdafef2"
+                id="7a1690d4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18648,7 +18648,7 @@ data-spans_\_2_\_52
 
 
                 <td
-                id="e07c1344"
+                id="348c698b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18678,7 +18678,7 @@ data-spans_\_2_\_53
 
 
                 <td
-                id="bdab152f"
+                id="7e9ebf99"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18708,7 +18708,7 @@ data-spans_\_2_\_54
 
 
                 <td
-                id="46089d11"
+                id="47a3b9e6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18738,7 +18738,7 @@ data-spans_\_2_\_55
 
 
                 <td
-                id="dfd9f5da"
+                id="b1bf3448"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18768,7 +18768,7 @@ data-spans_\_2_\_56
 
 
                 <td
-                id="f03f44ce"
+                id="0e70774a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18798,7 +18798,7 @@ data-spans_\_2_\_57
 
 
                 <td
-                id="bb4ec882"
+                id="39a376ec"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18828,7 +18828,7 @@ data-spans_\_2_\_58
 
 
                 <td
-                id="a171e222"
+                id="c291b355"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18858,7 +18858,7 @@ data-spans_\_2_\_59
 
 
                 <td
-                id="4b8ee7f7"
+                id="f113ac8e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18888,7 +18888,7 @@ data-spans_\_2_\_60
 
 
                 <td
-                id="1da42bb4"
+                id="6709db4a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18918,7 +18918,7 @@ data-spans_\_2_\_61
 
 
                 <td
-                id="01a03bb5"
+                id="d42d627d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18948,7 +18948,7 @@ data-spans_\_2_\_62
 
 
                 <td
-                id="995afc6b"
+                id="105c5d78"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -18978,7 +18978,7 @@ data-spans_\_2_\_63
 
 
                 <td
-                id="19ae0d3b"
+                id="2ceb52bf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19008,7 +19008,7 @@ data-spans_\_2_\_64
 
 
                 <td
-                id="126efe9e"
+                id="9f470de4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19038,7 +19038,7 @@ data-spans_\_2_\_65
 
 
                 <td
-                id="0c5b5009"
+                id="90efbdb8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19068,7 +19068,7 @@ data-spans_\_2_\_66
 
 
                 <td
-                id="792ffafa"
+                id="6f891a97"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19098,7 +19098,7 @@ data-spans_\_2_\_67
 
 
                 <td
-                id="3d095597"
+                id="e62e9b12"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19128,7 +19128,7 @@ data-spans_\_2_\_68
 
 
                 <td
-                id="6d507c71"
+                id="ffc04bec"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19158,7 +19158,7 @@ data-spans_\_2_\_69
 
 
                 <td
-                id="142ac2c2"
+                id="cc5ac432"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19188,7 +19188,7 @@ data-spans_\_2_\_70
 
 
                 <td
-                id="ea1fb4d8"
+                id="e135dd92"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19218,7 +19218,7 @@ data-spans_\_2_\_71
 
 
                 <td
-                id="75dc7cba"
+                id="13ac3dc1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19248,7 +19248,7 @@ data-spans_\_2_\_72
 
 
                 <td
-                id="7682714f"
+                id="6d48f818"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19278,7 +19278,7 @@ data-spans_\_2_\_73
 
 
                 <td
-                id="962b4a5c"
+                id="721394a6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19308,7 +19308,7 @@ data-spans_\_2_\_74
 
 
                 <td
-                id="e0d8ad2a"
+                id="e415c09e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19338,7 +19338,7 @@ data-spans_\_2_\_75
 
 
                 <td
-                id="4dc06863"
+                id="ebd87e18"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19368,7 +19368,7 @@ data-spans_\_2_\_76
 
 
                 <td
-                id="6b5a70b2"
+                id="75418906"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19398,7 +19398,7 @@ data-spans_\_2_\_77
 
 
                 <td
-                id="4872e789"
+                id="2a49f7c9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19428,7 +19428,7 @@ data-spans_\_2_\_78
 
 
                 <td
-                id="6cbcfc7d"
+                id="9aab88bc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19458,7 +19458,7 @@ data-spans_\_2_\_79
 
 
                 <td
-                id="2958462a"
+                id="3076e57b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19488,7 +19488,7 @@ data-spans_\_2_\_80
 
 
                 <td
-                id="35c698b2"
+                id="02193ccd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19518,7 +19518,7 @@ data-spans_\_2_\_81
 
 
                 <td
-                id="13f50d28"
+                id="8d861128"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19548,7 +19548,7 @@ data-spans_\_2_\_82
 
 
                 <td
-                id="48e144b2"
+                id="eba90124"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19578,7 +19578,7 @@ data-spans_\_2_\_83
 
 
                 <td
-                id="20939026"
+                id="f8aeac17"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19608,7 +19608,7 @@ data-spans_\_2_\_84
 
 
                 <td
-                id="f6305a1f"
+                id="05e81e61"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19638,7 +19638,7 @@ data-spans_\_2_\_85
 
 
                 <td
-                id="455c7008"
+                id="95a08fb3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19668,7 +19668,7 @@ data-spans_\_2_\_86
 
 
                 <td
-                id="c991510e"
+                id="7f3388c6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19698,7 +19698,7 @@ data-spans_\_2_\_87
 
 
                 <td
-                id="f151fd76"
+                id="ee1383ec"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19728,7 +19728,7 @@ data-spans_\_2_\_88
 
 
                 <td
-                id="97476001"
+                id="6eceb435"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19758,7 +19758,7 @@ data-spans_\_2_\_89
 
 
                 <td
-                id="b7b3fd86"
+                id="d71da0e3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19788,7 +19788,7 @@ data-spans_\_2_\_90
 
 
                 <td
-                id="4074f3d2"
+                id="56d7aca2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19818,7 +19818,7 @@ data-spans_\_2_\_91
 
 
                 <td
-                id="8368bc36"
+                id="2963c499"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19848,7 +19848,7 @@ data-spans_\_2_\_92
 
 
                 <td
-                id="050e709f"
+                id="644ac6d2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19878,7 +19878,7 @@ data-spans_\_2_\_93
 
 
                 <td
-                id="a3684a14"
+                id="0049542d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19908,7 +19908,7 @@ data-spans_\_2_\_94
 
 
                 <td
-                id="caa22146"
+                id="723ca910"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19938,7 +19938,7 @@ data-spans_\_2_\_95
 
 
                 <td
-                id="af59daf6"
+                id="103b74d3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19968,7 +19968,7 @@ data-spans_\_2_\_96
 
 
                 <td
-                id="94a295f3"
+                id="02634ec9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -19998,7 +19998,7 @@ data-spans_\_2_\_97
 
 
                 <td
-                id="b46b0aa9"
+                id="b37cf2fa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20028,7 +20028,7 @@ data-spans_\_2_\_98
 
 
                 <td
-                id="d4827e2e"
+                id="b873fd70"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20058,7 +20058,7 @@ data-spans_\_2_\_99
 
 
                 <td
-                id="bab161f0"
+                id="aa2ad271"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20088,7 +20088,7 @@ data-spans_\_2_\_100
 
 
                 <td
-                id="516ab2e3"
+                id="217f6eb5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20118,7 +20118,7 @@ data-spans_\_2_\_101
 
 
                 <td
-                id="d22aa0e9"
+                id="81f26c27"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20148,7 +20148,7 @@ data-spans_\_2_\_102
 
 
                 <td
-                id="b935b516"
+                id="d8970e32"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20178,7 +20178,7 @@ data-spans_\_2_\_103
 
 
                 <td
-                id="4e76fa2e"
+                id="162f6569"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20208,7 +20208,7 @@ data-spans_\_2_\_104
 
 
                 <td
-                id="f1ae71fc"
+                id="2dafa5e5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20238,7 +20238,7 @@ data-spans_\_2_\_105
 
 
                 <td
-                id="d079fc1d"
+                id="f23bb0a7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20268,7 +20268,7 @@ data-spans_\_2_\_106
 
 
                 <td
-                id="2ca2be5f"
+                id="de7f1273"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20298,7 +20298,7 @@ data-spans_\_2_\_107
 
 
                 <td
-                id="50f39132"
+                id="80b3e616"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20328,7 +20328,7 @@ data-spans_\_2_\_108
 
 
                 <td
-                id="6bb262ad"
+                id="dd142098"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20358,7 +20358,7 @@ data-spans_\_2_\_109
 
 
                 <td
-                id="8f3e7296"
+                id="3a86757c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20388,7 +20388,7 @@ data-spans_\_2_\_110
 
 
                 <td
-                id="f61faf2f"
+                id="1960e7e2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20418,7 +20418,7 @@ data-spans_\_2_\_111
 
 
                 <td
-                id="c88421fe"
+                id="11c9fa89"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20448,7 +20448,7 @@ data-spans_\_2_\_112
 
 
                 <td
-                id="b0958906"
+                id="f20e750e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20478,7 +20478,7 @@ data-spans_\_2_\_113
 
 
                 <td
-                id="ea040d70"
+                id="9641244a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20508,7 +20508,7 @@ data-spans_\_2_\_114
 
 
                 <td
-                id="559650d6"
+                id="53e5fdbd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20538,7 +20538,7 @@ data-spans_\_2_\_115
 
 
                 <td
-                id="e10e197d"
+                id="a99a7f74"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20568,7 +20568,7 @@ data-spans_\_2_\_116
 
 
                 <td
-                id="b328004f"
+                id="b19ed8a2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20598,7 +20598,7 @@ data-spans_\_2_\_117
 
 
                 <td
-                id="a8e826c1"
+                id="c76dc5be"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20628,7 +20628,7 @@ data-spans_\_2_\_118
 
 
                 <td
-                id="7894868b"
+                id="ad99b230"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20658,7 +20658,7 @@ data-spans_\_2_\_119
 
 
                 <td
-                id="39635fb5"
+                id="5bcc2208"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20688,7 +20688,7 @@ data-spans_\_2_\_120
 
 
                 <td
-                id="8aa682ed"
+                id="71b88349"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20718,7 +20718,7 @@ data-spans_\_2_\_121
 
 
                 <td
-                id="d93b3696"
+                id="2fb9f38a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20748,7 +20748,7 @@ data-spans_\_2_\_122
 
 
                 <td
-                id="57783f73"
+                id="cbbe80c2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20778,7 +20778,7 @@ data-spans_\_2_\_123
 
 
                 <td
-                id="13188374"
+                id="6ab2a2da"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20808,7 +20808,7 @@ data-spans_\_2_\_124
 
 
                 <td
-                id="48f7729e"
+                id="307c58ee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20838,7 +20838,7 @@ data-spans_\_2_\_125
 
 
                 <td
-                id="9ebb8fb0"
+                id="6534fbab"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20868,7 +20868,7 @@ data-spans_\_2_\_126
 
 
                 <td
-                id="47e3bed8"
+                id="587fc63d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20898,7 +20898,7 @@ data-spans_\_2_\_127
 
 
                 <td
-                id="292a6773"
+                id="e7231dd0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20928,7 +20928,7 @@ data-spans_\_2_\_128
 
 
                 <td
-                id="6f0c605d"
+                id="f0407a61"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20958,7 +20958,7 @@ data-spans_\_2_\_129
 
 
                 <td
-                id="ac87afa2"
+                id="16fd24f7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -20988,7 +20988,7 @@ data-spans_\_2_\_130
 
 
                 <td
-                id="f78988e4"
+                id="9a0e04ff"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21018,7 +21018,7 @@ data-spans_\_2_\_131
 
 
                 <td
-                id="f686e3c0"
+                id="e7244454"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21048,7 +21048,7 @@ data-spans_\_2_\_132
 
 
                 <td
-                id="def9b228"
+                id="a4fce9ec"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21078,7 +21078,7 @@ data-spans_\_2_\_133
 
 
                 <td
-                id="e2be5c1a"
+                id="156c8d2f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21108,7 +21108,7 @@ data-spans_\_2_\_134
 
 
                 <td
-                id="cb65782a"
+                id="39b5d140"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21138,7 +21138,7 @@ data-spans_\_2_\_135
 
 
                 <td
-                id="d76c3014"
+                id="4c04066f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21168,7 +21168,7 @@ data-spans_\_2_\_136
 
 
                 <td
-                id="a517301c"
+                id="19291b35"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21198,7 +21198,7 @@ data-spans_\_2_\_137
 
 
                 <td
-                id="18193705"
+                id="902e574a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21228,7 +21228,7 @@ data-spans_\_2_\_138
 
 
                 <td
-                id="eb96a3fd"
+                id="2ce68196"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21258,7 +21258,7 @@ data-spans_\_2_\_139
 
 
                 <td
-                id="0710e93b"
+                id="2f8b513f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21288,7 +21288,7 @@ data-spans_\_2_\_140
 
 
                 <td
-                id="d1a15cd6"
+                id="5c5a4272"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21318,7 +21318,7 @@ data-spans_\_2_\_141
 
 
                 <td
-                id="dfc5e527"
+                id="cd5d0028"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21352,7 +21352,7 @@ data-spans_\_2_\_142
 
 
                 <th
-                id="a5bb530e"
+                id="03a48cad"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -21380,7 +21380,7 @@ data-spans_\_3_\_-1
 
 
                 <td
-                id="97b20fb8"
+                id="ca2626dc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21410,7 +21410,7 @@ data-spans_\_3_\_0
 
 
                 <td
-                id="08dac060"
+                id="e8b23196"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21440,7 +21440,7 @@ data-spans_\_3_\_1
 
 
                 <td
-                id="0aeb07c3"
+                id="adc73351"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21470,7 +21470,7 @@ data-spans_\_3_\_2
 
 
                 <td
-                id="2f0d1397"
+                id="50ee1934"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21500,7 +21500,7 @@ data-spans_\_3_\_3
 
 
                 <td
-                id="699b7216"
+                id="b923fd39"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21530,7 +21530,7 @@ data-spans_\_3_\_4
 
 
                 <td
-                id="1c2ad960"
+                id="ab25a411"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21560,7 +21560,7 @@ data-spans_\_3_\_5
 
 
                 <td
-                id="d6f2f438"
+                id="6d8ea394"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21590,7 +21590,7 @@ data-spans_\_3_\_6
 
 
                 <td
-                id="3906a72c"
+                id="589d0a3e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21620,7 +21620,7 @@ data-spans_\_3_\_7
 
 
                 <td
-                id="89065649"
+                id="0f86e1b9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21650,7 +21650,7 @@ data-spans_\_3_\_8
 
 
                 <td
-                id="dba1f70f"
+                id="3ad987ad"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21680,7 +21680,7 @@ data-spans_\_3_\_9
 
 
                 <td
-                id="40a42fdf"
+                id="e8e36634"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21710,7 +21710,7 @@ data-spans_\_3_\_10
 
 
                 <td
-                id="cdec491e"
+                id="573a86b1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21740,7 +21740,7 @@ data-spans_\_3_\_11
 
 
                 <td
-                id="a3128634"
+                id="b21e8c4c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21770,7 +21770,7 @@ data-spans_\_3_\_12
 
 
                 <td
-                id="44794cb9"
+                id="fd6bcdb4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21800,7 +21800,7 @@ data-spans_\_3_\_13
 
 
                 <td
-                id="0e4303f5"
+                id="1683dc93"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21830,7 +21830,7 @@ data-spans_\_3_\_14
 
 
                 <td
-                id="bd543594"
+                id="80cd1b62"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21860,7 +21860,7 @@ data-spans_\_3_\_15
 
 
                 <td
-                id="c4bfd79b"
+                id="86dbf1b1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21890,7 +21890,7 @@ data-spans_\_3_\_16
 
 
                 <td
-                id="28e09a8b"
+                id="42b10483"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21920,7 +21920,7 @@ data-spans_\_3_\_17
 
 
                 <td
-                id="9acd8cac"
+                id="4558ce9f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21950,7 +21950,7 @@ data-spans_\_3_\_18
 
 
                 <td
-                id="3c7d9391"
+                id="2aecca5b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -21980,7 +21980,7 @@ data-spans_\_3_\_19
 
 
                 <td
-                id="41c889eb"
+                id="7050053f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22010,7 +22010,7 @@ data-spans_\_3_\_20
 
 
                 <td
-                id="6c591c50"
+                id="a1f31f8a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22040,7 +22040,7 @@ data-spans_\_3_\_21
 
 
                 <td
-                id="ad92a406"
+                id="d41ed229"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22070,7 +22070,7 @@ data-spans_\_3_\_22
 
 
                 <td
-                id="e740e6b5"
+                id="9b8723bf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22100,7 +22100,7 @@ data-spans_\_3_\_23
 
 
                 <td
-                id="de2926bf"
+                id="931c2116"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22130,7 +22130,7 @@ data-spans_\_3_\_24
 
 
                 <td
-                id="f437a723"
+                id="b043d4f3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22160,7 +22160,7 @@ data-spans_\_3_\_25
 
 
                 <td
-                id="8e36100e"
+                id="b8fa89ed"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22190,7 +22190,7 @@ data-spans_\_3_\_26
 
 
                 <td
-                id="a03c5820"
+                id="2e504e57"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22220,7 +22220,7 @@ data-spans_\_3_\_27
 
 
                 <td
-                id="3aeb5750"
+                id="d1777628"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22250,7 +22250,7 @@ data-spans_\_3_\_28
 
 
                 <td
-                id="2c09981c"
+                id="38617368"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22280,7 +22280,7 @@ data-spans_\_3_\_29
 
 
                 <td
-                id="438303c1"
+                id="f3844736"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22310,7 +22310,7 @@ data-spans_\_3_\_30
 
 
                 <td
-                id="914df80d"
+                id="42a44f23"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22340,7 +22340,7 @@ data-spans_\_3_\_31
 
 
                 <td
-                id="a3e3b0d2"
+                id="b06db2eb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22370,7 +22370,7 @@ data-spans_\_3_\_32
 
 
                 <td
-                id="218b1a9e"
+                id="a2661981"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22400,7 +22400,7 @@ data-spans_\_3_\_33
 
 
                 <td
-                id="bf250dce"
+                id="ba676d49"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22430,7 +22430,7 @@ data-spans_\_3_\_34
 
 
                 <td
-                id="0745a363"
+                id="d6a8537d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22460,7 +22460,7 @@ data-spans_\_3_\_35
 
 
                 <td
-                id="47490108"
+                id="7be5ceb5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22490,7 +22490,7 @@ data-spans_\_3_\_36
 
 
                 <td
-                id="87f99fab"
+                id="9f6f7a87"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22520,7 +22520,7 @@ data-spans_\_3_\_37
 
 
                 <td
-                id="6949a93c"
+                id="f0ee9ba5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22550,7 +22550,7 @@ data-spans_\_3_\_38
 
 
                 <td
-                id="5dc869a6"
+                id="0b5a330a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22580,7 +22580,7 @@ data-spans_\_3_\_39
 
 
                 <td
-                id="48a81577"
+                id="eb7e607f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22610,7 +22610,7 @@ data-spans_\_3_\_40
 
 
                 <td
-                id="fce8a531"
+                id="c4fcd6b5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22640,7 +22640,7 @@ data-spans_\_3_\_41
 
 
                 <td
-                id="c62d9978"
+                id="749a1e8e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22670,7 +22670,7 @@ data-spans_\_3_\_42
 
 
                 <td
-                id="2b703352"
+                id="96c34966"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22700,7 +22700,7 @@ data-spans_\_3_\_43
 
 
                 <td
-                id="9a13b5f2"
+                id="b79428b0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22730,7 +22730,7 @@ data-spans_\_3_\_44
 
 
                 <td
-                id="07811015"
+                id="7a3f7747"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22760,7 +22760,7 @@ data-spans_\_3_\_45
 
 
                 <td
-                id="e1ec5c0f"
+                id="3909960d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22790,7 +22790,7 @@ data-spans_\_3_\_46
 
 
                 <td
-                id="2bc37bd0"
+                id="c79e7baf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22820,7 +22820,7 @@ data-spans_\_3_\_47
 
 
                 <td
-                id="884661c1"
+                id="f70d7f81"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22850,7 +22850,7 @@ data-spans_\_3_\_48
 
 
                 <td
-                id="1224607e"
+                id="956d56f0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22880,7 +22880,7 @@ data-spans_\_3_\_49
 
 
                 <td
-                id="89b8a49f"
+                id="0391bfd9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22910,7 +22910,7 @@ data-spans_\_3_\_50
 
 
                 <td
-                id="5e4bca4c"
+                id="de4396dc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22940,7 +22940,7 @@ data-spans_\_3_\_51
 
 
                 <td
-                id="57228357"
+                id="bd320c6c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -22970,7 +22970,7 @@ data-spans_\_3_\_52
 
 
                 <td
-                id="e6dc6eaa"
+                id="4bd55783"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23000,7 +23000,7 @@ data-spans_\_3_\_53
 
 
                 <td
-                id="4467c513"
+                id="c5589326"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23030,7 +23030,7 @@ data-spans_\_3_\_54
 
 
                 <td
-                id="f5f62a94"
+                id="40858d55"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23060,7 +23060,7 @@ data-spans_\_3_\_55
 
 
                 <td
-                id="034943af"
+                id="bf504b1d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23090,7 +23090,7 @@ data-spans_\_3_\_56
 
 
                 <td
-                id="b856fcbb"
+                id="db08db12"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23120,7 +23120,7 @@ data-spans_\_3_\_57
 
 
                 <td
-                id="a8c4ddda"
+                id="e3ea8a20"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23150,7 +23150,7 @@ data-spans_\_3_\_58
 
 
                 <td
-                id="3afe844c"
+                id="b3e06df5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23180,7 +23180,7 @@ data-spans_\_3_\_59
 
 
                 <td
-                id="018ad86d"
+                id="7adb1c80"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23210,7 +23210,7 @@ data-spans_\_3_\_60
 
 
                 <td
-                id="6fab348c"
+                id="6cea986f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23240,7 +23240,7 @@ data-spans_\_3_\_61
 
 
                 <td
-                id="bd6ddbc3"
+                id="ee03073a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23270,7 +23270,7 @@ data-spans_\_3_\_62
 
 
                 <td
-                id="a34842ca"
+                id="fa5b9ea5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23300,7 +23300,7 @@ data-spans_\_3_\_63
 
 
                 <td
-                id="42f92ea9"
+                id="de8f90bf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23330,7 +23330,7 @@ data-spans_\_3_\_64
 
 
                 <td
-                id="198119b2"
+                id="a04e46f3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23360,7 +23360,7 @@ data-spans_\_3_\_65
 
 
                 <td
-                id="d4fb078e"
+                id="142bef38"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23390,7 +23390,7 @@ data-spans_\_3_\_66
 
 
                 <td
-                id="87dfafe4"
+                id="654cc945"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23420,7 +23420,7 @@ data-spans_\_3_\_67
 
 
                 <td
-                id="116cb507"
+                id="bbaea3b1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23450,7 +23450,7 @@ data-spans_\_3_\_68
 
 
                 <td
-                id="b57e0b0c"
+                id="c5aab633"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23480,7 +23480,7 @@ data-spans_\_3_\_69
 
 
                 <td
-                id="c276dad6"
+                id="f37059f2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23510,7 +23510,7 @@ data-spans_\_3_\_70
 
 
                 <td
-                id="86035dae"
+                id="6d3e6814"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23540,7 +23540,7 @@ data-spans_\_3_\_71
 
 
                 <td
-                id="84d46cbe"
+                id="bd3f1c31"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23570,7 +23570,7 @@ data-spans_\_3_\_72
 
 
                 <td
-                id="4edf8f2a"
+                id="ae44402e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23600,7 +23600,7 @@ data-spans_\_3_\_73
 
 
                 <td
-                id="61aa351a"
+                id="b80d886d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23630,7 +23630,7 @@ data-spans_\_3_\_74
 
 
                 <td
-                id="40ef46a3"
+                id="5d02b639"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23660,7 +23660,7 @@ data-spans_\_3_\_75
 
 
                 <td
-                id="765f0766"
+                id="bd3f506c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23690,7 +23690,7 @@ data-spans_\_3_\_76
 
 
                 <td
-                id="00f556ba"
+                id="11d62e0e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23720,7 +23720,7 @@ data-spans_\_3_\_77
 
 
                 <td
-                id="54045de2"
+                id="d2b00901"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23750,7 +23750,7 @@ data-spans_\_3_\_78
 
 
                 <td
-                id="64eeefee"
+                id="16bb1a5c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23780,7 +23780,7 @@ data-spans_\_3_\_79
 
 
                 <td
-                id="9e562e47"
+                id="82f08efd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23810,7 +23810,7 @@ data-spans_\_3_\_80
 
 
                 <td
-                id="5f9a0587"
+                id="8c330953"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23840,7 +23840,7 @@ data-spans_\_3_\_81
 
 
                 <td
-                id="03fe941b"
+                id="09453ee1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23870,7 +23870,7 @@ data-spans_\_3_\_82
 
 
                 <td
-                id="1c4ca0ef"
+                id="b8bd36d6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23900,7 +23900,7 @@ data-spans_\_3_\_83
 
 
                 <td
-                id="80de7caf"
+                id="70a8fa50"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23930,7 +23930,7 @@ data-spans_\_3_\_84
 
 
                 <td
-                id="a1c13319"
+                id="6f6ddd30"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23960,7 +23960,7 @@ data-spans_\_3_\_85
 
 
                 <td
-                id="1d6da90f"
+                id="0a05dead"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -23990,7 +23990,7 @@ data-spans_\_3_\_86
 
 
                 <td
-                id="9f578021"
+                id="4668eb98"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24020,7 +24020,7 @@ data-spans_\_3_\_87
 
 
                 <td
-                id="f4bf2759"
+                id="b47015b2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24050,7 +24050,7 @@ data-spans_\_3_\_88
 
 
                 <td
-                id="3760c90d"
+                id="38db7f9b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24080,7 +24080,7 @@ data-spans_\_3_\_89
 
 
                 <td
-                id="4f26974f"
+                id="bbef912c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24110,7 +24110,7 @@ data-spans_\_3_\_90
 
 
                 <td
-                id="0a43363a"
+                id="e82abedf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24140,7 +24140,7 @@ data-spans_\_3_\_91
 
 
                 <td
-                id="6f882776"
+                id="73768510"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24170,7 +24170,7 @@ data-spans_\_3_\_92
 
 
                 <td
-                id="11f01ac9"
+                id="ac1f41b8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24200,7 +24200,7 @@ data-spans_\_3_\_93
 
 
                 <td
-                id="8121ba21"
+                id="5d9ea280"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24230,7 +24230,7 @@ data-spans_\_3_\_94
 
 
                 <td
-                id="e54f978c"
+                id="7a7be6c7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24260,7 +24260,7 @@ data-spans_\_3_\_95
 
 
                 <td
-                id="c3c87f35"
+                id="21425641"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24290,7 +24290,7 @@ data-spans_\_3_\_96
 
 
                 <td
-                id="68b3f2a0"
+                id="0aa49436"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24320,7 +24320,7 @@ data-spans_\_3_\_97
 
 
                 <td
-                id="24ab924e"
+                id="18bafeb8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24350,7 +24350,7 @@ data-spans_\_3_\_98
 
 
                 <td
-                id="1dabfb5d"
+                id="6fe5ff49"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24380,7 +24380,7 @@ data-spans_\_3_\_99
 
 
                 <td
-                id="dde72970"
+                id="70202d2d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24410,7 +24410,7 @@ data-spans_\_3_\_100
 
 
                 <td
-                id="fcfe53ff"
+                id="4f311b8a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24440,7 +24440,7 @@ data-spans_\_3_\_101
 
 
                 <td
-                id="598919de"
+                id="2025d833"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24470,7 +24470,7 @@ data-spans_\_3_\_102
 
 
                 <td
-                id="d0c77050"
+                id="51f3d8bf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24500,7 +24500,7 @@ data-spans_\_3_\_103
 
 
                 <td
-                id="8a835666"
+                id="404620ec"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24530,7 +24530,7 @@ data-spans_\_3_\_104
 
 
                 <td
-                id="923c1d0b"
+                id="e7793be9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24560,7 +24560,7 @@ data-spans_\_3_\_105
 
 
                 <td
-                id="3776805c"
+                id="372b1cc5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24590,7 +24590,7 @@ data-spans_\_3_\_106
 
 
                 <td
-                id="921a9f05"
+                id="b2566fc5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24620,7 +24620,7 @@ data-spans_\_3_\_107
 
 
                 <td
-                id="a147c7dd"
+                id="c9e731f9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24650,7 +24650,7 @@ data-spans_\_3_\_108
 
 
                 <td
-                id="0aa2f4c5"
+                id="52d47196"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24680,7 +24680,7 @@ data-spans_\_3_\_109
 
 
                 <td
-                id="a4a5567c"
+                id="46c4117f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24710,7 +24710,7 @@ data-spans_\_3_\_110
 
 
                 <td
-                id="c78de326"
+                id="d1cd44cf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24740,7 +24740,7 @@ data-spans_\_3_\_111
 
 
                 <td
-                id="9f55420b"
+                id="eb6236a6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24770,7 +24770,7 @@ data-spans_\_3_\_112
 
 
                 <td
-                id="ca960030"
+                id="eae8436f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24800,7 +24800,7 @@ data-spans_\_3_\_113
 
 
                 <td
-                id="ff11636e"
+                id="8dc98bd8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24830,7 +24830,7 @@ data-spans_\_3_\_114
 
 
                 <td
-                id="2b50c174"
+                id="31da6eb0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24860,7 +24860,7 @@ data-spans_\_3_\_115
 
 
                 <td
-                id="0a777890"
+                id="725d30fc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24890,7 +24890,7 @@ data-spans_\_3_\_116
 
 
                 <td
-                id="9830dd6f"
+                id="6f1a29a6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24920,7 +24920,7 @@ data-spans_\_3_\_117
 
 
                 <td
-                id="0386e17e"
+                id="62ed5596"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24950,7 +24950,7 @@ data-spans_\_3_\_118
 
 
                 <td
-                id="4d3fa17b"
+                id="9df18737"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -24980,7 +24980,7 @@ data-spans_\_3_\_119
 
 
                 <td
-                id="1902f1e6"
+                id="b657214b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25010,7 +25010,7 @@ data-spans_\_3_\_120
 
 
                 <td
-                id="b0dbbbab"
+                id="d86fbf35"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25040,7 +25040,7 @@ data-spans_\_3_\_121
 
 
                 <td
-                id="39129970"
+                id="56c326f5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25070,7 +25070,7 @@ data-spans_\_3_\_122
 
 
                 <td
-                id="e59493c5"
+                id="92ba56ac"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25100,7 +25100,7 @@ data-spans_\_3_\_123
 
 
                 <td
-                id="0ae15592"
+                id="de7d0593"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25130,7 +25130,7 @@ data-spans_\_3_\_124
 
 
                 <td
-                id="ac59fa6e"
+                id="a27058d6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25160,7 +25160,7 @@ data-spans_\_3_\_125
 
 
                 <td
-                id="7fb4cf7c"
+                id="f080af04"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25190,7 +25190,7 @@ data-spans_\_3_\_126
 
 
                 <td
-                id="06394084"
+                id="25415e8d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25220,7 +25220,7 @@ data-spans_\_3_\_127
 
 
                 <td
-                id="0bbfb447"
+                id="55fb9550"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25250,7 +25250,7 @@ data-spans_\_3_\_128
 
 
                 <td
-                id="d727fa74"
+                id="78039379"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25280,7 +25280,7 @@ data-spans_\_3_\_129
 
 
                 <td
-                id="eaa58ab3"
+                id="9a41450c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25310,7 +25310,7 @@ data-spans_\_3_\_130
 
 
                 <td
-                id="5845b8d2"
+                id="3d4b54e6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25340,7 +25340,7 @@ data-spans_\_3_\_131
 
 
                 <td
-                id="f0eacf30"
+                id="b1705996"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25370,7 +25370,7 @@ data-spans_\_3_\_132
 
 
                 <td
-                id="962e788d"
+                id="40889547"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25400,7 +25400,7 @@ data-spans_\_3_\_133
 
 
                 <td
-                id="8d56a80e"
+                id="f9fc3d87"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25430,7 +25430,7 @@ data-spans_\_3_\_134
 
 
                 <td
-                id="5795058e"
+                id="079164e8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25460,7 +25460,7 @@ data-spans_\_3_\_135
 
 
                 <td
-                id="2464dbfe"
+                id="c6b9803e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25490,7 +25490,7 @@ data-spans_\_3_\_136
 
 
                 <td
-                id="aa327277"
+                id="dff1f316"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25520,7 +25520,7 @@ data-spans_\_3_\_137
 
 
                 <td
-                id="b1500801"
+                id="29b5d937"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25550,7 +25550,7 @@ data-spans_\_3_\_138
 
 
                 <td
-                id="40b432cf"
+                id="92acf5db"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25580,7 +25580,7 @@ data-spans_\_3_\_139
 
 
                 <td
-                id="c3a4094e"
+                id="f3582c12"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25610,7 +25610,7 @@ data-spans_\_3_\_140
 
 
                 <td
-                id="cb5141db"
+                id="eda3ee1a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25640,7 +25640,7 @@ data-spans_\_3_\_141
 
 
                 <td
-                id="db2feb91"
+                id="bfa6a625"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25674,7 +25674,7 @@ data-spans_\_3_\_142
 
 
                 <th
-                id="aec6c2df"
+                id="2db6e268"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -25702,7 +25702,7 @@ data-spans_\_4_\_-1
 
 
                 <td
-                id="dcc2ccf5"
+                id="f20fa205"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25732,7 +25732,7 @@ data-spans_\_4_\_0
 
 
                 <td
-                id="09109f81"
+                id="546895db"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25762,7 +25762,7 @@ data-spans_\_4_\_1
 
 
                 <td
-                id="7942e51d"
+                id="758e74f5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25792,7 +25792,7 @@ data-spans_\_4_\_2
 
 
                 <td
-                id="36a9d8b0"
+                id="d8f9e06f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25822,7 +25822,7 @@ data-spans_\_4_\_3
 
 
                 <td
-                id="5e576f70"
+                id="ae31e1e4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25852,7 +25852,7 @@ data-spans_\_4_\_4
 
 
                 <td
-                id="afbfa7d5"
+                id="9b2bff53"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25882,7 +25882,7 @@ data-spans_\_4_\_5
 
 
                 <td
-                id="4fc3c8d0"
+                id="733f0f46"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25912,7 +25912,7 @@ data-spans_\_4_\_6
 
 
                 <td
-                id="7ffbdc2e"
+                id="4f624bd1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25942,7 +25942,7 @@ data-spans_\_4_\_7
 
 
                 <td
-                id="d54b5bcb"
+                id="9b6e70ff"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -25972,7 +25972,7 @@ data-spans_\_4_\_8
 
 
                 <td
-                id="e34e097a"
+                id="110fbb4d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26002,7 +26002,7 @@ data-spans_\_4_\_9
 
 
                 <td
-                id="869baa9c"
+                id="0056e447"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26032,7 +26032,7 @@ data-spans_\_4_\_10
 
 
                 <td
-                id="69194984"
+                id="2b490504"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26062,7 +26062,7 @@ data-spans_\_4_\_11
 
 
                 <td
-                id="203cb458"
+                id="b4bfa701"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26092,7 +26092,7 @@ data-spans_\_4_\_12
 
 
                 <td
-                id="5951dbf9"
+                id="285486a8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26122,7 +26122,7 @@ data-spans_\_4_\_13
 
 
                 <td
-                id="9e397b95"
+                id="cc36deb9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26152,7 +26152,7 @@ data-spans_\_4_\_14
 
 
                 <td
-                id="02c12fcf"
+                id="dd37076e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26182,7 +26182,7 @@ data-spans_\_4_\_15
 
 
                 <td
-                id="6dc7ec95"
+                id="02d99723"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26212,7 +26212,7 @@ data-spans_\_4_\_16
 
 
                 <td
-                id="6676b0a4"
+                id="04f1ea6d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26242,7 +26242,7 @@ data-spans_\_4_\_17
 
 
                 <td
-                id="7a96b284"
+                id="c8776487"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26272,7 +26272,7 @@ data-spans_\_4_\_18
 
 
                 <td
-                id="1803e680"
+                id="b9595591"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26302,7 +26302,7 @@ data-spans_\_4_\_19
 
 
                 <td
-                id="fa5f0104"
+                id="b46ba1c9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26332,7 +26332,7 @@ data-spans_\_4_\_20
 
 
                 <td
-                id="67656328"
+                id="1f0df23b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26362,7 +26362,7 @@ data-spans_\_4_\_21
 
 
                 <td
-                id="6315ac60"
+                id="b1feb5e5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26392,7 +26392,7 @@ data-spans_\_4_\_22
 
 
                 <td
-                id="7bdca3ab"
+                id="2a519cdc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26422,7 +26422,7 @@ data-spans_\_4_\_23
 
 
                 <td
-                id="3277f054"
+                id="c06fdc9d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26452,7 +26452,7 @@ data-spans_\_4_\_24
 
 
                 <td
-                id="f98c083a"
+                id="436dc394"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26482,7 +26482,7 @@ data-spans_\_4_\_25
 
 
                 <td
-                id="8bf6d47f"
+                id="69f3b948"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26512,7 +26512,7 @@ data-spans_\_4_\_26
 
 
                 <td
-                id="f5be83ed"
+                id="ce320f56"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26542,7 +26542,7 @@ data-spans_\_4_\_27
 
 
                 <td
-                id="65c42315"
+                id="e16a691a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26572,7 +26572,7 @@ data-spans_\_4_\_28
 
 
                 <td
-                id="1b709422"
+                id="12742638"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26602,7 +26602,7 @@ data-spans_\_4_\_29
 
 
                 <td
-                id="1a8e4dc7"
+                id="5ed45d4c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26632,7 +26632,7 @@ data-spans_\_4_\_30
 
 
                 <td
-                id="1d8f8d90"
+                id="5a4c19a7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26662,7 +26662,7 @@ data-spans_\_4_\_31
 
 
                 <td
-                id="5fa2ca45"
+                id="0cf5eb99"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26692,7 +26692,7 @@ data-spans_\_4_\_32
 
 
                 <td
-                id="c0d4b011"
+                id="209cec50"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26722,7 +26722,7 @@ data-spans_\_4_\_33
 
 
                 <td
-                id="2f216554"
+                id="73c8413d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26752,7 +26752,7 @@ data-spans_\_4_\_34
 
 
                 <td
-                id="23fc38f5"
+                id="e8245aeb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26782,7 +26782,7 @@ data-spans_\_4_\_35
 
 
                 <td
-                id="e5d39ab1"
+                id="328c2f6e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26812,7 +26812,7 @@ data-spans_\_4_\_36
 
 
                 <td
-                id="3aee9f3d"
+                id="07569ea6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26842,7 +26842,7 @@ data-spans_\_4_\_37
 
 
                 <td
-                id="2b4c272b"
+                id="c3f300aa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26872,7 +26872,7 @@ data-spans_\_4_\_38
 
 
                 <td
-                id="a594e2a5"
+                id="e4c39884"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26902,7 +26902,7 @@ data-spans_\_4_\_39
 
 
                 <td
-                id="194093eb"
+                id="6b844f79"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26932,7 +26932,7 @@ data-spans_\_4_\_40
 
 
                 <td
-                id="a0fd8b8b"
+                id="329e90a8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26962,7 +26962,7 @@ data-spans_\_4_\_41
 
 
                 <td
-                id="203e8b41"
+                id="df9092a4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -26992,7 +26992,7 @@ data-spans_\_4_\_42
 
 
                 <td
-                id="2619bf77"
+                id="4216ce76"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27022,7 +27022,7 @@ data-spans_\_4_\_43
 
 
                 <td
-                id="dc8712ff"
+                id="d701c672"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27052,7 +27052,7 @@ data-spans_\_4_\_44
 
 
                 <td
-                id="b4f2fe85"
+                id="64953d2d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27082,7 +27082,7 @@ data-spans_\_4_\_45
 
 
                 <td
-                id="553b855d"
+                id="dc96c4b9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27112,7 +27112,7 @@ data-spans_\_4_\_46
 
 
                 <td
-                id="67bbdf00"
+                id="c2b11e3a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27142,7 +27142,7 @@ data-spans_\_4_\_47
 
 
                 <td
-                id="7830e5cd"
+                id="de544904"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27172,7 +27172,7 @@ data-spans_\_4_\_48
 
 
                 <td
-                id="ea5b5f3a"
+                id="e00704c6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27202,7 +27202,7 @@ data-spans_\_4_\_49
 
 
                 <td
-                id="33bead4b"
+                id="545e24a7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27232,7 +27232,7 @@ data-spans_\_4_\_50
 
 
                 <td
-                id="89ae5e6b"
+                id="d2a8dc26"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27262,7 +27262,7 @@ data-spans_\_4_\_51
 
 
                 <td
-                id="72a03508"
+                id="8fd21ce6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27292,7 +27292,7 @@ data-spans_\_4_\_52
 
 
                 <td
-                id="47dc751b"
+                id="6daa0333"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27322,7 +27322,7 @@ data-spans_\_4_\_53
 
 
                 <td
-                id="a37fcdad"
+                id="8879e866"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27352,7 +27352,7 @@ data-spans_\_4_\_54
 
 
                 <td
-                id="ab7ad4a2"
+                id="95872b08"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27382,7 +27382,7 @@ data-spans_\_4_\_55
 
 
                 <td
-                id="52dc97ab"
+                id="871f7db2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27412,7 +27412,7 @@ data-spans_\_4_\_56
 
 
                 <td
-                id="ebbb87b9"
+                id="2909456e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27442,7 +27442,7 @@ data-spans_\_4_\_57
 
 
                 <td
-                id="d060f201"
+                id="6fe3b627"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27472,7 +27472,7 @@ data-spans_\_4_\_58
 
 
                 <td
-                id="467c3752"
+                id="7ee692c4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27502,7 +27502,7 @@ data-spans_\_4_\_59
 
 
                 <td
-                id="1c28f3d1"
+                id="83361f16"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27532,7 +27532,7 @@ data-spans_\_4_\_60
 
 
                 <td
-                id="43ae95a3"
+                id="08f452d9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27562,7 +27562,7 @@ data-spans_\_4_\_61
 
 
                 <td
-                id="dc680d32"
+                id="81199ed9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27592,7 +27592,7 @@ data-spans_\_4_\_62
 
 
                 <td
-                id="31dfd07b"
+                id="2d850436"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27622,7 +27622,7 @@ data-spans_\_4_\_63
 
 
                 <td
-                id="49c09453"
+                id="0dce4863"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27652,7 +27652,7 @@ data-spans_\_4_\_64
 
 
                 <td
-                id="9821a018"
+                id="c0b932e5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27682,7 +27682,7 @@ data-spans_\_4_\_65
 
 
                 <td
-                id="a00da94b"
+                id="514d57da"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27712,7 +27712,7 @@ data-spans_\_4_\_66
 
 
                 <td
-                id="2258639b"
+                id="d3f8d92b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27742,7 +27742,7 @@ data-spans_\_4_\_67
 
 
                 <td
-                id="a5d9d88f"
+                id="08748139"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27772,7 +27772,7 @@ data-spans_\_4_\_68
 
 
                 <td
-                id="ca49468a"
+                id="53fdad80"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27802,7 +27802,7 @@ data-spans_\_4_\_69
 
 
                 <td
-                id="5c3d701a"
+                id="a3a71171"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27832,7 +27832,7 @@ data-spans_\_4_\_70
 
 
                 <td
-                id="ee25954d"
+                id="90c65c5e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27862,7 +27862,7 @@ data-spans_\_4_\_71
 
 
                 <td
-                id="e485ee57"
+                id="8773bc05"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27892,7 +27892,7 @@ data-spans_\_4_\_72
 
 
                 <td
-                id="e8eacdb9"
+                id="dc43ec62"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27922,7 +27922,7 @@ data-spans_\_4_\_73
 
 
                 <td
-                id="b9d5e97f"
+                id="6c1e39d7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27952,7 +27952,7 @@ data-spans_\_4_\_74
 
 
                 <td
-                id="b97fd61f"
+                id="043918e4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -27982,7 +27982,7 @@ data-spans_\_4_\_75
 
 
                 <td
-                id="9f6b75b3"
+                id="5707c4ae"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28012,7 +28012,7 @@ data-spans_\_4_\_76
 
 
                 <td
-                id="7c0781cf"
+                id="e00e0e81"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28042,7 +28042,7 @@ data-spans_\_4_\_77
 
 
                 <td
-                id="d052997c"
+                id="fa7fe956"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28072,7 +28072,7 @@ data-spans_\_4_\_78
 
 
                 <td
-                id="0637d30e"
+                id="a6114004"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28102,7 +28102,7 @@ data-spans_\_4_\_79
 
 
                 <td
-                id="c665a5b0"
+                id="3033e10b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28132,7 +28132,7 @@ data-spans_\_4_\_80
 
 
                 <td
-                id="1a938f87"
+                id="e31d6846"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28162,7 +28162,7 @@ data-spans_\_4_\_81
 
 
                 <td
-                id="804d1405"
+                id="b80c4b4a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28192,7 +28192,7 @@ data-spans_\_4_\_82
 
 
                 <td
-                id="d69520fc"
+                id="0cfcc942"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28222,7 +28222,7 @@ data-spans_\_4_\_83
 
 
                 <td
-                id="07b78929"
+                id="130c56f6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28252,7 +28252,7 @@ data-spans_\_4_\_84
 
 
                 <td
-                id="23afd14e"
+                id="1154ef51"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28282,7 +28282,7 @@ data-spans_\_4_\_85
 
 
                 <td
-                id="1409129d"
+                id="3a2be7e8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28312,7 +28312,7 @@ data-spans_\_4_\_86
 
 
                 <td
-                id="a9c15a49"
+                id="325f1ab5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28342,7 +28342,7 @@ data-spans_\_4_\_87
 
 
                 <td
-                id="3c7d2801"
+                id="146002f7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28372,7 +28372,7 @@ data-spans_\_4_\_88
 
 
                 <td
-                id="d7f70fbe"
+                id="f3eef940"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28402,7 +28402,7 @@ data-spans_\_4_\_89
 
 
                 <td
-                id="fec19ef1"
+                id="27830350"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28432,7 +28432,7 @@ data-spans_\_4_\_90
 
 
                 <td
-                id="8083e26a"
+                id="acca2ffd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28462,7 +28462,7 @@ data-spans_\_4_\_91
 
 
                 <td
-                id="d6c24d78"
+                id="adc4be64"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28492,7 +28492,7 @@ data-spans_\_4_\_92
 
 
                 <td
-                id="3bcb7617"
+                id="0d0e1dc3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28522,7 +28522,7 @@ data-spans_\_4_\_93
 
 
                 <td
-                id="21457b9a"
+                id="f76472aa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28552,7 +28552,7 @@ data-spans_\_4_\_94
 
 
                 <td
-                id="a489e8e1"
+                id="5fea399e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28582,7 +28582,7 @@ data-spans_\_4_\_95
 
 
                 <td
-                id="8f6a21df"
+                id="3b704764"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28612,7 +28612,7 @@ data-spans_\_4_\_96
 
 
                 <td
-                id="052f51ea"
+                id="b5048d49"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28642,7 +28642,7 @@ data-spans_\_4_\_97
 
 
                 <td
-                id="345f1d96"
+                id="b4b9179e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28672,7 +28672,7 @@ data-spans_\_4_\_98
 
 
                 <td
-                id="62c655ff"
+                id="c2937c3b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28702,7 +28702,7 @@ data-spans_\_4_\_99
 
 
                 <td
-                id="1cfda9a6"
+                id="8df16263"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28732,7 +28732,7 @@ data-spans_\_4_\_100
 
 
                 <td
-                id="8a0a2b2f"
+                id="299fdd5b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28762,7 +28762,7 @@ data-spans_\_4_\_101
 
 
                 <td
-                id="0813f437"
+                id="60ff4cfc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28792,7 +28792,7 @@ data-spans_\_4_\_102
 
 
                 <td
-                id="f864a674"
+                id="39422b96"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28822,7 +28822,7 @@ data-spans_\_4_\_103
 
 
                 <td
-                id="9ad277df"
+                id="099fad4c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28852,7 +28852,7 @@ data-spans_\_4_\_104
 
 
                 <td
-                id="19090a6b"
+                id="0e8b6c33"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28882,7 +28882,7 @@ data-spans_\_4_\_105
 
 
                 <td
-                id="2d40a093"
+                id="81f7774b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28912,7 +28912,7 @@ data-spans_\_4_\_106
 
 
                 <td
-                id="196fb4bd"
+                id="23b71243"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28942,7 +28942,7 @@ data-spans_\_4_\_107
 
 
                 <td
-                id="a7b09b33"
+                id="b922f62e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -28972,7 +28972,7 @@ data-spans_\_4_\_108
 
 
                 <td
-                id="620d8f38"
+                id="5cb7832a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29002,7 +29002,7 @@ data-spans_\_4_\_109
 
 
                 <td
-                id="af766591"
+                id="165c2516"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29032,7 +29032,7 @@ data-spans_\_4_\_110
 
 
                 <td
-                id="608e34cd"
+                id="a66fe244"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29062,7 +29062,7 @@ data-spans_\_4_\_111
 
 
                 <td
-                id="e7b1163d"
+                id="e061148a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29092,7 +29092,7 @@ data-spans_\_4_\_112
 
 
                 <td
-                id="f706c052"
+                id="0cba1783"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29122,7 +29122,7 @@ data-spans_\_4_\_113
 
 
                 <td
-                id="abe95806"
+                id="bfecd8ee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29152,7 +29152,7 @@ data-spans_\_4_\_114
 
 
                 <td
-                id="bc5d5ada"
+                id="df0076d1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29182,7 +29182,7 @@ data-spans_\_4_\_115
 
 
                 <td
-                id="a129ac8f"
+                id="029916cc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29212,7 +29212,7 @@ data-spans_\_4_\_116
 
 
                 <td
-                id="0a5e2d79"
+                id="7464f7c4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29242,7 +29242,7 @@ data-spans_\_4_\_117
 
 
                 <td
-                id="c5264db9"
+                id="820aa638"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29272,7 +29272,7 @@ data-spans_\_4_\_118
 
 
                 <td
-                id="e1cca5ca"
+                id="07e8b936"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29302,7 +29302,7 @@ data-spans_\_4_\_119
 
 
                 <td
-                id="239dd915"
+                id="662925d7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29332,7 +29332,7 @@ data-spans_\_4_\_120
 
 
                 <td
-                id="95d2543e"
+                id="0931d726"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29362,7 +29362,7 @@ data-spans_\_4_\_121
 
 
                 <td
-                id="31e86a2f"
+                id="65d211cc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29392,7 +29392,7 @@ data-spans_\_4_\_122
 
 
                 <td
-                id="d7af8dc2"
+                id="b8becd29"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29422,7 +29422,7 @@ data-spans_\_4_\_123
 
 
                 <td
-                id="cef1bb3a"
+                id="580f142f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29452,7 +29452,7 @@ data-spans_\_4_\_124
 
 
                 <td
-                id="3aa175ad"
+                id="160edf41"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29482,7 +29482,7 @@ data-spans_\_4_\_125
 
 
                 <td
-                id="4cef6936"
+                id="ed23fd97"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29512,7 +29512,7 @@ data-spans_\_4_\_126
 
 
                 <td
-                id="4f3b4bc6"
+                id="0833e507"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29542,7 +29542,7 @@ data-spans_\_4_\_127
 
 
                 <td
-                id="f6412aeb"
+                id="3e91adb6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29572,7 +29572,7 @@ data-spans_\_4_\_128
 
 
                 <td
-                id="b37c1514"
+                id="1c32edb3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29602,7 +29602,7 @@ data-spans_\_4_\_129
 
 
                 <td
-                id="f0dee6c7"
+                id="f147322b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29632,7 +29632,7 @@ data-spans_\_4_\_130
 
 
                 <td
-                id="5fd64492"
+                id="d620b12b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29662,7 +29662,7 @@ data-spans_\_4_\_131
 
 
                 <td
-                id="b1553798"
+                id="e6f7d34c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29692,7 +29692,7 @@ data-spans_\_4_\_132
 
 
                 <td
-                id="c59eb35d"
+                id="a3bacd0d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29722,7 +29722,7 @@ data-spans_\_4_\_133
 
 
                 <td
-                id="5f4f8962"
+                id="4923f2ee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29752,7 +29752,7 @@ data-spans_\_4_\_134
 
 
                 <td
-                id="029ce1c5"
+                id="27fa3afe"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29782,7 +29782,7 @@ data-spans_\_4_\_135
 
 
                 <td
-                id="bbdfe674"
+                id="fa3d023c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29812,7 +29812,7 @@ data-spans_\_4_\_136
 
 
                 <td
-                id="8f8968e8"
+                id="e21d1a91"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29842,7 +29842,7 @@ data-spans_\_4_\_137
 
 
                 <td
-                id="f7eafc9b"
+                id="90a4b021"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29872,7 +29872,7 @@ data-spans_\_4_\_138
 
 
                 <td
-                id="7dbdb71a"
+                id="6c0e60e9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29902,7 +29902,7 @@ data-spans_\_4_\_139
 
 
                 <td
-                id="bd4ff65e"
+                id="1ff61357"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29932,7 +29932,7 @@ data-spans_\_4_\_140
 
 
                 <td
-                id="7844793a"
+                id="448f05c7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -29962,7 +29962,7 @@ data-spans_\_4_\_141
 
 
                 <td
-                id="26af19e3"
+                id="1a7c6f92"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31446,7 +31446,7 @@ data-spans_\_4_\_142
 
 
                 <th
-                id="3078c9a4"
+                id="ce52a8da"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -31474,7 +31474,7 @@ data-spans_\_5_\_-1
 
 
                 <td
-                id="55c2977e"
+                id="d7e43521"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31504,7 +31504,7 @@ data-spans_\_5_\_0
 
 
                 <td
-                id="d4b1f771"
+                id="9102f372"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31534,7 +31534,7 @@ data-spans_\_5_\_1
 
 
                 <td
-                id="b1815cd9"
+                id="6ce61dd3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31564,7 +31564,7 @@ data-spans_\_5_\_2
 
 
                 <td
-                id="32807ea6"
+                id="182dd707"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31594,7 +31594,7 @@ data-spans_\_5_\_3
 
 
                 <td
-                id="1ba722b8"
+                id="c22ec12e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31624,7 +31624,7 @@ data-spans_\_5_\_4
 
 
                 <td
-                id="93a47cc3"
+                id="da7970a9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31654,7 +31654,7 @@ data-spans_\_5_\_5
 
 
                 <td
-                id="359d3f2f"
+                id="4904b302"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31684,7 +31684,7 @@ data-spans_\_5_\_6
 
 
                 <td
-                id="64af3c9f"
+                id="e63f395c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31714,7 +31714,7 @@ data-spans_\_5_\_7
 
 
                 <td
-                id="c72c24f9"
+                id="b0c5a8d5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31744,7 +31744,7 @@ data-spans_\_5_\_8
 
 
                 <td
-                id="7e0149ae"
+                id="e03c1ec6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31774,7 +31774,7 @@ data-spans_\_5_\_9
 
 
                 <td
-                id="d761a094"
+                id="d3fe762b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31804,7 +31804,7 @@ data-spans_\_5_\_10
 
 
                 <td
-                id="6ac217a5"
+                id="5b9de829"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31834,7 +31834,7 @@ data-spans_\_5_\_11
 
 
                 <td
-                id="5201cb2c"
+                id="5759b7ef"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31864,7 +31864,7 @@ data-spans_\_5_\_12
 
 
                 <td
-                id="e71f9144"
+                id="d0f1f34e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31894,7 +31894,7 @@ data-spans_\_5_\_13
 
 
                 <td
-                id="33746299"
+                id="abed2a9c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31924,7 +31924,7 @@ data-spans_\_5_\_14
 
 
                 <td
-                id="0da4d292"
+                id="7ce64da3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31954,7 +31954,7 @@ data-spans_\_5_\_15
 
 
                 <td
-                id="a41b3022"
+                id="1ca98987"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -31984,7 +31984,7 @@ data-spans_\_5_\_16
 
 
                 <td
-                id="f9a1e6be"
+                id="9efee531"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32014,7 +32014,7 @@ data-spans_\_5_\_17
 
 
                 <td
-                id="17ede155"
+                id="82bfbd93"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32044,7 +32044,7 @@ data-spans_\_5_\_18
 
 
                 <td
-                id="b1f1caa5"
+                id="a6f6a73d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32074,7 +32074,7 @@ data-spans_\_5_\_19
 
 
                 <td
-                id="2c172709"
+                id="866ce13b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32104,7 +32104,7 @@ data-spans_\_5_\_20
 
 
                 <td
-                id="897f9e89"
+                id="d0168da6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32134,7 +32134,7 @@ data-spans_\_5_\_21
 
 
                 <td
-                id="b6bfe62b"
+                id="38187536"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32164,7 +32164,7 @@ data-spans_\_5_\_22
 
 
                 <td
-                id="84643f77"
+                id="e254cf14"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32194,7 +32194,7 @@ data-spans_\_5_\_23
 
 
                 <td
-                id="75c69f00"
+                id="135846cb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32224,7 +32224,7 @@ data-spans_\_5_\_24
 
 
                 <td
-                id="cd75d85a"
+                id="906e5fa3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32254,7 +32254,7 @@ data-spans_\_5_\_25
 
 
                 <td
-                id="8662d8b3"
+                id="3a947e2b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32284,7 +32284,7 @@ data-spans_\_5_\_26
 
 
                 <td
-                id="0c80fc40"
+                id="6c32ac7e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32314,7 +32314,7 @@ data-spans_\_5_\_27
 
 
                 <td
-                id="bcd103df"
+                id="8afc85a9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32344,7 +32344,7 @@ data-spans_\_5_\_28
 
 
                 <td
-                id="ddb166d5"
+                id="99facca2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32374,7 +32374,7 @@ data-spans_\_5_\_29
 
 
                 <td
-                id="0bda8ed3"
+                id="b82dca44"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32404,7 +32404,7 @@ data-spans_\_5_\_30
 
 
                 <td
-                id="e851b892"
+                id="4081c8a6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32434,7 +32434,7 @@ data-spans_\_5_\_31
 
 
                 <td
-                id="564a1820"
+                id="a151fc59"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32464,7 +32464,7 @@ data-spans_\_5_\_32
 
 
                 <td
-                id="90a1e5ef"
+                id="217ca58f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32494,7 +32494,7 @@ data-spans_\_5_\_33
 
 
                 <td
-                id="ae5117dc"
+                id="352f937a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32524,7 +32524,7 @@ data-spans_\_5_\_34
 
 
                 <td
-                id="ef2ed7c3"
+                id="c9ccffb0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32554,7 +32554,7 @@ data-spans_\_5_\_35
 
 
                 <td
-                id="4b72bbcf"
+                id="90a59b3c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32584,7 +32584,7 @@ data-spans_\_5_\_36
 
 
                 <td
-                id="2f5d1677"
+                id="0085a005"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32614,7 +32614,7 @@ data-spans_\_5_\_37
 
 
                 <td
-                id="d5ad89e2"
+                id="d0f00ce7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32644,7 +32644,7 @@ data-spans_\_5_\_38
 
 
                 <td
-                id="0dbf18e7"
+                id="2b384308"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32674,7 +32674,7 @@ data-spans_\_5_\_39
 
 
                 <td
-                id="6e53e1fc"
+                id="df0a7f23"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32704,7 +32704,7 @@ data-spans_\_5_\_40
 
 
                 <td
-                id="aa068ea5"
+                id="a7f0ca34"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32734,7 +32734,7 @@ data-spans_\_5_\_41
 
 
                 <td
-                id="82be5e4f"
+                id="e8336b3b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32764,7 +32764,7 @@ data-spans_\_5_\_42
 
 
                 <td
-                id="81c3a5c2"
+                id="b169eaa2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32794,7 +32794,7 @@ data-spans_\_5_\_43
 
 
                 <td
-                id="81cca9b1"
+                id="abe26674"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32824,7 +32824,7 @@ data-spans_\_5_\_44
 
 
                 <td
-                id="05910e09"
+                id="9018aade"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32854,7 +32854,7 @@ data-spans_\_5_\_45
 
 
                 <td
-                id="019af42d"
+                id="368596e0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32884,7 +32884,7 @@ data-spans_\_5_\_46
 
 
                 <td
-                id="4f16fb05"
+                id="ec73206c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32914,7 +32914,7 @@ data-spans_\_5_\_47
 
 
                 <td
-                id="7c4b6eae"
+                id="ece1dd38"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32944,7 +32944,7 @@ data-spans_\_5_\_48
 
 
                 <td
-                id="0c9799ae"
+                id="00b7982e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -32974,7 +32974,7 @@ data-spans_\_5_\_49
 
 
                 <td
-                id="3d0adc5c"
+                id="c906f330"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33004,7 +33004,7 @@ data-spans_\_5_\_50
 
 
                 <td
-                id="2fa76992"
+                id="2d3936d7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33034,7 +33034,7 @@ data-spans_\_5_\_51
 
 
                 <td
-                id="7f62f9a3"
+                id="8aaca27d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33064,7 +33064,7 @@ data-spans_\_5_\_52
 
 
                 <td
-                id="4b059980"
+                id="d958fe64"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33094,7 +33094,7 @@ data-spans_\_5_\_53
 
 
                 <td
-                id="a77c421a"
+                id="08b4a341"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33124,7 +33124,7 @@ data-spans_\_5_\_54
 
 
                 <td
-                id="f1e24ac9"
+                id="86c32292"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33154,7 +33154,7 @@ data-spans_\_5_\_55
 
 
                 <td
-                id="19d41fad"
+                id="96c06c2d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33184,7 +33184,7 @@ data-spans_\_5_\_56
 
 
                 <td
-                id="8caa9380"
+                id="c9d24b76"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33214,7 +33214,7 @@ data-spans_\_5_\_57
 
 
                 <td
-                id="961b1225"
+                id="adaf110c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33244,7 +33244,7 @@ data-spans_\_5_\_58
 
 
                 <td
-                id="81f336a8"
+                id="e897218d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33274,7 +33274,7 @@ data-spans_\_5_\_59
 
 
                 <td
-                id="94fcbf12"
+                id="96ae9e3d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33304,7 +33304,7 @@ data-spans_\_5_\_60
 
 
                 <td
-                id="6669e82a"
+                id="74623f49"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33334,7 +33334,7 @@ data-spans_\_5_\_61
 
 
                 <td
-                id="c16649af"
+                id="b6661e38"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33364,7 +33364,7 @@ data-spans_\_5_\_62
 
 
                 <td
-                id="6dcade74"
+                id="f7823089"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33394,7 +33394,7 @@ data-spans_\_5_\_63
 
 
                 <td
-                id="2b8c8f82"
+                id="e615ee67"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33424,7 +33424,7 @@ data-spans_\_5_\_64
 
 
                 <td
-                id="52945bbf"
+                id="52ff489c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33454,7 +33454,7 @@ data-spans_\_5_\_65
 
 
                 <td
-                id="6f824704"
+                id="cb10a623"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33484,7 +33484,7 @@ data-spans_\_5_\_66
 
 
                 <td
-                id="49c12d5b"
+                id="967bfe23"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33514,7 +33514,7 @@ data-spans_\_5_\_67
 
 
                 <td
-                id="ba0cab18"
+                id="f058fb02"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33544,7 +33544,7 @@ data-spans_\_5_\_68
 
 
                 <td
-                id="9745516f"
+                id="043bcd0b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33574,7 +33574,7 @@ data-spans_\_5_\_69
 
 
                 <td
-                id="885a75cd"
+                id="7f135bfb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33604,7 +33604,7 @@ data-spans_\_5_\_70
 
 
                 <td
-                id="4615bc19"
+                id="023303c9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33634,7 +33634,7 @@ data-spans_\_5_\_71
 
 
                 <td
-                id="f97904b9"
+                id="61d7fb3a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33664,7 +33664,7 @@ data-spans_\_5_\_72
 
 
                 <td
-                id="89cc6613"
+                id="77de9a89"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33694,7 +33694,7 @@ data-spans_\_5_\_73
 
 
                 <td
-                id="695b23c5"
+                id="ed17e5f1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33724,7 +33724,7 @@ data-spans_\_5_\_74
 
 
                 <td
-                id="1763c72a"
+                id="7d45bb1e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33754,7 +33754,7 @@ data-spans_\_5_\_75
 
 
                 <td
-                id="2bb9b24a"
+                id="19ac9095"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33784,7 +33784,7 @@ data-spans_\_5_\_76
 
 
                 <td
-                id="17ddef7c"
+                id="b90bc288"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33814,7 +33814,7 @@ data-spans_\_5_\_77
 
 
                 <td
-                id="df3bc123"
+                id="34777af3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33844,7 +33844,7 @@ data-spans_\_5_\_78
 
 
                 <td
-                id="1d8855f2"
+                id="cd8d9c0e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33874,7 +33874,7 @@ data-spans_\_5_\_79
 
 
                 <td
-                id="43cba309"
+                id="bf79546f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33904,7 +33904,7 @@ data-spans_\_5_\_80
 
 
                 <td
-                id="9a14149a"
+                id="2d5f9241"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33934,7 +33934,7 @@ data-spans_\_5_\_81
 
 
                 <td
-                id="eabb3cf0"
+                id="cd9f9ba8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33964,7 +33964,7 @@ data-spans_\_5_\_82
 
 
                 <td
-                id="03242ec2"
+                id="b616df18"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -33994,7 +33994,7 @@ data-spans_\_5_\_83
 
 
                 <td
-                id="d123616e"
+                id="102f8ed7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34024,7 +34024,7 @@ data-spans_\_5_\_84
 
 
                 <td
-                id="dc70a432"
+                id="94f7fc3b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34054,7 +34054,7 @@ data-spans_\_5_\_85
 
 
                 <td
-                id="687ee3d3"
+                id="12db5c22"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34084,7 +34084,7 @@ data-spans_\_5_\_86
 
 
                 <td
-                id="180edbc5"
+                id="b2c38475"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34114,7 +34114,7 @@ data-spans_\_5_\_87
 
 
                 <td
-                id="74cbf6ef"
+                id="e54db45e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34144,7 +34144,7 @@ data-spans_\_5_\_88
 
 
                 <td
-                id="a7b8dca6"
+                id="098e2dc6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34174,7 +34174,7 @@ data-spans_\_5_\_89
 
 
                 <td
-                id="66e7aab4"
+                id="f73cca71"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34204,7 +34204,7 @@ data-spans_\_5_\_90
 
 
                 <td
-                id="ada0f692"
+                id="a931662a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34234,7 +34234,7 @@ data-spans_\_5_\_91
 
 
                 <td
-                id="43ffa100"
+                id="d8bc23f8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34264,7 +34264,7 @@ data-spans_\_5_\_92
 
 
                 <td
-                id="b8eb27ac"
+                id="99e33037"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34294,7 +34294,7 @@ data-spans_\_5_\_93
 
 
                 <td
-                id="93830ada"
+                id="686bd6d7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34324,7 +34324,7 @@ data-spans_\_5_\_94
 
 
                 <td
-                id="a9727874"
+                id="58121500"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34354,7 +34354,7 @@ data-spans_\_5_\_95
 
 
                 <td
-                id="4c9fa37c"
+                id="36ebc455"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34384,7 +34384,7 @@ data-spans_\_5_\_96
 
 
                 <td
-                id="437ca712"
+                id="b7ab16d6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34414,7 +34414,7 @@ data-spans_\_5_\_97
 
 
                 <td
-                id="0df3bc48"
+                id="ed9c7ea2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34444,7 +34444,7 @@ data-spans_\_5_\_98
 
 
                 <td
-                id="e17be833"
+                id="97d37c71"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34474,7 +34474,7 @@ data-spans_\_5_\_99
 
 
                 <td
-                id="e487d4dd"
+                id="a0d0d076"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34504,7 +34504,7 @@ data-spans_\_5_\_100
 
 
                 <td
-                id="bc9398d1"
+                id="4054372c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34534,7 +34534,7 @@ data-spans_\_5_\_101
 
 
                 <td
-                id="61a0fd04"
+                id="1b56ba19"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34564,7 +34564,7 @@ data-spans_\_5_\_102
 
 
                 <td
-                id="8ccd3c1f"
+                id="f411481d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34594,7 +34594,7 @@ data-spans_\_5_\_103
 
 
                 <td
-                id="3899dbfd"
+                id="48c78cc3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34624,7 +34624,7 @@ data-spans_\_5_\_104
 
 
                 <td
-                id="f3d2ca02"
+                id="926dce97"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34654,7 +34654,7 @@ data-spans_\_5_\_105
 
 
                 <td
-                id="858689b4"
+                id="c2ddf06f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34684,7 +34684,7 @@ data-spans_\_5_\_106
 
 
                 <td
-                id="1fdd2619"
+                id="8222d04f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34714,7 +34714,7 @@ data-spans_\_5_\_107
 
 
                 <td
-                id="f5b72631"
+                id="f4fa420d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34744,7 +34744,7 @@ data-spans_\_5_\_108
 
 
                 <td
-                id="f8bf1062"
+                id="e35d4565"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34774,7 +34774,7 @@ data-spans_\_5_\_109
 
 
                 <td
-                id="d89d3d8d"
+                id="f7ca2a6d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34804,7 +34804,7 @@ data-spans_\_5_\_110
 
 
                 <td
-                id="a313a81e"
+                id="c503c254"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34834,7 +34834,7 @@ data-spans_\_5_\_111
 
 
                 <td
-                id="ac95080c"
+                id="24b7d4e4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34864,7 +34864,7 @@ data-spans_\_5_\_112
 
 
                 <td
-                id="305e9e19"
+                id="60543f0a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34894,7 +34894,7 @@ data-spans_\_5_\_113
 
 
                 <td
-                id="e0abc017"
+                id="2789ecd6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34924,7 +34924,7 @@ data-spans_\_5_\_114
 
 
                 <td
-                id="27732b97"
+                id="b25335fe"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34954,7 +34954,7 @@ data-spans_\_5_\_115
 
 
                 <td
-                id="ab976ac3"
+                id="0b330f42"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -34984,7 +34984,7 @@ data-spans_\_5_\_116
 
 
                 <td
-                id="4bd8b676"
+                id="8811fb6f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35014,7 +35014,7 @@ data-spans_\_5_\_117
 
 
                 <td
-                id="b94fda68"
+                id="002ce0dd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35044,7 +35044,7 @@ data-spans_\_5_\_118
 
 
                 <td
-                id="8b406dc5"
+                id="5d5ed09a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35074,7 +35074,7 @@ data-spans_\_5_\_119
 
 
                 <td
-                id="ace32191"
+                id="8a5f5327"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35104,7 +35104,7 @@ data-spans_\_5_\_120
 
 
                 <td
-                id="4e78fb06"
+                id="b5b0de11"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35134,7 +35134,7 @@ data-spans_\_5_\_121
 
 
                 <td
-                id="23752f2b"
+                id="4a286b4c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35164,7 +35164,7 @@ data-spans_\_5_\_122
 
 
                 <td
-                id="09a1ddbd"
+                id="904f2c71"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35194,7 +35194,7 @@ data-spans_\_5_\_123
 
 
                 <td
-                id="73380b4e"
+                id="c2ba411a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35224,7 +35224,7 @@ data-spans_\_5_\_124
 
 
                 <td
-                id="3fb67650"
+                id="e8b3b3b3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35254,7 +35254,7 @@ data-spans_\_5_\_125
 
 
                 <td
-                id="f6c40ebf"
+                id="556f7e77"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35284,7 +35284,7 @@ data-spans_\_5_\_126
 
 
                 <td
-                id="a33a9ad4"
+                id="702dade4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35314,7 +35314,7 @@ data-spans_\_5_\_127
 
 
                 <td
-                id="7d2ba85c"
+                id="d580ce28"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35344,7 +35344,7 @@ data-spans_\_5_\_128
 
 
                 <td
-                id="62bcc5fa"
+                id="3c13c953"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35374,7 +35374,7 @@ data-spans_\_5_\_129
 
 
                 <td
-                id="727a9c15"
+                id="5157fe22"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35404,7 +35404,7 @@ data-spans_\_5_\_130
 
 
                 <td
-                id="a288575c"
+                id="67908aac"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35434,7 +35434,7 @@ data-spans_\_5_\_131
 
 
                 <td
-                id="b7e31135"
+                id="fde2022f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35464,7 +35464,7 @@ data-spans_\_5_\_132
 
 
                 <td
-                id="758a4af8"
+                id="eb155c99"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35494,7 +35494,7 @@ data-spans_\_5_\_133
 
 
                 <td
-                id="7ac607ab"
+                id="dcd07277"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35524,7 +35524,7 @@ data-spans_\_5_\_134
 
 
                 <td
-                id="ca926c91"
+                id="3a566d10"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35554,7 +35554,7 @@ data-spans_\_5_\_135
 
 
                 <td
-                id="d1da445c"
+                id="82b61845"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35584,7 +35584,7 @@ data-spans_\_5_\_136
 
 
                 <td
-                id="2f1f5dcb"
+                id="c969ece9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35614,7 +35614,7 @@ data-spans_\_5_\_137
 
 
                 <td
-                id="212e6e53"
+                id="924b291f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35644,7 +35644,7 @@ data-spans_\_5_\_138
 
 
                 <td
-                id="ee3b1d5d"
+                id="44d15802"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35674,7 +35674,7 @@ data-spans_\_5_\_139
 
 
                 <td
-                id="e7ac592f"
+                id="a928cb78"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35704,7 +35704,7 @@ data-spans_\_5_\_140
 
 
                 <td
-                id="36ddd16b"
+                id="c508cff4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35734,7 +35734,7 @@ data-spans_\_5_\_141
 
 
                 <td
-                id="5b76dd98"
+                id="30b5e877"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35768,7 +35768,7 @@ data-spans_\_5_\_142
 
 
                 <th
-                id="bf825d76"
+                id="0a1a0d0d"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -35796,7 +35796,7 @@ data-spans_\_6_\_-1
 
 
                 <td
-                id="9f1e0671"
+                id="4c9f3255"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35826,7 +35826,7 @@ data-spans_\_6_\_0
 
 
                 <td
-                id="89b3bb1f"
+                id="f97d6db7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35856,7 +35856,7 @@ data-spans_\_6_\_1
 
 
                 <td
-                id="cd1c18d2"
+                id="1f55c3a9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35886,7 +35886,7 @@ data-spans_\_6_\_2
 
 
                 <td
-                id="402bd1ce"
+                id="4d4ea0e9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35916,7 +35916,7 @@ data-spans_\_6_\_3
 
 
                 <td
-                id="69037599"
+                id="8410a997"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35946,7 +35946,7 @@ data-spans_\_6_\_4
 
 
                 <td
-                id="b57b0986"
+                id="6ae811c4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -35976,7 +35976,7 @@ data-spans_\_6_\_5
 
 
                 <td
-                id="69ce1484"
+                id="a1658fd8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36006,7 +36006,7 @@ data-spans_\_6_\_6
 
 
                 <td
-                id="04a2cd59"
+                id="b9b0db4e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36036,7 +36036,7 @@ data-spans_\_6_\_7
 
 
                 <td
-                id="05080539"
+                id="7f952523"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36066,7 +36066,7 @@ data-spans_\_6_\_8
 
 
                 <td
-                id="280a8d17"
+                id="8ca8088a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36096,7 +36096,7 @@ data-spans_\_6_\_9
 
 
                 <td
-                id="0dce0dae"
+                id="f0cf8052"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36126,7 +36126,7 @@ data-spans_\_6_\_10
 
 
                 <td
-                id="23e72fc9"
+                id="ca40feb2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36156,7 +36156,7 @@ data-spans_\_6_\_11
 
 
                 <td
-                id="ce7bdf2e"
+                id="06385418"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36186,7 +36186,7 @@ data-spans_\_6_\_12
 
 
                 <td
-                id="50cdabbb"
+                id="87e7f163"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36216,7 +36216,7 @@ data-spans_\_6_\_13
 
 
                 <td
-                id="fa1bfc3e"
+                id="7ffc7dd4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36246,7 +36246,7 @@ data-spans_\_6_\_14
 
 
                 <td
-                id="0b3e3577"
+                id="faef9f4f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36276,7 +36276,7 @@ data-spans_\_6_\_15
 
 
                 <td
-                id="a4be40b2"
+                id="acf712fa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36306,7 +36306,7 @@ data-spans_\_6_\_16
 
 
                 <td
-                id="dd4544d8"
+                id="711f258f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36336,7 +36336,7 @@ data-spans_\_6_\_17
 
 
                 <td
-                id="f4c7d6d1"
+                id="201493b9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36366,7 +36366,7 @@ data-spans_\_6_\_18
 
 
                 <td
-                id="3ced0c44"
+                id="a0c5b8a0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36396,7 +36396,7 @@ data-spans_\_6_\_19
 
 
                 <td
-                id="1c8f56d9"
+                id="07fc12d9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36426,7 +36426,7 @@ data-spans_\_6_\_20
 
 
                 <td
-                id="69c4fb17"
+                id="82e35cbd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36456,7 +36456,7 @@ data-spans_\_6_\_21
 
 
                 <td
-                id="67c9cd0c"
+                id="3247fb1c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36486,7 +36486,7 @@ data-spans_\_6_\_22
 
 
                 <td
-                id="7671606f"
+                id="ef3115e5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36516,7 +36516,7 @@ data-spans_\_6_\_23
 
 
                 <td
-                id="c0f585fc"
+                id="7fbbd7a5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36546,7 +36546,7 @@ data-spans_\_6_\_24
 
 
                 <td
-                id="d8f8e83d"
+                id="1552029d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36576,7 +36576,7 @@ data-spans_\_6_\_25
 
 
                 <td
-                id="26e9c6e6"
+                id="4e0ca798"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36606,7 +36606,7 @@ data-spans_\_6_\_26
 
 
                 <td
-                id="0a048288"
+                id="1dbffa85"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36636,7 +36636,7 @@ data-spans_\_6_\_27
 
 
                 <td
-                id="297b8ed4"
+                id="c31c0a7d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36666,7 +36666,7 @@ data-spans_\_6_\_28
 
 
                 <td
-                id="273e958a"
+                id="bd833ddd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36696,7 +36696,7 @@ data-spans_\_6_\_29
 
 
                 <td
-                id="4f6d9570"
+                id="1277b79e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36726,7 +36726,7 @@ data-spans_\_6_\_30
 
 
                 <td
-                id="edc77f20"
+                id="123bf3a3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36756,7 +36756,7 @@ data-spans_\_6_\_31
 
 
                 <td
-                id="1c9da590"
+                id="7013a58f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36786,7 +36786,7 @@ data-spans_\_6_\_32
 
 
                 <td
-                id="3e3ba421"
+                id="e68a0824"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36816,7 +36816,7 @@ data-spans_\_6_\_33
 
 
                 <td
-                id="db387c14"
+                id="04ebf4a1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36846,7 +36846,7 @@ data-spans_\_6_\_34
 
 
                 <td
-                id="d8cb996c"
+                id="19dfe62b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36876,7 +36876,7 @@ data-spans_\_6_\_35
 
 
                 <td
-                id="b636e70d"
+                id="3161c1f3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36906,7 +36906,7 @@ data-spans_\_6_\_36
 
 
                 <td
-                id="da33fb2a"
+                id="f39ab6e8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36936,7 +36936,7 @@ data-spans_\_6_\_37
 
 
                 <td
-                id="1363c8b2"
+                id="ce25a5f8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36966,7 +36966,7 @@ data-spans_\_6_\_38
 
 
                 <td
-                id="f99c9074"
+                id="30a40edd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -36996,7 +36996,7 @@ data-spans_\_6_\_39
 
 
                 <td
-                id="aa1ea8d1"
+                id="73ce2327"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37026,7 +37026,7 @@ data-spans_\_6_\_40
 
 
                 <td
-                id="8fb6d7a3"
+                id="68cc1c34"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37056,7 +37056,7 @@ data-spans_\_6_\_41
 
 
                 <td
-                id="6e5365be"
+                id="30556a2d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37086,7 +37086,7 @@ data-spans_\_6_\_42
 
 
                 <td
-                id="7ce1dd0a"
+                id="6dd322f0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37116,7 +37116,7 @@ data-spans_\_6_\_43
 
 
                 <td
-                id="ecb98b82"
+                id="326ef83d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37146,7 +37146,7 @@ data-spans_\_6_\_44
 
 
                 <td
-                id="77b9b61e"
+                id="2f2d742f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37176,7 +37176,7 @@ data-spans_\_6_\_45
 
 
                 <td
-                id="6e5a562d"
+                id="298cfe33"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37206,7 +37206,7 @@ data-spans_\_6_\_46
 
 
                 <td
-                id="a7ad9f87"
+                id="1e8882e6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37236,7 +37236,7 @@ data-spans_\_6_\_47
 
 
                 <td
-                id="1c3c7e68"
+                id="98f8be79"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37266,7 +37266,7 @@ data-spans_\_6_\_48
 
 
                 <td
-                id="8275615a"
+                id="7b5cab05"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37296,7 +37296,7 @@ data-spans_\_6_\_49
 
 
                 <td
-                id="658f92f9"
+                id="a4f8eee9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37326,7 +37326,7 @@ data-spans_\_6_\_50
 
 
                 <td
-                id="542a37b7"
+                id="f9da2a87"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37356,7 +37356,7 @@ data-spans_\_6_\_51
 
 
                 <td
-                id="0f379ab3"
+                id="d1083e7a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37386,7 +37386,7 @@ data-spans_\_6_\_52
 
 
                 <td
-                id="584d821c"
+                id="4b142a3e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37416,7 +37416,7 @@ data-spans_\_6_\_53
 
 
                 <td
-                id="8a85c7ce"
+                id="0ffcbd93"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37446,7 +37446,7 @@ data-spans_\_6_\_54
 
 
                 <td
-                id="1a4630f9"
+                id="b225a1f0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37476,7 +37476,7 @@ data-spans_\_6_\_55
 
 
                 <td
-                id="29ee74ca"
+                id="dbd37ec3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37506,7 +37506,7 @@ data-spans_\_6_\_56
 
 
                 <td
-                id="55653e41"
+                id="f5a53135"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37536,7 +37536,7 @@ data-spans_\_6_\_57
 
 
                 <td
-                id="6fda4c58"
+                id="b76bd3d2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37566,7 +37566,7 @@ data-spans_\_6_\_58
 
 
                 <td
-                id="ffaa6264"
+                id="7302c723"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37596,7 +37596,7 @@ data-spans_\_6_\_59
 
 
                 <td
-                id="7366d157"
+                id="0a8c944c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37626,7 +37626,7 @@ data-spans_\_6_\_60
 
 
                 <td
-                id="6a227a85"
+                id="76033bc2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37656,7 +37656,7 @@ data-spans_\_6_\_61
 
 
                 <td
-                id="0fb09439"
+                id="1560a838"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37686,7 +37686,7 @@ data-spans_\_6_\_62
 
 
                 <td
-                id="8f6312b0"
+                id="7aa9d577"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37716,7 +37716,7 @@ data-spans_\_6_\_63
 
 
                 <td
-                id="81d4ee7d"
+                id="72b2f2d1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37746,7 +37746,7 @@ data-spans_\_6_\_64
 
 
                 <td
-                id="64b81468"
+                id="fb34b34a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37776,7 +37776,7 @@ data-spans_\_6_\_65
 
 
                 <td
-                id="615de1ec"
+                id="c6f24786"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37806,7 +37806,7 @@ data-spans_\_6_\_66
 
 
                 <td
-                id="dae1941f"
+                id="6fbdb7c8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37836,7 +37836,7 @@ data-spans_\_6_\_67
 
 
                 <td
-                id="c583bdbe"
+                id="7bb0c9bc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37866,7 +37866,7 @@ data-spans_\_6_\_68
 
 
                 <td
-                id="9c11789a"
+                id="789be409"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37896,7 +37896,7 @@ data-spans_\_6_\_69
 
 
                 <td
-                id="db208b7f"
+                id="10437250"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37926,7 +37926,7 @@ data-spans_\_6_\_70
 
 
                 <td
-                id="d0df6d76"
+                id="e7957a81"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37956,7 +37956,7 @@ data-spans_\_6_\_71
 
 
                 <td
-                id="4d360388"
+                id="bc961bca"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -37986,7 +37986,7 @@ data-spans_\_6_\_72
 
 
                 <td
-                id="0a27abef"
+                id="6c11dc04"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38016,7 +38016,7 @@ data-spans_\_6_\_73
 
 
                 <td
-                id="d17af7d7"
+                id="36fc118d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38046,7 +38046,7 @@ data-spans_\_6_\_74
 
 
                 <td
-                id="2aef3d6a"
+                id="3fdad394"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38076,7 +38076,7 @@ data-spans_\_6_\_75
 
 
                 <td
-                id="d860b393"
+                id="1247a095"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38106,7 +38106,7 @@ data-spans_\_6_\_76
 
 
                 <td
-                id="00b5e229"
+                id="62da6c06"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38136,7 +38136,7 @@ data-spans_\_6_\_77
 
 
                 <td
-                id="6298f433"
+                id="23d97dc6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38166,7 +38166,7 @@ data-spans_\_6_\_78
 
 
                 <td
-                id="98e4dd02"
+                id="4b3692c8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38196,7 +38196,7 @@ data-spans_\_6_\_79
 
 
                 <td
-                id="1d9f9aa8"
+                id="2bb9b1c3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38226,7 +38226,7 @@ data-spans_\_6_\_80
 
 
                 <td
-                id="bed74d4d"
+                id="ce5512d1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38256,7 +38256,7 @@ data-spans_\_6_\_81
 
 
                 <td
-                id="d4274d5d"
+                id="d4f87c26"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38286,7 +38286,7 @@ data-spans_\_6_\_82
 
 
                 <td
-                id="1626a869"
+                id="65ab9c7c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38316,7 +38316,7 @@ data-spans_\_6_\_83
 
 
                 <td
-                id="61622dc8"
+                id="43aa9724"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38346,7 +38346,7 @@ data-spans_\_6_\_84
 
 
                 <td
-                id="82fcb159"
+                id="127bc220"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38376,7 +38376,7 @@ data-spans_\_6_\_85
 
 
                 <td
-                id="caf0ac94"
+                id="2f53e43f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38406,7 +38406,7 @@ data-spans_\_6_\_86
 
 
                 <td
-                id="f1d55879"
+                id="263cffe7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38436,7 +38436,7 @@ data-spans_\_6_\_87
 
 
                 <td
-                id="e50d8fad"
+                id="dfd45c5b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38466,7 +38466,7 @@ data-spans_\_6_\_88
 
 
                 <td
-                id="2994b031"
+                id="ca8632cb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38496,7 +38496,7 @@ data-spans_\_6_\_89
 
 
                 <td
-                id="727be102"
+                id="5dd7dd5e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38526,7 +38526,7 @@ data-spans_\_6_\_90
 
 
                 <td
-                id="e9bef2f2"
+                id="8e15005f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38556,7 +38556,7 @@ data-spans_\_6_\_91
 
 
                 <td
-                id="70c4e157"
+                id="0f3d31d7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38586,7 +38586,7 @@ data-spans_\_6_\_92
 
 
                 <td
-                id="621868bd"
+                id="491b177d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38616,7 +38616,7 @@ data-spans_\_6_\_93
 
 
                 <td
-                id="6981fcfd"
+                id="43b30bd8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38646,7 +38646,7 @@ data-spans_\_6_\_94
 
 
                 <td
-                id="2f7320bc"
+                id="e4666a61"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38676,7 +38676,7 @@ data-spans_\_6_\_95
 
 
                 <td
-                id="f1c6ce86"
+                id="6094bb05"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38706,7 +38706,7 @@ data-spans_\_6_\_96
 
 
                 <td
-                id="86abed23"
+                id="403264c0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38736,7 +38736,7 @@ data-spans_\_6_\_97
 
 
                 <td
-                id="78d2fb4c"
+                id="0f86323c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38766,7 +38766,7 @@ data-spans_\_6_\_98
 
 
                 <td
-                id="e6ee86e0"
+                id="4ceb5a84"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38796,7 +38796,7 @@ data-spans_\_6_\_99
 
 
                 <td
-                id="02de5667"
+                id="f00dcc82"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38826,7 +38826,7 @@ data-spans_\_6_\_100
 
 
                 <td
-                id="da7788e7"
+                id="29c54c52"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38856,7 +38856,7 @@ data-spans_\_6_\_101
 
 
                 <td
-                id="85567a10"
+                id="0bf3b706"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38886,7 +38886,7 @@ data-spans_\_6_\_102
 
 
                 <td
-                id="e9c6126f"
+                id="0e18ab46"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38916,7 +38916,7 @@ data-spans_\_6_\_103
 
 
                 <td
-                id="1ba781c6"
+                id="aeaf7dec"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38946,7 +38946,7 @@ data-spans_\_6_\_104
 
 
                 <td
-                id="00178ca9"
+                id="41d760f0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -38976,7 +38976,7 @@ data-spans_\_6_\_105
 
 
                 <td
-                id="f5eaa22b"
+                id="5d8bca7f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39006,7 +39006,7 @@ data-spans_\_6_\_106
 
 
                 <td
-                id="e7c5c6ff"
+                id="de2762ea"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39036,7 +39036,7 @@ data-spans_\_6_\_107
 
 
                 <td
-                id="78ac83dc"
+                id="633cc331"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39066,7 +39066,7 @@ data-spans_\_6_\_108
 
 
                 <td
-                id="768b9cc5"
+                id="7bca2306"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39096,7 +39096,7 @@ data-spans_\_6_\_109
 
 
                 <td
-                id="4d22a226"
+                id="d2a8cb7d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39126,7 +39126,7 @@ data-spans_\_6_\_110
 
 
                 <td
-                id="6cc3704e"
+                id="3d07d903"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39156,7 +39156,7 @@ data-spans_\_6_\_111
 
 
                 <td
-                id="e0216178"
+                id="a1a46ef5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39186,7 +39186,7 @@ data-spans_\_6_\_112
 
 
                 <td
-                id="3424b6dd"
+                id="3eb5eb54"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39216,7 +39216,7 @@ data-spans_\_6_\_113
 
 
                 <td
-                id="007a91a8"
+                id="1dc5e2d1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39246,7 +39246,7 @@ data-spans_\_6_\_114
 
 
                 <td
-                id="fb33a4fb"
+                id="7d3bb944"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39276,7 +39276,7 @@ data-spans_\_6_\_115
 
 
                 <td
-                id="fd229f95"
+                id="81c2f98c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39306,7 +39306,7 @@ data-spans_\_6_\_116
 
 
                 <td
-                id="391b12b2"
+                id="ce98bb5d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39336,7 +39336,7 @@ data-spans_\_6_\_117
 
 
                 <td
-                id="02b66f94"
+                id="f9fba85b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39366,7 +39366,7 @@ data-spans_\_6_\_118
 
 
                 <td
-                id="5d17f679"
+                id="1f570b70"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39396,7 +39396,7 @@ data-spans_\_6_\_119
 
 
                 <td
-                id="75039acb"
+                id="640d5877"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39426,7 +39426,7 @@ data-spans_\_6_\_120
 
 
                 <td
-                id="8da90fe7"
+                id="b9e45f5e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39456,7 +39456,7 @@ data-spans_\_6_\_121
 
 
                 <td
-                id="a99fee76"
+                id="5ff382da"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39486,7 +39486,7 @@ data-spans_\_6_\_122
 
 
                 <td
-                id="b5f55f3e"
+                id="ed3913bc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39516,7 +39516,7 @@ data-spans_\_6_\_123
 
 
                 <td
-                id="e0aa87eb"
+                id="70200da5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39546,7 +39546,7 @@ data-spans_\_6_\_124
 
 
                 <td
-                id="b5516feb"
+                id="8d4515a4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39576,7 +39576,7 @@ data-spans_\_6_\_125
 
 
                 <td
-                id="7058ba85"
+                id="14e6c784"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39606,7 +39606,7 @@ data-spans_\_6_\_126
 
 
                 <td
-                id="11ddda4a"
+                id="05347e48"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39636,7 +39636,7 @@ data-spans_\_6_\_127
 
 
                 <td
-                id="b038c3c6"
+                id="3db19cce"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39666,7 +39666,7 @@ data-spans_\_6_\_128
 
 
                 <td
-                id="fda4bad9"
+                id="a903f62d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39696,7 +39696,7 @@ data-spans_\_6_\_129
 
 
                 <td
-                id="d002e304"
+                id="57ca07b5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39726,7 +39726,7 @@ data-spans_\_6_\_130
 
 
                 <td
-                id="54a30763"
+                id="7af11d7f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39756,7 +39756,7 @@ data-spans_\_6_\_131
 
 
                 <td
-                id="16f3ae2b"
+                id="51d49f55"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39786,7 +39786,7 @@ data-spans_\_6_\_132
 
 
                 <td
-                id="09905788"
+                id="c82eb703"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39816,7 +39816,7 @@ data-spans_\_6_\_133
 
 
                 <td
-                id="e8b5df4e"
+                id="cb7bb1ea"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39846,7 +39846,7 @@ data-spans_\_6_\_134
 
 
                 <td
-                id="d460e1ec"
+                id="1239e157"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39876,7 +39876,7 @@ data-spans_\_6_\_135
 
 
                 <td
-                id="ac09052e"
+                id="3ef26027"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39906,7 +39906,7 @@ data-spans_\_6_\_136
 
 
                 <td
-                id="61a0eee1"
+                id="3c4cf546"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39936,7 +39936,7 @@ data-spans_\_6_\_137
 
 
                 <td
-                id="55276530"
+                id="5ab17dd5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39966,7 +39966,7 @@ data-spans_\_6_\_138
 
 
                 <td
-                id="0a7d5f32"
+                id="5f0fd110"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -39996,7 +39996,7 @@ data-spans_\_6_\_139
 
 
                 <td
-                id="b860a2fe"
+                id="870c204b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40026,7 +40026,7 @@ data-spans_\_6_\_140
 
 
                 <td
-                id="6b7bc8cc"
+                id="dc53d071"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40056,7 +40056,7 @@ data-spans_\_6_\_141
 
 
                 <td
-                id="e90e2086"
+                id="8e5ac0bc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40090,7 +40090,7 @@ data-spans_\_6_\_142
 
 
                 <th
-                id="26c6bc3a"
+                id="14563edd"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -40118,7 +40118,7 @@ data-spans_\_7_\_-1
 
 
                 <td
-                id="03e253d7"
+                id="cb404fcb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40148,7 +40148,7 @@ data-spans_\_7_\_0
 
 
                 <td
-                id="08ce4c7d"
+                id="0cb3ef44"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40178,7 +40178,7 @@ data-spans_\_7_\_1
 
 
                 <td
-                id="162fbcab"
+                id="30baab3e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40208,7 +40208,7 @@ data-spans_\_7_\_2
 
 
                 <td
-                id="4bf1be79"
+                id="f2e08ddd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40238,7 +40238,7 @@ data-spans_\_7_\_3
 
 
                 <td
-                id="254c9e1b"
+                id="cee72cc8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40268,7 +40268,7 @@ data-spans_\_7_\_4
 
 
                 <td
-                id="585c7055"
+                id="7f7524ba"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40298,7 +40298,7 @@ data-spans_\_7_\_5
 
 
                 <td
-                id="bf20c6b3"
+                id="32803d8c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40328,7 +40328,7 @@ data-spans_\_7_\_6
 
 
                 <td
-                id="c60efd33"
+                id="57fa83b2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40358,7 +40358,7 @@ data-spans_\_7_\_7
 
 
                 <td
-                id="bce6435e"
+                id="92e8cb65"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40388,7 +40388,7 @@ data-spans_\_7_\_8
 
 
                 <td
-                id="bc382fe7"
+                id="6dbba9d7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40418,7 +40418,7 @@ data-spans_\_7_\_9
 
 
                 <td
-                id="45ec645a"
+                id="8df27718"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40448,7 +40448,7 @@ data-spans_\_7_\_10
 
 
                 <td
-                id="43026409"
+                id="cdc2ff13"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40478,7 +40478,7 @@ data-spans_\_7_\_11
 
 
                 <td
-                id="52a1d02d"
+                id="0a3da6cf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40508,7 +40508,7 @@ data-spans_\_7_\_12
 
 
                 <td
-                id="1915186e"
+                id="72d7f85f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40538,7 +40538,7 @@ data-spans_\_7_\_13
 
 
                 <td
-                id="f2b80076"
+                id="6aab2a88"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40568,7 +40568,7 @@ data-spans_\_7_\_14
 
 
                 <td
-                id="7e58d305"
+                id="23febefe"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40598,7 +40598,7 @@ data-spans_\_7_\_15
 
 
                 <td
-                id="ce9ccb62"
+                id="d2466c34"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40628,7 +40628,7 @@ data-spans_\_7_\_16
 
 
                 <td
-                id="3de7a1fb"
+                id="a108127f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40658,7 +40658,7 @@ data-spans_\_7_\_17
 
 
                 <td
-                id="371c124a"
+                id="48eaeed3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40688,7 +40688,7 @@ data-spans_\_7_\_18
 
 
                 <td
-                id="f1cb4c24"
+                id="0d09a946"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40718,7 +40718,7 @@ data-spans_\_7_\_19
 
 
                 <td
-                id="3ca70c17"
+                id="5b6f69e7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40748,7 +40748,7 @@ data-spans_\_7_\_20
 
 
                 <td
-                id="8945c7ff"
+                id="f4a8f773"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40778,7 +40778,7 @@ data-spans_\_7_\_21
 
 
                 <td
-                id="1958d4d6"
+                id="5677eeb3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40808,7 +40808,7 @@ data-spans_\_7_\_22
 
 
                 <td
-                id="ca317ea1"
+                id="8fcb0018"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40838,7 +40838,7 @@ data-spans_\_7_\_23
 
 
                 <td
-                id="fd253157"
+                id="cc885921"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40868,7 +40868,7 @@ data-spans_\_7_\_24
 
 
                 <td
-                id="5c8a79c1"
+                id="73fbdeb5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40898,7 +40898,7 @@ data-spans_\_7_\_25
 
 
                 <td
-                id="970543d1"
+                id="53a1d661"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40928,7 +40928,7 @@ data-spans_\_7_\_26
 
 
                 <td
-                id="fae17586"
+                id="e64e1949"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40958,7 +40958,7 @@ data-spans_\_7_\_27
 
 
                 <td
-                id="cc52b3b6"
+                id="a9a8a8b8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -40988,7 +40988,7 @@ data-spans_\_7_\_28
 
 
                 <td
-                id="4fb81497"
+                id="7ffd6450"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41018,7 +41018,7 @@ data-spans_\_7_\_29
 
 
                 <td
-                id="9e8daf35"
+                id="2f143c28"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41048,7 +41048,7 @@ data-spans_\_7_\_30
 
 
                 <td
-                id="b3ed80f4"
+                id="86f3a4a1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41078,7 +41078,7 @@ data-spans_\_7_\_31
 
 
                 <td
-                id="8213727e"
+                id="9bb7fa39"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41108,7 +41108,7 @@ data-spans_\_7_\_32
 
 
                 <td
-                id="68f298a0"
+                id="7a0af586"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41138,7 +41138,7 @@ data-spans_\_7_\_33
 
 
                 <td
-                id="3523d40f"
+                id="2506b7ff"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41168,7 +41168,7 @@ data-spans_\_7_\_34
 
 
                 <td
-                id="741fd475"
+                id="558bcb94"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41198,7 +41198,7 @@ data-spans_\_7_\_35
 
 
                 <td
-                id="a3058c26"
+                id="a95771c9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41228,7 +41228,7 @@ data-spans_\_7_\_36
 
 
                 <td
-                id="9e799b87"
+                id="a28c7182"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41258,7 +41258,7 @@ data-spans_\_7_\_37
 
 
                 <td
-                id="8a83c6da"
+                id="4fd363f4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41288,7 +41288,7 @@ data-spans_\_7_\_38
 
 
                 <td
-                id="cd4d1fd6"
+                id="73a98791"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41318,7 +41318,7 @@ data-spans_\_7_\_39
 
 
                 <td
-                id="9ae49a6c"
+                id="fdf7489d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41348,7 +41348,7 @@ data-spans_\_7_\_40
 
 
                 <td
-                id="e8957300"
+                id="0f9430d0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41378,7 +41378,7 @@ data-spans_\_7_\_41
 
 
                 <td
-                id="5463e1b1"
+                id="d7567937"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41408,7 +41408,7 @@ data-spans_\_7_\_42
 
 
                 <td
-                id="6c2a27d4"
+                id="b637fefc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41438,7 +41438,7 @@ data-spans_\_7_\_43
 
 
                 <td
-                id="05b57214"
+                id="2fe60b0e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41468,7 +41468,7 @@ data-spans_\_7_\_44
 
 
                 <td
-                id="13148c86"
+                id="5b3b7e69"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41498,7 +41498,7 @@ data-spans_\_7_\_45
 
 
                 <td
-                id="189ae900"
+                id="1bf5b8c9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41528,7 +41528,7 @@ data-spans_\_7_\_46
 
 
                 <td
-                id="ba121a96"
+                id="dfe3491b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41558,7 +41558,7 @@ data-spans_\_7_\_47
 
 
                 <td
-                id="746256ce"
+                id="8f78785d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41588,7 +41588,7 @@ data-spans_\_7_\_48
 
 
                 <td
-                id="ef7c92bc"
+                id="b90eb11f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41618,7 +41618,7 @@ data-spans_\_7_\_49
 
 
                 <td
-                id="825b5dd4"
+                id="305bc072"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41648,7 +41648,7 @@ data-spans_\_7_\_50
 
 
                 <td
-                id="0a46c347"
+                id="ba8f5787"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41678,7 +41678,7 @@ data-spans_\_7_\_51
 
 
                 <td
-                id="3cf5f1ab"
+                id="7211b18d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41708,7 +41708,7 @@ data-spans_\_7_\_52
 
 
                 <td
-                id="29a31a32"
+                id="b199bca5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41738,7 +41738,7 @@ data-spans_\_7_\_53
 
 
                 <td
-                id="a4832c82"
+                id="ad017343"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41768,7 +41768,7 @@ data-spans_\_7_\_54
 
 
                 <td
-                id="f7959522"
+                id="771225b5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41798,7 +41798,7 @@ data-spans_\_7_\_55
 
 
                 <td
-                id="637a9bfd"
+                id="6abf2c46"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41828,7 +41828,7 @@ data-spans_\_7_\_56
 
 
                 <td
-                id="424c461c"
+                id="121bc806"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41858,7 +41858,7 @@ data-spans_\_7_\_57
 
 
                 <td
-                id="783a8d03"
+                id="03f32edb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41888,7 +41888,7 @@ data-spans_\_7_\_58
 
 
                 <td
-                id="e1923923"
+                id="a812c284"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41918,7 +41918,7 @@ data-spans_\_7_\_59
 
 
                 <td
-                id="3b1f6b9f"
+                id="5afc48f6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41948,7 +41948,7 @@ data-spans_\_7_\_60
 
 
                 <td
-                id="f5669a86"
+                id="26e1332f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -41978,7 +41978,7 @@ data-spans_\_7_\_61
 
 
                 <td
-                id="2f7975a2"
+                id="42727b0b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42008,7 +42008,7 @@ data-spans_\_7_\_62
 
 
                 <td
-                id="368324d8"
+                id="1c952a24"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42038,7 +42038,7 @@ data-spans_\_7_\_63
 
 
                 <td
-                id="df978ced"
+                id="5c66f9a8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42068,7 +42068,7 @@ data-spans_\_7_\_64
 
 
                 <td
-                id="cd4d235a"
+                id="799f3410"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42098,7 +42098,7 @@ data-spans_\_7_\_65
 
 
                 <td
-                id="ea7d569f"
+                id="c3189ec7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42128,7 +42128,7 @@ data-spans_\_7_\_66
 
 
                 <td
-                id="22bc41a5"
+                id="15e5afe6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42158,7 +42158,7 @@ data-spans_\_7_\_67
 
 
                 <td
-                id="d6ffc960"
+                id="9a675cb5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42188,7 +42188,7 @@ data-spans_\_7_\_68
 
 
                 <td
-                id="c41232a5"
+                id="0f01a6e3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42218,7 +42218,7 @@ data-spans_\_7_\_69
 
 
                 <td
-                id="c9e91e2a"
+                id="74a75dd0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42248,7 +42248,7 @@ data-spans_\_7_\_70
 
 
                 <td
-                id="1681a402"
+                id="624348e2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42278,7 +42278,7 @@ data-spans_\_7_\_71
 
 
                 <td
-                id="7e35cf6f"
+                id="3ac609cc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42308,7 +42308,7 @@ data-spans_\_7_\_72
 
 
                 <td
-                id="94fb24a5"
+                id="55275640"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42338,7 +42338,7 @@ data-spans_\_7_\_73
 
 
                 <td
-                id="071fc49f"
+                id="7267acb6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42368,7 +42368,7 @@ data-spans_\_7_\_74
 
 
                 <td
-                id="78f61a1a"
+                id="0b1e508f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42398,7 +42398,7 @@ data-spans_\_7_\_75
 
 
                 <td
-                id="717a15ed"
+                id="e0916bef"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42428,7 +42428,7 @@ data-spans_\_7_\_76
 
 
                 <td
-                id="1963ab2b"
+                id="bc3c90cd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42458,7 +42458,7 @@ data-spans_\_7_\_77
 
 
                 <td
-                id="7119ccb1"
+                id="ecda7ef6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42488,7 +42488,7 @@ data-spans_\_7_\_78
 
 
                 <td
-                id="87213208"
+                id="ed9127f5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42518,7 +42518,7 @@ data-spans_\_7_\_79
 
 
                 <td
-                id="bf3b1d68"
+                id="c6189e1b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42548,7 +42548,7 @@ data-spans_\_7_\_80
 
 
                 <td
-                id="ad684687"
+                id="2a1f72d3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42578,7 +42578,7 @@ data-spans_\_7_\_81
 
 
                 <td
-                id="e9ec75b3"
+                id="81d164c7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42608,7 +42608,7 @@ data-spans_\_7_\_82
 
 
                 <td
-                id="527d33ce"
+                id="72bfcae4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42638,7 +42638,7 @@ data-spans_\_7_\_83
 
 
                 <td
-                id="14f452bb"
+                id="018fc73c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42668,7 +42668,7 @@ data-spans_\_7_\_84
 
 
                 <td
-                id="df041a67"
+                id="0a1c68ac"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42698,7 +42698,7 @@ data-spans_\_7_\_85
 
 
                 <td
-                id="facf9ca3"
+                id="9d5ff368"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42728,7 +42728,7 @@ data-spans_\_7_\_86
 
 
                 <td
-                id="ddbffc57"
+                id="71e9ad59"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42758,7 +42758,7 @@ data-spans_\_7_\_87
 
 
                 <td
-                id="a320420d"
+                id="bbcd6f8d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42788,7 +42788,7 @@ data-spans_\_7_\_88
 
 
                 <td
-                id="6969ee55"
+                id="30bbb5fb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42818,7 +42818,7 @@ data-spans_\_7_\_89
 
 
                 <td
-                id="5867e9e7"
+                id="5ff821cd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42848,7 +42848,7 @@ data-spans_\_7_\_90
 
 
                 <td
-                id="30794f8e"
+                id="bffac6f9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42878,7 +42878,7 @@ data-spans_\_7_\_91
 
 
                 <td
-                id="c7e0bc3d"
+                id="18019508"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42908,7 +42908,7 @@ data-spans_\_7_\_92
 
 
                 <td
-                id="37033e4c"
+                id="79dc3bfc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42938,7 +42938,7 @@ data-spans_\_7_\_93
 
 
                 <td
-                id="64b4c9b5"
+                id="d8b7d0e0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42968,7 +42968,7 @@ data-spans_\_7_\_94
 
 
                 <td
-                id="72bb1ad7"
+                id="93dff323"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -42998,7 +42998,7 @@ data-spans_\_7_\_95
 
 
                 <td
-                id="1d3b3877"
+                id="7a2055bd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43028,7 +43028,7 @@ data-spans_\_7_\_96
 
 
                 <td
-                id="32607cf4"
+                id="5d41e6cd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43058,7 +43058,7 @@ data-spans_\_7_\_97
 
 
                 <td
-                id="be898089"
+                id="4ee34f15"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43088,7 +43088,7 @@ data-spans_\_7_\_98
 
 
                 <td
-                id="035b5ed0"
+                id="f396e299"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43118,7 +43118,7 @@ data-spans_\_7_\_99
 
 
                 <td
-                id="7e984116"
+                id="81676c1c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43148,7 +43148,7 @@ data-spans_\_7_\_100
 
 
                 <td
-                id="d2717a61"
+                id="74df9509"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43178,7 +43178,7 @@ data-spans_\_7_\_101
 
 
                 <td
-                id="18f7db5e"
+                id="339feac9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43208,7 +43208,7 @@ data-spans_\_7_\_102
 
 
                 <td
-                id="1ebcb35d"
+                id="3fda97dc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43238,7 +43238,7 @@ data-spans_\_7_\_103
 
 
                 <td
-                id="2779058d"
+                id="b368d845"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43268,7 +43268,7 @@ data-spans_\_7_\_104
 
 
                 <td
-                id="0c332b89"
+                id="88cd33c3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43298,7 +43298,7 @@ data-spans_\_7_\_105
 
 
                 <td
-                id="7473b9e2"
+                id="0e76b603"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43328,7 +43328,7 @@ data-spans_\_7_\_106
 
 
                 <td
-                id="c71604da"
+                id="77e52772"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43358,7 +43358,7 @@ data-spans_\_7_\_107
 
 
                 <td
-                id="3df47a13"
+                id="ef5c1c17"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43388,7 +43388,7 @@ data-spans_\_7_\_108
 
 
                 <td
-                id="3412c935"
+                id="f838bbbe"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43418,7 +43418,7 @@ data-spans_\_7_\_109
 
 
                 <td
-                id="9e45fd3b"
+                id="2cb7a145"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43448,7 +43448,7 @@ data-spans_\_7_\_110
 
 
                 <td
-                id="1374fccb"
+                id="683a46e6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43478,7 +43478,7 @@ data-spans_\_7_\_111
 
 
                 <td
-                id="a1b53df2"
+                id="c264686e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43508,7 +43508,7 @@ data-spans_\_7_\_112
 
 
                 <td
-                id="85f6b749"
+                id="d7dc2d75"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43538,7 +43538,7 @@ data-spans_\_7_\_113
 
 
                 <td
-                id="2e4d374b"
+                id="bb088041"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43568,7 +43568,7 @@ data-spans_\_7_\_114
 
 
                 <td
-                id="e232c0c7"
+                id="d77aa9e7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43598,7 +43598,7 @@ data-spans_\_7_\_115
 
 
                 <td
-                id="f85fecc8"
+                id="1a91805c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43628,7 +43628,7 @@ data-spans_\_7_\_116
 
 
                 <td
-                id="ebf16416"
+                id="578f46d1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43658,7 +43658,7 @@ data-spans_\_7_\_117
 
 
                 <td
-                id="fe968b8c"
+                id="aa0249e1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43688,7 +43688,7 @@ data-spans_\_7_\_118
 
 
                 <td
-                id="22d50249"
+                id="f56cbfbc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43718,7 +43718,7 @@ data-spans_\_7_\_119
 
 
                 <td
-                id="157d2b83"
+                id="c6ebc187"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43748,7 +43748,7 @@ data-spans_\_7_\_120
 
 
                 <td
-                id="154a3cf3"
+                id="7485a57a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43778,7 +43778,7 @@ data-spans_\_7_\_121
 
 
                 <td
-                id="71a219c2"
+                id="d9fb5e90"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43808,7 +43808,7 @@ data-spans_\_7_\_122
 
 
                 <td
-                id="64c6acb4"
+                id="0f25302c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43838,7 +43838,7 @@ data-spans_\_7_\_123
 
 
                 <td
-                id="23c5d38b"
+                id="bcdbd1e4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43868,7 +43868,7 @@ data-spans_\_7_\_124
 
 
                 <td
-                id="32a5a93f"
+                id="cc2f8625"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43898,7 +43898,7 @@ data-spans_\_7_\_125
 
 
                 <td
-                id="3dc19e3a"
+                id="e08c9061"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43928,7 +43928,7 @@ data-spans_\_7_\_126
 
 
                 <td
-                id="2fb9183f"
+                id="be0cfb27"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43958,7 +43958,7 @@ data-spans_\_7_\_127
 
 
                 <td
-                id="1c8782fb"
+                id="17e8beee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -43988,7 +43988,7 @@ data-spans_\_7_\_128
 
 
                 <td
-                id="5368cd72"
+                id="8de88454"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44018,7 +44018,7 @@ data-spans_\_7_\_129
 
 
                 <td
-                id="e612731f"
+                id="08124dd6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44048,7 +44048,7 @@ data-spans_\_7_\_130
 
 
                 <td
-                id="f891951f"
+                id="79b0ba65"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44078,7 +44078,7 @@ data-spans_\_7_\_131
 
 
                 <td
-                id="2fba4a90"
+                id="00b205d6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44108,7 +44108,7 @@ data-spans_\_7_\_132
 
 
                 <td
-                id="b97e3242"
+                id="85544f2d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44138,7 +44138,7 @@ data-spans_\_7_\_133
 
 
                 <td
-                id="6bd4ef77"
+                id="216161cd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44168,7 +44168,7 @@ data-spans_\_7_\_134
 
 
                 <td
-                id="b9a567d6"
+                id="2402cafc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44198,7 +44198,7 @@ data-spans_\_7_\_135
 
 
                 <td
-                id="9e8178cf"
+                id="06c6ddbf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44228,7 +44228,7 @@ data-spans_\_7_\_136
 
 
                 <td
-                id="19fda00c"
+                id="f360f0e8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44258,7 +44258,7 @@ data-spans_\_7_\_137
 
 
                 <td
-                id="c2c57123"
+                id="62b6ceaa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44288,7 +44288,7 @@ data-spans_\_7_\_138
 
 
                 <td
-                id="8ecb567f"
+                id="f44a8cc5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44318,7 +44318,7 @@ data-spans_\_7_\_139
 
 
                 <td
-                id="d9ff6db0"
+                id="c69aa249"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44348,7 +44348,7 @@ data-spans_\_7_\_140
 
 
                 <td
-                id="528f46ae"
+                id="082e8637"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44378,7 +44378,7 @@ data-spans_\_7_\_141
 
 
                 <td
-                id="0dd88db9"
+                id="71074611"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44412,7 +44412,7 @@ data-spans_\_7_\_142
 
 
                 <th
-                id="1eefa0be"
+                id="7e03d162"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -44440,7 +44440,7 @@ data-spans_\_8_\_-1
 
 
                 <td
-                id="80d60479"
+                id="481a2c54"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44470,7 +44470,7 @@ data-spans_\_8_\_0
 
 
                 <td
-                id="7adef88c"
+                id="5ec4632b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44500,7 +44500,7 @@ data-spans_\_8_\_1
 
 
                 <td
-                id="510acc2e"
+                id="3d44d4da"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44530,7 +44530,7 @@ data-spans_\_8_\_2
 
 
                 <td
-                id="99f8abd2"
+                id="17a96863"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44560,7 +44560,7 @@ data-spans_\_8_\_3
 
 
                 <td
-                id="9c14f5ea"
+                id="913fd5e1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44590,7 +44590,7 @@ data-spans_\_8_\_4
 
 
                 <td
-                id="5aebe733"
+                id="931343e4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44620,7 +44620,7 @@ data-spans_\_8_\_5
 
 
                 <td
-                id="0f2eb1c2"
+                id="3e24a062"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44650,7 +44650,7 @@ data-spans_\_8_\_6
 
 
                 <td
-                id="39b52942"
+                id="844c8443"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44680,7 +44680,7 @@ data-spans_\_8_\_7
 
 
                 <td
-                id="b3348b26"
+                id="57e5b641"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44710,7 +44710,7 @@ data-spans_\_8_\_8
 
 
                 <td
-                id="2af8b79a"
+                id="56ef9795"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44740,7 +44740,7 @@ data-spans_\_8_\_9
 
 
                 <td
-                id="74760612"
+                id="f65a9d34"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44770,7 +44770,7 @@ data-spans_\_8_\_10
 
 
                 <td
-                id="b32abb92"
+                id="622dd6f8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44800,7 +44800,7 @@ data-spans_\_8_\_11
 
 
                 <td
-                id="de988d64"
+                id="1275fe0b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44830,7 +44830,7 @@ data-spans_\_8_\_12
 
 
                 <td
-                id="3b33834c"
+                id="d0bcaaec"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44860,7 +44860,7 @@ data-spans_\_8_\_13
 
 
                 <td
-                id="dfeb6767"
+                id="9804933f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44890,7 +44890,7 @@ data-spans_\_8_\_14
 
 
                 <td
-                id="371958a8"
+                id="34b29733"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44920,7 +44920,7 @@ data-spans_\_8_\_15
 
 
                 <td
-                id="a76801d2"
+                id="e59826f6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44950,7 +44950,7 @@ data-spans_\_8_\_16
 
 
                 <td
-                id="17428186"
+                id="d55d3e60"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -44980,7 +44980,7 @@ data-spans_\_8_\_17
 
 
                 <td
-                id="8ffa664f"
+                id="ceb5fbc8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45010,7 +45010,7 @@ data-spans_\_8_\_18
 
 
                 <td
-                id="7297c3e3"
+                id="b9216474"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45040,7 +45040,7 @@ data-spans_\_8_\_19
 
 
                 <td
-                id="caa95c29"
+                id="c596a6a8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45070,7 +45070,7 @@ data-spans_\_8_\_20
 
 
                 <td
-                id="be5e5c1f"
+                id="af7a7c70"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45100,7 +45100,7 @@ data-spans_\_8_\_21
 
 
                 <td
-                id="f41898bb"
+                id="eb226e26"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45130,7 +45130,7 @@ data-spans_\_8_\_22
 
 
                 <td
-                id="7307a967"
+                id="23f22e24"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45160,7 +45160,7 @@ data-spans_\_8_\_23
 
 
                 <td
-                id="f630e2da"
+                id="9edcc7e2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45190,7 +45190,7 @@ data-spans_\_8_\_24
 
 
                 <td
-                id="bba63f67"
+                id="2224eb4e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45220,7 +45220,7 @@ data-spans_\_8_\_25
 
 
                 <td
-                id="bb1c16d8"
+                id="88d3ce56"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45250,7 +45250,7 @@ data-spans_\_8_\_26
 
 
                 <td
-                id="d34973fe"
+                id="a4277bf9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45280,7 +45280,7 @@ data-spans_\_8_\_27
 
 
                 <td
-                id="5fe2ded4"
+                id="6c02f168"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45310,7 +45310,7 @@ data-spans_\_8_\_28
 
 
                 <td
-                id="11830c21"
+                id="d4809c20"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45340,7 +45340,7 @@ data-spans_\_8_\_29
 
 
                 <td
-                id="f8d13db2"
+                id="be5e594d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45370,7 +45370,7 @@ data-spans_\_8_\_30
 
 
                 <td
-                id="8820f7d4"
+                id="89eefb99"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45400,7 +45400,7 @@ data-spans_\_8_\_31
 
 
                 <td
-                id="563063b0"
+                id="bb624393"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45430,7 +45430,7 @@ data-spans_\_8_\_32
 
 
                 <td
-                id="58463f08"
+                id="c838d59e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45460,7 +45460,7 @@ data-spans_\_8_\_33
 
 
                 <td
-                id="716b4488"
+                id="dfe480d4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45490,7 +45490,7 @@ data-spans_\_8_\_34
 
 
                 <td
-                id="5c45de9b"
+                id="e5e2c5a9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45520,7 +45520,7 @@ data-spans_\_8_\_35
 
 
                 <td
-                id="8fe05a3d"
+                id="eaf64b37"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45550,7 +45550,7 @@ data-spans_\_8_\_36
 
 
                 <td
-                id="e4f9d37c"
+                id="d986846c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45580,7 +45580,7 @@ data-spans_\_8_\_37
 
 
                 <td
-                id="17d04da8"
+                id="47a1e327"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45610,7 +45610,7 @@ data-spans_\_8_\_38
 
 
                 <td
-                id="8bb8c9c1"
+                id="331fc226"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45640,7 +45640,7 @@ data-spans_\_8_\_39
 
 
                 <td
-                id="2b111e69"
+                id="5bdf855e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45670,7 +45670,7 @@ data-spans_\_8_\_40
 
 
                 <td
-                id="a63eb3c5"
+                id="cdba8421"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45700,7 +45700,7 @@ data-spans_\_8_\_41
 
 
                 <td
-                id="f39e2767"
+                id="f7889e46"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45730,7 +45730,7 @@ data-spans_\_8_\_42
 
 
                 <td
-                id="56eeed2f"
+                id="d2b9f342"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45760,7 +45760,7 @@ data-spans_\_8_\_43
 
 
                 <td
-                id="414fe59d"
+                id="7e161f8a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45790,7 +45790,7 @@ data-spans_\_8_\_44
 
 
                 <td
-                id="d559fa6d"
+                id="936b5c41"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45820,7 +45820,7 @@ data-spans_\_8_\_45
 
 
                 <td
-                id="886e0538"
+                id="4b6acad2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45850,7 +45850,7 @@ data-spans_\_8_\_46
 
 
                 <td
-                id="31dec88e"
+                id="bb726bd5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45880,7 +45880,7 @@ data-spans_\_8_\_47
 
 
                 <td
-                id="3cd0963c"
+                id="0276c9eb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45910,7 +45910,7 @@ data-spans_\_8_\_48
 
 
                 <td
-                id="079cd3c4"
+                id="e1e399de"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45940,7 +45940,7 @@ data-spans_\_8_\_49
 
 
                 <td
-                id="eb1e94f2"
+                id="4420b62f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -45970,7 +45970,7 @@ data-spans_\_8_\_50
 
 
                 <td
-                id="7d72e388"
+                id="92897653"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46000,7 +46000,7 @@ data-spans_\_8_\_51
 
 
                 <td
-                id="5281ecc9"
+                id="ca7ba2ba"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46030,7 +46030,7 @@ data-spans_\_8_\_52
 
 
                 <td
-                id="a5a5c80a"
+                id="a36f0291"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46060,7 +46060,7 @@ data-spans_\_8_\_53
 
 
                 <td
-                id="86b254a3"
+                id="42c629bb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46090,7 +46090,7 @@ data-spans_\_8_\_54
 
 
                 <td
-                id="e82f1783"
+                id="8b49dcf4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46120,7 +46120,7 @@ data-spans_\_8_\_55
 
 
                 <td
-                id="e29bc39a"
+                id="09e69a77"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46150,7 +46150,7 @@ data-spans_\_8_\_56
 
 
                 <td
-                id="20b6e546"
+                id="7addd86a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46180,7 +46180,7 @@ data-spans_\_8_\_57
 
 
                 <td
-                id="861f2f6e"
+                id="bcd788d6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46210,7 +46210,7 @@ data-spans_\_8_\_58
 
 
                 <td
-                id="12db3c7b"
+                id="0ba39c74"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46240,7 +46240,7 @@ data-spans_\_8_\_59
 
 
                 <td
-                id="98940a61"
+                id="04abf214"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46270,7 +46270,7 @@ data-spans_\_8_\_60
 
 
                 <td
-                id="ba94a441"
+                id="2f61279f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46300,7 +46300,7 @@ data-spans_\_8_\_61
 
 
                 <td
-                id="bb9969f6"
+                id="94f6bd12"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46330,7 +46330,7 @@ data-spans_\_8_\_62
 
 
                 <td
-                id="1955fc56"
+                id="00961aba"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46360,7 +46360,7 @@ data-spans_\_8_\_63
 
 
                 <td
-                id="4e43ac45"
+                id="5a206677"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46390,7 +46390,7 @@ data-spans_\_8_\_64
 
 
                 <td
-                id="ffdd3513"
+                id="d5eff7c1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46420,7 +46420,7 @@ data-spans_\_8_\_65
 
 
                 <td
-                id="35967ef2"
+                id="82fa9339"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46450,7 +46450,7 @@ data-spans_\_8_\_66
 
 
                 <td
-                id="905ffc4d"
+                id="a1248da5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46480,7 +46480,7 @@ data-spans_\_8_\_67
 
 
                 <td
-                id="430bfa93"
+                id="ed463871"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46510,7 +46510,7 @@ data-spans_\_8_\_68
 
 
                 <td
-                id="c3bbc37b"
+                id="687f5d06"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46540,7 +46540,7 @@ data-spans_\_8_\_69
 
 
                 <td
-                id="1f2d23b4"
+                id="7a07f8b7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46570,7 +46570,7 @@ data-spans_\_8_\_70
 
 
                 <td
-                id="832620c1"
+                id="1db3a7fd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46600,7 +46600,7 @@ data-spans_\_8_\_71
 
 
                 <td
-                id="62d6f214"
+                id="6a2a463b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46630,7 +46630,7 @@ data-spans_\_8_\_72
 
 
                 <td
-                id="1e639900"
+                id="1d8e1a81"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46660,7 +46660,7 @@ data-spans_\_8_\_73
 
 
                 <td
-                id="72f64164"
+                id="6e3d92e3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46690,7 +46690,7 @@ data-spans_\_8_\_74
 
 
                 <td
-                id="29fbc585"
+                id="3a0eb3b6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46720,7 +46720,7 @@ data-spans_\_8_\_75
 
 
                 <td
-                id="414432b9"
+                id="3cfd3b23"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46750,7 +46750,7 @@ data-spans_\_8_\_76
 
 
                 <td
-                id="0c8c1b33"
+                id="ae7e0de0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46780,7 +46780,7 @@ data-spans_\_8_\_77
 
 
                 <td
-                id="31f3f2a0"
+                id="cebd053e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46810,7 +46810,7 @@ data-spans_\_8_\_78
 
 
                 <td
-                id="124c70e9"
+                id="8e0b7245"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46840,7 +46840,7 @@ data-spans_\_8_\_79
 
 
                 <td
-                id="27e41e5d"
+                id="29dd9889"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46870,7 +46870,7 @@ data-spans_\_8_\_80
 
 
                 <td
-                id="9872affe"
+                id="2514fc0b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46900,7 +46900,7 @@ data-spans_\_8_\_81
 
 
                 <td
-                id="08b1ea8d"
+                id="1f4b6879"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46930,7 +46930,7 @@ data-spans_\_8_\_82
 
 
                 <td
-                id="6f18f30d"
+                id="0b93f1c9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46960,7 +46960,7 @@ data-spans_\_8_\_83
 
 
                 <td
-                id="dd4d4376"
+                id="01a277ee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -46990,7 +46990,7 @@ data-spans_\_8_\_84
 
 
                 <td
-                id="d93bc2d7"
+                id="2f135819"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47020,7 +47020,7 @@ data-spans_\_8_\_85
 
 
                 <td
-                id="43a449eb"
+                id="8681c62e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47050,7 +47050,7 @@ data-spans_\_8_\_86
 
 
                 <td
-                id="dbc84778"
+                id="c047e751"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47080,7 +47080,7 @@ data-spans_\_8_\_87
 
 
                 <td
-                id="16453753"
+                id="3ed65e42"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47110,7 +47110,7 @@ data-spans_\_8_\_88
 
 
                 <td
-                id="64b739fb"
+                id="ae1dae99"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47140,7 +47140,7 @@ data-spans_\_8_\_89
 
 
                 <td
-                id="26e6e94d"
+                id="71565651"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47170,7 +47170,7 @@ data-spans_\_8_\_90
 
 
                 <td
-                id="d2e0cc44"
+                id="a6afbdec"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47200,7 +47200,7 @@ data-spans_\_8_\_91
 
 
                 <td
-                id="e9d5480e"
+                id="767ad5ce"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47230,7 +47230,7 @@ data-spans_\_8_\_92
 
 
                 <td
-                id="7ef11169"
+                id="a69c42c3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47260,7 +47260,7 @@ data-spans_\_8_\_93
 
 
                 <td
-                id="3346dd9a"
+                id="6fc1a959"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47290,7 +47290,7 @@ data-spans_\_8_\_94
 
 
                 <td
-                id="158d4466"
+                id="b4ede35b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47320,7 +47320,7 @@ data-spans_\_8_\_95
 
 
                 <td
-                id="e5787b1d"
+                id="4408bfd5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47350,7 +47350,7 @@ data-spans_\_8_\_96
 
 
                 <td
-                id="3e2d33fe"
+                id="595107d0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47380,7 +47380,7 @@ data-spans_\_8_\_97
 
 
                 <td
-                id="dd5fa5d0"
+                id="c1b92289"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47410,7 +47410,7 @@ data-spans_\_8_\_98
 
 
                 <td
-                id="463384a4"
+                id="8cf56a7c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47440,7 +47440,7 @@ data-spans_\_8_\_99
 
 
                 <td
-                id="08030024"
+                id="6badaaa1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47470,7 +47470,7 @@ data-spans_\_8_\_100
 
 
                 <td
-                id="d156668e"
+                id="5d25f85b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47500,7 +47500,7 @@ data-spans_\_8_\_101
 
 
                 <td
-                id="b00710eb"
+                id="17eecf8e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47530,7 +47530,7 @@ data-spans_\_8_\_102
 
 
                 <td
-                id="1f3b470d"
+                id="c9e05745"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47560,7 +47560,7 @@ data-spans_\_8_\_103
 
 
                 <td
-                id="ae969795"
+                id="aa6b7800"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47590,7 +47590,7 @@ data-spans_\_8_\_104
 
 
                 <td
-                id="4439319c"
+                id="e64c1464"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47620,7 +47620,7 @@ data-spans_\_8_\_105
 
 
                 <td
-                id="d4235251"
+                id="f21f5b5b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47650,7 +47650,7 @@ data-spans_\_8_\_106
 
 
                 <td
-                id="58b86924"
+                id="185924da"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47680,7 +47680,7 @@ data-spans_\_8_\_107
 
 
                 <td
-                id="6ad377f6"
+                id="f624acfc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47710,7 +47710,7 @@ data-spans_\_8_\_108
 
 
                 <td
-                id="ce6f6496"
+                id="baa8297a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47740,7 +47740,7 @@ data-spans_\_8_\_109
 
 
                 <td
-                id="3b5ed928"
+                id="1dec9dbd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47770,7 +47770,7 @@ data-spans_\_8_\_110
 
 
                 <td
-                id="3267dcfe"
+                id="f46cdff5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47800,7 +47800,7 @@ data-spans_\_8_\_111
 
 
                 <td
-                id="c689397f"
+                id="538b3e5c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47830,7 +47830,7 @@ data-spans_\_8_\_112
 
 
                 <td
-                id="75fae817"
+                id="bb9e5fc6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47860,7 +47860,7 @@ data-spans_\_8_\_113
 
 
                 <td
-                id="c7fd2c17"
+                id="990b39ad"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47890,7 +47890,7 @@ data-spans_\_8_\_114
 
 
                 <td
-                id="e315595d"
+                id="de9dcd37"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47920,7 +47920,7 @@ data-spans_\_8_\_115
 
 
                 <td
-                id="6857d066"
+                id="d5e9b265"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47950,7 +47950,7 @@ data-spans_\_8_\_116
 
 
                 <td
-                id="9f405ca7"
+                id="a040a5f1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -47980,7 +47980,7 @@ data-spans_\_8_\_117
 
 
                 <td
-                id="2800fb24"
+                id="3ab974ec"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48010,7 +48010,7 @@ data-spans_\_8_\_118
 
 
                 <td
-                id="7324d1b4"
+                id="7ca8cf9f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48040,7 +48040,7 @@ data-spans_\_8_\_119
 
 
                 <td
-                id="36cbf9a4"
+                id="ea9e3f25"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48070,7 +48070,7 @@ data-spans_\_8_\_120
 
 
                 <td
-                id="e1f6a685"
+                id="0d833737"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48100,7 +48100,7 @@ data-spans_\_8_\_121
 
 
                 <td
-                id="4131cff6"
+                id="350548a6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48130,7 +48130,7 @@ data-spans_\_8_\_122
 
 
                 <td
-                id="12dd4305"
+                id="6c46dbfa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48160,7 +48160,7 @@ data-spans_\_8_\_123
 
 
                 <td
-                id="78fbee15"
+                id="adff1833"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48190,7 +48190,7 @@ data-spans_\_8_\_124
 
 
                 <td
-                id="39b02f73"
+                id="cf44f2f9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48220,7 +48220,7 @@ data-spans_\_8_\_125
 
 
                 <td
-                id="28cd0406"
+                id="bd238d39"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48250,7 +48250,7 @@ data-spans_\_8_\_126
 
 
                 <td
-                id="0c987718"
+                id="dbd408c4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48280,7 +48280,7 @@ data-spans_\_8_\_127
 
 
                 <td
-                id="dfd9e341"
+                id="3cffbaa5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48310,7 +48310,7 @@ data-spans_\_8_\_128
 
 
                 <td
-                id="2694287d"
+                id="ed46fd90"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48340,7 +48340,7 @@ data-spans_\_8_\_129
 
 
                 <td
-                id="5d4557ef"
+                id="3f383e88"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48370,7 +48370,7 @@ data-spans_\_8_\_130
 
 
                 <td
-                id="98a37f03"
+                id="4fd08095"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48400,7 +48400,7 @@ data-spans_\_8_\_131
 
 
                 <td
-                id="a6b394f2"
+                id="56bc8091"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48430,7 +48430,7 @@ data-spans_\_8_\_132
 
 
                 <td
-                id="6ad1e14b"
+                id="889661c9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48460,7 +48460,7 @@ data-spans_\_8_\_133
 
 
                 <td
-                id="7849aeae"
+                id="d80780b9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48490,7 +48490,7 @@ data-spans_\_8_\_134
 
 
                 <td
-                id="3867b081"
+                id="17294f0e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48520,7 +48520,7 @@ data-spans_\_8_\_135
 
 
                 <td
-                id="976b90b5"
+                id="83e10f5d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48550,7 +48550,7 @@ data-spans_\_8_\_136
 
 
                 <td
-                id="23b02fd8"
+                id="1455a35e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48580,7 +48580,7 @@ data-spans_\_8_\_137
 
 
                 <td
-                id="79df8e8a"
+                id="3e88eeaf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48610,7 +48610,7 @@ data-spans_\_8_\_138
 
 
                 <td
-                id="7ca64efd"
+                id="092c2d1b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48640,7 +48640,7 @@ data-spans_\_8_\_139
 
 
                 <td
-                id="e301c3b9"
+                id="d3630e36"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48670,7 +48670,7 @@ data-spans_\_8_\_140
 
 
                 <td
-                id="340daeee"
+                id="32a73276"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48700,7 +48700,7 @@ data-spans_\_8_\_141
 
 
                 <td
-                id="5e2c8c5e"
+                id="4126f12c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48734,7 +48734,7 @@ data-spans_\_8_\_142
 
 
                 <th
-                id="832ec246"
+                id="4c567704"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -48762,7 +48762,7 @@ data-spans_\_9_\_-1
 
 
                 <td
-                id="49876be9"
+                id="02b2ca46"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48792,7 +48792,7 @@ data-spans_\_9_\_0
 
 
                 <td
-                id="71ca4f97"
+                id="4dcbcd93"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48822,7 +48822,7 @@ data-spans_\_9_\_1
 
 
                 <td
-                id="540c0c82"
+                id="c4810f47"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48852,7 +48852,7 @@ data-spans_\_9_\_2
 
 
                 <td
-                id="d3818109"
+                id="ee59d0e2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48882,7 +48882,7 @@ data-spans_\_9_\_3
 
 
                 <td
-                id="71a5156e"
+                id="9ab8016e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48912,7 +48912,7 @@ data-spans_\_9_\_4
 
 
                 <td
-                id="ed0c498f"
+                id="c72bd9e6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48942,7 +48942,7 @@ data-spans_\_9_\_5
 
 
                 <td
-                id="5d6f14d1"
+                id="f5a88576"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -48972,7 +48972,7 @@ data-spans_\_9_\_6
 
 
                 <td
-                id="9dc0caa3"
+                id="47a34957"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49002,7 +49002,7 @@ data-spans_\_9_\_7
 
 
                 <td
-                id="e18af44f"
+                id="acaa93af"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49032,7 +49032,7 @@ data-spans_\_9_\_8
 
 
                 <td
-                id="e0575287"
+                id="9bfe9613"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49062,7 +49062,7 @@ data-spans_\_9_\_9
 
 
                 <td
-                id="609984a3"
+                id="39295fd4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49092,7 +49092,7 @@ data-spans_\_9_\_10
 
 
                 <td
-                id="028737d3"
+                id="d4dee2dd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49122,7 +49122,7 @@ data-spans_\_9_\_11
 
 
                 <td
-                id="a09536e4"
+                id="475f88b9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49152,7 +49152,7 @@ data-spans_\_9_\_12
 
 
                 <td
-                id="6fad061c"
+                id="0dc591b3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49182,7 +49182,7 @@ data-spans_\_9_\_13
 
 
                 <td
-                id="6ce2a43e"
+                id="349f2bfb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49212,7 +49212,7 @@ data-spans_\_9_\_14
 
 
                 <td
-                id="12981307"
+                id="55803da6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49242,7 +49242,7 @@ data-spans_\_9_\_15
 
 
                 <td
-                id="8888a06a"
+                id="3d205d3f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49272,7 +49272,7 @@ data-spans_\_9_\_16
 
 
                 <td
-                id="c28d2c59"
+                id="eb0d7bf2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49302,7 +49302,7 @@ data-spans_\_9_\_17
 
 
                 <td
-                id="5605213e"
+                id="42989b98"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49332,7 +49332,7 @@ data-spans_\_9_\_18
 
 
                 <td
-                id="858b8bf5"
+                id="5ffa6090"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49362,7 +49362,7 @@ data-spans_\_9_\_19
 
 
                 <td
-                id="6e2f0c17"
+                id="ba5fb06e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49392,7 +49392,7 @@ data-spans_\_9_\_20
 
 
                 <td
-                id="fd798b43"
+                id="6d599a4a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49422,7 +49422,7 @@ data-spans_\_9_\_21
 
 
                 <td
-                id="4e35ebf2"
+                id="bae23882"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49452,7 +49452,7 @@ data-spans_\_9_\_22
 
 
                 <td
-                id="b95641e4"
+                id="1abadac8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49482,7 +49482,7 @@ data-spans_\_9_\_23
 
 
                 <td
-                id="2ccc4a9a"
+                id="c33b860d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49512,7 +49512,7 @@ data-spans_\_9_\_24
 
 
                 <td
-                id="9eab6a6e"
+                id="629f0db6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49542,7 +49542,7 @@ data-spans_\_9_\_25
 
 
                 <td
-                id="8b9832f6"
+                id="52cb481f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49572,7 +49572,7 @@ data-spans_\_9_\_26
 
 
                 <td
-                id="9f54ad36"
+                id="c1fa8695"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49602,7 +49602,7 @@ data-spans_\_9_\_27
 
 
                 <td
-                id="b7918115"
+                id="939fb4e4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49632,7 +49632,7 @@ data-spans_\_9_\_28
 
 
                 <td
-                id="2265d795"
+                id="eae42ceb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49662,7 +49662,7 @@ data-spans_\_9_\_29
 
 
                 <td
-                id="345867c9"
+                id="6d4475ce"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49692,7 +49692,7 @@ data-spans_\_9_\_30
 
 
                 <td
-                id="216b08ab"
+                id="00ae93a2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49722,7 +49722,7 @@ data-spans_\_9_\_31
 
 
                 <td
-                id="42f916ad"
+                id="0af5dcae"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49752,7 +49752,7 @@ data-spans_\_9_\_32
 
 
                 <td
-                id="bad70d3e"
+                id="615e2e7c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49782,7 +49782,7 @@ data-spans_\_9_\_33
 
 
                 <td
-                id="302619e9"
+                id="47d823d0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49812,7 +49812,7 @@ data-spans_\_9_\_34
 
 
                 <td
-                id="87b625a5"
+                id="e3635cdc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49842,7 +49842,7 @@ data-spans_\_9_\_35
 
 
                 <td
-                id="14f43d6d"
+                id="947fb5af"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49872,7 +49872,7 @@ data-spans_\_9_\_36
 
 
                 <td
-                id="b346fc60"
+                id="46322bcc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49902,7 +49902,7 @@ data-spans_\_9_\_37
 
 
                 <td
-                id="5437f2e1"
+                id="c9d393f7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49932,7 +49932,7 @@ data-spans_\_9_\_38
 
 
                 <td
-                id="ffcb8bfb"
+                id="a45f6e55"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49962,7 +49962,7 @@ data-spans_\_9_\_39
 
 
                 <td
-                id="2e6ab7dc"
+                id="f0f62d68"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -49992,7 +49992,7 @@ data-spans_\_9_\_40
 
 
                 <td
-                id="62695170"
+                id="00f778d7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50022,7 +50022,7 @@ data-spans_\_9_\_41
 
 
                 <td
-                id="2a8cf257"
+                id="4149f23f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50052,7 +50052,7 @@ data-spans_\_9_\_42
 
 
                 <td
-                id="c28013d0"
+                id="552f7ef2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50082,7 +50082,7 @@ data-spans_\_9_\_43
 
 
                 <td
-                id="7e2d968f"
+                id="f3303bb0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50112,7 +50112,7 @@ data-spans_\_9_\_44
 
 
                 <td
-                id="5daafa0b"
+                id="e147d7ba"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50142,7 +50142,7 @@ data-spans_\_9_\_45
 
 
                 <td
-                id="8bb14d48"
+                id="41af62ef"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50172,7 +50172,7 @@ data-spans_\_9_\_46
 
 
                 <td
-                id="21b52a35"
+                id="5a25a40f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50202,7 +50202,7 @@ data-spans_\_9_\_47
 
 
                 <td
-                id="13023a63"
+                id="9cbd6e43"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50232,7 +50232,7 @@ data-spans_\_9_\_48
 
 
                 <td
-                id="6724fca9"
+                id="7e023fb6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50262,7 +50262,7 @@ data-spans_\_9_\_49
 
 
                 <td
-                id="6f6d7621"
+                id="11ea7852"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50292,7 +50292,7 @@ data-spans_\_9_\_50
 
 
                 <td
-                id="3bd48082"
+                id="ede8682b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50322,7 +50322,7 @@ data-spans_\_9_\_51
 
 
                 <td
-                id="baaefae0"
+                id="fdc382a1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50352,7 +50352,7 @@ data-spans_\_9_\_52
 
 
                 <td
-                id="250a1380"
+                id="f36e4f53"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50382,7 +50382,7 @@ data-spans_\_9_\_53
 
 
                 <td
-                id="b9f4ed89"
+                id="51d88ba5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50412,7 +50412,7 @@ data-spans_\_9_\_54
 
 
                 <td
-                id="c1363dc7"
+                id="e2109388"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50442,7 +50442,7 @@ data-spans_\_9_\_55
 
 
                 <td
-                id="602071dd"
+                id="ec522453"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50472,7 +50472,7 @@ data-spans_\_9_\_56
 
 
                 <td
-                id="6c863632"
+                id="8f5594f1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50502,7 +50502,7 @@ data-spans_\_9_\_57
 
 
                 <td
-                id="5d3bfeb8"
+                id="0db1197e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50532,7 +50532,7 @@ data-spans_\_9_\_58
 
 
                 <td
-                id="7af71e73"
+                id="1952bd2f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50562,7 +50562,7 @@ data-spans_\_9_\_59
 
 
                 <td
-                id="8101e531"
+                id="c5bb13c1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50592,7 +50592,7 @@ data-spans_\_9_\_60
 
 
                 <td
-                id="49834897"
+                id="23ebebb7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50622,7 +50622,7 @@ data-spans_\_9_\_61
 
 
                 <td
-                id="e1f2ef2c"
+                id="eaebf69b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50652,7 +50652,7 @@ data-spans_\_9_\_62
 
 
                 <td
-                id="a8e7ef5b"
+                id="309655a1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50682,7 +50682,7 @@ data-spans_\_9_\_63
 
 
                 <td
-                id="e235c448"
+                id="fcf278f0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50712,7 +50712,7 @@ data-spans_\_9_\_64
 
 
                 <td
-                id="bddcc086"
+                id="fcdd99eb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50742,7 +50742,7 @@ data-spans_\_9_\_65
 
 
                 <td
-                id="558fd2f2"
+                id="c7cb3c9c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50772,7 +50772,7 @@ data-spans_\_9_\_66
 
 
                 <td
-                id="a59a762c"
+                id="a0a69d87"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50802,7 +50802,7 @@ data-spans_\_9_\_67
 
 
                 <td
-                id="04c963f3"
+                id="eec5d2ea"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50832,7 +50832,7 @@ data-spans_\_9_\_68
 
 
                 <td
-                id="ff5bae46"
+                id="9432052c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50862,7 +50862,7 @@ data-spans_\_9_\_69
 
 
                 <td
-                id="f150dde0"
+                id="3cd051ee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50892,7 +50892,7 @@ data-spans_\_9_\_70
 
 
                 <td
-                id="3cc5ad03"
+                id="acd9cd33"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50922,7 +50922,7 @@ data-spans_\_9_\_71
 
 
                 <td
-                id="f8d22986"
+                id="71215459"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50952,7 +50952,7 @@ data-spans_\_9_\_72
 
 
                 <td
-                id="5dc27af5"
+                id="ae72c477"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -50982,7 +50982,7 @@ data-spans_\_9_\_73
 
 
                 <td
-                id="83bb5b9a"
+                id="c6f59fc5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51012,7 +51012,7 @@ data-spans_\_9_\_74
 
 
                 <td
-                id="2b2ba8ec"
+                id="1afe1047"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51042,7 +51042,7 @@ data-spans_\_9_\_75
 
 
                 <td
-                id="c440437b"
+                id="52793d12"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51072,7 +51072,7 @@ data-spans_\_9_\_76
 
 
                 <td
-                id="d1fe549d"
+                id="ceabc30b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51102,7 +51102,7 @@ data-spans_\_9_\_77
 
 
                 <td
-                id="4c24de10"
+                id="50f246cd"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51132,7 +51132,7 @@ data-spans_\_9_\_78
 
 
                 <td
-                id="41fcb6c7"
+                id="311888b1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51162,7 +51162,7 @@ data-spans_\_9_\_79
 
 
                 <td
-                id="201b080d"
+                id="afff15c8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51192,7 +51192,7 @@ data-spans_\_9_\_80
 
 
                 <td
-                id="3da1574f"
+                id="493ebca3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51222,7 +51222,7 @@ data-spans_\_9_\_81
 
 
                 <td
-                id="50710a36"
+                id="b176a154"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51252,7 +51252,7 @@ data-spans_\_9_\_82
 
 
                 <td
-                id="381ed535"
+                id="cfee53c9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51282,7 +51282,7 @@ data-spans_\_9_\_83
 
 
                 <td
-                id="622b7227"
+                id="24e05ba4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51312,7 +51312,7 @@ data-spans_\_9_\_84
 
 
                 <td
-                id="a26c42a5"
+                id="fb33f0f0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51342,7 +51342,7 @@ data-spans_\_9_\_85
 
 
                 <td
-                id="24858454"
+                id="8f415a2e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51372,7 +51372,7 @@ data-spans_\_9_\_86
 
 
                 <td
-                id="76b72c90"
+                id="b6c8ac0e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51402,7 +51402,7 @@ data-spans_\_9_\_87
 
 
                 <td
-                id="770effe0"
+                id="a981ed5a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51432,7 +51432,7 @@ data-spans_\_9_\_88
 
 
                 <td
-                id="554c6b2f"
+                id="e5406c16"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51462,7 +51462,7 @@ data-spans_\_9_\_89
 
 
                 <td
-                id="4999221e"
+                id="bf47551e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51492,7 +51492,7 @@ data-spans_\_9_\_90
 
 
                 <td
-                id="a2853634"
+                id="342b7f2c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51522,7 +51522,7 @@ data-spans_\_9_\_91
 
 
                 <td
-                id="61424d72"
+                id="0baddc49"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51552,7 +51552,7 @@ data-spans_\_9_\_92
 
 
                 <td
-                id="3e647f43"
+                id="69230112"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51582,7 +51582,7 @@ data-spans_\_9_\_93
 
 
                 <td
-                id="9d03e9bc"
+                id="7ff67ff5"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51612,7 +51612,7 @@ data-spans_\_9_\_94
 
 
                 <td
-                id="9e673f44"
+                id="d78f171e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51642,7 +51642,7 @@ data-spans_\_9_\_95
 
 
                 <td
-                id="f2824803"
+                id="1fdac7bf"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51672,7 +51672,7 @@ data-spans_\_9_\_96
 
 
                 <td
-                id="43408825"
+                id="7df9927d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51702,7 +51702,7 @@ data-spans_\_9_\_97
 
 
                 <td
-                id="34b061f5"
+                id="637a7e42"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51732,7 +51732,7 @@ data-spans_\_9_\_98
 
 
                 <td
-                id="069923f8"
+                id="36b0baaa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51762,7 +51762,7 @@ data-spans_\_9_\_99
 
 
                 <td
-                id="1dadf592"
+                id="5a260bcb"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51792,7 +51792,7 @@ data-spans_\_9_\_100
 
 
                 <td
-                id="f55fee8e"
+                id="b2d2d7fa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51822,7 +51822,7 @@ data-spans_\_9_\_101
 
 
                 <td
-                id="65a94f13"
+                id="4ba73028"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51852,7 +51852,7 @@ data-spans_\_9_\_102
 
 
                 <td
-                id="6b777eff"
+                id="bd1dfdab"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51882,7 +51882,7 @@ data-spans_\_9_\_103
 
 
                 <td
-                id="023d8a39"
+                id="43df044e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51912,7 +51912,7 @@ data-spans_\_9_\_104
 
 
                 <td
-                id="5b1e03ed"
+                id="15714e2c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51942,7 +51942,7 @@ data-spans_\_9_\_105
 
 
                 <td
-                id="4b0a6b1b"
+                id="8e63632a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -51972,7 +51972,7 @@ data-spans_\_9_\_106
 
 
                 <td
-                id="d74de4e7"
+                id="33bf659e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52002,7 +52002,7 @@ data-spans_\_9_\_107
 
 
                 <td
-                id="d7fa8499"
+                id="4c71f991"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52032,7 +52032,7 @@ data-spans_\_9_\_108
 
 
                 <td
-                id="c4da92ba"
+                id="9655d5d4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52062,7 +52062,7 @@ data-spans_\_9_\_109
 
 
                 <td
-                id="47c58431"
+                id="3025b075"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52092,7 +52092,7 @@ data-spans_\_9_\_110
 
 
                 <td
-                id="5cf20b43"
+                id="0ff79b17"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52122,7 +52122,7 @@ data-spans_\_9_\_111
 
 
                 <td
-                id="05fe0aa4"
+                id="ab38651e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52152,7 +52152,7 @@ data-spans_\_9_\_112
 
 
                 <td
-                id="42612924"
+                id="753fbbd0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52182,7 +52182,7 @@ data-spans_\_9_\_113
 
 
                 <td
-                id="a7d05bf3"
+                id="7b9003d0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52212,7 +52212,7 @@ data-spans_\_9_\_114
 
 
                 <td
-                id="8763b49e"
+                id="10e3155b"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52242,7 +52242,7 @@ data-spans_\_9_\_115
 
 
                 <td
-                id="5a271651"
+                id="77067cef"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52272,7 +52272,7 @@ data-spans_\_9_\_116
 
 
                 <td
-                id="cb2543af"
+                id="cbe03c8f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52302,7 +52302,7 @@ data-spans_\_9_\_117
 
 
                 <td
-                id="e5a66f21"
+                id="3bb056a6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52332,7 +52332,7 @@ data-spans_\_9_\_118
 
 
                 <td
-                id="132c145a"
+                id="f18b4642"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52362,7 +52362,7 @@ data-spans_\_9_\_119
 
 
                 <td
-                id="239b06a1"
+                id="0054dd61"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52392,7 +52392,7 @@ data-spans_\_9_\_120
 
 
                 <td
-                id="1c966223"
+                id="b2754669"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52422,7 +52422,7 @@ data-spans_\_9_\_121
 
 
                 <td
-                id="4c429be1"
+                id="0d0ece13"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52452,7 +52452,7 @@ data-spans_\_9_\_122
 
 
                 <td
-                id="c092ad1b"
+                id="fa9b4eb9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52482,7 +52482,7 @@ data-spans_\_9_\_123
 
 
                 <td
-                id="2e618224"
+                id="771c9fe2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52512,7 +52512,7 @@ data-spans_\_9_\_124
 
 
                 <td
-                id="5ec18cb8"
+                id="e7e99735"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52542,7 +52542,7 @@ data-spans_\_9_\_125
 
 
                 <td
-                id="292326cf"
+                id="ed0570ae"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52572,7 +52572,7 @@ data-spans_\_9_\_126
 
 
                 <td
-                id="2082df0f"
+                id="8480665c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52602,7 +52602,7 @@ data-spans_\_9_\_127
 
 
                 <td
-                id="a7bb5a99"
+                id="09baba69"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52632,7 +52632,7 @@ data-spans_\_9_\_128
 
 
                 <td
-                id="7f266b63"
+                id="a8da6287"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52662,7 +52662,7 @@ data-spans_\_9_\_129
 
 
                 <td
-                id="b5cbd88f"
+                id="13826a78"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52692,7 +52692,7 @@ data-spans_\_9_\_130
 
 
                 <td
-                id="47e790dc"
+                id="fe975432"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52722,7 +52722,7 @@ data-spans_\_9_\_131
 
 
                 <td
-                id="1a33cfae"
+                id="56f4e74a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52752,7 +52752,7 @@ data-spans_\_9_\_132
 
 
                 <td
-                id="b2601968"
+                id="9d272dd6"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52782,7 +52782,7 @@ data-spans_\_9_\_133
 
 
                 <td
-                id="599299cc"
+                id="a5a8775e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52812,7 +52812,7 @@ data-spans_\_9_\_134
 
 
                 <td
-                id="6d8291dd"
+                id="688cb9c3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52842,7 +52842,7 @@ data-spans_\_9_\_135
 
 
                 <td
-                id="0f9737c2"
+                id="0cb16d3e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52872,7 +52872,7 @@ data-spans_\_9_\_136
 
 
                 <td
-                id="27726ff4"
+                id="4384c897"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52902,7 +52902,7 @@ data-spans_\_9_\_137
 
 
                 <td
-                id="31c5351c"
+                id="5b53c7a3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52932,7 +52932,7 @@ data-spans_\_9_\_138
 
 
                 <td
-                id="1604ed1b"
+                id="9482bc56"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52962,7 +52962,7 @@ data-spans_\_9_\_139
 
 
                 <td
-                id="abb47421"
+                id="a676513c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -52992,7 +52992,7 @@ data-spans_\_9_\_140
 
 
                 <td
-                id="777ff9b0"
+                id="75f37745"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -53022,7 +53022,7 @@ data-spans_\_9_\_141
 
 
                 <td
-                id="c647b29a"
+                id="016a3c85"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -70276,7 +70276,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
         </div>
     </template>
 
-    <skrub-table-report class="report" id="report_0f84b673">
+    <skrub-table-report class="report" id="report_dd0d4e35">
     </skrub-table-report>
 
     <script type="module">
@@ -71380,7 +71380,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
     </script>
 </div>
 
-<div id="report_0f84b673-wrapper-fallback">
+<div id="report_dd0d4e35-wrapper-fallback">
     <h2>Please enable javascript</h2>
     <p>
         The skrub table reports need javascript to display correctly. If you are
@@ -71391,8 +71391,8 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 </div>
 
 <script>
- document.getElementById("report_0f84b673-wrapper").removeAttribute("hidden");
- document.getElementById("report_0f84b673-wrapper-fallback").setAttribute("hidden", "");
+ document.getElementById("report_dd0d4e35-wrapper").removeAttribute("hidden");
+ document.getElementById("report_dd0d4e35-wrapper-fallback").setAttribute("hidden", "");
 </script>
 </div>
 <br />
@@ -71432,6 +71432,9 @@ HistGradientBoostingRegressor().fit(vectorized_X, y)
   --sklearn-color-fitted-level-1: #d4ebff;
   --sklearn-color-fitted-level-2: #b3dbfd;
   --sklearn-color-fitted-level-3: cornflowerblue;
+  /\* Chosen to keep at least 3:1 contrast (WCAG 1.4.11) against every
+  background (in both light and dark themes). \*/
+  --sklearn-color-focus: #8f3ce0;
 }
 
 .sk-global.light {
@@ -71457,15 +71460,20 @@ HistGradientBoostingRegressor().fit(vectorized_X, y)
   padding: 0;
 }
 
-.sk-global input.sk-hidden--visually {
-  border: 0;
-  clip-path: inset(100%);
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  padding: 0;
-  position: absolute;
-  width: 1px;
+/\* The first selector is the scrollable container itself which is focusable. \*/
+.sk-global:focus-visible,
+.sk-global :focus-visible {
+  outline: 2px solid var(--sklearn-color-focus);
+  outline-offset: -2px;
+  border-radius: 0.25em;
+}
+
+/\* Focus ring sits outside copy-paste icon.
+   The outline is repeated because notebooks sets it. We need
+   a more specific selector than the generic rule above. \*/
+.sk-global .copy-paste-icon:focus-visible {
+    outline: 2px solid var(--sklearn-color-focus);
+    outline-offset: 2px;
 }
 
 .sk-global div.sk-dashed-wrapped {
@@ -71563,35 +71571,42 @@ clickable and can be expanded/collapsed.
 }
 
 /\* Toggleable label \*/
-.sk-global label.sk-toggleable_\_label {
+.sk-global summary.sk-toggleable_\_label {
   cursor: pointer;
-  display: flex;
+  text-align: center;
   width: 100%;
   margin-bottom: 0;
   padding: 0.5em;
   box-sizing: border-box;
-  text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
 }
 
-.sk-global label.sk-toggleable_\_label .caption {
+.sk-global summary::marker {
+  color: var(--sklearn-color-icon)
+}
+
+.sk-global summary.sk-toggleable_\_label--no-marker {
+  list-style: none;
+}
+
+/\* Lay out the label content (name + doc link) in a row next to the marker. \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-left: 0.5em;
+}
+
+/\* Stack the estimator name/caption with flex, since they are spans.
+  <summary> only accepts phrasing content \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-name {
+  display: flex;
+  flex-direction: column;
+}
+
+.sk-global summary.sk-toggleable_\_label .caption {
   font-size: 0.6rem;
   font-weight: lighter;
   color: var(--sklearn-color-text-muted);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:before {
-  /\* Arrow on the left of the label \*/
-  content: "▸";
-  float: left;
-  margin-right: 0.25em;
-  color: var(--sklearn-color-icon);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:hover:before {
-  color: var(--sklearn-color-text);
 }
 
 /\* Toggleable content - dropdown \*/
@@ -71621,65 +71636,57 @@ clickable and can be expanded/collapsed.
   background-color: var(--sklearn-color-fitted-level-0);
 }
 
-.sk-global input.sk-toggleable_\_control:checked~div.sk-toggleable_\_content {
+.sk-global details[open] > div.sk-toggleable_\_content {
   /\* Expand drop-down \*/
   display: block;
   width: 100%;
   overflow: visible;
 }
 
-.sk-global input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label-arrow:before {
-  content: "▾";
-}
-
 /\* Pipeline/ColumnTransformer-specific style \*/
 
-.sk-global div.sk-label input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label details[open] > summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-label.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label.fitted details[open] > summary.sk-toggleable_\_label {
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
 /\* Estimator-specific style \*/
 
 /\* Colorize estimator box \*/
-.sk-global div.sk-estimator input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator details[open] > summary.sk-toggleable_\_label {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-estimator.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator.fitted details[open] > summary.sk-toggleable_\_label {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
-.sk-global div.sk-label label.sk-toggleable_\_label,
+/\* Estimator label \*/
+.sk-global div.sk-label summary.sk-toggleable_\_label,
 .sk-global div.sk-label label {
   /\* The background is the default theme color \*/
   color: var(--sklearn-color-text-on-default-background);
+  font-family: monospace;
+  font-weight: bold;
+  line-height: 1.2em;
 }
 
 /\* On hover, darken the color of the background \*/
-.sk-global div.sk-label:hover label.sk-toggleable_\_label {
+.sk-global div.sk-label:hover summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
 /\* Label box, darken color on hover, fitted \*/
-.sk-global div.sk-label.fitted:hover label.sk-toggleable_\_label.fitted {
+.sk-global div.sk-label.fitted:hover summary.sk-toggleable_\_label.fitted {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-fitted-level-2);
-}
-
-/\* Estimator label \*/
-
-.sk-global div.sk-label label {
-  font-family: monospace;
-  font-weight: bold;
-  line-height: 1.2em;
 }
 
 .sk-global div.sk-label-container {
@@ -71733,7 +71740,7 @@ a:visited.sk-estimator-doc-link {
   text-align: center;
   /\* unfitted \*/
   border: var(--sklearn-color-unfitted-level-3) 1pt solid;
-  color: var(--sklearn-color-unfitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
 .sk-estimator-doc-link.fitted,
@@ -71742,14 +71749,15 @@ a:visited.sk-estimator-doc-link.fitted {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-0);
   border: var(--sklearn-color-fitted-level-3) 1pt solid;
-  color: var(--sklearn-color-fitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
-/\* On hover \*/
+/\* On hover.
+   The descendant selectors are needed to outrank \`a:link.sk-estimator-doc-link\`
+   above, which is more specific than a bare \`.sk-estimator-doc-link:hover\`. \*/
 div.sk-estimator:hover .sk-estimator-doc-link:hover,
 .sk-estimator-doc-link:hover,
-div.sk-label-container:hover .sk-estimator-doc-link:hover,
-.sk-estimator-doc-link:hover {
+div.sk-label-container:hover .sk-estimator-doc-link:hover {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -71759,8 +71767,7 @@ div.sk-label-container:hover .sk-estimator-doc-link:hover,
 
 div.sk-estimator.fitted:hover .sk-estimator-doc-link.fitted:hover,
 .sk-estimator-doc-link.fitted:hover,
-div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
-.sk-estimator-doc-link.fitted:hover {
+div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -71793,45 +71800,15 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
   border: var(--sklearn-color-fitted-level-3);
 }
 
-.sk-estimator-doc-link:hover span {
+.sk-estimator-doc-link:hover span,
+.sk-estimator-doc-link:focus-visible span {
   display: block;
 }
 
-/\* "?"-specific style due to the \`<a>\` HTML tag \*/
-
-.sk-global a.estimator_doc_link {
-  float: right;
-  font-size: 1rem;
-  line-height: 1em;
-  font-family: monospace;
-  background-color: var(--sklearn-color-unfitted-level-0);
-  border-radius: 1rem;
-  height: 1rem;
-  width: 1rem;
-  text-decoration: none;
-  /\* unfitted \*/
-  color: var(--sklearn-color-unfitted-level-1);
-  border: var(--sklearn-color-unfitted-level-1) 1pt solid;
-}
-
-.sk-global a.estimator_doc_link.fitted {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-0);
-  border: var(--sklearn-color-fitted-level-1) 1pt solid;
-  color: var(--sklearn-color-fitted-level-1);
-}
-
-/\* On hover \*/
-.sk-global a.estimator_doc_link:hover {
-  /\* unfitted \*/
-  background-color: var(--sklearn-color-unfitted-level-3);
-  color: var(--sklearn-color-background);
-  text-decoration: none;
-}
-
-.sk-global a.estimator_doc_link.fitted:hover {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-3);
+/\* Focus ring round and outside of the small circular icon \*/
+.sk-global .sk-estimator-doc-link:focus-visible {
+  border-radius: 1em;
+  outline-offset: 1px;
 }
 
 .sk-top-container.sk-global {
@@ -71886,10 +71863,19 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
 /\*
     \`table td\`is set in notebook with right text-align.
     We need to overwrite it.
+    Padding added here so params without a doc link look like params
+    with a link.
 \*/
 .estimator-table table td.param {
     text-align: left;
     position: relative;
+    padding: .5em;
+}
+
+/\*
+    When the cell holds a link, the link brings its own padding
+\*/
+.estimator-table table td.param:has(a.param-doc-link) {
     padding: 0;
 }
 
@@ -71908,11 +71894,6 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
     text-align: left !important;
 }
 
-.user-set td i,
-.default td i {
-    color: black;
-}
-
 td.fitted-att-type {
     white-space: preserve nowrap;
 }
@@ -71929,14 +71910,6 @@ a.param-doc-link:visited {
     color: inherit;
     display: block;
     padding: .5em;
-}
-
-@supports(anchor-name: --doc-link) {
-    a.param-doc-link,
-    a.param-doc-link:link,
-    a.param-doc-link:visited {
-    anchor-name: --doc-link;
-    }
 }
 
 /\* "hack" to make the entire area of the cell containing the link clickable \*/
@@ -71980,7 +71953,9 @@ a.param-doc-link::before {
     border: thin solid var(--sklearn-color-fitted-level-3);
 }
 
-.param-doc-link:hover .param-doc-description {
+/\* The tooltip is shown on hover and when the link takes keyboard focus. \*/
+.param-doc-link:hover .param-doc-description,
+.param-doc-link:focus .param-doc-description {
     display: block;
 }
 
@@ -71998,14 +71973,8 @@ a.param-doc-link::before {
     background-color: transparent;
 }
 
-.copy-paste-icon:focus-visible {
-    outline: 1px solid currentColor;
-    outline-offset: 1px;
-}
-
 .features {
   font-family: monospace;
-  cursor: pointer;
   background-color: var(--sklearn-color-unfitted-level-0);
   border: 1px dotted var(--sklearn-color-border-box);
   border-radius: .20em;
@@ -72019,13 +71988,15 @@ a.param-doc-link::before {
 
 .features summary {
   cursor: pointer;
-  display: flex;
   margin-bottom: 0;
   text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
   padding: .25em;
+}
+
+.features summary .features-summary-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
 }
 
 .features details[open] > summary {
@@ -72037,15 +72008,6 @@ a.param-doc-link::before {
 .features.fitted details[open] > summary {
   background-color: var(--sklearn-color-fitted-level-2);
   border-radius: .20em 0 0 0;
-}
-
-.features details > summary .arrow::before {
-  content: "▸";
-  color: grey;
-}
-
-.features details[open] > summary .arrow::before {
-  content: "▾";
 }
 
 .features details:hover > summary {
@@ -72088,9 +72050,16 @@ a.param-doc-link::before {
   filter: grayscale(100%) opacity(60%);
 }
 
+/\* The grayscale filter above also applies to the focus ring. Reset it.
+  The copy-paste buttons ring's style lives in estimator.css. \*/
+.features .copy-paste-icon:focus-visible {
+  filter: none;
+}
+
 .features .features-container table {
   width: 100%;
   margin: 0.01em;
+  table-layout: inherit;
 }
 
 .features .features-container table tr:nth-child(odd) {
@@ -72103,10 +72072,6 @@ a.param-doc-link::before {
 
 .features .features-container table tr:hover {
   background-color: #e0e0e0;
-}
-
-.features .features-container table {
-  table-layout: inherit;
 }
 
 .features .features-container table td {
@@ -72122,7 +72087,7 @@ a.param-doc-link::before {
   justify-content: center;
   margin-top: 0.5em;
 }
-</style><body><div id="sk-container-id-10" tabindex="0" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>HistGradientBoostingRegressor()</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-53" type="checkbox" checked><label for="sk-estimator-id-53" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>HistGradientBoostingRegressor</div></div><div><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html">?<span>Documentation for HistGradientBoostingRegressor</span></a><span class="sk-estimator-doc-link fitted">i<span>Fitted</span></span></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="">
+</style><body><div id="sk-container-id-10" tabindex="0" role="region" aria-label="HistGradientBoostingRegressor estimator diagram" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>HistGradientBoostingRegressor()</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><details class="sk-toggleable" open><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>HistGradientBoostingRegressor</span></span><span><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html">?<span>Documentation for HistGradientBoostingRegressor</span></a><span class="sk-estimator-doc-link fitted">i<span>Fitted</span></span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -72138,11 +72103,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-loss;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=loss,-%7B%27squared_error%27%2C%20%27absolute_error%27%2C%20%27gamma%27%2C%20%27poisson%27%2C%20%27quantile%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27squared_error%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=loss,-%7B%27squared_error%27%2C%20%27absolute_error%27%2C%20%27gamma%27%2C%20%27poisson%27%2C%20%27quantile%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27squared_error%27">
             loss
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-loss;">
-            loss: {&#x27;squared_error&#x27;, &#x27;absolute_error&#x27;, &#x27;gamma&#x27;, &#x27;poisson&#x27;, &#x27;quantile&#x27;},             default=&#x27;squared_error&#x27;<br><br>The loss function to use in the boosting process. Note that the<br>&quot;squared error&quot;, &quot;gamma&quot; and &quot;poisson&quot; losses actually implement<br>&quot;half least squares loss&quot;, &quot;half gamma deviance&quot; and &quot;half poisson<br>deviance&quot; to simplify the computation of the gradient. Furthermore,<br>&quot;gamma&quot; and &quot;poisson&quot; losses internally use a log-link, &quot;gamma&quot;<br>requires \`\`y &gt; 0\`\` and &quot;poisson&quot; requires \`\`y &gt;= 0\`\`.<br>&quot;quantile&quot; uses the pinball loss.<br><br>.. versionchanged:: 0.23<br>   Added option &#x27;poisson&#x27;.<br><br>.. versionchanged:: 1.1<br>   Added option &#x27;quantile&#x27;.<br><br>.. versionchanged:: 1.3<br>   Added option &#x27;gamma&#x27;.</span>
+            loss: {&#x27;squared_error&#x27;, &#x27;absolute_error&#x27;, &#x27;gamma&#x27;, &#x27;poisson&#x27;, &#x27;quantile&#x27;},             default=&#x27;squared_error&#x27;<br><br>The loss function to use in the boosting process. Note that the<br>&quot;squared error&quot;, &quot;gamma&quot; and &quot;poisson&quot; losses actually implement<br>&quot;half least squares loss&quot;, &quot;half gamma deviance&quot; and &quot;half poisson<br>deviance&quot; to simplify the computation of the gradient. Furthermore,<br>&quot;gamma&quot; and &quot;poisson&quot; losses internally use a log-link, &quot;gamma&quot;<br>requires \`\`y &gt; 0\`\` and &quot;poisson&quot; requires \`\`y &gt;= 0\`\`.<br>&quot;quantile&quot; uses the pinball loss.<br><br>.. versionchanged:: 1.1<br>   Added option &#x27;quantile&#x27;.<br><br>.. versionchanged:: 1.3<br>   Added option &#x27;gamma&#x27;.</span>
         </a>
     </td>
             <td class="value">&#x27;squared_error&#x27;</td>
@@ -72158,9 +72123,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-quantile;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=quantile,-float%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=quantile,-float%2C%20default%3DNone">
             quantile
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-quantile;">
             quantile: float, default=None<br><br>If loss is &quot;quantile&quot;, this parameter specifies which quantile to be estimated<br>and must be between 0 and 1.</span>
         </a>
@@ -72178,9 +72143,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-learning_rate;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=learning_rate,-float%2C%20default%3D0.1">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=learning_rate,-float%2C%20default%3D0.1">
             learning_rate
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-learning_rate;">
             learning_rate: float, default=0.1<br><br>The learning rate, also known as \*shrinkage\*. This is used as a<br>multiplicative factor for the leaves values. Use \`\`1\`\` for no<br>shrinkage.</span>
         </a>
@@ -72198,9 +72163,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_iter;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_iter,-int%2C%20default%3D100">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_iter,-int%2C%20default%3D100">
             max_iter
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_iter;">
             max_iter: int, default=100<br><br>The maximum number of iterations of the boosting process, i.e. the<br>maximum number of trees.</span>
         </a>
@@ -72218,9 +72183,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_leaf_nodes;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_leaf_nodes,-int%20or%20None%2C%20default%3D31">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_leaf_nodes,-int%20or%20None%2C%20default%3D31">
             max_leaf_nodes
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_leaf_nodes;">
             max_leaf_nodes: int or None, default=31<br><br>The maximum number of leaves for each tree. Must be strictly greater<br>than 1. If None, there is no maximum limit.</span>
         </a>
@@ -72238,9 +72203,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_depth;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_depth,-int%20or%20None%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_depth,-int%20or%20None%2C%20default%3DNone">
             max_depth
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_depth;">
             max_depth: int or None, default=None<br><br>The maximum depth of each tree. The depth of a tree is the number of<br>edges to go from the root to the deepest leaf.<br>Depth isn&#x27;t constrained by default.</span>
         </a>
@@ -72258,11 +72223,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-min_samples_leaf;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=min_samples_leaf,-int%2C%20default%3D20">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=min_samples_leaf,-int%2C%20default%3D20">
             min_samples_leaf
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-min_samples_leaf;">
-            min_samples_leaf: int, default=20<br><br>The minimum number of samples per leaf. For small datasets with less<br>than a few hundred samples, it is recommended to lower this value<br>since only very shallow trees would be built.</span>
+            min_samples_leaf: int, default=20<br><br>The minimum number of samples per leaf. For small datasets with less<br>than a few hundred samples, it is recommended to lower this value<br>since only very shallow trees would be built.<br><br>This constraint is applied to the sample count (number of data rows),<br>not the sum of sample weights.</span>
         </a>
     </td>
             <td class="value">20</td>
@@ -72278,9 +72243,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-l2_regularization;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=l2_regularization,-float%2C%20default%3D0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=l2_regularization,-float%2C%20default%3D0">
             l2_regularization
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-l2_regularization;">
             l2_regularization: float, default=0<br><br>The L2 regularization parameter penalizing leaves with small hessians.<br>Use \`\`0\`\` for no regularization (default).</span>
         </a>
@@ -72298,9 +72263,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_features;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_features,-float%2C%20default%3D1.0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_features,-float%2C%20default%3D1.0">
             max_features
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_features;">
             max_features: float, default=1.0<br><br>Proportion of randomly chosen features in each and every node split.<br>This is a form of regularization, smaller values make the trees weaker<br>learners and might prevent overfitting.<br>If interaction constraints from \`interaction_cst\` are present, only allowed<br>features are taken into account for the subsampling.<br><br>.. versionadded:: 1.4</span>
         </a>
@@ -72318,9 +72283,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_bins;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_bins,-int%2C%20default%3D255">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_bins,-int%2C%20default%3D255">
             max_bins
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_bins;">
             max_bins: int, default=255<br><br>The maximum number of bins to use for non-missing values. Before<br>training, each feature of the input array \`X\` is binned into<br>integer-valued bins, which allows for a much faster training stage.<br>Features with a small number of unique values may use less than<br>\`\`max_bins\`\` bins. In addition to the \`\`max_bins\`\` bins, one more bin<br>is always reserved for missing values. Must be no larger than 255.</span>
         </a>
@@ -72338,11 +72303,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-categorical_features;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=categorical_features,-array-like%20of%20%7Bbool%2C%20int%2C%20str%7D%20of%20shape%20%28n_features%29%20%20%20%20%20%20%20%20%20%20%20%20%20or%20shape%20%28n_categorical_features%2C%29%2C%20default%3D%27from_dtype%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=categorical_features,-array-like%20of%20%7Bbool%2C%20int%2C%20str%7D%20of%20shape%20%28n_features%29%20%20%20%20%20%20%20%20%20%20%20%20%20or%20shape%20%28n_categorical_features%2C%29%2C%20default%3D%27from_dtype%27">
             categorical_features
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-categorical_features;">
-            categorical_features: array-like of {bool, int, str} of shape (n_features)             or shape (n_categorical_features,), default=&#x27;from_dtype&#x27;<br><br>Indicates the categorical features.<br><br>- None : no feature will be considered categorical.<br>- boolean array-like : boolean mask indicating categorical features.<br>- integer array-like : integer indices indicating categorical<br>  features.<br>- str array-like: names of categorical features (assuming the training<br>  data has feature names).<br>- \`&quot;from_dtype&quot;\`: dataframe columns with dtype &quot;Categorical&quot; and &quot;Enum&quot; are<br>  considered to be categorical features. The input must be a dataframe that<br>  is supported by narwhals (or supports it): :func:\`narwhals.from_native\` must<br>  work. This is the case, for instance, for pandas and polars DataFrames.<br><br>For each categorical feature, there must be at most \`max_bins\` unique<br>categories. Negative values for categorical features encoded as numeric<br>dtypes are treated as missing values. All categorical values are<br>converted to floating point numbers. This means that categorical values<br>of 1.0 and 1 are treated as the same category.<br><br>Read more in the :ref:\`User Guide &lt;categorical_support_gbdt&gt;\` and<br>:ref:\`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_categorical.py\`.<br><br>.. versionadded:: 0.24<br><br>.. versionchanged:: 1.2<br>   Added support for feature names.<br><br>.. versionchanged:: 1.4<br>   Added \`&quot;from_dtype&quot;\` option.<br><br>.. versionchanged:: 1.6<br>   The default value changed from \`None\` to \`&quot;from_dtype&quot;\`.</span>
+            categorical_features: array-like of {bool, int, str} of shape (n_features)             or shape (n_categorical_features,), default=&#x27;from_dtype&#x27;<br><br>Indicates the categorical features.<br><br>- None : no feature will be considered categorical.<br>- boolean array-like : boolean mask indicating categorical features.<br>- integer array-like : integer indices indicating categorical<br>  features.<br>- str array-like: names of categorical features (assuming the training<br>  data has feature names).<br>- \`&quot;from_dtype&quot;\`: dataframe columns with dtype &quot;Categorical&quot; and &quot;Enum&quot; are<br>  considered to be categorical features. The input must be a dataframe<br>  supported by narwhals, meaning :func:\`narwhals.from_native\` must work.<br>  This is the case, for instance, for pandas and polars DataFrames.<br><br>For each categorical feature, there must be at most \`max_bins\` unique<br>categories. Missing values for categorical features should be<br>represented by \`\`np.nan\`\`; unknown categories at prediction time are<br>also treated as missing values.<br><br>Read more in the :ref:\`User Guide &lt;categorical_support_gbdt&gt;\` and<br>:ref:\`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_categorical.py\`.<br><br>.. versionchanged:: 1.2<br>   Added support for feature names.<br><br>.. versionchanged:: 1.4<br>   Added \`&quot;from_dtype&quot;\` option.<br><br>.. versionchanged:: 1.6<br>   The default value changed from \`None\` to \`&quot;from_dtype&quot;\`.</span>
         </a>
     </td>
             <td class="value">&#x27;from_dtype&#x27;</td>
@@ -72358,11 +72323,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-monotonic_cst;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=monotonic_cst,-array-like%20of%20int%20of%20shape%20%28n_features%29%20or%20dict%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=monotonic_cst,-array-like%20of%20int%20of%20shape%20%28n_features%29%20or%20dict%2C%20default%3DNone">
             monotonic_cst
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-monotonic_cst;">
-            monotonic_cst: array-like of int of shape (n_features) or dict, default=None<br><br>Monotonic constraint to enforce on each feature are specified using the<br>following integer values:<br><br>- 1: monotonic increase<br>- 0: no constraint<br>- -1: monotonic decrease<br><br>If a dict with str keys, map feature to monotonic constraints by name.<br>If an array, the features are mapped to constraints by position. See<br>:ref:\`monotonic_cst_features_names\` for a usage example.<br><br>Read more in the :ref:\`User Guide &lt;monotonic_cst_gbdt&gt;\`.<br><br>.. versionadded:: 0.23<br><br>.. versionchanged:: 1.2<br>   Accept dict of constraints with feature names as keys.</span>
+            monotonic_cst: array-like of int of shape (n_features) or dict, default=None<br><br>Monotonic constraint to enforce on each feature are specified using the<br>following integer values:<br><br>- 1: monotonic increase<br>- 0: no constraint<br>- -1: monotonic decrease<br><br>If a dict with str keys, map feature to monotonic constraints by name.<br>If an array, the features are mapped to constraints by position. See<br>:ref:\`monotonic_cst_features_names\` for a usage example.<br><br>Read more in the :ref:\`User Guide &lt;monotonic_cst_gbdt&gt;\`.<br><br>.. versionchanged:: 1.2<br>   Accept dict of constraints with feature names as keys.</span>
         </a>
     </td>
             <td class="value">None</td>
@@ -72378,9 +72343,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-interaction_cst;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=interaction_cst,-%7B%22pairwise%22%2C%20%22no_interactions%22%7D%20or%20sequence%20of%20lists/tuples/sets%20%20%20%20%20%20%20%20%20%20%20%20%20of%20int%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=interaction_cst,-%7B%22pairwise%22%2C%20%22no_interactions%22%7D%20or%20sequence%20of%20lists/tuples/sets%20%20%20%20%20%20%20%20%20%20%20%20%20of%20int%2C%20default%3DNone">
             interaction_cst
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-interaction_cst;">
             interaction_cst: {&quot;pairwise&quot;, &quot;no_interactions&quot;} or sequence of lists/tuples/sets             of int, default=None<br><br>Specify interaction constraints, the sets of features which can<br>interact with each other in child node splits.<br><br>Each item specifies the set of feature indices that are allowed<br>to interact with each other. If there are more features than<br>specified in these constraints, they are treated as if they were<br>specified as an additional set.<br><br>The strings &quot;pairwise&quot; and &quot;no_interactions&quot; are shorthands for<br>allowing only pairwise or no interactions, respectively.<br><br>For instance, with 5 features in total, \`interaction_cst=[{0, 1}]\`<br>is equivalent to \`interaction_cst=[{0, 1}, {2, 3, 4}]\`,<br>and specifies that each branch of a tree will either only split<br>on features 0 and 1 or only split on features 2, 3 and 4.<br><br>See :ref:\`this example&lt;ice-vs-pdp&gt;\` on how to use \`interaction_cst\`.<br><br>.. versionadded:: 1.2</span>
         </a>
@@ -72398,9 +72363,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-warm_start;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=warm_start,-bool%2C%20default%3DFalse">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=warm_start,-bool%2C%20default%3DFalse">
             warm_start
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-warm_start;">
             warm_start: bool, default=False<br><br>When set to \`\`True\`\`, reuse the solution of the previous call to fit<br>and add more estimators to the ensemble. For results to be valid, the<br>estimator should be re-trained on the same data only.<br>See :term:\`the Glossary &lt;warm_start&gt;\`.</span>
         </a>
@@ -72418,11 +72383,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-early_stopping;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=early_stopping,-%27auto%27%20or%20bool%2C%20default%3D%27auto%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=early_stopping,-%27auto%27%20or%20bool%2C%20default%3D%27auto%27">
             early_stopping
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-early_stopping;">
-            early_stopping: &#x27;auto&#x27; or bool, default=&#x27;auto&#x27;<br><br>If &#x27;auto&#x27;, early stopping is enabled if the sample size is larger than<br>10000 or if \`X_val\` and \`y_val\` are passed to \`fit\`. If True, early stopping<br>is enabled, otherwise early stopping is disabled.<br><br>.. versionadded:: 0.23</span>
+            early_stopping: &#x27;auto&#x27; or bool, default=&#x27;auto&#x27;<br><br>If &#x27;auto&#x27;, early stopping is enabled if the sample size is larger than<br>10000 or if \`X_val\` and \`y_val\` are passed to \`fit\`. If True, early stopping<br>is enabled, otherwise early stopping is disabled.</span>
         </a>
     </td>
             <td class="value">&#x27;auto&#x27;</td>
@@ -72438,9 +72403,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-scoring;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=scoring,-str%20or%20callable%20or%20None%2C%20default%3D%27loss%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=scoring,-str%20or%20callable%20or%20None%2C%20default%3D%27loss%27">
             scoring
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-scoring;">
             scoring: str or callable or None, default=&#x27;loss&#x27;<br><br>Scoring method to use for early stopping. Only used if \`early_stopping\`<br>is enabled. Options:<br><br>- str: see :ref:\`scoring_string_names\` for options.<br>- callable: a scorer callable object (e.g., function) with signature<br>  \`\`scorer(estimator, X, y)\`\`. See :ref:\`scoring_callable\` for details.<br>- \`None\`: the :ref:\`coefficient of determination &lt;r2_score&gt;\`<br>  (:math:\`R^2\`) is used.<br>- &#x27;loss&#x27;: early stopping is checked w.r.t the loss value.</span>
         </a>
@@ -72458,9 +72423,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-validation_fraction;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=validation_fraction,-int%20or%20float%20or%20None%2C%20default%3D0.1">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=validation_fraction,-int%20or%20float%20or%20None%2C%20default%3D0.1">
             validation_fraction
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-validation_fraction;">
             validation_fraction: int or float or None, default=0.1<br><br>Proportion (or absolute size) of training data to set aside as<br>validation data for early stopping. If None, early stopping is done on<br>the training data.<br>The value is ignored if either early stopping is not performed, e.g.<br>\`early_stopping=False\`, or if \`X_val\` and \`y_val\` are passed to fit.</span>
         </a>
@@ -72478,9 +72443,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-n_iter_no_change;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=n_iter_no_change,-int%2C%20default%3D10">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=n_iter_no_change,-int%2C%20default%3D10">
             n_iter_no_change
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_iter_no_change;">
             n_iter_no_change: int, default=10<br><br>Used to determine when to &quot;early stop&quot;. The fitting process is<br>stopped when none of the last \`\`n_iter_no_change\`\` scores are better<br>than the \`\`n_iter_no_change - 1\`\` -th-to-last one, up to some<br>tolerance. Only used if early stopping is performed.</span>
         </a>
@@ -72498,9 +72463,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-tol;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=tol,-float%2C%20default%3D1e-7">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=tol,-float%2C%20default%3D1e-7">
             tol
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-tol;">
             tol: float, default=1e-7<br><br>The absolute tolerance to use when comparing scores during early<br>stopping. The higher the tolerance, the more likely we are to early<br>stop: higher tolerance means that it will be harder for subsequent<br>iterations to be considered an improvement upon the reference score.</span>
         </a>
@@ -72518,9 +72483,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-verbose;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=verbose,-int%2C%20default%3D0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=verbose,-int%2C%20default%3D0">
             verbose
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-verbose;">
             verbose: int, default=0<br><br>The verbosity level. If not zero, print some information about the<br>fitting process. \`\`1\`\` prints only summary info, \`\`2\`\` prints info per<br>iteration.</span>
         </a>
@@ -72538,9 +72503,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-random_state;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
             random_state
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-random_state;">
             random_state: int, RandomState instance or None, default=None<br><br>Pseudo-random number generator to control the subsampling in the<br>binning process, and the train/validation data split if early stopping<br>is enabled.<br>Pass an int for reproducible output across multiple function calls.<br>See :term:\`Glossary &lt;random_state&gt;\`.</span>
         </a>
@@ -72568,9 +72533,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-do_early_stopping_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=do_early_stopping_,-bool">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=do_early_stopping_,-bool">
             do_early_stopping_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-do_early_stopping_;">
             do_early_stopping_: bool<br><br>Indicates whether early stopping is used during training.</span>
         </a>
@@ -72586,9 +72551,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-feature_names_in_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=feature_names_in_,-ndarray%20of%20shape%20%28n_features_in_%2C%29">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=feature_names_in_,-ndarray%20of%20shape%20%28n_features_in_%2C%29">
             feature_names_in_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-feature_names_in_;">
             feature_names_in_: ndarray of shape (\`n_features_in_\`,)<br><br>Names of features seen during :term:\`fit\`. Defined only when \`X\`<br>has feature names that are all strings.<br><br>.. versionadded:: 1.0</span>
         </a>
@@ -72605,9 +72570,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-is_categorical_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=is_categorical_,-ndarray%2C%20shape%20%28n_features%2C%20%29%20or%20None">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=is_categorical_,-ndarray%2C%20shape%20%28n_features%2C%20%29%20or%20None">
             is_categorical_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-is_categorical_;">
             is_categorical_: ndarray, shape (n_features, ) or None<br><br>Boolean mask for the categorical features. \`\`None\`\` if there are no<br>categorical features.</span>
         </a>
@@ -72623,11 +72588,11 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-n_features_in_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=n_features_in_,-int">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=n_features_in_,-int">
             n_features_in_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_features_in_;">
-            n_features_in_: int<br><br>Number of features seen during :term:\`fit\`.<br><br>.. versionadded:: 0.24</span>
+            n_features_in_: int<br><br>Number of features seen during :term:\`fit\`.</span>
         </a>
     </td>
            <td class="fitted-att-type">int</td>
@@ -72641,9 +72606,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-n_iter_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=n_iter_,-int">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=n_iter_,-int">
             n_iter_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_iter_;">
             n_iter_: int<br><br>The number of iterations as selected by early stopping, depending on<br>the \`early_stopping\` parameter. Otherwise it corresponds to max_iter.</span>
         </a>
@@ -72659,9 +72624,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-n_trees_per_iteration_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=n_trees_per_iteration_,-int">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=n_trees_per_iteration_,-int">
             n_trees_per_iteration_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_trees_per_iteration_;">
             n_trees_per_iteration_: int<br><br>The number of tree that are built at each iteration. For regressors,<br>this is always 1.</span>
         </a>
@@ -72677,9 +72642,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-train_score_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=train_score_,-ndarray%2C%20shape%20%28n_iter_%2B1%2C%29">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=train_score_,-ndarray%2C%20shape%20%28n_iter_%2B1%2C%29">
             train_score_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-train_score_;">
             train_score_: ndarray, shape (n_iter_+1,)<br><br>The scores at each iteration on the training data. The first entry<br>is the score of the ensemble before the first iteration. Scores are<br>computed according to the \`\`scoring\`\` parameter. If \`\`scoring\`\` is<br>not &#x27;loss&#x27;, scores are computed on a subset of at most 10 000<br>samples. Empty if no early stopping.</span>
         </a>
@@ -72695,9 +72660,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-validation_score_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=validation_score_,-ndarray%2C%20shape%20%28n_iter_%2B1%2C%29">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=validation_score_,-ndarray%2C%20shape%20%28n_iter_%2B1%2C%29">
             validation_score_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-validation_score_;">
             validation_score_: ndarray, shape (n_iter_+1,)<br><br>The scores at each iteration on the held-out validation data. The<br>first entry is the score of the ensemble before the first iteration.<br>Scores are computed according to the \`\`scoring\`\` parameter. Empty if<br>no early stopping or if \`\`validation_fraction\`\` is None.</span>
         </a>
@@ -72712,7 +72677,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div><script>/\*  Authors: The scikit-learn developers
+    </div></details></div></div></div></div><script>/\*  Authors: The scikit-learn developers
  SPDX-License-Identifier: BSD-3-Clause
 \*/
 
@@ -72792,12 +72757,15 @@ function copyFeatureNamesToClipboard(element) {
 
     navigator.clipboard.writeText(formattedText)
         .then(() => {
-            element.style.display = 'none';
-            element.parentElement.appendChild(copyMark);
+            /\* Hide only the icon image: display none would remove the
+             \* focused button and drop keyboard focus to the page body. \*/
+            element.style.backgroundImage = 'none';
+            element.appendChild(copyMark);
 
             setTimeout(() => {
                 copyMark.remove();
                 element.innerHTML = originalHTML;
+                element.style.backgroundImage = '';
                 element.style = originalStyle;
             }, 1000);
         })
@@ -72812,6 +72780,39 @@ function copyFeatureNamesToClipboard(element) {
         });
     return false;
 }
+
+/\* Prevent keys pressed inside a diagram from triggering notebook actions
+ \* (entering edit mode, moving the cell selection, scrolling the notebook).
+ \* The listener is on \`window\` in the capture phase because the notebook
+ \* processes its shortcuts on the document during capture, before any
+ \* listener attached inside the page body would run.
+ \*/
+if (!window.skEstimatorKeydownGuard) {
+    window.skEstimatorKeydownGuard = true;
+    window.addEventListener('keydown', function(event) {
+        const container = event.target instanceof Element
+            ? event.target.closest('.sk-top-container') : null;
+        if (container === null) {
+            return;
+        }
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.stopPropagation();
+            /\* Space only has a native action on summaries and buttons.
+             \* Anywhere else its default is to scroll the notebook, which
+             \* moves the focused element out of view. \*/
+            if (event.key === ' ' && !event.target.matches('summary, button')) {
+                event.preventDefault();
+            }
+        } else if (event.key === 'Escape') {
+            /\* Step back out to the diagram itself, so the keyboard position
+             \* stays inside it instead of dropping to the page body. \*/
+            event.target.blur();
+            container.focus();
+            event.stopPropagation();
+        }
+    }, true);
+}
+
 /\*\*
  \* Adapted from Skrub
  \* https://github.com/skrub-data/skrub/blob/403466d1d5d4dc76a7ef569b3f8228db59a31dc3/skrub/_reporting/_data/templates/report.js#L789
@@ -72871,7 +72872,6 @@ function detectTheme(element) {
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
 
-
 function forceTheme(elementId) {
     const estimatorElement = document.querySelector(\`#${elementId}\`);
     if (estimatorElement === null) {
@@ -72929,6 +72929,9 @@ vectorizer
   --sklearn-color-fitted-level-1: #d4ebff;
   --sklearn-color-fitted-level-2: #b3dbfd;
   --sklearn-color-fitted-level-3: cornflowerblue;
+  /\* Chosen to keep at least 3:1 contrast (WCAG 1.4.11) against every
+  background (in both light and dark themes). \*/
+  --sklearn-color-focus: #8f3ce0;
 }
 
 .sk-global.light {
@@ -72954,15 +72957,20 @@ vectorizer
   padding: 0;
 }
 
-.sk-global input.sk-hidden--visually {
-  border: 0;
-  clip-path: inset(100%);
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  padding: 0;
-  position: absolute;
-  width: 1px;
+/\* The first selector is the scrollable container itself which is focusable. \*/
+.sk-global:focus-visible,
+.sk-global :focus-visible {
+  outline: 2px solid var(--sklearn-color-focus);
+  outline-offset: -2px;
+  border-radius: 0.25em;
+}
+
+/\* Focus ring sits outside copy-paste icon.
+   The outline is repeated because notebooks sets it. We need
+   a more specific selector than the generic rule above. \*/
+.sk-global .copy-paste-icon:focus-visible {
+    outline: 2px solid var(--sklearn-color-focus);
+    outline-offset: 2px;
 }
 
 .sk-global div.sk-dashed-wrapped {
@@ -73060,35 +73068,42 @@ clickable and can be expanded/collapsed.
 }
 
 /\* Toggleable label \*/
-.sk-global label.sk-toggleable_\_label {
+.sk-global summary.sk-toggleable_\_label {
   cursor: pointer;
-  display: flex;
+  text-align: center;
   width: 100%;
   margin-bottom: 0;
   padding: 0.5em;
   box-sizing: border-box;
-  text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
 }
 
-.sk-global label.sk-toggleable_\_label .caption {
+.sk-global summary::marker {
+  color: var(--sklearn-color-icon)
+}
+
+.sk-global summary.sk-toggleable_\_label--no-marker {
+  list-style: none;
+}
+
+/\* Lay out the label content (name + doc link) in a row next to the marker. \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-left: 0.5em;
+}
+
+/\* Stack the estimator name/caption with flex, since they are spans.
+  <summary> only accepts phrasing content \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-name {
+  display: flex;
+  flex-direction: column;
+}
+
+.sk-global summary.sk-toggleable_\_label .caption {
   font-size: 0.6rem;
   font-weight: lighter;
   color: var(--sklearn-color-text-muted);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:before {
-  /\* Arrow on the left of the label \*/
-  content: "▸";
-  float: left;
-  margin-right: 0.25em;
-  color: var(--sklearn-color-icon);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:hover:before {
-  color: var(--sklearn-color-text);
 }
 
 /\* Toggleable content - dropdown \*/
@@ -73118,65 +73133,57 @@ clickable and can be expanded/collapsed.
   background-color: var(--sklearn-color-fitted-level-0);
 }
 
-.sk-global input.sk-toggleable_\_control:checked~div.sk-toggleable_\_content {
+.sk-global details[open] > div.sk-toggleable_\_content {
   /\* Expand drop-down \*/
   display: block;
   width: 100%;
   overflow: visible;
 }
 
-.sk-global input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label-arrow:before {
-  content: "▾";
-}
-
 /\* Pipeline/ColumnTransformer-specific style \*/
 
-.sk-global div.sk-label input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label details[open] > summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-label.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label.fitted details[open] > summary.sk-toggleable_\_label {
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
 /\* Estimator-specific style \*/
 
 /\* Colorize estimator box \*/
-.sk-global div.sk-estimator input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator details[open] > summary.sk-toggleable_\_label {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-estimator.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator.fitted details[open] > summary.sk-toggleable_\_label {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
-.sk-global div.sk-label label.sk-toggleable_\_label,
+/\* Estimator label \*/
+.sk-global div.sk-label summary.sk-toggleable_\_label,
 .sk-global div.sk-label label {
   /\* The background is the default theme color \*/
   color: var(--sklearn-color-text-on-default-background);
+  font-family: monospace;
+  font-weight: bold;
+  line-height: 1.2em;
 }
 
 /\* On hover, darken the color of the background \*/
-.sk-global div.sk-label:hover label.sk-toggleable_\_label {
+.sk-global div.sk-label:hover summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
 /\* Label box, darken color on hover, fitted \*/
-.sk-global div.sk-label.fitted:hover label.sk-toggleable_\_label.fitted {
+.sk-global div.sk-label.fitted:hover summary.sk-toggleable_\_label.fitted {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-fitted-level-2);
-}
-
-/\* Estimator label \*/
-
-.sk-global div.sk-label label {
-  font-family: monospace;
-  font-weight: bold;
-  line-height: 1.2em;
 }
 
 .sk-global div.sk-label-container {
@@ -73230,7 +73237,7 @@ a:visited.sk-estimator-doc-link {
   text-align: center;
   /\* unfitted \*/
   border: var(--sklearn-color-unfitted-level-3) 1pt solid;
-  color: var(--sklearn-color-unfitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
 .sk-estimator-doc-link.fitted,
@@ -73239,14 +73246,15 @@ a:visited.sk-estimator-doc-link.fitted {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-0);
   border: var(--sklearn-color-fitted-level-3) 1pt solid;
-  color: var(--sklearn-color-fitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
-/\* On hover \*/
+/\* On hover.
+   The descendant selectors are needed to outrank \`a:link.sk-estimator-doc-link\`
+   above, which is more specific than a bare \`.sk-estimator-doc-link:hover\`. \*/
 div.sk-estimator:hover .sk-estimator-doc-link:hover,
 .sk-estimator-doc-link:hover,
-div.sk-label-container:hover .sk-estimator-doc-link:hover,
-.sk-estimator-doc-link:hover {
+div.sk-label-container:hover .sk-estimator-doc-link:hover {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -73256,8 +73264,7 @@ div.sk-label-container:hover .sk-estimator-doc-link:hover,
 
 div.sk-estimator.fitted:hover .sk-estimator-doc-link.fitted:hover,
 .sk-estimator-doc-link.fitted:hover,
-div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
-.sk-estimator-doc-link.fitted:hover {
+div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -73290,45 +73297,15 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
   border: var(--sklearn-color-fitted-level-3);
 }
 
-.sk-estimator-doc-link:hover span {
+.sk-estimator-doc-link:hover span,
+.sk-estimator-doc-link:focus-visible span {
   display: block;
 }
 
-/\* "?"-specific style due to the \`<a>\` HTML tag \*/
-
-.sk-global a.estimator_doc_link {
-  float: right;
-  font-size: 1rem;
-  line-height: 1em;
-  font-family: monospace;
-  background-color: var(--sklearn-color-unfitted-level-0);
-  border-radius: 1rem;
-  height: 1rem;
-  width: 1rem;
-  text-decoration: none;
-  /\* unfitted \*/
-  color: var(--sklearn-color-unfitted-level-1);
-  border: var(--sklearn-color-unfitted-level-1) 1pt solid;
-}
-
-.sk-global a.estimator_doc_link.fitted {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-0);
-  border: var(--sklearn-color-fitted-level-1) 1pt solid;
-  color: var(--sklearn-color-fitted-level-1);
-}
-
-/\* On hover \*/
-.sk-global a.estimator_doc_link:hover {
-  /\* unfitted \*/
-  background-color: var(--sklearn-color-unfitted-level-3);
-  color: var(--sklearn-color-background);
-  text-decoration: none;
-}
-
-.sk-global a.estimator_doc_link.fitted:hover {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-3);
+/\* Focus ring round and outside of the small circular icon \*/
+.sk-global .sk-estimator-doc-link:focus-visible {
+  border-radius: 1em;
+  outline-offset: 1px;
 }
 
 .sk-top-container.sk-global {
@@ -73383,10 +73360,19 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
 /\*
     \`table td\`is set in notebook with right text-align.
     We need to overwrite it.
+    Padding added here so params without a doc link look like params
+    with a link.
 \*/
 .estimator-table table td.param {
     text-align: left;
     position: relative;
+    padding: .5em;
+}
+
+/\*
+    When the cell holds a link, the link brings its own padding
+\*/
+.estimator-table table td.param:has(a.param-doc-link) {
     padding: 0;
 }
 
@@ -73405,11 +73391,6 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
     text-align: left !important;
 }
 
-.user-set td i,
-.default td i {
-    color: black;
-}
-
 td.fitted-att-type {
     white-space: preserve nowrap;
 }
@@ -73426,14 +73407,6 @@ a.param-doc-link:visited {
     color: inherit;
     display: block;
     padding: .5em;
-}
-
-@supports(anchor-name: --doc-link) {
-    a.param-doc-link,
-    a.param-doc-link:link,
-    a.param-doc-link:visited {
-    anchor-name: --doc-link;
-    }
 }
 
 /\* "hack" to make the entire area of the cell containing the link clickable \*/
@@ -73477,7 +73450,9 @@ a.param-doc-link::before {
     border: thin solid var(--sklearn-color-fitted-level-3);
 }
 
-.param-doc-link:hover .param-doc-description {
+/\* The tooltip is shown on hover and when the link takes keyboard focus. \*/
+.param-doc-link:hover .param-doc-description,
+.param-doc-link:focus .param-doc-description {
     display: block;
 }
 
@@ -73495,14 +73470,8 @@ a.param-doc-link::before {
     background-color: transparent;
 }
 
-.copy-paste-icon:focus-visible {
-    outline: 1px solid currentColor;
-    outline-offset: 1px;
-}
-
 .features {
   font-family: monospace;
-  cursor: pointer;
   background-color: var(--sklearn-color-unfitted-level-0);
   border: 1px dotted var(--sklearn-color-border-box);
   border-radius: .20em;
@@ -73516,13 +73485,15 @@ a.param-doc-link::before {
 
 .features summary {
   cursor: pointer;
-  display: flex;
   margin-bottom: 0;
   text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
   padding: .25em;
+}
+
+.features summary .features-summary-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
 }
 
 .features details[open] > summary {
@@ -73534,15 +73505,6 @@ a.param-doc-link::before {
 .features.fitted details[open] > summary {
   background-color: var(--sklearn-color-fitted-level-2);
   border-radius: .20em 0 0 0;
-}
-
-.features details > summary .arrow::before {
-  content: "▸";
-  color: grey;
-}
-
-.features details[open] > summary .arrow::before {
-  content: "▾";
 }
 
 .features details:hover > summary {
@@ -73585,9 +73547,16 @@ a.param-doc-link::before {
   filter: grayscale(100%) opacity(60%);
 }
 
+/\* The grayscale filter above also applies to the focus ring. Reset it.
+  The copy-paste buttons ring's style lives in estimator.css. \*/
+.features .copy-paste-icon:focus-visible {
+  filter: none;
+}
+
 .features .features-container table {
   width: 100%;
   margin: 0.01em;
+  table-layout: inherit;
 }
 
 .features .features-container table tr:nth-child(odd) {
@@ -73600,10 +73569,6 @@ a.param-doc-link::before {
 
 .features .features-container table tr:hover {
   background-color: #e0e0e0;
-}
-
-.features .features-container table {
-  table-layout: inherit;
 }
 
 .features .features-container table td {
@@ -73619,7 +73584,7 @@ a.param-doc-link::before {
   justify-content: center;
   margin-top: 0.5em;
 }
-</style><body><div id="sk-container-id-11" tabindex="0" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>TableVectorizer()</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-54" type="checkbox" ><label for="sk-estimator-id-54" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>TableVectorizer</div></div><div><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html">?<span>Documentation for TableVectorizer</span></a><span class="sk-estimator-doc-link fitted">i<span>Fitted</span></span></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="">
+</style><body><div id="sk-container-id-11" tabindex="0" role="region" aria-label="TableVectorizer estimator diagram" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>TableVectorizer()</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>TableVectorizer</span></span><span><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html">?<span>Documentation for TableVectorizer</span></a><span class="sk-estimator-doc-link fitted">i<span>Fitted</span></span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -73637,7 +73602,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-low_cardinality;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=low_cardinality,-transformer%2C%20%22passthrough%22%20or%20%22drop%22%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3DOneHotEncoder%20instance">
             low_cardinality
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-low_cardinality;">
             low_cardinality: transformer, &quot;passthrough&quot; or &quot;drop&quot;,             default=OneHotEncoder instance<br><br>The transformer for string or categorical columns with strictly fewer than<br>\`\`cardinality_threshold\`\` unique values. By default, we use a<br>:class:\`~sklearn.preprocessing.OneHotEncoder\` that ignores unknown categories<br>and drop one of the transformed columns if the feature contains only 2<br>categories.</span>
         </a>
@@ -73657,7 +73622,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-high_cardinality;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=high_cardinality,-transformer%2C%20%22passthrough%22%20or%20%22drop%22%2C%20default%3DStringEncoder%20instance">
             high_cardinality
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-high_cardinality;">
             high_cardinality: transformer, &quot;passthrough&quot; or &quot;drop&quot;, default=StringEncoder instance<br><br>The transformer for string or categorical columns with at least<br>\`\`cardinality_threshold\`\` unique values. The default is a<br>:class:\`~skrub.StringEncoder\` with 30 components (30 output columns for each<br>input).<br><br>.. versionchanged:: 0.6.0<br>   The default \`\`high_cardinality\`\` encoder has been changed from<br>   :class:\`~skrub.GapEncoder\` to :class:\`~skrub.StringEncoder\`.</span>
         </a>
@@ -73677,7 +73642,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-numeric;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=numeric,-transformer%2C%20%22passthrough%22%20or%20%22drop%22%2C%20default%3D%22passthrough%22">
             numeric
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-numeric;">
             numeric: transformer, &quot;passthrough&quot; or &quot;drop&quot;, default=&quot;passthrough&quot;<br><br>The transformer for numeric columns (floats, ints, booleans).</span>
         </a>
@@ -73697,7 +73662,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-datetime;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=datetime,-transformer%2C%20%22passthrough%22%20or%20%22drop%22%2C%20default%3DDatetimeEncoder%20instance">
             datetime
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-datetime;">
             datetime: transformer, &quot;passthrough&quot; or &quot;drop&quot;, default=DatetimeEncoder instance<br><br>The transformer for date and datetime columns. By default, we use a<br>:class:\`~skrub.DatetimeEncoder\`.</span>
         </a>
@@ -73717,7 +73682,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-cardinality_threshold;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=cardinality_threshold,-int%2C%20default%3D40">
             cardinality_threshold
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-cardinality_threshold;">
             cardinality_threshold: int, default=40<br><br>String and categorical columns with a number of unique values strictly smaller<br>than this threshold are handled by the transformer \`\`low_cardinality\`\`, the rest<br>are handled by the transformer \`\`high_cardinality\`\`.</span>
         </a>
@@ -73737,7 +73702,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-specific_transformers;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=specific_transformers,-list%20of%20%28transformer%2C%20list%20of%20column%20names%29%20pairs%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%28%29">
             specific_transformers
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-specific_transformers;">
             specific_transformers: list of (transformer, list of column names) pairs,             default=()<br><br>Override the categories above for the given columns and force using the<br>specified transformer. This disables any preprocessing usually done by<br>the TableVectorizer; the columns are passed to the transformer without<br>any modification. A column is not allowed to appear twice in<br>\`\`specific_transformers\`\`.<br>Consider wrapping the \`\`TableVectorizer\`\` in  :class:\`~skrub.ApplyToCols\`<br>to select or exclude specific columns from the processing. Alternatively,<br>the :ref:\`skrub DataOps &lt;user_guide_data_ops_index&gt;\` allow for more complex<br>pre-processing.</span>
         </a>
@@ -73757,7 +73722,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-drop_null_fraction;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=drop_null_fraction,-float%20or%20None%2C%20default%3D1.0">
             drop_null_fraction
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-drop_null_fraction;">
             drop_null_fraction: float or None, default=1.0<br><br>Fraction of null above which the column is dropped. If \`drop_null_fraction\` is<br>set to \`\`1.0\`\`, the column is dropped if it contains only<br>nulls or NaNs (this is the default behavior). If \`drop_null_fraction\` is a<br>number in \`\`[0.0, 1.0)\`\`, the column is dropped if the fraction of nulls<br>is strictly larger than \`drop_null_fraction\`. If \`drop_null_fraction\` is \`\`None\`\`,<br>this selection is disabled: no columns are dropped based on the number<br>of null values they contain.</span>
         </a>
@@ -73777,7 +73742,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-drop_if_constant;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=drop_if_constant,-bool%2C%20default%3DFalse">
             drop_if_constant
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-drop_if_constant;">
             drop_if_constant: bool, default=False<br><br>If set to true, drop columns that contain a single unique value. Note that<br>missing values are considered as one additional distinct value.</span>
         </a>
@@ -73797,7 +73762,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-datetime_format;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=datetime_format,-str%2C%20default%3DNone">
             datetime_format
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-datetime_format;">
             datetime_format: str, default=None<br><br>The format to use when parsing dates. If None, the format is inferred.</span>
         </a>
@@ -73817,7 +73782,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-null_strings;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=null_strings,-str%20or%20sequence%20of%20str%2C%20default%3DNone">
             null_strings
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-null_strings;">
             null_strings: str or sequence of str, default=None<br><br>Additional strings to consider as null values, beyond the default list.</span>
         </a>
@@ -73837,7 +73802,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-n_jobs;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=n_jobs,-int%2C%20default%3DNone">
             n_jobs
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_jobs;">
             n_jobs: int, default=None<br><br>Number of jobs to run in parallel.<br>\`\`None\`\` means 1 unless in a joblib \`\`parallel_backend\`\` context.<br>\`\`-1\`\` means using all processors.</span>
         </a>
@@ -73867,7 +73832,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-all_outputs_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=all_outputs_,-list%20of%20str">
             all_outputs_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-all_outputs_;">
             all_outputs_: list of str<br><br>The names of the output columns.</span>
         </a>
@@ -73885,7 +73850,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-all_processing_steps_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=all_processing_steps_,-dict">
             all_processing_steps_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-all_processing_steps_;">
             all_processing_steps_: dict<br><br>Maps the name of each column to a list of all the processing steps that were<br>applied to it. Those steps may include some pre-processing transformations such<br>as converting strings to datetimes or numbers, the main transformer (e.g. the<br>:class:\`~skrub.DatetimeEncoder\`), and a post-processing step casting the main<br>transformer&#x27;s output to :obj:\`numpy.float32\`. See the &quot;Examples&quot; section below<br>for details.</span>
         </a>
@@ -73903,7 +73868,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-column_to_kind_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=column_to_kind_,-dict">
             column_to_kind_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-column_to_kind_;">
             column_to_kind_: dict<br><br>Maps each column name to the kind (\`\`&quot;high_cardinality&quot;\`\`,<br>\`\`&quot;low_cardinality&quot;\`\`, \`\`&quot;specific&quot;\`\`, etc.) it was assigned.</span>
         </a>
@@ -73921,7 +73886,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-feature_names_in_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=feature_names_in_,-list%20of%20str">
             feature_names_in_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-feature_names_in_;">
             feature_names_in_: list of str<br><br>The names of the input columns, after applying some cleaning (casting<br>all column names to strings and deduplication).</span>
         </a>
@@ -73939,7 +73904,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-input_to_outputs_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=input_to_outputs_,-dict">
             input_to_outputs_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-input_to_outputs_;">
             input_to_outputs_: dict<br><br>Maps the name of each input column to the names of the corresponding<br>output columns.</span>
         </a>
@@ -73957,7 +73922,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-kind_to_columns_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=kind_to_columns_,-dict">
             kind_to_columns_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-kind_to_columns_;">
             kind_to_columns_: dict<br><br>The reverse of \`\`column_to_kind_\`\`: maps each kind of column<br>(\`\`&quot;high_cardinality&quot;\`\`, \`\`&quot;low_cardinality&quot;\`\`, etc.) to a list of<br>column names. For example \`\`kind_to_columns[&#x27;datetime&#x27;]\`\` contains the<br>names of all datetime columns.</span>
         </a>
@@ -73975,7 +73940,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-n_features_in_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=n_features_in_,-int">
             n_features_in_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_features_in_;">
             n_features_in_: int<br><br>The number of input columns.</span>
         </a>
@@ -73993,7 +73958,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-output_to_input_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=output_to_input_,-dict">
             output_to_input_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-output_to_input_;">
             output_to_input_: dict<br><br>The reverse of \`\`input_to_outputs_\`\`: maps the name of each output<br>column to the name of the column in the input dataframe from which it<br>was derived.</span>
         </a>
@@ -74011,7 +73976,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-transformers_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=transformers_,-dict">
             transformers_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-transformers_;">
             transformers_: dict<br><br>Maps the name of each column to the fitted transformer that was applied<br>to it.</span>
         </a>
@@ -74026,7 +73991,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div><div class="sk-parallel"><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-55" type="checkbox" ><label for="sk-estimator-id-55" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>numeric</div></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="numeric_\_"><pre>[&#x27;year_first_hired&#x27;]</pre></div></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-56" type="checkbox" ><label for="sk-estimator-id-56" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>PassThrough</div></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="numeric_\_">
+    </div></details></div></div><div class="sk-parallel"><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>numeric</span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="numeric_\_"><pre>[&#x27;year_first_hired&#x27;]</pre></div></details></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>PassThrough</span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="numeric_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -74037,7 +74002,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-57" type="checkbox" ><label for="sk-estimator-id-57" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>datetime</div></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="datetime_\_"><pre>[&#x27;date_first_hired&#x27;]</pre></div></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-58" type="checkbox" ><label for="sk-estimator-id-58" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>DatetimeEncoder</div></div><div><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html">?<span>Documentation for DatetimeEncoder</span></a></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="datetime_\_">
+    </div></details></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>datetime</span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="datetime_\_"><pre>[&#x27;date_first_hired&#x27;]</pre></div></details></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>DatetimeEncoder</span></span><span><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html">?<span>Documentation for DatetimeEncoder</span></a></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="datetime_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -74055,7 +74020,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-resolution;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=resolution,-str%20or%20None%2C%20default%3D%22hour%22">
             resolution
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-resolution;">
             resolution: str or None, default=&quot;hour&quot;<br><br>If a string, extract up to this resolution. Must be &quot;year&quot;, &quot;month&quot;,<br>&quot;day&quot;, &quot;hour&quot;, &quot;minute&quot;, &quot;second&quot;, &quot;microsecond&quot;, or &quot;nanosecond&quot;. For<br>example, \`\`resolution=&quot;day&quot;\`\` generates the features &quot;year&quot;, &quot;month&quot;,<br>and &quot;day&quot; only. If the input column contains dates with no time<br>information, time features (&quot;hour&quot;, &quot;minute&quot;, … ) and no timezone are<br>never extracted.<br>If \`\`None\`\`, the features listed above are not extracted (but day of<br>the week and total seconds may still be extracted, see below).</span>
         </a>
@@ -74075,7 +74040,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-add_weekday;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=add_weekday,-bool%2C%20default%3DFalse">
             add_weekday
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-add_weekday;">
             add_weekday: bool, default=False<br><br>Extract the day of the week as a numerical feature from 1 (Monday) to 7<br>(Sunday).</span>
         </a>
@@ -74095,7 +74060,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-add_total_seconds;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=add_total_seconds,-bool%2C%20default%3DTrue">
             add_total_seconds
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-add_total_seconds;">
             add_total_seconds: bool, default=True<br><br>Add the total number of seconds since the Unix epoch (00:00:00 UTC on 1<br>January 1970).</span>
         </a>
@@ -74115,7 +74080,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-add_day_of_year;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=add_day_of_year,-bool%2C%20default%3DFalse">
             add_day_of_year
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-add_day_of_year;">
             add_day_of_year: bool, default=False<br><br>Add the day of year (ordinal day) as an integer in the range 1 to 365 (or<br>366 in the case of leap years). January 1st will be day 1, December 31st<br>will be day 365 on non-leap years.</span>
         </a>
@@ -74135,7 +74100,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-periodic_encoding;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=periodic_encoding,-%27circular%27%2C%20%27spline%27%2C%20or%20None%2C%20default%3DNone">
             periodic_encoding
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-periodic_encoding;">
             periodic_encoding: &#x27;circular&#x27;, &#x27;spline&#x27;, or None, default=None<br><br>Add periodic features with different granularities. Add periodic features<br>using either trigonometric (\`\`circular\`\`) or \`\`spline\`\` encoding.<br>If \`\`None\`\`, no periodic encoding is applied.</span>
         </a>
@@ -74158,7 +74123,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-59" type="checkbox" ><label for="sk-estimator-id-59" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>low_cardinality</div></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="low_cardinality_\_"><pre>[&#x27;gender&#x27;, &#x27;department&#x27;, &#x27;department_name&#x27;, &#x27;assignment_category&#x27;]</pre></div></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-60" type="checkbox" ><label for="sk-estimator-id-60" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>OneHotEncoder</div></div><div><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html">?<span>Documentation for OneHotEncoder</span></a></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="low_cardinality_\_">
+    </div></details></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>low_cardinality</span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="low_cardinality_\_"><pre>[&#x27;gender&#x27;, &#x27;department&#x27;, &#x27;department_name&#x27;, &#x27;assignment_category&#x27;]</pre></div></details></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>OneHotEncoder</span></span><span><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html">?<span>Documentation for OneHotEncoder</span></a></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="low_cardinality_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -74174,11 +74139,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-drop;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=drop,-%7B%27first%27%2C%20%27if_binary%27%7D%20or%20an%20array-like%20of%20shape%20%28n_features%2C%29%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=drop,-%7B%27first%27%2C%20%27if_binary%27%7D%20or%20an%20array-like%20of%20shape%20%28n_features%2C%29%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3DNone">
             drop
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-drop;">
-            drop: {&#x27;first&#x27;, &#x27;if_binary&#x27;} or an array-like of shape (n_features,),             default=None<br><br>Specifies a methodology to use to drop one of the categories per<br>feature. This is useful in situations where perfectly collinear<br>features cause problems, such as when feeding the resulting data<br>into an unregularized linear regression model.<br><br>However, dropping one category breaks the symmetry of the original<br>representation and can therefore induce a bias in downstream models,<br>for instance for penalized linear classification or regression models.<br><br>- None : retain all features (the default).<br>- &#x27;first&#x27; : drop the first category in each feature. If only one<br>  category is present, the feature will be dropped entirely.<br>- &#x27;if_binary&#x27; : drop the first category in each feature with two<br>  categories. Features with 1 or more than 2 categories are<br>  left intact.<br>- array : \`\`drop[i]\`\` is the category in feature \`\`X[:, i]\`\` that<br>  should be dropped.<br><br>When \`max_categories\` or \`min_frequency\` is configured to group<br>infrequent categories, the dropping behavior is handled after the<br>grouping.<br><br>.. versionadded:: 0.21<br>   The parameter \`drop\` was added in 0.21.<br><br>.. versionchanged:: 0.23<br>   The option \`drop=&#x27;if_binary&#x27;\` was added in 0.23.<br><br>.. versionchanged:: 1.1<br>    Support for dropping infrequent categories.</span>
+            drop: {&#x27;first&#x27;, &#x27;if_binary&#x27;} or an array-like of shape (n_features,),             default=None<br><br>Specifies a methodology to use to drop one of the categories per<br>feature. This is useful in situations where perfectly collinear<br>features cause problems, such as when feeding the resulting data<br>into an unregularized linear regression model.<br><br>However, dropping one category breaks the symmetry of the original<br>representation and can therefore induce a bias in downstream models,<br>for instance for penalized linear classification or regression models.<br><br>- None : retain all features (the default).<br>- &#x27;first&#x27; : drop the first category in each feature. If only one<br>  category is present, the feature will be dropped entirely.<br>- &#x27;if_binary&#x27; : drop the first category in each feature with two<br>  categories. Features with 1 or more than 2 categories are<br>  left intact.<br>- array : \`\`drop[i]\`\` is the category in feature \`\`X[:, i]\`\` that<br>  should be dropped.<br><br>When \`max_categories\` or \`min_frequency\` is configured to group<br>infrequent categories, the dropping behavior is handled after the<br>grouping.<br><br>.. versionchanged:: 1.1<br>    Support for dropping infrequent categories.</span>
         </a>
     </td>
             <td class="value">&#x27;if_binary&#x27;</td>
@@ -74194,9 +74159,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-sparse_output;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=sparse_output,-bool%2C%20default%3DTrue">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=sparse_output,-bool%2C%20default%3DTrue">
             sparse_output
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-sparse_output;">
             sparse_output: bool, default=True<br><br>When \`\`True\`\`, it returns a SciPy sparse matrix/array<br>in &quot;Compressed Sparse Row&quot; (CSR) format.<br><br>.. versionadded:: 1.2<br>   \`sparse\` was renamed to \`sparse_output\`</span>
         </a>
@@ -74214,9 +74179,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-dtype;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=dtype,-number%20type%2C%20default%3Dnp.float64">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=dtype,-number%20type%2C%20default%3Dnp.float64">
             dtype
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-dtype;">
             dtype: number type, default=np.float64<br><br>Desired dtype of output.</span>
         </a>
@@ -74234,9 +74199,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-handle_unknown;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=handle_unknown,-%7B%27error%27%2C%20%27ignore%27%2C%20%27infrequent_if_exist%27%2C%20%27warn%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27error%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=handle_unknown,-%7B%27error%27%2C%20%27ignore%27%2C%20%27infrequent_if_exist%27%2C%20%27warn%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27error%27">
             handle_unknown
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-handle_unknown;">
             handle_unknown: {&#x27;error&#x27;, &#x27;ignore&#x27;, &#x27;infrequent_if_exist&#x27;, &#x27;warn&#x27;},                      default=&#x27;error&#x27;<br><br>Specifies the way unknown categories are handled during :meth:\`transform\`.<br><br>- &#x27;error&#x27; : Raise an error if an unknown category is present during transform.<br>- &#x27;ignore&#x27; : When an unknown category is encountered during<br>  transform, the resulting one-hot encoded columns for this feature<br>  will be all zeros. In the inverse transform, an unknown category<br>  will be denoted as None.<br>- &#x27;infrequent_if_exist&#x27; : When an unknown category is encountered<br>  during transform, the resulting one-hot encoded columns for this<br>  feature will map to the infrequent category if it exists. The<br>  infrequent category will be mapped to the last position in the<br>  encoding. During inverse transform, an unknown category will be<br>  mapped to the category denoted \`&#x27;infrequent&#x27;\` if it exists. If the<br>  \`&#x27;infrequent&#x27;\` category does not exist, then :meth:\`transform\` and<br>  :meth:\`inverse_transform\` will handle an unknown category as with<br>  \`handle_unknown=&#x27;ignore&#x27;\`. Infrequent categories exist based on<br>  \`min_frequency\` and \`max_categories\`. Read more in the<br>  :ref:\`User Guide &lt;encoder_infrequent_categories&gt;\`.<br>- &#x27;warn&#x27; : When an unknown category is encountered during transform<br>  a warning is issued, and the encoding then proceeds as described for<br>  \`handle_unknown=&quot;infrequent_if_exist&quot;\`.<br><br>.. versionchanged:: 1.1<br>    \`&#x27;infrequent_if_exist&#x27;\` was added to automatically handle unknown<br>    categories and infrequent categories.<br><br>.. versionadded:: 1.6<br>   The option \`&quot;warn&quot;\` was added in 1.6.</span>
         </a>
@@ -74254,11 +74219,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-categories;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=categories,-%27auto%27%20or%20a%20list%20of%20array-like%2C%20default%3D%27auto%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=categories,-%27auto%27%20or%20a%20list%20of%20array-like%2C%20default%3D%27auto%27">
             categories
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-categories;">
-            categories: &#x27;auto&#x27; or a list of array-like, default=&#x27;auto&#x27;<br><br>Categories (unique values) per feature:<br><br>- &#x27;auto&#x27; : Determine categories automatically from the training data.<br>- list : \`\`categories[i]\`\` holds the categories expected in the ith<br>  column. The passed categories should not mix strings and numeric<br>  values within a single feature, and should be sorted in case of<br>  numeric values.<br><br>The used categories can be found in the \`\`categories_\`\` attribute.<br><br>.. versionadded:: 0.20</span>
+            categories: &#x27;auto&#x27; or a list of array-like, default=&#x27;auto&#x27;<br><br>Categories (unique values) per feature:<br><br>- &#x27;auto&#x27; : Determine categories automatically from the training data.<br>- list : \`\`categories[i]\`\` holds the categories expected in the ith<br>  column. The passed categories should not mix strings and numeric<br>  values within a single feature, and should be sorted in case of<br>  numeric values.<br><br>The used categories can be found in the \`\`categories_\`\` attribute.</span>
         </a>
     </td>
             <td class="value">&#x27;auto&#x27;</td>
@@ -74274,9 +74239,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-min_frequency;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=min_frequency,-int%20or%20float%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=min_frequency,-int%20or%20float%2C%20default%3DNone">
             min_frequency
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-min_frequency;">
             min_frequency: int or float, default=None<br><br>Specifies the minimum frequency below which a category will be<br>considered infrequent.<br><br>- If \`int\`, categories with a smaller cardinality will be considered<br>  infrequent.<br><br>- If \`float\`, categories with a smaller cardinality than<br>  \`min_frequency \* n_samples\`  will be considered infrequent.<br><br>.. versionadded:: 1.1<br>    Read more in the :ref:\`User Guide &lt;encoder_infrequent_categories&gt;\`.</span>
         </a>
@@ -74294,9 +74259,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_categories;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=max_categories,-int%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=max_categories,-int%2C%20default%3DNone">
             max_categories
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_categories;">
             max_categories: int, default=None<br><br>Specifies an upper limit to the number of output features for each input<br>feature when considering infrequent categories. If there are infrequent<br>categories, \`max_categories\` includes the category representing the<br>infrequent categories along with the frequent categories. If \`None\`,<br>there is no limit to the number of output features.<br><br>.. versionadded:: 1.1<br>    Read more in the :ref:\`User Guide &lt;encoder_infrequent_categories&gt;\`.</span>
         </a>
@@ -74314,9 +74279,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-feature_name_combiner;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=feature_name_combiner,-%22concat%22%20or%20callable%2C%20default%3D%22concat%22">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=feature_name_combiner,-%22concat%22%20or%20callable%2C%20default%3D%22concat%22">
             feature_name_combiner
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-feature_name_combiner;">
             feature_name_combiner: &quot;concat&quot; or callable, default=&quot;concat&quot;<br><br>Callable with signature \`def callable(input_feature, category)\` that returns a<br>string. This is used to create feature names to be returned by<br>:meth:\`get_feature_names_out\`.<br><br>\`&quot;concat&quot;\` concatenates encoded feature name and category with<br>\`feature + &quot;_&quot; + str(category)\`.E.g. feature X with values 1, 6, 7 create<br>feature names \`X_1, X_6, X_7\`.<br><br>.. versionadded:: 1.3</span>
         </a>
@@ -74328,7 +74293,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-61" type="checkbox" ><label for="sk-estimator-id-61" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>high_cardinality</div></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="high_cardinality_\_"><pre>[&#x27;division&#x27;, &#x27;employee_position_title&#x27;]</pre></div></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-62" type="checkbox" ><label for="sk-estimator-id-62" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>StringEncoder</div></div><div><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html">?<span>Documentation for StringEncoder</span></a></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="high_cardinality_\_">
+    </div></details></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>high_cardinality</span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="high_cardinality_\_"><pre>[&#x27;division&#x27;, &#x27;employee_position_title&#x27;]</pre></div></details></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>StringEncoder</span></span><span><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html">?<span>Documentation for StringEncoder</span></a></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="high_cardinality_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -74346,7 +74311,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-n_components;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=n_components,-int%2C%20default%3D30">
             n_components
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_components;">
             n_components: int, default=30<br><br>Number of components to be used for the singular value decomposition (SVD).<br>Must be a positive integer.</span>
         </a>
@@ -74366,7 +74331,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-vectorizer;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=vectorizer,-str%2C%20%22tfidf%22%20or%20%22hashing%22%2C%20default%3D%22tfidf%22">
             vectorizer
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-vectorizer;">
             vectorizer: str, &quot;tfidf&quot; or &quot;hashing&quot;, default=&quot;tfidf&quot;<br><br>Vectorizer to apply to the strings, either \`tfidf\` or \`hashing\` for<br>scikit-learn TfidfVectorizer or HashingVectorizer respectively.</span>
         </a>
@@ -74386,7 +74351,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-ngram_range;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=ngram_range,-tuple%20of%20%28int%2C%20int%29%20pairs%2C%20default%3D%283%2C4%29">
             ngram_range
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-ngram_range;">
             ngram_range: tuple of (int, int) pairs, default=(3,4)<br><br>The lower and upper boundary of the range of n-values for different<br>n-grams to be extracted. All values of n such that min_n &lt;= n &lt;= max_n<br>will be used. For example an \`\`ngram_range\`\` of \`\`(1, 1)\`\` means only unigrams,<br>\`\`(1, 2)\`\` means unigrams and bigrams, and \`\`(2, 2)\`\` means only bigrams.</span>
         </a>
@@ -74406,7 +74371,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-analyzer;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=analyzer,-str%2C%20%22char%22%2C%20%22word%22%20or%20%22char_wb%22%2C%20default%3D%22char_wb%22">
             analyzer
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-analyzer;">
             analyzer: str, &quot;char&quot;, &quot;word&quot; or &quot;char_wb&quot;, default=&quot;char_wb&quot;<br><br>Whether the feature should be made of word or character n-grams.<br>Option \`\`char_wb\`\` creates character n-grams only from text inside word<br>boundaries; n-grams at the edges of words are padded with space.</span>
         </a>
@@ -74426,7 +74391,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-stop_words;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=stop_words,-%7B%27english%27%7D%2C%20list%2C%20default%3DNone">
             stop_words
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-stop_words;">
             stop_words: {&#x27;english&#x27;}, list, default=None<br><br>If &#x27;english&#x27;, a built-in stop word list for English is used. There are several<br>known issues with &#x27;english&#x27; and you should consider an alternative (see \`Using<br>stop words &lt;https://scikit-learn.org/stable/modules/feature_extraction.html#using-stop-words&gt;\`_).<br><br>If a list, that list is assumed to contain stop words, all of which will be<br>removed from the resulting tokens. Only applies if \`\`analyzer == &#x27;word&#x27;\`\`.<br><br>If None, no stop words will be used.</span>
         </a>
@@ -74446,7 +74411,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-random_state;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
             random_state
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-random_state;">
             random_state: int, RandomState instance or None, default=None<br><br>Used during randomized svd. Pass an int for reproducible results across<br>multiple function calls.</span>
         </a>
@@ -74466,7 +74431,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-vocabulary;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=vocabulary,-Mapping%20or%20iterable%2C%20default%3DNone">
             vocabulary
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-vocabulary;">
             vocabulary: Mapping or iterable, default=None<br><br>In case of &quot;tfidf&quot; vectorizer, the vocabulary mapping passed to the vectorizer.<br>Either a Mapping (e.g., a dict) where keys are terms and values are<br>indices in the feature matrix, or an iterable over terms.</span>
         </a>
@@ -74478,24 +74443,25 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div></div><div class='total_features'>
+    </div></details></div></div></div></div></div></div><div class='total_features'>
         <div class="features fitted">
           <details>
             <summary>
-              <div class="arrow"></div>
-              <div>100 of 143 features</div>
-              <div class="image-container">
-                <button type="button" class="copy-paste-icon"
-                  title="Copy output features (max 100)"
-                  aria-label="Copy output features (max 100)"
-                  onclick="
-                  event.stopPropagation();
-                  event.preventDefault();
-                  copyFeatureNamesToClipboard(this);
-                  "
-                >
-                </button>
-              </div>
+              <span class="features-summary-content">
+                <span>100 of 143 features</span>
+                <span class="image-container">
+                  <button type="button" class="copy-paste-icon"
+                    title="Copy output features (max 100)"
+                    aria-label="Copy output features (max 100)"
+                    onclick="
+                    event.stopPropagation();
+                    event.preventDefault();
+                    copyFeatureNamesToClipboard(this);
+                    "
+                  >
+                  </button>
+                </span>
+              </span>
             </summary>
             <div class="features-container">
                 <table class="features-table">
@@ -75086,12 +75052,15 @@ function copyFeatureNamesToClipboard(element) {
 
     navigator.clipboard.writeText(formattedText)
         .then(() => {
-            element.style.display = 'none';
-            element.parentElement.appendChild(copyMark);
+            /\* Hide only the icon image: display none would remove the
+             \* focused button and drop keyboard focus to the page body. \*/
+            element.style.backgroundImage = 'none';
+            element.appendChild(copyMark);
 
             setTimeout(() => {
                 copyMark.remove();
                 element.innerHTML = originalHTML;
+                element.style.backgroundImage = '';
                 element.style = originalStyle;
             }, 1000);
         })
@@ -75106,6 +75075,39 @@ function copyFeatureNamesToClipboard(element) {
         });
     return false;
 }
+
+/\* Prevent keys pressed inside a diagram from triggering notebook actions
+ \* (entering edit mode, moving the cell selection, scrolling the notebook).
+ \* The listener is on \`window\` in the capture phase because the notebook
+ \* processes its shortcuts on the document during capture, before any
+ \* listener attached inside the page body would run.
+ \*/
+if (!window.skEstimatorKeydownGuard) {
+    window.skEstimatorKeydownGuard = true;
+    window.addEventListener('keydown', function(event) {
+        const container = event.target instanceof Element
+            ? event.target.closest('.sk-top-container') : null;
+        if (container === null) {
+            return;
+        }
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.stopPropagation();
+            /\* Space only has a native action on summaries and buttons.
+             \* Anywhere else its default is to scroll the notebook, which
+             \* moves the focused element out of view. \*/
+            if (event.key === ' ' && !event.target.matches('summary, button')) {
+                event.preventDefault();
+            }
+        } else if (event.key === 'Escape') {
+            /\* Step back out to the diagram itself, so the keyboard position
+             \* stays inside it instead of dropping to the page body. \*/
+            event.target.blur();
+            container.focus();
+            event.stopPropagation();
+        }
+    }, true);
+}
+
 /\*\*
  \* Adapted from Skrub
  \* https://github.com/skrub-data/skrub/blob/403466d1d5d4dc76a7ef569b3f8228db59a31dc3/skrub/_reporting/_data/templates/report.js#L789
@@ -75164,7 +75166,6 @@ function detectTheme(element) {
     // Fallback to system preference
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
-
 
 function forceTheme(elementId) {
     const estimatorElement = document.querySelector(\`#${elementId}\`);
@@ -75234,6 +75235,9 @@ vectorizer.transformers_["date_first_hired"]
   --sklearn-color-fitted-level-1: #d4ebff;
   --sklearn-color-fitted-level-2: #b3dbfd;
   --sklearn-color-fitted-level-3: cornflowerblue;
+  /\* Chosen to keep at least 3:1 contrast (WCAG 1.4.11) against every
+  background (in both light and dark themes). \*/
+  --sklearn-color-focus: #8f3ce0;
 }
 
 .sk-global.light {
@@ -75259,15 +75263,20 @@ vectorizer.transformers_["date_first_hired"]
   padding: 0;
 }
 
-.sk-global input.sk-hidden--visually {
-  border: 0;
-  clip-path: inset(100%);
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  padding: 0;
-  position: absolute;
-  width: 1px;
+/\* The first selector is the scrollable container itself which is focusable. \*/
+.sk-global:focus-visible,
+.sk-global :focus-visible {
+  outline: 2px solid var(--sklearn-color-focus);
+  outline-offset: -2px;
+  border-radius: 0.25em;
+}
+
+/\* Focus ring sits outside copy-paste icon.
+   The outline is repeated because notebooks sets it. We need
+   a more specific selector than the generic rule above. \*/
+.sk-global .copy-paste-icon:focus-visible {
+    outline: 2px solid var(--sklearn-color-focus);
+    outline-offset: 2px;
 }
 
 .sk-global div.sk-dashed-wrapped {
@@ -75365,35 +75374,42 @@ clickable and can be expanded/collapsed.
 }
 
 /\* Toggleable label \*/
-.sk-global label.sk-toggleable_\_label {
+.sk-global summary.sk-toggleable_\_label {
   cursor: pointer;
-  display: flex;
+  text-align: center;
   width: 100%;
   margin-bottom: 0;
   padding: 0.5em;
   box-sizing: border-box;
-  text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
 }
 
-.sk-global label.sk-toggleable_\_label .caption {
+.sk-global summary::marker {
+  color: var(--sklearn-color-icon)
+}
+
+.sk-global summary.sk-toggleable_\_label--no-marker {
+  list-style: none;
+}
+
+/\* Lay out the label content (name + doc link) in a row next to the marker. \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-left: 0.5em;
+}
+
+/\* Stack the estimator name/caption with flex, since they are spans.
+  <summary> only accepts phrasing content \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-name {
+  display: flex;
+  flex-direction: column;
+}
+
+.sk-global summary.sk-toggleable_\_label .caption {
   font-size: 0.6rem;
   font-weight: lighter;
   color: var(--sklearn-color-text-muted);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:before {
-  /\* Arrow on the left of the label \*/
-  content: "▸";
-  float: left;
-  margin-right: 0.25em;
-  color: var(--sklearn-color-icon);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:hover:before {
-  color: var(--sklearn-color-text);
 }
 
 /\* Toggleable content - dropdown \*/
@@ -75423,65 +75439,57 @@ clickable and can be expanded/collapsed.
   background-color: var(--sklearn-color-fitted-level-0);
 }
 
-.sk-global input.sk-toggleable_\_control:checked~div.sk-toggleable_\_content {
+.sk-global details[open] > div.sk-toggleable_\_content {
   /\* Expand drop-down \*/
   display: block;
   width: 100%;
   overflow: visible;
 }
 
-.sk-global input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label-arrow:before {
-  content: "▾";
-}
-
 /\* Pipeline/ColumnTransformer-specific style \*/
 
-.sk-global div.sk-label input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label details[open] > summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-label.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label.fitted details[open] > summary.sk-toggleable_\_label {
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
 /\* Estimator-specific style \*/
 
 /\* Colorize estimator box \*/
-.sk-global div.sk-estimator input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator details[open] > summary.sk-toggleable_\_label {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-estimator.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator.fitted details[open] > summary.sk-toggleable_\_label {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
-.sk-global div.sk-label label.sk-toggleable_\_label,
+/\* Estimator label \*/
+.sk-global div.sk-label summary.sk-toggleable_\_label,
 .sk-global div.sk-label label {
   /\* The background is the default theme color \*/
   color: var(--sklearn-color-text-on-default-background);
+  font-family: monospace;
+  font-weight: bold;
+  line-height: 1.2em;
 }
 
 /\* On hover, darken the color of the background \*/
-.sk-global div.sk-label:hover label.sk-toggleable_\_label {
+.sk-global div.sk-label:hover summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
 /\* Label box, darken color on hover, fitted \*/
-.sk-global div.sk-label.fitted:hover label.sk-toggleable_\_label.fitted {
+.sk-global div.sk-label.fitted:hover summary.sk-toggleable_\_label.fitted {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-fitted-level-2);
-}
-
-/\* Estimator label \*/
-
-.sk-global div.sk-label label {
-  font-family: monospace;
-  font-weight: bold;
-  line-height: 1.2em;
 }
 
 .sk-global div.sk-label-container {
@@ -75535,7 +75543,7 @@ a:visited.sk-estimator-doc-link {
   text-align: center;
   /\* unfitted \*/
   border: var(--sklearn-color-unfitted-level-3) 1pt solid;
-  color: var(--sklearn-color-unfitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
 .sk-estimator-doc-link.fitted,
@@ -75544,14 +75552,15 @@ a:visited.sk-estimator-doc-link.fitted {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-0);
   border: var(--sklearn-color-fitted-level-3) 1pt solid;
-  color: var(--sklearn-color-fitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
-/\* On hover \*/
+/\* On hover.
+   The descendant selectors are needed to outrank \`a:link.sk-estimator-doc-link\`
+   above, which is more specific than a bare \`.sk-estimator-doc-link:hover\`. \*/
 div.sk-estimator:hover .sk-estimator-doc-link:hover,
 .sk-estimator-doc-link:hover,
-div.sk-label-container:hover .sk-estimator-doc-link:hover,
-.sk-estimator-doc-link:hover {
+div.sk-label-container:hover .sk-estimator-doc-link:hover {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -75561,8 +75570,7 @@ div.sk-label-container:hover .sk-estimator-doc-link:hover,
 
 div.sk-estimator.fitted:hover .sk-estimator-doc-link.fitted:hover,
 .sk-estimator-doc-link.fitted:hover,
-div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
-.sk-estimator-doc-link.fitted:hover {
+div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -75595,45 +75603,15 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
   border: var(--sklearn-color-fitted-level-3);
 }
 
-.sk-estimator-doc-link:hover span {
+.sk-estimator-doc-link:hover span,
+.sk-estimator-doc-link:focus-visible span {
   display: block;
 }
 
-/\* "?"-specific style due to the \`<a>\` HTML tag \*/
-
-.sk-global a.estimator_doc_link {
-  float: right;
-  font-size: 1rem;
-  line-height: 1em;
-  font-family: monospace;
-  background-color: var(--sklearn-color-unfitted-level-0);
-  border-radius: 1rem;
-  height: 1rem;
-  width: 1rem;
-  text-decoration: none;
-  /\* unfitted \*/
-  color: var(--sklearn-color-unfitted-level-1);
-  border: var(--sklearn-color-unfitted-level-1) 1pt solid;
-}
-
-.sk-global a.estimator_doc_link.fitted {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-0);
-  border: var(--sklearn-color-fitted-level-1) 1pt solid;
-  color: var(--sklearn-color-fitted-level-1);
-}
-
-/\* On hover \*/
-.sk-global a.estimator_doc_link:hover {
-  /\* unfitted \*/
-  background-color: var(--sklearn-color-unfitted-level-3);
-  color: var(--sklearn-color-background);
-  text-decoration: none;
-}
-
-.sk-global a.estimator_doc_link.fitted:hover {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-3);
+/\* Focus ring round and outside of the small circular icon \*/
+.sk-global .sk-estimator-doc-link:focus-visible {
+  border-radius: 1em;
+  outline-offset: 1px;
 }
 
 .sk-top-container.sk-global {
@@ -75688,10 +75666,19 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
 /\*
     \`table td\`is set in notebook with right text-align.
     We need to overwrite it.
+    Padding added here so params without a doc link look like params
+    with a link.
 \*/
 .estimator-table table td.param {
     text-align: left;
     position: relative;
+    padding: .5em;
+}
+
+/\*
+    When the cell holds a link, the link brings its own padding
+\*/
+.estimator-table table td.param:has(a.param-doc-link) {
     padding: 0;
 }
 
@@ -75710,11 +75697,6 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
     text-align: left !important;
 }
 
-.user-set td i,
-.default td i {
-    color: black;
-}
-
 td.fitted-att-type {
     white-space: preserve nowrap;
 }
@@ -75731,14 +75713,6 @@ a.param-doc-link:visited {
     color: inherit;
     display: block;
     padding: .5em;
-}
-
-@supports(anchor-name: --doc-link) {
-    a.param-doc-link,
-    a.param-doc-link:link,
-    a.param-doc-link:visited {
-    anchor-name: --doc-link;
-    }
 }
 
 /\* "hack" to make the entire area of the cell containing the link clickable \*/
@@ -75782,7 +75756,9 @@ a.param-doc-link::before {
     border: thin solid var(--sklearn-color-fitted-level-3);
 }
 
-.param-doc-link:hover .param-doc-description {
+/\* The tooltip is shown on hover and when the link takes keyboard focus. \*/
+.param-doc-link:hover .param-doc-description,
+.param-doc-link:focus .param-doc-description {
     display: block;
 }
 
@@ -75800,14 +75776,8 @@ a.param-doc-link::before {
     background-color: transparent;
 }
 
-.copy-paste-icon:focus-visible {
-    outline: 1px solid currentColor;
-    outline-offset: 1px;
-}
-
 .features {
   font-family: monospace;
-  cursor: pointer;
   background-color: var(--sklearn-color-unfitted-level-0);
   border: 1px dotted var(--sklearn-color-border-box);
   border-radius: .20em;
@@ -75821,13 +75791,15 @@ a.param-doc-link::before {
 
 .features summary {
   cursor: pointer;
-  display: flex;
   margin-bottom: 0;
   text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
   padding: .25em;
+}
+
+.features summary .features-summary-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
 }
 
 .features details[open] > summary {
@@ -75839,15 +75811,6 @@ a.param-doc-link::before {
 .features.fitted details[open] > summary {
   background-color: var(--sklearn-color-fitted-level-2);
   border-radius: .20em 0 0 0;
-}
-
-.features details > summary .arrow::before {
-  content: "▸";
-  color: grey;
-}
-
-.features details[open] > summary .arrow::before {
-  content: "▾";
 }
 
 .features details:hover > summary {
@@ -75890,9 +75853,16 @@ a.param-doc-link::before {
   filter: grayscale(100%) opacity(60%);
 }
 
+/\* The grayscale filter above also applies to the focus ring. Reset it.
+  The copy-paste buttons ring's style lives in estimator.css. \*/
+.features .copy-paste-icon:focus-visible {
+  filter: none;
+}
+
 .features .features-container table {
   width: 100%;
   margin: 0.01em;
+  table-layout: inherit;
 }
 
 .features .features-container table tr:nth-child(odd) {
@@ -75905,10 +75875,6 @@ a.param-doc-link::before {
 
 .features .features-container table tr:hover {
   background-color: #e0e0e0;
-}
-
-.features .features-container table {
-  table-layout: inherit;
 }
 
 .features .features-container table td {
@@ -75924,7 +75890,7 @@ a.param-doc-link::before {
   justify-content: center;
   margin-top: 0.5em;
 }
-</style><body><div id="sk-container-id-12" tabindex="0" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>DatetimeEncoder()</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-63" type="checkbox" checked><label for="sk-estimator-id-63" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>DatetimeEncoder</div></div><div><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html">?<span>Documentation for DatetimeEncoder</span></a><span class="sk-estimator-doc-link fitted">i<span>Fitted</span></span></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="">
+</style><body><div id="sk-container-id-12" tabindex="0" role="region" aria-label="DatetimeEncoder estimator diagram" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>DatetimeEncoder()</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><details class="sk-toggleable" open><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>DatetimeEncoder</span></span><span><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html">?<span>Documentation for DatetimeEncoder</span></a><span class="sk-estimator-doc-link fitted">i<span>Fitted</span></span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -75942,7 +75908,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-resolution;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=resolution,-str%20or%20None%2C%20default%3D%22hour%22">
             resolution
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-resolution;">
             resolution: str or None, default=&quot;hour&quot;<br><br>If a string, extract up to this resolution. Must be &quot;year&quot;, &quot;month&quot;,<br>&quot;day&quot;, &quot;hour&quot;, &quot;minute&quot;, &quot;second&quot;, &quot;microsecond&quot;, or &quot;nanosecond&quot;. For<br>example, \`\`resolution=&quot;day&quot;\`\` generates the features &quot;year&quot;, &quot;month&quot;,<br>and &quot;day&quot; only. If the input column contains dates with no time<br>information, time features (&quot;hour&quot;, &quot;minute&quot;, … ) and no timezone are<br>never extracted.<br>If \`\`None\`\`, the features listed above are not extracted (but day of<br>the week and total seconds may still be extracted, see below).</span>
         </a>
@@ -75962,7 +75928,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-add_weekday;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=add_weekday,-bool%2C%20default%3DFalse">
             add_weekday
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-add_weekday;">
             add_weekday: bool, default=False<br><br>Extract the day of the week as a numerical feature from 1 (Monday) to 7<br>(Sunday).</span>
         </a>
@@ -75982,7 +75948,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-add_total_seconds;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=add_total_seconds,-bool%2C%20default%3DTrue">
             add_total_seconds
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-add_total_seconds;">
             add_total_seconds: bool, default=True<br><br>Add the total number of seconds since the Unix epoch (00:00:00 UTC on 1<br>January 1970).</span>
         </a>
@@ -76002,7 +75968,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-add_day_of_year;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=add_day_of_year,-bool%2C%20default%3DFalse">
             add_day_of_year
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-add_day_of_year;">
             add_day_of_year: bool, default=False<br><br>Add the day of year (ordinal day) as an integer in the range 1 to 365 (or<br>366 in the case of leap years). January 1st will be day 1, December 31st<br>will be day 365 on non-leap years.</span>
         </a>
@@ -76022,7 +75988,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-periodic_encoding;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=periodic_encoding,-%27circular%27%2C%20%27spline%27%2C%20or%20None%2C%20default%3DNone">
             periodic_encoding
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-periodic_encoding;">
             periodic_encoding: &#x27;circular&#x27;, &#x27;spline&#x27;, or None, default=None<br><br>Add periodic features with different granularities. Add periodic features<br>using either trigonometric (\`\`circular\`\`) or \`\`spline\`\` encoding.<br>If \`\`None\`\`, no periodic encoding is applied.</span>
         </a>
@@ -76058,7 +76024,7 @@ a.param-doc-link::before {
                         </tr>
 
        <tr class="default">
-           <td class="param"><a class="param-doc-link" style="text-decoration:none;">all_outputs_</a></td>
+           <td class="param">all_outputs_</td>
            <td class="fitted-att-type">list</td>
            <td>[&#x27;da...ar&#x27;, &#x27;da...th&#x27;, &#x27;da...ay&#x27;, &#x27;da...ds&#x27;]</td>
 
@@ -76072,7 +76038,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-extracted_features_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=extracted_features_,-list%20of%20strings">
             extracted_features_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-extracted_features_;">
             extracted_features_: list of strings<br><br>The features that are extracted, a subset of [&quot;year&quot;, …, &quot;nanosecond&quot;,<br>&quot;weekday&quot;, &quot;total_seconds&quot;, &quot;day_of_year&quot;]. If \`\`periodic_encoding\`\` is set to<br>either \`\`circular\`\` or \`\`spline\`\`, the extracted periodic features will also be<br>added. Given a feature named \`\`date\`\`, new features will be named<br>\`\`date_month_circular_0\`\`, \`\`date_month_circular_1\`\` etc., or<br>\`\`date_month_spline_00\`\`, \`\`date_month_spline_01\`\` etc., accordingly.</span>
         </a>
@@ -76087,24 +76053,25 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div>
+    </div></details></div></div>
         <div class="features fitted">
           <details>
             <summary>
-              <div class="arrow"></div>
-              <div>4 features</div>
-              <div class="image-container">
-                <button type="button" class="copy-paste-icon"
-                  title="Copy output features (max 100)"
-                  aria-label="Copy output features (max 100)"
-                  onclick="
-                  event.stopPropagation();
-                  event.preventDefault();
-                  copyFeatureNamesToClipboard(this);
-                  "
-                >
-                </button>
-              </div>
+              <span class="features-summary-content">
+                <span>4 features</span>
+                <span class="image-container">
+                  <button type="button" class="copy-paste-icon"
+                    title="Copy output features (max 100)"
+                    aria-label="Copy output features (max 100)"
+                    onclick="
+                    event.stopPropagation();
+                    event.preventDefault();
+                    copyFeatureNamesToClipboard(this);
+                    "
+                  >
+                  </button>
+                </span>
+              </span>
             </summary>
             <div class="features-container">
                 <table class="features-table">
@@ -76215,12 +76182,15 @@ function copyFeatureNamesToClipboard(element) {
 
     navigator.clipboard.writeText(formattedText)
         .then(() => {
-            element.style.display = 'none';
-            element.parentElement.appendChild(copyMark);
+            /\* Hide only the icon image: display none would remove the
+             \* focused button and drop keyboard focus to the page body. \*/
+            element.style.backgroundImage = 'none';
+            element.appendChild(copyMark);
 
             setTimeout(() => {
                 copyMark.remove();
                 element.innerHTML = originalHTML;
+                element.style.backgroundImage = '';
                 element.style = originalStyle;
             }, 1000);
         })
@@ -76235,6 +76205,39 @@ function copyFeatureNamesToClipboard(element) {
         });
     return false;
 }
+
+/\* Prevent keys pressed inside a diagram from triggering notebook actions
+ \* (entering edit mode, moving the cell selection, scrolling the notebook).
+ \* The listener is on \`window\` in the capture phase because the notebook
+ \* processes its shortcuts on the document during capture, before any
+ \* listener attached inside the page body would run.
+ \*/
+if (!window.skEstimatorKeydownGuard) {
+    window.skEstimatorKeydownGuard = true;
+    window.addEventListener('keydown', function(event) {
+        const container = event.target instanceof Element
+            ? event.target.closest('.sk-top-container') : null;
+        if (container === null) {
+            return;
+        }
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.stopPropagation();
+            /\* Space only has a native action on summaries and buttons.
+             \* Anywhere else its default is to scroll the notebook, which
+             \* moves the focused element out of view. \*/
+            if (event.key === ' ' && !event.target.matches('summary, button')) {
+                event.preventDefault();
+            }
+        } else if (event.key === 'Escape') {
+            /\* Step back out to the diagram itself, so the keyboard position
+             \* stays inside it instead of dropping to the page body. \*/
+            event.target.blur();
+            container.focus();
+            event.stopPropagation();
+        }
+    }, true);
+}
+
 /\*\*
  \* Adapted from Skrub
  \* https://github.com/skrub-data/skrub/blob/403466d1d5d4dc76a7ef569b3f8228db59a31dc3/skrub/_reporting/_data/templates/report.js#L789
@@ -76294,7 +76297,6 @@ function detectTheme(element) {
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
 
-
 function forceTheme(elementId) {
     const estimatorElement = document.querySelector(\`#${elementId}\`);
     if (estimatorElement === null) {
@@ -76330,8 +76332,8 @@ vectorized_X[vectorizer.input_to_outputs_["date_first_hired"]]
 
 <div class="output_subarea output_html rendered_html output_result">
 
-<div id="report_ad6aadde-wrapper" hidden>
-    <template id="report_ad6aadde-template">
+<div id="report_d6cc73cf-wrapper" hidden>
+    <template id="report_d6cc73cf-template">
         <style>
          /\*!
 Pure v3.0.0
@@ -77758,7 +77760,7 @@ button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
 
 
                 <th
-                id="d52fed7e"
+                id="2e6fdf37"
                 class="table-cell elided-short "
 
                 data-role="padding"
@@ -77788,7 +77790,7 @@ data-spans_\_-1_\_-1
 
 
                 <th
-                id="a0a2478d"
+                id="b4256796"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -77822,7 +77824,7 @@ data-spans_\_-1_\_0
 
 
                 <th
-                id="1aa58736"
+                id="cc59cf3b"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -77856,7 +77858,7 @@ data-spans_\_-1_\_1
 
 
                 <th
-                id="bfac414d"
+                id="a412af10"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -77890,7 +77892,7 @@ data-spans_\_-1_\_2
 
 
                 <th
-                id="35e11921"
+                id="bf262b25"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -77938,7 +77940,7 @@ data-spans_\_-1_\_3
 
 
                 <th
-                id="5db3198e"
+                id="85a6f775"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -77966,7 +77968,7 @@ data-spans_\_0_\_-1
 
 
                 <td
-                id="b2e2b157"
+                id="2bf54651"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -77996,7 +77998,7 @@ data-spans_\_0_\_0
 
 
                 <td
-                id="ae3d406d"
+                id="04954645"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78026,7 +78028,7 @@ data-spans_\_0_\_1
 
 
                 <td
-                id="c669fb59"
+                id="440f8610"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78056,7 +78058,7 @@ data-spans_\_0_\_2
 
 
                 <td
-                id="ee686952"
+                id="e71c4ade"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78090,7 +78092,7 @@ data-spans_\_0_\_3
 
 
                 <th
-                id="23b27e9a"
+                id="f8679db6"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -78118,7 +78120,7 @@ data-spans_\_1_\_-1
 
 
                 <td
-                id="abc0c33f"
+                id="b61727ae"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78148,7 +78150,7 @@ data-spans_\_1_\_0
 
 
                 <td
-                id="ece7390b"
+                id="85a9a6b1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78178,7 +78180,7 @@ data-spans_\_1_\_1
 
 
                 <td
-                id="3baf09ee"
+                id="537bc417"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78208,7 +78210,7 @@ data-spans_\_1_\_2
 
 
                 <td
-                id="e460a34e"
+                id="6e78fbee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78242,7 +78244,7 @@ data-spans_\_1_\_3
 
 
                 <th
-                id="6a33cd19"
+                id="7a433b7c"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -78270,7 +78272,7 @@ data-spans_\_2_\_-1
 
 
                 <td
-                id="beda8b38"
+                id="bad2c0d8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78300,7 +78302,7 @@ data-spans_\_2_\_0
 
 
                 <td
-                id="4a2c6028"
+                id="b86fa2c2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78330,7 +78332,7 @@ data-spans_\_2_\_1
 
 
                 <td
-                id="9e66abda"
+                id="dd767c92"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78360,7 +78362,7 @@ data-spans_\_2_\_2
 
 
                 <td
-                id="c83f0c5e"
+                id="e01ac5a3"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78394,7 +78396,7 @@ data-spans_\_2_\_3
 
 
                 <th
-                id="9ca820cc"
+                id="4c9ad3c8"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -78422,7 +78424,7 @@ data-spans_\_3_\_-1
 
 
                 <td
-                id="99999c27"
+                id="bd6730e8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78452,7 +78454,7 @@ data-spans_\_3_\_0
 
 
                 <td
-                id="8563d727"
+                id="9405a2c9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78482,7 +78484,7 @@ data-spans_\_3_\_1
 
 
                 <td
-                id="69729cc0"
+                id="8c24583a"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78512,7 +78514,7 @@ data-spans_\_3_\_2
 
 
                 <td
-                id="e8d09c28"
+                id="93c0e42c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78546,7 +78548,7 @@ data-spans_\_3_\_3
 
 
                 <th
-                id="0f77ed90"
+                id="71a33fff"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -78574,7 +78576,7 @@ data-spans_\_4_\_-1
 
 
                 <td
-                id="8edad268"
+                id="07fa8615"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78604,7 +78606,7 @@ data-spans_\_4_\_0
 
 
                 <td
-                id="4fe79b29"
+                id="4435c59e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78634,7 +78636,7 @@ data-spans_\_4_\_1
 
 
                 <td
-                id="a6a46ab3"
+                id="0611273f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78664,7 +78666,7 @@ data-spans_\_4_\_2
 
 
                 <td
-                id="2cfb13ed"
+                id="06e99e6d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78758,7 +78760,7 @@ data-spans_\_4_\_3
 
 
                 <th
-                id="4834e3b8"
+                id="2a1b989f"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -78786,7 +78788,7 @@ data-spans_\_5_\_-1
 
 
                 <td
-                id="b2fdfeb1"
+                id="99d31b7f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78816,7 +78818,7 @@ data-spans_\_5_\_0
 
 
                 <td
-                id="7a6e2a5c"
+                id="f14d003c"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78846,7 +78848,7 @@ data-spans_\_5_\_1
 
 
                 <td
-                id="81d0d29a"
+                id="e589e94f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78876,7 +78878,7 @@ data-spans_\_5_\_2
 
 
                 <td
-                id="9dd22773"
+                id="a20af46f"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78910,7 +78912,7 @@ data-spans_\_5_\_3
 
 
                 <th
-                id="278c3c06"
+                id="43d8852e"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -78938,7 +78940,7 @@ data-spans_\_6_\_-1
 
 
                 <td
-                id="d1eecac7"
+                id="6290c0c7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78968,7 +78970,7 @@ data-spans_\_6_\_0
 
 
                 <td
-                id="fc5c3e68"
+                id="a4892db1"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -78998,7 +79000,7 @@ data-spans_\_6_\_1
 
 
                 <td
-                id="2ad756da"
+                id="d629f826"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79028,7 +79030,7 @@ data-spans_\_6_\_2
 
 
                 <td
-                id="6328d4ae"
+                id="7b0de74d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79062,7 +79064,7 @@ data-spans_\_6_\_3
 
 
                 <th
-                id="8475ca0b"
+                id="1f3b1921"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -79090,7 +79092,7 @@ data-spans_\_7_\_-1
 
 
                 <td
-                id="c2386274"
+                id="668ae3ee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79120,7 +79122,7 @@ data-spans_\_7_\_0
 
 
                 <td
-                id="eadc5f55"
+                id="b735fb87"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79150,7 +79152,7 @@ data-spans_\_7_\_1
 
 
                 <td
-                id="0642e469"
+                id="1ec3d443"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79180,7 +79182,7 @@ data-spans_\_7_\_2
 
 
                 <td
-                id="173ff4ce"
+                id="776b6db8"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79214,7 +79216,7 @@ data-spans_\_7_\_3
 
 
                 <th
-                id="7804c9b8"
+                id="1ccc39db"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -79242,7 +79244,7 @@ data-spans_\_8_\_-1
 
 
                 <td
-                id="42e35929"
+                id="0931b99e"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79272,7 +79274,7 @@ data-spans_\_8_\_0
 
 
                 <td
-                id="8d3006ea"
+                id="f179a9fc"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79302,7 +79304,7 @@ data-spans_\_8_\_1
 
 
                 <td
-                id="fc33dd73"
+                id="b69c0c23"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79332,7 +79334,7 @@ data-spans_\_8_\_2
 
 
                 <td
-                id="a8c5fd90"
+                id="eb9ee5b7"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79366,7 +79368,7 @@ data-spans_\_8_\_3
 
 
                 <th
-                id="ab33adb5"
+                id="6f580b42"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -79394,7 +79396,7 @@ data-spans_\_9_\_-1
 
 
                 <td
-                id="5da00e52"
+                id="4e72b7ee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79424,7 +79426,7 @@ data-spans_\_9_\_0
 
 
                 <td
-                id="7e218bec"
+                id="90aa01ac"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79454,7 +79456,7 @@ data-spans_\_9_\_1
 
 
                 <td
-                id="689ea539"
+                id="28e87a2d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -79484,7 +79486,7 @@ data-spans_\_9_\_2
 
 
                 <td
-                id="6055b413"
+                id="cd2b51a9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -80407,7 +80409,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
         </div>
     </template>
 
-    <skrub-table-report class="report" id="report_ad6aadde">
+    <skrub-table-report class="report" id="report_d6cc73cf">
     </skrub-table-report>
 
     <script type="module">
@@ -81511,7 +81513,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
     </script>
 </div>
 
-<div id="report_ad6aadde-wrapper-fallback">
+<div id="report_d6cc73cf-wrapper-fallback">
     <h2>Please enable javascript</h2>
     <p>
         The skrub table reports need javascript to display correctly. If you are
@@ -81522,8 +81524,8 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 </div>
 
 <script>
- document.getElementById("report_ad6aadde-wrapper").removeAttribute("hidden");
- document.getElementById("report_ad6aadde-wrapper-fallback").setAttribute("hidden", "");
+ document.getElementById("report_d6cc73cf-wrapper").removeAttribute("hidden");
+ document.getElementById("report_d6cc73cf-wrapper-fallback").setAttribute("hidden", "");
 </script>
 </div>
 <br />
@@ -81643,7 +81645,7 @@ print(f"mean fit time: {np.mean(results['fit_time']):.3f} seconds")
 
 ```none
 R2 score:  mean: 0.900; std: 0.020
-mean fit time: 1.745 seconds
+mean fit time: 1.662 seconds
 ```
 
 <!-- GENERATED FROM PYTHON SOURCE LINES 239-272 -->
@@ -81700,7 +81702,7 @@ print(f"mean fit time: {np.mean(results['fit_time']):.3f} seconds")
 
 ```none
 R2 score:  mean: 0.916; std: 0.011
-mean fit time: 1.051 seconds
+mean fit time: 0.963 seconds
 ```
 
 <!-- GENERATED FROM PYTHON SOURCE LINES 288-291 -->
@@ -81753,6 +81755,9 @@ pipeline.fit(X, y)
   --sklearn-color-fitted-level-1: #d4ebff;
   --sklearn-color-fitted-level-2: #b3dbfd;
   --sklearn-color-fitted-level-3: cornflowerblue;
+  /\* Chosen to keep at least 3:1 contrast (WCAG 1.4.11) against every
+  background (in both light and dark themes). \*/
+  --sklearn-color-focus: #8f3ce0;
 }
 
 .sk-global.light {
@@ -81778,15 +81783,20 @@ pipeline.fit(X, y)
   padding: 0;
 }
 
-.sk-global input.sk-hidden--visually {
-  border: 0;
-  clip-path: inset(100%);
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  padding: 0;
-  position: absolute;
-  width: 1px;
+/\* The first selector is the scrollable container itself which is focusable. \*/
+.sk-global:focus-visible,
+.sk-global :focus-visible {
+  outline: 2px solid var(--sklearn-color-focus);
+  outline-offset: -2px;
+  border-radius: 0.25em;
+}
+
+/\* Focus ring sits outside copy-paste icon.
+   The outline is repeated because notebooks sets it. We need
+   a more specific selector than the generic rule above. \*/
+.sk-global .copy-paste-icon:focus-visible {
+    outline: 2px solid var(--sklearn-color-focus);
+    outline-offset: 2px;
 }
 
 .sk-global div.sk-dashed-wrapped {
@@ -81884,35 +81894,42 @@ clickable and can be expanded/collapsed.
 }
 
 /\* Toggleable label \*/
-.sk-global label.sk-toggleable_\_label {
+.sk-global summary.sk-toggleable_\_label {
   cursor: pointer;
-  display: flex;
+  text-align: center;
   width: 100%;
   margin-bottom: 0;
   padding: 0.5em;
   box-sizing: border-box;
-  text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
 }
 
-.sk-global label.sk-toggleable_\_label .caption {
+.sk-global summary::marker {
+  color: var(--sklearn-color-icon)
+}
+
+.sk-global summary.sk-toggleable_\_label--no-marker {
+  list-style: none;
+}
+
+/\* Lay out the label content (name + doc link) in a row next to the marker. \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-left: 0.5em;
+}
+
+/\* Stack the estimator name/caption with flex, since they are spans.
+  <summary> only accepts phrasing content \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-name {
+  display: flex;
+  flex-direction: column;
+}
+
+.sk-global summary.sk-toggleable_\_label .caption {
   font-size: 0.6rem;
   font-weight: lighter;
   color: var(--sklearn-color-text-muted);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:before {
-  /\* Arrow on the left of the label \*/
-  content: "▸";
-  float: left;
-  margin-right: 0.25em;
-  color: var(--sklearn-color-icon);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:hover:before {
-  color: var(--sklearn-color-text);
 }
 
 /\* Toggleable content - dropdown \*/
@@ -81942,65 +81959,57 @@ clickable and can be expanded/collapsed.
   background-color: var(--sklearn-color-fitted-level-0);
 }
 
-.sk-global input.sk-toggleable_\_control:checked~div.sk-toggleable_\_content {
+.sk-global details[open] > div.sk-toggleable_\_content {
   /\* Expand drop-down \*/
   display: block;
   width: 100%;
   overflow: visible;
 }
 
-.sk-global input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label-arrow:before {
-  content: "▾";
-}
-
 /\* Pipeline/ColumnTransformer-specific style \*/
 
-.sk-global div.sk-label input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label details[open] > summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-label.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label.fitted details[open] > summary.sk-toggleable_\_label {
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
 /\* Estimator-specific style \*/
 
 /\* Colorize estimator box \*/
-.sk-global div.sk-estimator input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator details[open] > summary.sk-toggleable_\_label {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-estimator.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator.fitted details[open] > summary.sk-toggleable_\_label {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
-.sk-global div.sk-label label.sk-toggleable_\_label,
+/\* Estimator label \*/
+.sk-global div.sk-label summary.sk-toggleable_\_label,
 .sk-global div.sk-label label {
   /\* The background is the default theme color \*/
   color: var(--sklearn-color-text-on-default-background);
+  font-family: monospace;
+  font-weight: bold;
+  line-height: 1.2em;
 }
 
 /\* On hover, darken the color of the background \*/
-.sk-global div.sk-label:hover label.sk-toggleable_\_label {
+.sk-global div.sk-label:hover summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
 /\* Label box, darken color on hover, fitted \*/
-.sk-global div.sk-label.fitted:hover label.sk-toggleable_\_label.fitted {
+.sk-global div.sk-label.fitted:hover summary.sk-toggleable_\_label.fitted {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-fitted-level-2);
-}
-
-/\* Estimator label \*/
-
-.sk-global div.sk-label label {
-  font-family: monospace;
-  font-weight: bold;
-  line-height: 1.2em;
 }
 
 .sk-global div.sk-label-container {
@@ -82054,7 +82063,7 @@ a:visited.sk-estimator-doc-link {
   text-align: center;
   /\* unfitted \*/
   border: var(--sklearn-color-unfitted-level-3) 1pt solid;
-  color: var(--sklearn-color-unfitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
 .sk-estimator-doc-link.fitted,
@@ -82063,14 +82072,15 @@ a:visited.sk-estimator-doc-link.fitted {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-0);
   border: var(--sklearn-color-fitted-level-3) 1pt solid;
-  color: var(--sklearn-color-fitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
-/\* On hover \*/
+/\* On hover.
+   The descendant selectors are needed to outrank \`a:link.sk-estimator-doc-link\`
+   above, which is more specific than a bare \`.sk-estimator-doc-link:hover\`. \*/
 div.sk-estimator:hover .sk-estimator-doc-link:hover,
 .sk-estimator-doc-link:hover,
-div.sk-label-container:hover .sk-estimator-doc-link:hover,
-.sk-estimator-doc-link:hover {
+div.sk-label-container:hover .sk-estimator-doc-link:hover {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -82080,8 +82090,7 @@ div.sk-label-container:hover .sk-estimator-doc-link:hover,
 
 div.sk-estimator.fitted:hover .sk-estimator-doc-link.fitted:hover,
 .sk-estimator-doc-link.fitted:hover,
-div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
-.sk-estimator-doc-link.fitted:hover {
+div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -82114,45 +82123,15 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
   border: var(--sklearn-color-fitted-level-3);
 }
 
-.sk-estimator-doc-link:hover span {
+.sk-estimator-doc-link:hover span,
+.sk-estimator-doc-link:focus-visible span {
   display: block;
 }
 
-/\* "?"-specific style due to the \`<a>\` HTML tag \*/
-
-.sk-global a.estimator_doc_link {
-  float: right;
-  font-size: 1rem;
-  line-height: 1em;
-  font-family: monospace;
-  background-color: var(--sklearn-color-unfitted-level-0);
-  border-radius: 1rem;
-  height: 1rem;
-  width: 1rem;
-  text-decoration: none;
-  /\* unfitted \*/
-  color: var(--sklearn-color-unfitted-level-1);
-  border: var(--sklearn-color-unfitted-level-1) 1pt solid;
-}
-
-.sk-global a.estimator_doc_link.fitted {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-0);
-  border: var(--sklearn-color-fitted-level-1) 1pt solid;
-  color: var(--sklearn-color-fitted-level-1);
-}
-
-/\* On hover \*/
-.sk-global a.estimator_doc_link:hover {
-  /\* unfitted \*/
-  background-color: var(--sklearn-color-unfitted-level-3);
-  color: var(--sklearn-color-background);
-  text-decoration: none;
-}
-
-.sk-global a.estimator_doc_link.fitted:hover {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-3);
+/\* Focus ring round and outside of the small circular icon \*/
+.sk-global .sk-estimator-doc-link:focus-visible {
+  border-radius: 1em;
+  outline-offset: 1px;
 }
 
 .sk-top-container.sk-global {
@@ -82207,10 +82186,19 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
 /\*
     \`table td\`is set in notebook with right text-align.
     We need to overwrite it.
+    Padding added here so params without a doc link look like params
+    with a link.
 \*/
 .estimator-table table td.param {
     text-align: left;
     position: relative;
+    padding: .5em;
+}
+
+/\*
+    When the cell holds a link, the link brings its own padding
+\*/
+.estimator-table table td.param:has(a.param-doc-link) {
     padding: 0;
 }
 
@@ -82229,11 +82217,6 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
     text-align: left !important;
 }
 
-.user-set td i,
-.default td i {
-    color: black;
-}
-
 td.fitted-att-type {
     white-space: preserve nowrap;
 }
@@ -82250,14 +82233,6 @@ a.param-doc-link:visited {
     color: inherit;
     display: block;
     padding: .5em;
-}
-
-@supports(anchor-name: --doc-link) {
-    a.param-doc-link,
-    a.param-doc-link:link,
-    a.param-doc-link:visited {
-    anchor-name: --doc-link;
-    }
 }
 
 /\* "hack" to make the entire area of the cell containing the link clickable \*/
@@ -82301,7 +82276,9 @@ a.param-doc-link::before {
     border: thin solid var(--sklearn-color-fitted-level-3);
 }
 
-.param-doc-link:hover .param-doc-description {
+/\* The tooltip is shown on hover and when the link takes keyboard focus. \*/
+.param-doc-link:hover .param-doc-description,
+.param-doc-link:focus .param-doc-description {
     display: block;
 }
 
@@ -82319,14 +82296,8 @@ a.param-doc-link::before {
     background-color: transparent;
 }
 
-.copy-paste-icon:focus-visible {
-    outline: 1px solid currentColor;
-    outline-offset: 1px;
-}
-
 .features {
   font-family: monospace;
-  cursor: pointer;
   background-color: var(--sklearn-color-unfitted-level-0);
   border: 1px dotted var(--sklearn-color-border-box);
   border-radius: .20em;
@@ -82340,13 +82311,15 @@ a.param-doc-link::before {
 
 .features summary {
   cursor: pointer;
-  display: flex;
   margin-bottom: 0;
   text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
   padding: .25em;
+}
+
+.features summary .features-summary-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
 }
 
 .features details[open] > summary {
@@ -82358,15 +82331,6 @@ a.param-doc-link::before {
 .features.fitted details[open] > summary {
   background-color: var(--sklearn-color-fitted-level-2);
   border-radius: .20em 0 0 0;
-}
-
-.features details > summary .arrow::before {
-  content: "▸";
-  color: grey;
-}
-
-.features details[open] > summary .arrow::before {
-  content: "▾";
 }
 
 .features details:hover > summary {
@@ -82409,9 +82373,16 @@ a.param-doc-link::before {
   filter: grayscale(100%) opacity(60%);
 }
 
+/\* The grayscale filter above also applies to the focus ring. Reset it.
+  The copy-paste buttons ring's style lives in estimator.css. \*/
+.features .copy-paste-icon:focus-visible {
+  filter: none;
+}
+
 .features .features-container table {
   width: 100%;
   margin: 0.01em;
+  table-layout: inherit;
 }
 
 .features .features-container table tr:nth-child(odd) {
@@ -82424,10 +82395,6 @@ a.param-doc-link::before {
 
 .features .features-container table tr:hover {
   background-color: #e0e0e0;
-}
-
-.features .features-container table {
-  table-layout: inherit;
 }
 
 .features .features-container table td {
@@ -82443,10 +82410,10 @@ a.param-doc-link::before {
   justify-content: center;
   margin-top: 0.5em;
 }
-</style><body><div id="sk-container-id-13" tabindex="0" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>Pipeline(steps=[(&#x27;tablevectorizer&#x27;, TableVectorizer()),
+</style><body><div id="sk-container-id-13" tabindex="0" role="region" aria-label="Pipeline estimator diagram" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>Pipeline(steps=[(&#x27;tablevectorizer&#x27;, TableVectorizer()),
                 (&#x27;randomforestregressor&#x27;,
                  RandomForestRegressor(max_depth=20, n_estimators=50,
-                                       random_state=0))])</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-64" type="checkbox" ><label for="sk-estimator-id-64" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>Pipeline</div></div><div><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html">?<span>Documentation for Pipeline</span></a><span class="sk-estimator-doc-link fitted">i<span>Fitted</span></span></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="">
+                                       random_state=0))])</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>Pipeline</span></span><span><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html">?<span>Documentation for Pipeline</span></a><span class="sk-estimator-doc-link fitted">i<span>Fitted</span></span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -82462,9 +82429,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-steps;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=steps,-list%20of%20tuples">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=steps,-list%20of%20tuples">
             steps
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-steps;">
             steps: list of tuples<br><br>List of (name of step, estimator) tuples that are to be chained in<br>sequential order. To be compatible with the scikit-learn API, all steps<br>must define \`fit\`. All non-last steps must also define \`transform\`. See<br>:ref:\`Combining Estimators &lt;combining_estimators&gt;\` for more details.</span>
         </a>
@@ -82482,14 +82449,14 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-transform_input;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=transform_input,-list%20of%20str%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=transform_input,-tuple%20or%20list%20of%20str%2C%20default%3D%28%22X_val%22%2C%29">
             transform_input
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-transform_input;">
-            transform_input: list of str, default=None<br><br>The names of the :term:\`metadata\` parameters that should be transformed by the<br>pipeline before passing it to the step consuming it.<br><br>This enables transforming some input arguments to \`\`fit\`\` (other than \`\`X\`\`)<br>to be transformed by the steps of the pipeline up to the step which requires<br>them. Requirement is defined via :ref:\`metadata routing &lt;metadata_routing&gt;\`.<br>For instance, this can be used to pass a validation set through the pipeline.<br><br>You can only set this if metadata routing is enabled, which you<br>can enable using \`\`sklearn.set_config(enable_metadata_routing=True)\`\`.<br><br>.. versionadded:: 1.6</span>
+            transform_input: tuple or list of str, default=(&quot;X_val&quot;,)<br><br>The names of the :term:\`metadata\` parameters that should be transformed by the<br>pipeline before passing it to the step consuming it.<br><br>This enables transforming some input arguments to \`\`fit\`\` (other than \`\`X\`\`)<br>to be transformed by the steps of the pipeline up to the step which requires<br>them. Requirement is defined via :ref:\`metadata routing &lt;metadata_routing&gt;\`.<br>For instance, this can be used to pass a validation set through the pipeline.<br><br>By default, the validation set \`X_val\` is always transformed.<br><br>You can only use this if metadata routing is enabled, which you<br>can enable using \`\`sklearn.set_config(enable_metadata_routing=True)\`\`.<br><br>.. versionadded:: 1.6<br><br>.. versionchanged:: 1.10<br>    The default changed from \`None\` to \`(&quot;X_val&quot;,)\`.</span>
         </a>
     </td>
-            <td class="value">None</td>
+            <td class="value">(&#x27;X_val&#x27;,)</td>
         </tr>
 
 
@@ -82502,9 +82469,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-memory;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=memory,-str%20or%20object%20with%20the%20joblib.Memory%20interface%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=memory,-str%20or%20object%20with%20the%20joblib.Memory%20interface%2C%20default%3DNone">
             memory
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-memory;">
             memory: str or object with the joblib.Memory interface, default=None<br><br>Used to cache the fitted transformers of the pipeline. The last step<br>will never be cached, even if it is a transformer. By default, no<br>caching is performed. If a string is given, it is the path to the<br>caching directory. Enabling caching triggers a clone of the transformers<br>before fitting. Therefore, the transformer instance given to the<br>pipeline cannot be inspected directly. Use the attribute \`\`named_steps\`\`<br>or \`\`steps\`\` to inspect estimators within the pipeline. Caching the<br>transformers is advantageous when fitting is time consuming. See<br>:ref:\`sphx_glr_auto_examples_neighbors_plot_caching_nearest_neighbors.py\`<br>for an example on how to enable caching.</span>
         </a>
@@ -82522,9 +82489,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-verbose;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=verbose,-bool%2C%20default%3DFalse">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=verbose,-bool%2C%20default%3DFalse">
             verbose
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-verbose;">
             verbose: bool, default=False<br><br>If True, the time elapsed while fitting each step will be printed as it<br>is completed.</span>
         </a>
@@ -82552,9 +82519,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-feature_names_in_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=feature_names_in_,-ndarray%20of%20shape%20%28n_features_in_%2C%29">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=feature_names_in_,-ndarray%20of%20shape%20%28n_features_in_%2C%29">
             feature_names_in_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-feature_names_in_;">
             feature_names_in_: ndarray of shape (\`n_features_in_\`,)<br><br>Names of features seen during :term:\`fit\`. Only defined if the<br>underlying estimator exposes such an attribute when fit.<br><br>.. versionadded:: 1.0</span>
         </a>
@@ -82570,11 +82537,11 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-n_features_in_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=n_features_in_,-int">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=n_features_in_,-int">
             n_features_in_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_features_in_;">
-            n_features_in_: int<br><br>Number of features seen during :term:\`fit\`. Only defined if the<br>underlying first estimator in \`steps\` exposes such an attribute<br>when fit.<br><br>.. versionadded:: 0.24</span>
+            n_features_in_: int<br><br>Number of features seen during :term:\`fit\`. Only defined if the<br>underlying first estimator in \`steps\` exposes such an attribute<br>when fit.</span>
         </a>
     </td>
            <td class="fitted-att-type">int</td>
@@ -82587,7 +82554,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div><div class="sk-serial"><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-65" type="checkbox" ><label for="sk-estimator-id-65" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>tablevectorizer: TableVectorizer</div></div><div><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html">?<span>Documentation for tablevectorizer: TableVectorizer</span></a></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_">
+    </div></details></div></div><div class="sk-serial"><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>tablevectorizer: TableVectorizer</span></span><span><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html">?<span>Documentation for tablevectorizer: TableVectorizer</span></a></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -82605,7 +82572,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-low_cardinality;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=low_cardinality,-transformer%2C%20%22passthrough%22%20or%20%22drop%22%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3DOneHotEncoder%20instance">
             low_cardinality
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-low_cardinality;">
             low_cardinality: transformer, &quot;passthrough&quot; or &quot;drop&quot;,             default=OneHotEncoder instance<br><br>The transformer for string or categorical columns with strictly fewer than<br>\`\`cardinality_threshold\`\` unique values. By default, we use a<br>:class:\`~sklearn.preprocessing.OneHotEncoder\` that ignores unknown categories<br>and drop one of the transformed columns if the feature contains only 2<br>categories.</span>
         </a>
@@ -82625,7 +82592,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-high_cardinality;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=high_cardinality,-transformer%2C%20%22passthrough%22%20or%20%22drop%22%2C%20default%3DStringEncoder%20instance">
             high_cardinality
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-high_cardinality;">
             high_cardinality: transformer, &quot;passthrough&quot; or &quot;drop&quot;, default=StringEncoder instance<br><br>The transformer for string or categorical columns with at least<br>\`\`cardinality_threshold\`\` unique values. The default is a<br>:class:\`~skrub.StringEncoder\` with 30 components (30 output columns for each<br>input).<br><br>.. versionchanged:: 0.6.0<br>   The default \`\`high_cardinality\`\` encoder has been changed from<br>   :class:\`~skrub.GapEncoder\` to :class:\`~skrub.StringEncoder\`.</span>
         </a>
@@ -82645,7 +82612,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-numeric;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=numeric,-transformer%2C%20%22passthrough%22%20or%20%22drop%22%2C%20default%3D%22passthrough%22">
             numeric
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-numeric;">
             numeric: transformer, &quot;passthrough&quot; or &quot;drop&quot;, default=&quot;passthrough&quot;<br><br>The transformer for numeric columns (floats, ints, booleans).</span>
         </a>
@@ -82665,7 +82632,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-datetime;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=datetime,-transformer%2C%20%22passthrough%22%20or%20%22drop%22%2C%20default%3DDatetimeEncoder%20instance">
             datetime
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-datetime;">
             datetime: transformer, &quot;passthrough&quot; or &quot;drop&quot;, default=DatetimeEncoder instance<br><br>The transformer for date and datetime columns. By default, we use a<br>:class:\`~skrub.DatetimeEncoder\`.</span>
         </a>
@@ -82685,7 +82652,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-cardinality_threshold;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=cardinality_threshold,-int%2C%20default%3D40">
             cardinality_threshold
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-cardinality_threshold;">
             cardinality_threshold: int, default=40<br><br>String and categorical columns with a number of unique values strictly smaller<br>than this threshold are handled by the transformer \`\`low_cardinality\`\`, the rest<br>are handled by the transformer \`\`high_cardinality\`\`.</span>
         </a>
@@ -82705,7 +82672,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-specific_transformers;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=specific_transformers,-list%20of%20%28transformer%2C%20list%20of%20column%20names%29%20pairs%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%28%29">
             specific_transformers
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-specific_transformers;">
             specific_transformers: list of (transformer, list of column names) pairs,             default=()<br><br>Override the categories above for the given columns and force using the<br>specified transformer. This disables any preprocessing usually done by<br>the TableVectorizer; the columns are passed to the transformer without<br>any modification. A column is not allowed to appear twice in<br>\`\`specific_transformers\`\`.<br>Consider wrapping the \`\`TableVectorizer\`\` in  :class:\`~skrub.ApplyToCols\`<br>to select or exclude specific columns from the processing. Alternatively,<br>the :ref:\`skrub DataOps &lt;user_guide_data_ops_index&gt;\` allow for more complex<br>pre-processing.</span>
         </a>
@@ -82725,7 +82692,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-drop_null_fraction;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=drop_null_fraction,-float%20or%20None%2C%20default%3D1.0">
             drop_null_fraction
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-drop_null_fraction;">
             drop_null_fraction: float or None, default=1.0<br><br>Fraction of null above which the column is dropped. If \`drop_null_fraction\` is<br>set to \`\`1.0\`\`, the column is dropped if it contains only<br>nulls or NaNs (this is the default behavior). If \`drop_null_fraction\` is a<br>number in \`\`[0.0, 1.0)\`\`, the column is dropped if the fraction of nulls<br>is strictly larger than \`drop_null_fraction\`. If \`drop_null_fraction\` is \`\`None\`\`,<br>this selection is disabled: no columns are dropped based on the number<br>of null values they contain.</span>
         </a>
@@ -82745,7 +82712,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-drop_if_constant;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=drop_if_constant,-bool%2C%20default%3DFalse">
             drop_if_constant
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-drop_if_constant;">
             drop_if_constant: bool, default=False<br><br>If set to true, drop columns that contain a single unique value. Note that<br>missing values are considered as one additional distinct value.</span>
         </a>
@@ -82765,7 +82732,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-datetime_format;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=datetime_format,-str%2C%20default%3DNone">
             datetime_format
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-datetime_format;">
             datetime_format: str, default=None<br><br>The format to use when parsing dates. If None, the format is inferred.</span>
         </a>
@@ -82785,7 +82752,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-null_strings;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=null_strings,-str%20or%20sequence%20of%20str%2C%20default%3DNone">
             null_strings
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-null_strings;">
             null_strings: str or sequence of str, default=None<br><br>Additional strings to consider as null values, beyond the default list.</span>
         </a>
@@ -82805,7 +82772,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-n_jobs;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=n_jobs,-int%2C%20default%3DNone">
             n_jobs
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_jobs;">
             n_jobs: int, default=None<br><br>Number of jobs to run in parallel.<br>\`\`None\`\` means 1 unless in a joblib \`\`parallel_backend\`\` context.<br>\`\`-1\`\` means using all processors.</span>
         </a>
@@ -82835,7 +82802,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-all_outputs_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=all_outputs_,-list%20of%20str">
             all_outputs_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-all_outputs_;">
             all_outputs_: list of str<br><br>The names of the output columns.</span>
         </a>
@@ -82853,7 +82820,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-all_processing_steps_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=all_processing_steps_,-dict">
             all_processing_steps_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-all_processing_steps_;">
             all_processing_steps_: dict<br><br>Maps the name of each column to a list of all the processing steps that were<br>applied to it. Those steps may include some pre-processing transformations such<br>as converting strings to datetimes or numbers, the main transformer (e.g. the<br>:class:\`~skrub.DatetimeEncoder\`), and a post-processing step casting the main<br>transformer&#x27;s output to :obj:\`numpy.float32\`. See the &quot;Examples&quot; section below<br>for details.</span>
         </a>
@@ -82871,7 +82838,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-column_to_kind_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=column_to_kind_,-dict">
             column_to_kind_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-column_to_kind_;">
             column_to_kind_: dict<br><br>Maps each column name to the kind (\`\`&quot;high_cardinality&quot;\`\`,<br>\`\`&quot;low_cardinality&quot;\`\`, \`\`&quot;specific&quot;\`\`, etc.) it was assigned.</span>
         </a>
@@ -82889,7 +82856,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-feature_names_in_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=feature_names_in_,-list%20of%20str">
             feature_names_in_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-feature_names_in_;">
             feature_names_in_: list of str<br><br>The names of the input columns, after applying some cleaning (casting<br>all column names to strings and deduplication).</span>
         </a>
@@ -82907,7 +82874,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-input_to_outputs_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=input_to_outputs_,-dict">
             input_to_outputs_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-input_to_outputs_;">
             input_to_outputs_: dict<br><br>Maps the name of each input column to the names of the corresponding<br>output columns.</span>
         </a>
@@ -82925,7 +82892,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-kind_to_columns_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=kind_to_columns_,-dict">
             kind_to_columns_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-kind_to_columns_;">
             kind_to_columns_: dict<br><br>The reverse of \`\`column_to_kind_\`\`: maps each kind of column<br>(\`\`&quot;high_cardinality&quot;\`\`, \`\`&quot;low_cardinality&quot;\`\`, etc.) to a list of<br>column names. For example \`\`kind_to_columns[&#x27;datetime&#x27;]\`\` contains the<br>names of all datetime columns.</span>
         </a>
@@ -82943,7 +82910,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-n_features_in_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=n_features_in_,-int">
             n_features_in_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_features_in_;">
             n_features_in_: int<br><br>The number of input columns.</span>
         </a>
@@ -82961,7 +82928,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-output_to_input_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=output_to_input_,-dict">
             output_to_input_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-output_to_input_;">
             output_to_input_: dict<br><br>The reverse of \`\`input_to_outputs_\`\`: maps the name of each output<br>column to the name of the column in the input dataframe from which it<br>was derived.</span>
         </a>
@@ -82979,7 +82946,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-transformers_;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.TableVectorizer.html#:~:text=transformers_,-dict">
             transformers_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-transformers_;">
             transformers_: dict<br><br>Maps the name of each column to the fitted transformer that was applied<br>to it.</span>
         </a>
@@ -82994,7 +82961,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div><div class="sk-parallel"><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-66" type="checkbox" ><label for="sk-estimator-id-66" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>numeric</div></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_numeric_\_"><pre>[&#x27;year_first_hired&#x27;]</pre></div></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-67" type="checkbox" ><label for="sk-estimator-id-67" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>PassThrough</div></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_numeric_\_">
+    </div></details></div></div><div class="sk-parallel"><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>numeric</span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_numeric_\_"><pre>[&#x27;year_first_hired&#x27;]</pre></div></details></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>PassThrough</span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_numeric_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -83005,7 +82972,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-68" type="checkbox" ><label for="sk-estimator-id-68" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>datetime</div></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_datetime_\_"><pre>[&#x27;date_first_hired&#x27;]</pre></div></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-69" type="checkbox" ><label for="sk-estimator-id-69" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>DatetimeEncoder</div></div><div><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html">?<span>Documentation for DatetimeEncoder</span></a></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_datetime_\_">
+    </div></details></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>datetime</span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_datetime_\_"><pre>[&#x27;date_first_hired&#x27;]</pre></div></details></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>DatetimeEncoder</span></span><span><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html">?<span>Documentation for DatetimeEncoder</span></a></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_datetime_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -83023,7 +82990,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-resolution;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=resolution,-str%20or%20None%2C%20default%3D%22hour%22">
             resolution
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-resolution;">
             resolution: str or None, default=&quot;hour&quot;<br><br>If a string, extract up to this resolution. Must be &quot;year&quot;, &quot;month&quot;,<br>&quot;day&quot;, &quot;hour&quot;, &quot;minute&quot;, &quot;second&quot;, &quot;microsecond&quot;, or &quot;nanosecond&quot;. For<br>example, \`\`resolution=&quot;day&quot;\`\` generates the features &quot;year&quot;, &quot;month&quot;,<br>and &quot;day&quot; only. If the input column contains dates with no time<br>information, time features (&quot;hour&quot;, &quot;minute&quot;, … ) and no timezone are<br>never extracted.<br>If \`\`None\`\`, the features listed above are not extracted (but day of<br>the week and total seconds may still be extracted, see below).</span>
         </a>
@@ -83043,7 +83010,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-add_weekday;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=add_weekday,-bool%2C%20default%3DFalse">
             add_weekday
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-add_weekday;">
             add_weekday: bool, default=False<br><br>Extract the day of the week as a numerical feature from 1 (Monday) to 7<br>(Sunday).</span>
         </a>
@@ -83063,7 +83030,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-add_total_seconds;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=add_total_seconds,-bool%2C%20default%3DTrue">
             add_total_seconds
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-add_total_seconds;">
             add_total_seconds: bool, default=True<br><br>Add the total number of seconds since the Unix epoch (00:00:00 UTC on 1<br>January 1970).</span>
         </a>
@@ -83083,7 +83050,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-add_day_of_year;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=add_day_of_year,-bool%2C%20default%3DFalse">
             add_day_of_year
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-add_day_of_year;">
             add_day_of_year: bool, default=False<br><br>Add the day of year (ordinal day) as an integer in the range 1 to 365 (or<br>366 in the case of leap years). January 1st will be day 1, December 31st<br>will be day 365 on non-leap years.</span>
         </a>
@@ -83103,7 +83070,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-periodic_encoding;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.DatetimeEncoder.html#:~:text=periodic_encoding,-%27circular%27%2C%20%27spline%27%2C%20or%20None%2C%20default%3DNone">
             periodic_encoding
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-periodic_encoding;">
             periodic_encoding: &#x27;circular&#x27;, &#x27;spline&#x27;, or None, default=None<br><br>Add periodic features with different granularities. Add periodic features<br>using either trigonometric (\`\`circular\`\`) or \`\`spline\`\` encoding.<br>If \`\`None\`\`, no periodic encoding is applied.</span>
         </a>
@@ -83126,7 +83093,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-70" type="checkbox" ><label for="sk-estimator-id-70" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>low_cardinality</div></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_low_cardinality_\_"><pre>[&#x27;gender&#x27;, &#x27;department&#x27;, &#x27;department_name&#x27;, &#x27;assignment_category&#x27;]</pre></div></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-71" type="checkbox" ><label for="sk-estimator-id-71" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>OneHotEncoder</div></div><div><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html">?<span>Documentation for OneHotEncoder</span></a></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_low_cardinality_\_">
+    </div></details></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>low_cardinality</span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_low_cardinality_\_"><pre>[&#x27;gender&#x27;, &#x27;department&#x27;, &#x27;department_name&#x27;, &#x27;assignment_category&#x27;]</pre></div></details></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>OneHotEncoder</span></span><span><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html">?<span>Documentation for OneHotEncoder</span></a></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_low_cardinality_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -83142,11 +83109,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-drop;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=drop,-%7B%27first%27%2C%20%27if_binary%27%7D%20or%20an%20array-like%20of%20shape%20%28n_features%2C%29%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=drop,-%7B%27first%27%2C%20%27if_binary%27%7D%20or%20an%20array-like%20of%20shape%20%28n_features%2C%29%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3DNone">
             drop
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-drop;">
-            drop: {&#x27;first&#x27;, &#x27;if_binary&#x27;} or an array-like of shape (n_features,),             default=None<br><br>Specifies a methodology to use to drop one of the categories per<br>feature. This is useful in situations where perfectly collinear<br>features cause problems, such as when feeding the resulting data<br>into an unregularized linear regression model.<br><br>However, dropping one category breaks the symmetry of the original<br>representation and can therefore induce a bias in downstream models,<br>for instance for penalized linear classification or regression models.<br><br>- None : retain all features (the default).<br>- &#x27;first&#x27; : drop the first category in each feature. If only one<br>  category is present, the feature will be dropped entirely.<br>- &#x27;if_binary&#x27; : drop the first category in each feature with two<br>  categories. Features with 1 or more than 2 categories are<br>  left intact.<br>- array : \`\`drop[i]\`\` is the category in feature \`\`X[:, i]\`\` that<br>  should be dropped.<br><br>When \`max_categories\` or \`min_frequency\` is configured to group<br>infrequent categories, the dropping behavior is handled after the<br>grouping.<br><br>.. versionadded:: 0.21<br>   The parameter \`drop\` was added in 0.21.<br><br>.. versionchanged:: 0.23<br>   The option \`drop=&#x27;if_binary&#x27;\` was added in 0.23.<br><br>.. versionchanged:: 1.1<br>    Support for dropping infrequent categories.</span>
+            drop: {&#x27;first&#x27;, &#x27;if_binary&#x27;} or an array-like of shape (n_features,),             default=None<br><br>Specifies a methodology to use to drop one of the categories per<br>feature. This is useful in situations where perfectly collinear<br>features cause problems, such as when feeding the resulting data<br>into an unregularized linear regression model.<br><br>However, dropping one category breaks the symmetry of the original<br>representation and can therefore induce a bias in downstream models,<br>for instance for penalized linear classification or regression models.<br><br>- None : retain all features (the default).<br>- &#x27;first&#x27; : drop the first category in each feature. If only one<br>  category is present, the feature will be dropped entirely.<br>- &#x27;if_binary&#x27; : drop the first category in each feature with two<br>  categories. Features with 1 or more than 2 categories are<br>  left intact.<br>- array : \`\`drop[i]\`\` is the category in feature \`\`X[:, i]\`\` that<br>  should be dropped.<br><br>When \`max_categories\` or \`min_frequency\` is configured to group<br>infrequent categories, the dropping behavior is handled after the<br>grouping.<br><br>.. versionchanged:: 1.1<br>    Support for dropping infrequent categories.</span>
         </a>
     </td>
             <td class="value">&#x27;if_binary&#x27;</td>
@@ -83162,9 +83129,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-sparse_output;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=sparse_output,-bool%2C%20default%3DTrue">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=sparse_output,-bool%2C%20default%3DTrue">
             sparse_output
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-sparse_output;">
             sparse_output: bool, default=True<br><br>When \`\`True\`\`, it returns a SciPy sparse matrix/array<br>in &quot;Compressed Sparse Row&quot; (CSR) format.<br><br>.. versionadded:: 1.2<br>   \`sparse\` was renamed to \`sparse_output\`</span>
         </a>
@@ -83182,9 +83149,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-dtype;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=dtype,-number%20type%2C%20default%3Dnp.float64">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=dtype,-number%20type%2C%20default%3Dnp.float64">
             dtype
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-dtype;">
             dtype: number type, default=np.float64<br><br>Desired dtype of output.</span>
         </a>
@@ -83202,9 +83169,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-handle_unknown;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=handle_unknown,-%7B%27error%27%2C%20%27ignore%27%2C%20%27infrequent_if_exist%27%2C%20%27warn%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27error%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=handle_unknown,-%7B%27error%27%2C%20%27ignore%27%2C%20%27infrequent_if_exist%27%2C%20%27warn%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27error%27">
             handle_unknown
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-handle_unknown;">
             handle_unknown: {&#x27;error&#x27;, &#x27;ignore&#x27;, &#x27;infrequent_if_exist&#x27;, &#x27;warn&#x27;},                      default=&#x27;error&#x27;<br><br>Specifies the way unknown categories are handled during :meth:\`transform\`.<br><br>- &#x27;error&#x27; : Raise an error if an unknown category is present during transform.<br>- &#x27;ignore&#x27; : When an unknown category is encountered during<br>  transform, the resulting one-hot encoded columns for this feature<br>  will be all zeros. In the inverse transform, an unknown category<br>  will be denoted as None.<br>- &#x27;infrequent_if_exist&#x27; : When an unknown category is encountered<br>  during transform, the resulting one-hot encoded columns for this<br>  feature will map to the infrequent category if it exists. The<br>  infrequent category will be mapped to the last position in the<br>  encoding. During inverse transform, an unknown category will be<br>  mapped to the category denoted \`&#x27;infrequent&#x27;\` if it exists. If the<br>  \`&#x27;infrequent&#x27;\` category does not exist, then :meth:\`transform\` and<br>  :meth:\`inverse_transform\` will handle an unknown category as with<br>  \`handle_unknown=&#x27;ignore&#x27;\`. Infrequent categories exist based on<br>  \`min_frequency\` and \`max_categories\`. Read more in the<br>  :ref:\`User Guide &lt;encoder_infrequent_categories&gt;\`.<br>- &#x27;warn&#x27; : When an unknown category is encountered during transform<br>  a warning is issued, and the encoding then proceeds as described for<br>  \`handle_unknown=&quot;infrequent_if_exist&quot;\`.<br><br>.. versionchanged:: 1.1<br>    \`&#x27;infrequent_if_exist&#x27;\` was added to automatically handle unknown<br>    categories and infrequent categories.<br><br>.. versionadded:: 1.6<br>   The option \`&quot;warn&quot;\` was added in 1.6.</span>
         </a>
@@ -83222,11 +83189,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-categories;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=categories,-%27auto%27%20or%20a%20list%20of%20array-like%2C%20default%3D%27auto%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=categories,-%27auto%27%20or%20a%20list%20of%20array-like%2C%20default%3D%27auto%27">
             categories
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-categories;">
-            categories: &#x27;auto&#x27; or a list of array-like, default=&#x27;auto&#x27;<br><br>Categories (unique values) per feature:<br><br>- &#x27;auto&#x27; : Determine categories automatically from the training data.<br>- list : \`\`categories[i]\`\` holds the categories expected in the ith<br>  column. The passed categories should not mix strings and numeric<br>  values within a single feature, and should be sorted in case of<br>  numeric values.<br><br>The used categories can be found in the \`\`categories_\`\` attribute.<br><br>.. versionadded:: 0.20</span>
+            categories: &#x27;auto&#x27; or a list of array-like, default=&#x27;auto&#x27;<br><br>Categories (unique values) per feature:<br><br>- &#x27;auto&#x27; : Determine categories automatically from the training data.<br>- list : \`\`categories[i]\`\` holds the categories expected in the ith<br>  column. The passed categories should not mix strings and numeric<br>  values within a single feature, and should be sorted in case of<br>  numeric values.<br><br>The used categories can be found in the \`\`categories_\`\` attribute.</span>
         </a>
     </td>
             <td class="value">&#x27;auto&#x27;</td>
@@ -83242,9 +83209,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-min_frequency;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=min_frequency,-int%20or%20float%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=min_frequency,-int%20or%20float%2C%20default%3DNone">
             min_frequency
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-min_frequency;">
             min_frequency: int or float, default=None<br><br>Specifies the minimum frequency below which a category will be<br>considered infrequent.<br><br>- If \`int\`, categories with a smaller cardinality will be considered<br>  infrequent.<br><br>- If \`float\`, categories with a smaller cardinality than<br>  \`min_frequency \* n_samples\`  will be considered infrequent.<br><br>.. versionadded:: 1.1<br>    Read more in the :ref:\`User Guide &lt;encoder_infrequent_categories&gt;\`.</span>
         </a>
@@ -83262,9 +83229,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_categories;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=max_categories,-int%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=max_categories,-int%2C%20default%3DNone">
             max_categories
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_categories;">
             max_categories: int, default=None<br><br>Specifies an upper limit to the number of output features for each input<br>feature when considering infrequent categories. If there are infrequent<br>categories, \`max_categories\` includes the category representing the<br>infrequent categories along with the frequent categories. If \`None\`,<br>there is no limit to the number of output features.<br><br>.. versionadded:: 1.1<br>    Read more in the :ref:\`User Guide &lt;encoder_infrequent_categories&gt;\`.</span>
         </a>
@@ -83282,9 +83249,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-feature_name_combiner;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=feature_name_combiner,-%22concat%22%20or%20callable%2C%20default%3D%22concat%22">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.preprocessing.OneHotEncoder.html#:~:text=feature_name_combiner,-%22concat%22%20or%20callable%2C%20default%3D%22concat%22">
             feature_name_combiner
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-feature_name_combiner;">
             feature_name_combiner: &quot;concat&quot; or callable, default=&quot;concat&quot;<br><br>Callable with signature \`def callable(input_feature, category)\` that returns a<br>string. This is used to create feature names to be returned by<br>:meth:\`get_feature_names_out\`.<br><br>\`&quot;concat&quot;\` concatenates encoded feature name and category with<br>\`feature + &quot;_&quot; + str(category)\`.E.g. feature X with values 1, 6, 7 create<br>feature names \`X_1, X_6, X_7\`.<br><br>.. versionadded:: 1.3</span>
         </a>
@@ -83296,7 +83263,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-72" type="checkbox" ><label for="sk-estimator-id-72" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>high_cardinality</div></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_high_cardinality_\_"><pre>[&#x27;division&#x27;, &#x27;employee_position_title&#x27;]</pre></div></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-73" type="checkbox" ><label for="sk-estimator-id-73" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>StringEncoder</div></div><div><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html">?<span>Documentation for StringEncoder</span></a></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_high_cardinality_\_">
+    </div></details></div></div></div></div></div><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>high_cardinality</span></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_high_cardinality_\_"><pre>[&#x27;division&#x27;, &#x27;employee_position_title&#x27;]</pre></div></details></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>StringEncoder</span></span><span><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html">?<span>Documentation for StringEncoder</span></a></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="tablevectorizer_\_high_cardinality_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -83314,7 +83281,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-n_components;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=n_components,-int%2C%20default%3D30">
             n_components
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_components;">
             n_components: int, default=30<br><br>Number of components to be used for the singular value decomposition (SVD).<br>Must be a positive integer.</span>
         </a>
@@ -83334,7 +83301,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-vectorizer;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=vectorizer,-str%2C%20%22tfidf%22%20or%20%22hashing%22%2C%20default%3D%22tfidf%22">
             vectorizer
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-vectorizer;">
             vectorizer: str, &quot;tfidf&quot; or &quot;hashing&quot;, default=&quot;tfidf&quot;<br><br>Vectorizer to apply to the strings, either \`tfidf\` or \`hashing\` for<br>scikit-learn TfidfVectorizer or HashingVectorizer respectively.</span>
         </a>
@@ -83354,7 +83321,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-ngram_range;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=ngram_range,-tuple%20of%20%28int%2C%20int%29%20pairs%2C%20default%3D%283%2C4%29">
             ngram_range
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-ngram_range;">
             ngram_range: tuple of (int, int) pairs, default=(3,4)<br><br>The lower and upper boundary of the range of n-values for different<br>n-grams to be extracted. All values of n such that min_n &lt;= n &lt;= max_n<br>will be used. For example an \`\`ngram_range\`\` of \`\`(1, 1)\`\` means only unigrams,<br>\`\`(1, 2)\`\` means unigrams and bigrams, and \`\`(2, 2)\`\` means only bigrams.</span>
         </a>
@@ -83374,7 +83341,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-analyzer;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=analyzer,-str%2C%20%22char%22%2C%20%22word%22%20or%20%22char_wb%22%2C%20default%3D%22char_wb%22">
             analyzer
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-analyzer;">
             analyzer: str, &quot;char&quot;, &quot;word&quot; or &quot;char_wb&quot;, default=&quot;char_wb&quot;<br><br>Whether the feature should be made of word or character n-grams.<br>Option \`\`char_wb\`\` creates character n-grams only from text inside word<br>boundaries; n-grams at the edges of words are padded with space.</span>
         </a>
@@ -83394,7 +83361,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-stop_words;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=stop_words,-%7B%27english%27%7D%2C%20list%2C%20default%3DNone">
             stop_words
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-stop_words;">
             stop_words: {&#x27;english&#x27;}, list, default=None<br><br>If &#x27;english&#x27;, a built-in stop word list for English is used. There are several<br>known issues with &#x27;english&#x27; and you should consider an alternative (see \`Using<br>stop words &lt;https://scikit-learn.org/stable/modules/feature_extraction.html#using-stop-words&gt;\`_).<br><br>If a list, that list is assumed to contain stop words, all of which will be<br>removed from the resulting tokens. Only applies if \`\`analyzer == &#x27;word&#x27;\`\`.<br><br>If None, no stop words will be used.</span>
         </a>
@@ -83414,7 +83381,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-random_state;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
             random_state
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-random_state;">
             random_state: int, RandomState instance or None, default=None<br><br>Used during randomized svd. Pass an int for reproducible results across<br>multiple function calls.</span>
         </a>
@@ -83434,7 +83401,7 @@ a.param-doc-link::before {
             style="anchor-name: --doc-link-vocabulary;"
             rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.StringEncoder.html#:~:text=vocabulary,-Mapping%20or%20iterable%2C%20default%3DNone">
             vocabulary
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-vocabulary;">
             vocabulary: Mapping or iterable, default=None<br><br>In case of &quot;tfidf&quot; vectorizer, the vocabulary mapping passed to the vectorizer.<br>Either a Mapping (e.g., a dict) where keys are terms and values are<br>indices in the feature matrix, or an iterable over terms.</span>
         </a>
@@ -83446,24 +83413,25 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div></div><div class='total_features'>
+    </div></details></div></div></div></div></div></div><div class='total_features'>
         <div class="features fitted">
           <details>
             <summary>
-              <div class="arrow"></div>
-              <div>100 of 143 features</div>
-              <div class="image-container">
-                <button type="button" class="copy-paste-icon"
-                  title="Copy output features (max 100)"
-                  aria-label="Copy output features (max 100)"
-                  onclick="
-                  event.stopPropagation();
-                  event.preventDefault();
-                  copyFeatureNamesToClipboard(this);
-                  "
-                >
-                </button>
-              </div>
+              <span class="features-summary-content">
+                <span>100 of 143 features</span>
+                <span class="image-container">
+                  <button type="button" class="copy-paste-icon"
+                    title="Copy output features (max 100)"
+                    aria-label="Copy output features (max 100)"
+                    onclick="
+                    event.stopPropagation();
+                    event.preventDefault();
+                    copyFeatureNamesToClipboard(this);
+                    "
+                  >
+                  </button>
+                </span>
+              </span>
             </summary>
             <div class="features-container">
                 <table class="features-table">
@@ -83974,7 +83942,7 @@ a.param-doc-link::before {
             </div>
           </details>
         </div>
-    </div></div><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-74" type="checkbox" ><label for="sk-estimator-id-74" class="sk-toggleable_\_label fitted sk-toggleable_\_label-arrow"><div><div>RandomForestRegressor</div></div><div><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html">?<span>Documentation for RandomForestRegressor</span></a></div></label><div class="sk-toggleable_\_content fitted" data-param-prefix="randomforestregressor_\_">
+    </div></div><div class="sk-item"><div class="sk-estimator fitted sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label fitted"><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>RandomForestRegressor</span></span><span><a class="sk-estimator-doc-link fitted" rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html">?<span>Documentation for RandomForestRegressor</span></a></span></span></summary><div class="sk-toggleable_\_content fitted" data-param-prefix="randomforestregressor_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -83990,11 +83958,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-n_estimators;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=n_estimators,-int%2C%20default%3D100">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=n_estimators,-int%2C%20default%3D100">
             n_estimators
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_estimators;">
-            n_estimators: int, default=100<br><br>The number of trees in the forest.<br><br>.. versionchanged:: 0.22<br>   The default value of \`\`n_estimators\`\` changed from 10 to 100<br>   in 0.22.</span>
+            n_estimators: int, default=100<br><br>The number of trees in the forest.</span>
         </a>
     </td>
             <td class="value">50</td>
@@ -84010,9 +83978,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_depth;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=max_depth,-int%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=max_depth,-int%2C%20default%3DNone">
             max_depth
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_depth;">
             max_depth: int, default=None<br><br>The maximum depth of the tree. If None, then nodes are expanded until<br>all leaves are pure or until all leaves contain less than<br>min_samples_split samples.</span>
         </a>
@@ -84030,9 +83998,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-random_state;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
             random_state
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-random_state;">
             random_state: int, RandomState instance or None, default=None<br><br>Controls both the randomness of the bootstrapping of the samples used<br>when building trees (if \`\`bootstrap=True\`\`) and the sampling of the<br>features to consider when looking for the best split at each node<br>(if \`\`max_features &lt; n_features\`\`).<br>See :term:\`Glossary &lt;random_state&gt;\` for details.</span>
         </a>
@@ -84050,11 +84018,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-criterion;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=criterion,-%7B%22squared_error%22%2C%20%22absolute_error%22%2C%20%22poisson%22%7D%2C%20default%3D%22squared_error%22">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=criterion,-%7B%22squared_error%22%2C%20%22absolute_error%22%2C%20%22poisson%22%7D%2C%20default%3D%22squared_error%22">
             criterion
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-criterion;">
-            criterion: {&quot;squared_error&quot;, &quot;absolute_error&quot;, &quot;poisson&quot;}, default=&quot;squared_error&quot;<br><br>The function to measure the quality of a split. Supported criteria<br>are &quot;squared_error&quot; for the mean squared error, which is equal to<br>variance reduction as feature selection criterion and minimizes the L2<br>loss using the mean of each terminal node, &quot;absolute_error&quot; for the mean<br>absolute error, which minimizes the L1 loss using the median of each terminal<br>node, and &quot;poisson&quot; which uses reduction in Poisson deviance to find splits,<br>also using the mean of each terminal node.<br><br>.. versionadded:: 0.18<br>   Mean Absolute Error (MAE) criterion.<br><br>.. versionadded:: 1.0<br>   Poisson criterion.<br><br>.. versionchanged:: 1.9<br>    Criterion \`&quot;friedman_mse&quot;\` was deprecated.</span>
+            criterion: {&quot;squared_error&quot;, &quot;absolute_error&quot;, &quot;poisson&quot;}, default=&quot;squared_error&quot;<br><br>The function to measure the quality of a split. Supported criteria<br>are &quot;squared_error&quot; for the mean squared error, which is equal to<br>variance reduction as feature selection criterion and minimizes the L2<br>loss using the mean of each terminal node, &quot;absolute_error&quot; for the mean<br>absolute error, which minimizes the L1 loss using the median of each terminal<br>node, and &quot;poisson&quot; which uses reduction in Poisson deviance to find splits,<br>also using the mean of each terminal node.<br><br>.. versionadded:: 1.0<br>   Poisson criterion.<br><br>.. versionchanged:: 1.9<br>    Criterion \`&quot;friedman_mse&quot;\` was deprecated.</span>
         </a>
     </td>
             <td class="value">&#x27;squared_error&#x27;</td>
@@ -84070,11 +84038,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-min_samples_split;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=min_samples_split,-int%20or%20float%2C%20default%3D2">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=min_samples_split,-int%20or%20float%2C%20default%3D2">
             min_samples_split
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-min_samples_split;">
-            min_samples_split: int or float, default=2<br><br>The minimum number of samples required to split an internal node:<br><br>- If int, then consider \`min_samples_split\` as the minimum number.<br>- If float, then \`min_samples_split\` is a fraction and<br>  \`ceil(min_samples_split \* n_samples)\` are the minimum<br>  number of samples for each split.<br><br>.. versionchanged:: 0.18<br>   Added float values for fractions.</span>
+            min_samples_split: int or float, default=2<br><br>The minimum number of samples required to split an internal node:<br><br>- If int, then consider \`min_samples_split\` as the minimum number.<br>- If float, then \`min_samples_split\` is a fraction and<br>  \`ceil(min_samples_split \* n_samples)\` are the minimum<br>  number of samples for each split.</span>
         </a>
     </td>
             <td class="value">2</td>
@@ -84090,11 +84058,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-min_samples_leaf;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=min_samples_leaf,-int%20or%20float%2C%20default%3D1">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=min_samples_leaf,-int%20or%20float%2C%20default%3D1">
             min_samples_leaf
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-min_samples_leaf;">
-            min_samples_leaf: int or float, default=1<br><br>The minimum number of samples required to be at a leaf node.<br>A split point at any depth will only be considered if it leaves at<br>least \`\`min_samples_leaf\`\` training samples in each of the left and<br>right branches.  This may have the effect of smoothing the model,<br>especially in regression.<br><br>- If int, then consider \`min_samples_leaf\` as the minimum number.<br>- If float, then \`min_samples_leaf\` is a fraction and<br>  \`ceil(min_samples_leaf \* n_samples)\` are the minimum<br>  number of samples for each node.<br><br>.. versionchanged:: 0.18<br>   Added float values for fractions.</span>
+            min_samples_leaf: int or float, default=1<br><br>The minimum number of samples required to be at a leaf node.<br>A split point at any depth will only be considered if it leaves at<br>least \`\`min_samples_leaf\`\` training samples in each of the left and<br>right branches.  This may have the effect of smoothing the model,<br>especially in regression.<br><br>- If int, then consider \`min_samples_leaf\` as the minimum number.<br>- If float, then \`min_samples_leaf\` is a fraction and<br>  \`ceil(min_samples_leaf \* n_samples)\` are the minimum<br>  number of samples for each node.</span>
         </a>
     </td>
             <td class="value">1</td>
@@ -84110,9 +84078,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-min_weight_fraction_leaf;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=min_weight_fraction_leaf,-float%2C%20default%3D0.0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=min_weight_fraction_leaf,-float%2C%20default%3D0.0">
             min_weight_fraction_leaf
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-min_weight_fraction_leaf;">
             min_weight_fraction_leaf: float, default=0.0<br><br>The minimum weighted fraction of the sum total of weights (of all<br>the input samples) required to be at a leaf node. Samples have<br>equal weight when sample_weight is not provided.</span>
         </a>
@@ -84130,9 +84098,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_features;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=max_features,-%7B%22sqrt%22%2C%20%22log2%22%2C%20None%7D%2C%20int%20or%20float%2C%20default%3D1.0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=max_features,-%7B%22sqrt%22%2C%20%22log2%22%2C%20None%7D%2C%20int%20or%20float%2C%20default%3D1.0">
             max_features
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_features;">
             max_features: {&quot;sqrt&quot;, &quot;log2&quot;, None}, int or float, default=1.0<br><br>The number of features to consider when looking for the best split:<br><br>- If int, then consider \`max_features\` features at each split.<br>- If float, then \`max_features\` is a fraction and<br>  \`max(1, int(max_features \* n_features_in_))\` features are considered at each<br>  split.<br>- If &quot;sqrt&quot;, then \`max_features=sqrt(n_features)\`.<br>- If &quot;log2&quot;, then \`max_features=log2(n_features)\`.<br>- If None or 1.0, then \`max_features=n_features\`.<br><br>.. note::<br>    The default of 1.0 is equivalent to bagged trees and more<br>    randomness can be achieved by setting smaller values, e.g. 0.3.<br><br>.. versionchanged:: 1.1<br>    The default of \`max_features\` changed from \`&quot;auto&quot;\` to 1.0.<br><br>Note: the search for a split does not stop until at least one<br>valid partition of the node samples is found, even if it requires to<br>effectively inspect more than \`\`max_features\`\` features.</span>
         </a>
@@ -84150,9 +84118,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_leaf_nodes;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=max_leaf_nodes,-int%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=max_leaf_nodes,-int%2C%20default%3DNone">
             max_leaf_nodes
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_leaf_nodes;">
             max_leaf_nodes: int, default=None<br><br>Grow trees with \`\`max_leaf_nodes\`\` in best-first fashion.<br>Best nodes are defined as relative reduction in impurity.<br>If None then unlimited number of leaf nodes.</span>
         </a>
@@ -84170,11 +84138,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-min_impurity_decrease;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=min_impurity_decrease,-float%2C%20default%3D0.0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=min_impurity_decrease,-float%2C%20default%3D0.0">
             min_impurity_decrease
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-min_impurity_decrease;">
-            min_impurity_decrease: float, default=0.0<br><br>A node will be split if this split induces a decrease of the impurity<br>greater than or equal to this value.<br><br>The weighted impurity decrease equation is the following::<br><br>    N_t / N \* (impurity - N_t_R / N_t \* right_impurity<br>                        - N_t_L / N_t \* left_impurity)<br><br>where \`\`N\`\` is the total number of samples, \`\`N_t\`\` is the number of<br>samples at the current node, \`\`N_t_L\`\` is the number of samples in the<br>left child, and \`\`N_t_R\`\` is the number of samples in the right child.<br><br>\`\`N\`\`, \`\`N_t\`\`, \`\`N_t_R\`\` and \`\`N_t_L\`\` all refer to the weighted sum,<br>if \`\`sample_weight\`\` is passed.<br><br>.. versionadded:: 0.19</span>
+            min_impurity_decrease: float, default=0.0<br><br>A node will be split if this split induces a decrease of the impurity<br>greater than or equal to this value.<br><br>The weighted impurity decrease equation is the following::<br><br>    N_t / N \* (impurity - N_t_R / N_t \* right_impurity<br>                        - N_t_L / N_t \* left_impurity)<br><br>where \`\`N\`\` is the total number of samples, \`\`N_t\`\` is the number of<br>samples at the current node, \`\`N_t_L\`\` is the number of samples in the<br>left child, and \`\`N_t_R\`\` is the number of samples in the right child.<br><br>\`\`N\`\`, \`\`N_t\`\`, \`\`N_t_R\`\` and \`\`N_t_L\`\` all refer to the weighted sum,<br>if \`\`sample_weight\`\` is passed.</span>
         </a>
     </td>
             <td class="value">0.0</td>
@@ -84190,9 +84158,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-bootstrap;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=bootstrap,-bool%2C%20default%3DTrue">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=bootstrap,-bool%2C%20default%3DTrue">
             bootstrap
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-bootstrap;">
             bootstrap: bool, default=True<br><br>Whether bootstrap samples are used when building trees. If False, the<br>whole dataset is used to build each tree.</span>
         </a>
@@ -84210,9 +84178,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-oob_score;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=oob_score,-bool%20or%20callable%2C%20default%3DFalse">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=oob_score,-bool%20or%20callable%2C%20default%3DFalse">
             oob_score
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-oob_score;">
             oob_score: bool or callable, default=False<br><br>Whether to use out-of-bag samples to estimate the generalization score.<br>By default, :func:\`~sklearn.metrics.r2_score\` is used.<br>Provide a callable with signature \`metric(y_true, y_pred)\` to use a<br>custom metric. Only available if \`bootstrap=True\`.<br><br>For an illustration of out-of-bag (OOB) error estimation, see the example<br>:ref:\`sphx_glr_auto_examples_ensemble_plot_ensemble_oob.py\`.</span>
         </a>
@@ -84230,9 +84198,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-n_jobs;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=n_jobs,-int%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=n_jobs,-int%2C%20default%3DNone">
             n_jobs
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_jobs;">
             n_jobs: int, default=None<br><br>The number of jobs to run in parallel. :meth:\`fit\`, :meth:\`predict\`,<br>:meth:\`decision_path\` and :meth:\`apply\` are all parallelized over the<br>trees. \`\`None\`\` means 1 unless in a :obj:\`joblib.parallel_backend\`<br>context. \`\`-1\`\` means using all processors. See :term:\`Glossary<br>&lt;n_jobs&gt;\` for more details.</span>
         </a>
@@ -84250,9 +84218,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-verbose;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=verbose,-int%2C%20default%3D0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=verbose,-int%2C%20default%3D0">
             verbose
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-verbose;">
             verbose: int, default=0<br><br>Controls the verbosity when fitting and predicting.</span>
         </a>
@@ -84270,9 +84238,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-warm_start;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=warm_start,-bool%2C%20default%3DFalse">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=warm_start,-bool%2C%20default%3DFalse">
             warm_start
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-warm_start;">
             warm_start: bool, default=False<br><br>When set to \`\`True\`\`, reuse the solution of the previous call to fit<br>and add more estimators to the ensemble, otherwise, just fit a whole<br>new forest. See :term:\`Glossary &lt;warm_start&gt;\` and<br>:ref:\`tree_ensemble_warm_start\` for details.</span>
         </a>
@@ -84290,11 +84258,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-ccp_alpha;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=ccp_alpha,-non-negative%20float%2C%20default%3D0.0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=ccp_alpha,-non-negative%20float%2C%20default%3D0.0">
             ccp_alpha
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-ccp_alpha;">
-            ccp_alpha: non-negative float, default=0.0<br><br>Complexity parameter used for Minimal Cost-Complexity Pruning. The<br>subtree with the largest cost complexity that is smaller than<br>\`\`ccp_alpha\`\` will be chosen. By default, no pruning is performed. See<br>:ref:\`minimal_cost_complexity_pruning\` for details. See<br>:ref:\`sphx_glr_auto_examples_tree_plot_cost_complexity_pruning.py\`<br>for an example of such pruning.<br><br>.. versionadded:: 0.22</span>
+            ccp_alpha: non-negative float, default=0.0<br><br>Complexity parameter used for Minimal Cost-Complexity Pruning. The<br>subtree with the largest cost complexity that is smaller than<br>\`\`ccp_alpha\`\` will be chosen. By default, no pruning is performed. See<br>:ref:\`minimal_cost_complexity_pruning\` for details. See<br>:ref:\`sphx_glr_auto_examples_tree_plot_cost_complexity_pruning.py\`<br>for an example of such pruning.</span>
         </a>
     </td>
             <td class="value">0.0</td>
@@ -84310,11 +84278,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_samples;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=max_samples,-int%20or%20float%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=max_samples,-int%20or%20float%2C%20default%3DNone">
             max_samples
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_samples;">
-            max_samples: int or float, default=None<br><br>If bootstrap is True, the number of samples to draw from X<br>to train each base estimator.<br><br>- If None (default), then draw \`X.shape[0]\` samples irrespective of<br>  \`sample_weight\`.<br>- If int, then draw \`max_samples\` samples.<br>- If float, then draw \`max_samples \* X.shape[0]\` unweighted samples<br>  or \`max_samples \* sample_weight.sum()\` weighted samples.<br><br>.. versionadded:: 0.22<br><br>.. versionchanged:: 1.9<br>    Float \`max_samples\` is relative to \`sample_weight.sum()\` instead of<br>    \`X.shape[0]\` for weighted samples.</span>
+            max_samples: int or float, default=None<br><br>If bootstrap is True, the number of samples to draw from X<br>to train each base estimator.<br><br>- If None (default), then draw \`X.shape[0]\` samples irrespective of<br>  \`sample_weight\`.<br>- If int, then draw \`max_samples\` samples.<br>- If float, then draw \`max_samples \* X.shape[0]\` unweighted samples<br>  or \`max_samples \* sample_weight.sum()\` weighted samples.<br><br>.. versionchanged:: 1.9<br>    Float \`max_samples\` is relative to \`sample_weight.sum()\` instead of<br>    \`X.shape[0]\` for weighted samples.</span>
         </a>
     </td>
             <td class="value">None</td>
@@ -84330,11 +84298,31 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-monotonic_cst;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=monotonic_cst,-array-like%20of%20int%20of%20shape%20%28n_features%2C%29%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=monotonic_cst,-array-like%20of%20int%20of%20shape%20%28n_features%2C%29%2C%20default%3DNone">
             monotonic_cst
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-monotonic_cst;">
             monotonic_cst: array-like of int of shape (n_features,), default=None<br><br>Indicates the monotonicity constraint to enforce on each feature.<br>  - 1: monotonically increasing<br>  - 0: no constraint<br>  - -1: monotonically decreasing<br><br>If monotonic_cst is None, no constraints are applied.<br><br>Monotonicity constraints are not supported for:<br>  - multioutput regressions (i.e. when \`n_outputs_ &gt; 1\`).<br><br>Read more in the :ref:\`User Guide &lt;monotonic_cst_gbdt&gt;\`.<br><br>.. versionadded:: 1.4</span>
+        </a>
+    </td>
+            <td class="value">None</td>
+        </tr>
+
+
+        <tr class="default">
+            <td><button type="button" class="copy-paste-icon"
+                 aria-label="Copy categorical_features to clipboard"
+                 onclick="copyToClipboard('categorical_features',
+                          this.parentElement.nextElementSibling)"
+            ></button></td>
+            <td class="param">
+        <a class="param-doc-link"
+            style="anchor-name: --doc-link-categorical_features;"
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=categorical_features,-array-like%20of%20%7Bbool%2C%20int%2C%20str%7D%20of%20shape%20%28n_features%2C%29%20or%20%20%20%20%20%20%20%20%20%28n_categorical_features%2C%29%2C%20or%20%22from_dtype%22%2C%20default%3DNone">
+            categorical_features
+            <span class="param-doc-description" tabindex="-1"
+            style="position-anchor: --doc-link-categorical_features;">
+            categorical_features: array-like of {bool, int, str} of shape (n_features,) or         (n_categorical_features,), or &quot;from_dtype&quot;, default=None<br><br>Indicates which features are treated as categorical.<br><br>- None : no feature will be considered categorical.<br>- boolean array-like : boolean mask indicating categorical features.<br>- integer array-like : integer indices indicating categorical<br>  features.<br>- str array-like: names of categorical features (assuming the training<br>  data has feature names).<br>- \`&quot;from_dtype&quot;\`: dataframe columns with dtype &quot;Categorical&quot; and &quot;Enum&quot; are<br>  considered to be categorical features. The input must be a dataframe<br>  supported by narwhals, meaning :func:\`narwhals.from_native\` must work.<br>  This is the case, for instance, for pandas and polars DataFrames.<br><br>For each categorical feature, there must be at most 255 unique<br>categories. Missing values for categorical features should be<br>represented by \`\`np.nan\`\`; unknown categories at prediction time are<br>also treated as missing values.<br><br>Trees in the forest use the best split strategy, so categorical<br>features are only supported for single-output regression.<br>Categorical features are not supported with \`criterion=&quot;absolute_error&quot;\`.<br><br>\`\`warm_start\`\` is not supported when categorical features are used.<br><br>.. versionadded:: 1.11</span>
         </a>
     </td>
             <td class="value">None</td>
@@ -84360,9 +84348,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-estimator_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=estimator_,-%3Aclass%3A~sklearn.tree.DecisionTreeRegressor">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=estimator_,-%3Aclass%3A~sklearn.tree.DecisionTreeRegressor">
             estimator_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-estimator_;">
             estimator_: :class:\`~sklearn.tree.DecisionTreeRegressor\`<br><br>The child estimator template used to create the collection of fitted<br>sub-estimators.<br><br>.. versionadded:: 1.2<br>   \`base_estimator_\` was renamed to \`estimator_\`.</span>
         </a>
@@ -84378,9 +84366,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-estimators_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=estimators_,-list%20of%20DecisionTreeRegressor">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=estimators_,-list%20of%20DecisionTreeRegressor">
             estimators_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-estimators_;">
             estimators_: list of DecisionTreeRegressor<br><br>The collection of fitted sub-estimators.</span>
         </a>
@@ -84396,9 +84384,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-estimators_samples_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=estimators_samples_,-list%20of%20arrays">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=estimators_samples_,-list%20of%20arrays">
             estimators_samples_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-estimators_samples_;">
             estimators_samples_: list of arrays<br><br>The subset of drawn samples (i.e., the in-bag samples) for each base<br>estimator. Each subset is defined by an array of the indices selected.<br><br>.. versionadded:: 1.4</span>
         </a>
@@ -84414,9 +84402,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-feature_importances_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=feature_importances_,-ndarray%20of%20shape%20%28n_features%2C%29">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=feature_importances_,-ndarray%20of%20shape%20%28n_features%2C%29">
             feature_importances_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-feature_importances_;">
             feature_importances_: ndarray of shape (n_features,)<br><br>The impurity-based feature importances.<br>The higher, the more important the feature.<br>The importance of a feature is computed as the (normalized)<br>total reduction of the criterion brought by that feature.  It is also<br>known as the Gini importance.<br><br>Warning: impurity-based feature importances can be misleading for<br>high cardinality features (many unique values). See<br>:func:\`sklearn.inspection.permutation_importance\` as an alternative.</span>
         </a>
@@ -84432,9 +84420,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-feature_names_in_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=feature_names_in_,-ndarray%20of%20shape%20%28n_features_in_%2C%29">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=feature_names_in_,-ndarray%20of%20shape%20%28n_features_in_%2C%29">
             feature_names_in_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-feature_names_in_;">
             feature_names_in_: ndarray of shape (\`n_features_in_\`,)<br><br>Names of features seen during :term:\`fit\`. Defined only when \`X\`<br>has feature names that are all strings.<br><br>.. versionadded:: 1.0</span>
         </a>
@@ -84450,12 +84438,30 @@ a.param-doc-link::before {
        <tr class="default">
            <td class="param">
         <a class="param-doc-link"
+            style="anchor-name: --doc-link-is_categorical_;"
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=is_categorical_,-ndarray%20of%20shape%20%28n_features%2C%29%20or%20None">
+            is_categorical_
+            <span class="param-doc-description" tabindex="-1"
+            style="position-anchor: --doc-link-is_categorical_;">
+            is_categorical_: ndarray of shape (n_features,) or None<br><br>Boolean mask indicating which features are treated as categorical.<br>\`\`None\`\` if no categorical features are used.<br><br>.. versionadded:: 1.11</span>
+        </a>
+    </td>
+           <td class="fitted-att-type">NoneType</td>
+           <td>None</td>
+
+
+       </tr>
+
+
+       <tr class="default">
+           <td class="param">
+        <a class="param-doc-link"
             style="anchor-name: --doc-link-n_features_in_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=n_features_in_,-int">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=n_features_in_,-int">
             n_features_in_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_features_in_;">
-            n_features_in_: int<br><br>Number of features seen during :term:\`fit\`.<br><br>.. versionadded:: 0.24</span>
+            n_features_in_: int<br><br>Number of features seen during :term:\`fit\`.</span>
         </a>
     </td>
            <td class="fitted-att-type">int</td>
@@ -84469,9 +84475,9 @@ a.param-doc-link::before {
            <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-n_outputs_;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=n_outputs_,-int">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.RandomForestRegressor.html#:~:text=n_outputs_,-int">
             n_outputs_
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_outputs_;">
             n_outputs_: int<br><br>The number of outputs when \`\`fit\`\` is performed.</span>
         </a>
@@ -84486,7 +84492,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div></div><script>/\*  Authors: The scikit-learn developers
+    </div></details></div></div></div></div></div></div><script>/\*  Authors: The scikit-learn developers
  SPDX-License-Identifier: BSD-3-Clause
 \*/
 
@@ -84566,12 +84572,15 @@ function copyFeatureNamesToClipboard(element) {
 
     navigator.clipboard.writeText(formattedText)
         .then(() => {
-            element.style.display = 'none';
-            element.parentElement.appendChild(copyMark);
+            /\* Hide only the icon image: display none would remove the
+             \* focused button and drop keyboard focus to the page body. \*/
+            element.style.backgroundImage = 'none';
+            element.appendChild(copyMark);
 
             setTimeout(() => {
                 copyMark.remove();
                 element.innerHTML = originalHTML;
+                element.style.backgroundImage = '';
                 element.style = originalStyle;
             }, 1000);
         })
@@ -84586,6 +84595,39 @@ function copyFeatureNamesToClipboard(element) {
         });
     return false;
 }
+
+/\* Prevent keys pressed inside a diagram from triggering notebook actions
+ \* (entering edit mode, moving the cell selection, scrolling the notebook).
+ \* The listener is on \`window\` in the capture phase because the notebook
+ \* processes its shortcuts on the document during capture, before any
+ \* listener attached inside the page body would run.
+ \*/
+if (!window.skEstimatorKeydownGuard) {
+    window.skEstimatorKeydownGuard = true;
+    window.addEventListener('keydown', function(event) {
+        const container = event.target instanceof Element
+            ? event.target.closest('.sk-top-container') : null;
+        if (container === null) {
+            return;
+        }
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.stopPropagation();
+            /\* Space only has a native action on summaries and buttons.
+             \* Anywhere else its default is to scroll the notebook, which
+             \* moves the focused element out of view. \*/
+            if (event.key === ' ' && !event.target.matches('summary, button')) {
+                event.preventDefault();
+            }
+        } else if (event.key === 'Escape') {
+            /\* Step back out to the diagram itself, so the keyboard position
+             \* stays inside it instead of dropping to the page body. \*/
+            event.target.blur();
+            container.focus();
+            event.stopPropagation();
+        }
+    }, true);
+}
+
 /\*\*
  \* Adapted from Skrub
  \* https://github.com/skrub-data/skrub/blob/403466d1d5d4dc76a7ef569b3f8228db59a31dc3/skrub/_reporting/_data/templates/report.js#L789
@@ -84644,7 +84686,6 @@ function detectTheme(element) {
     // Fallback to system preference
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
-
 
 function forceTheme(elementId) {
     const estimatorElement = document.querySelector(\`#${elementId}\`);
@@ -84730,8 +84771,8 @@ We saw that by default, it works well on a heterogeneous dataset.
 To better understand our dataset, and without much effort, we were also able
 to plot the feature importances.
 
-**Total running time of the script:** (0 minutes 52.108 seconds)
+**Total running time of the script:** (0 minutes 51.141 seconds)
 
-**Estimated memory usage:**  537 MB
+**Estimated memory usage:**  538 MB
 
 <a id="sphx-glr-download-auto-examples-01-encoding-0010-encodings-py"></a>

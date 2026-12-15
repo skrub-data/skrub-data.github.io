@@ -285,6 +285,9 @@ tv
   --sklearn-color-fitted-level-1: #d4ebff;
   --sklearn-color-fitted-level-2: #b3dbfd;
   --sklearn-color-fitted-level-3: cornflowerblue;
+  /\* Chosen to keep at least 3:1 contrast (WCAG 1.4.11) against every
+  background (in both light and dark themes). \*/
+  --sklearn-color-focus: #8f3ce0;
 }
 
 .sk-global.light {
@@ -310,15 +313,20 @@ tv
   padding: 0;
 }
 
-.sk-global input.sk-hidden--visually {
-  border: 0;
-  clip-path: inset(100%);
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  padding: 0;
-  position: absolute;
-  width: 1px;
+/\* The first selector is the scrollable container itself which is focusable. \*/
+.sk-global:focus-visible,
+.sk-global :focus-visible {
+  outline: 2px solid var(--sklearn-color-focus);
+  outline-offset: -2px;
+  border-radius: 0.25em;
+}
+
+/\* Focus ring sits outside copy-paste icon.
+   The outline is repeated because notebooks sets it. We need
+   a more specific selector than the generic rule above. \*/
+.sk-global .copy-paste-icon:focus-visible {
+    outline: 2px solid var(--sklearn-color-focus);
+    outline-offset: 2px;
 }
 
 .sk-global div.sk-dashed-wrapped {
@@ -416,35 +424,42 @@ clickable and can be expanded/collapsed.
 }
 
 /\* Toggleable label \*/
-.sk-global label.sk-toggleable_\_label {
+.sk-global summary.sk-toggleable_\_label {
   cursor: pointer;
-  display: flex;
+  text-align: center;
   width: 100%;
   margin-bottom: 0;
   padding: 0.5em;
   box-sizing: border-box;
-  text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
 }
 
-.sk-global label.sk-toggleable_\_label .caption {
+.sk-global summary::marker {
+  color: var(--sklearn-color-icon)
+}
+
+.sk-global summary.sk-toggleable_\_label--no-marker {
+  list-style: none;
+}
+
+/\* Lay out the label content (name + doc link) in a row next to the marker. \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-left: 0.5em;
+}
+
+/\* Stack the estimator name/caption with flex, since they are spans.
+  <summary> only accepts phrasing content \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-name {
+  display: flex;
+  flex-direction: column;
+}
+
+.sk-global summary.sk-toggleable_\_label .caption {
   font-size: 0.6rem;
   font-weight: lighter;
   color: var(--sklearn-color-text-muted);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:before {
-  /\* Arrow on the left of the label \*/
-  content: "▸";
-  float: left;
-  margin-right: 0.25em;
-  color: var(--sklearn-color-icon);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:hover:before {
-  color: var(--sklearn-color-text);
 }
 
 /\* Toggleable content - dropdown \*/
@@ -474,65 +489,57 @@ clickable and can be expanded/collapsed.
   background-color: var(--sklearn-color-fitted-level-0);
 }
 
-.sk-global input.sk-toggleable_\_control:checked~div.sk-toggleable_\_content {
+.sk-global details[open] > div.sk-toggleable_\_content {
   /\* Expand drop-down \*/
   display: block;
   width: 100%;
   overflow: visible;
 }
 
-.sk-global input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label-arrow:before {
-  content: "▾";
-}
-
 /\* Pipeline/ColumnTransformer-specific style \*/
 
-.sk-global div.sk-label input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label details[open] > summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-label.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label.fitted details[open] > summary.sk-toggleable_\_label {
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
 /\* Estimator-specific style \*/
 
 /\* Colorize estimator box \*/
-.sk-global div.sk-estimator input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator details[open] > summary.sk-toggleable_\_label {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-estimator.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator.fitted details[open] > summary.sk-toggleable_\_label {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
-.sk-global div.sk-label label.sk-toggleable_\_label,
+/\* Estimator label \*/
+.sk-global div.sk-label summary.sk-toggleable_\_label,
 .sk-global div.sk-label label {
   /\* The background is the default theme color \*/
   color: var(--sklearn-color-text-on-default-background);
+  font-family: monospace;
+  font-weight: bold;
+  line-height: 1.2em;
 }
 
 /\* On hover, darken the color of the background \*/
-.sk-global div.sk-label:hover label.sk-toggleable_\_label {
+.sk-global div.sk-label:hover summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
 /\* Label box, darken color on hover, fitted \*/
-.sk-global div.sk-label.fitted:hover label.sk-toggleable_\_label.fitted {
+.sk-global div.sk-label.fitted:hover summary.sk-toggleable_\_label.fitted {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-fitted-level-2);
-}
-
-/\* Estimator label \*/
-
-.sk-global div.sk-label label {
-  font-family: monospace;
-  font-weight: bold;
-  line-height: 1.2em;
 }
 
 .sk-global div.sk-label-container {
@@ -586,7 +593,7 @@ a:visited.sk-estimator-doc-link {
   text-align: center;
   /\* unfitted \*/
   border: var(--sklearn-color-unfitted-level-3) 1pt solid;
-  color: var(--sklearn-color-unfitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
 .sk-estimator-doc-link.fitted,
@@ -595,14 +602,15 @@ a:visited.sk-estimator-doc-link.fitted {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-0);
   border: var(--sklearn-color-fitted-level-3) 1pt solid;
-  color: var(--sklearn-color-fitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
-/\* On hover \*/
+/\* On hover.
+   The descendant selectors are needed to outrank \`a:link.sk-estimator-doc-link\`
+   above, which is more specific than a bare \`.sk-estimator-doc-link:hover\`. \*/
 div.sk-estimator:hover .sk-estimator-doc-link:hover,
 .sk-estimator-doc-link:hover,
-div.sk-label-container:hover .sk-estimator-doc-link:hover,
-.sk-estimator-doc-link:hover {
+div.sk-label-container:hover .sk-estimator-doc-link:hover {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -612,8 +620,7 @@ div.sk-label-container:hover .sk-estimator-doc-link:hover,
 
 div.sk-estimator.fitted:hover .sk-estimator-doc-link.fitted:hover,
 .sk-estimator-doc-link.fitted:hover,
-div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
-.sk-estimator-doc-link.fitted:hover {
+div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -646,45 +653,15 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
   border: var(--sklearn-color-fitted-level-3);
 }
 
-.sk-estimator-doc-link:hover span {
+.sk-estimator-doc-link:hover span,
+.sk-estimator-doc-link:focus-visible span {
   display: block;
 }
 
-/\* "?"-specific style due to the \`<a>\` HTML tag \*/
-
-.sk-global a.estimator_doc_link {
-  float: right;
-  font-size: 1rem;
-  line-height: 1em;
-  font-family: monospace;
-  background-color: var(--sklearn-color-unfitted-level-0);
-  border-radius: 1rem;
-  height: 1rem;
-  width: 1rem;
-  text-decoration: none;
-  /\* unfitted \*/
-  color: var(--sklearn-color-unfitted-level-1);
-  border: var(--sklearn-color-unfitted-level-1) 1pt solid;
-}
-
-.sk-global a.estimator_doc_link.fitted {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-0);
-  border: var(--sklearn-color-fitted-level-1) 1pt solid;
-  color: var(--sklearn-color-fitted-level-1);
-}
-
-/\* On hover \*/
-.sk-global a.estimator_doc_link:hover {
-  /\* unfitted \*/
-  background-color: var(--sklearn-color-unfitted-level-3);
-  color: var(--sklearn-color-background);
-  text-decoration: none;
-}
-
-.sk-global a.estimator_doc_link.fitted:hover {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-3);
+/\* Focus ring round and outside of the small circular icon \*/
+.sk-global .sk-estimator-doc-link:focus-visible {
+  border-radius: 1em;
+  outline-offset: 1px;
 }
 
 .sk-top-container.sk-global {
@@ -739,10 +716,19 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
 /\*
     \`table td\`is set in notebook with right text-align.
     We need to overwrite it.
+    Padding added here so params without a doc link look like params
+    with a link.
 \*/
 .estimator-table table td.param {
     text-align: left;
     position: relative;
+    padding: .5em;
+}
+
+/\*
+    When the cell holds a link, the link brings its own padding
+\*/
+.estimator-table table td.param:has(a.param-doc-link) {
     padding: 0;
 }
 
@@ -761,11 +747,6 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
     text-align: left !important;
 }
 
-.user-set td i,
-.default td i {
-    color: black;
-}
-
 td.fitted-att-type {
     white-space: preserve nowrap;
 }
@@ -782,14 +763,6 @@ a.param-doc-link:visited {
     color: inherit;
     display: block;
     padding: .5em;
-}
-
-@supports(anchor-name: --doc-link) {
-    a.param-doc-link,
-    a.param-doc-link:link,
-    a.param-doc-link:visited {
-    anchor-name: --doc-link;
-    }
 }
 
 /\* "hack" to make the entire area of the cell containing the link clickable \*/
@@ -833,7 +806,9 @@ a.param-doc-link::before {
     border: thin solid var(--sklearn-color-fitted-level-3);
 }
 
-.param-doc-link:hover .param-doc-description {
+/\* The tooltip is shown on hover and when the link takes keyboard focus. \*/
+.param-doc-link:hover .param-doc-description,
+.param-doc-link:focus .param-doc-description {
     display: block;
 }
 
@@ -851,14 +826,8 @@ a.param-doc-link::before {
     background-color: transparent;
 }
 
-.copy-paste-icon:focus-visible {
-    outline: 1px solid currentColor;
-    outline-offset: 1px;
-}
-
 .features {
   font-family: monospace;
-  cursor: pointer;
   background-color: var(--sklearn-color-unfitted-level-0);
   border: 1px dotted var(--sklearn-color-border-box);
   border-radius: .20em;
@@ -872,13 +841,15 @@ a.param-doc-link::before {
 
 .features summary {
   cursor: pointer;
-  display: flex;
   margin-bottom: 0;
   text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
   padding: .25em;
+}
+
+.features summary .features-summary-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
 }
 
 .features details[open] > summary {
@@ -890,15 +861,6 @@ a.param-doc-link::before {
 .features.fitted details[open] > summary {
   background-color: var(--sklearn-color-fitted-level-2);
   border-radius: .20em 0 0 0;
-}
-
-.features details > summary .arrow::before {
-  content: "▸";
-  color: grey;
-}
-
-.features details[open] > summary .arrow::before {
-  content: "▾";
 }
 
 .features details:hover > summary {
@@ -941,9 +903,16 @@ a.param-doc-link::before {
   filter: grayscale(100%) opacity(60%);
 }
 
+/\* The grayscale filter above also applies to the focus ring. Reset it.
+  The copy-paste buttons ring's style lives in estimator.css. \*/
+.features .copy-paste-icon:focus-visible {
+  filter: none;
+}
+
 .features .features-container table {
   width: 100%;
   margin: 0.01em;
+  table-layout: inherit;
 }
 
 .features .features-container table tr:nth-child(odd) {
@@ -956,10 +925,6 @@ a.param-doc-link::before {
 
 .features .features-container table tr:hover {
   background-color: #e0e0e0;
-}
-
-.features .features-container table {
-  table-layout: inherit;
 }
 
 .features .features-container table td {
@@ -975,7 +940,7 @@ a.param-doc-link::before {
   justify-content: center;
   margin-top: 0.5em;
 }
-</style><body><div id="sk-container-id-16" tabindex="0" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>XySkrubLearner(learner=SkrubLearner(data_op=&lt;Concat: 4 tables&gt;))</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-77" type="checkbox" ><label for="sk-estimator-id-77" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>XySkrubLearner</div></div><div><span class="sk-estimator-doc-link ">i<span>Not fitted</span></span></div></label><div class="sk-toggleable_\_content " data-param-prefix="">
+</style><body><div id="sk-container-id-16" tabindex="0" role="region" aria-label="XySkrubLearner estimator diagram" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>XySkrubLearner(learner=SkrubLearner(data_op=&lt;Concat: 4 tables&gt;))</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>XySkrubLearner</span></span><span><span class="sk-estimator-doc-link ">i<span>Not fitted</span></span></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -1029,7 +994,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div><div class="sk-parallel"><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-78" type="checkbox" ><label for="sk-estimator-id-78" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>learner: SkrubLearner</div></div></label><div class="sk-toggleable_\_content " data-param-prefix="learner_\_"><pre>SkrubLearner(data_op=&lt;Concat: 4 tables&gt;)</pre></div></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-79" type="checkbox" ><label for="sk-estimator-id-79" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>SkrubLearner</div></div><div><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.SkrubLearner.html">?<span>Documentation for SkrubLearner</span></a></div></label><div class="sk-toggleable_\_content " data-param-prefix="learner_\_"><div><div>
+    </div></details></div></div><div class="sk-parallel"><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>learner: SkrubLearner</span></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="learner_\_"><pre>SkrubLearner(data_op=&lt;Concat: 4 tables&gt;)</pre></div></details></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>SkrubLearner</span></span><span><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.SkrubLearner.html">?<span>Documentation for SkrubLearner</span></a></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="learner_\_"><div><div>
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -1240,7 +1205,7 @@ a.param-doc-link::before {
 </g>
 </g>
 </svg>
-</div></div></div></div></div></div></div></div></div></div></div></div></div><script>/\*  Authors: The scikit-learn developers
+</div></div></div></div></details></div></div></div></div></div></div></div></div></div><script>/\*  Authors: The scikit-learn developers
  SPDX-License-Identifier: BSD-3-Clause
 \*/
 
@@ -1320,12 +1285,15 @@ function copyFeatureNamesToClipboard(element) {
 
     navigator.clipboard.writeText(formattedText)
         .then(() => {
-            element.style.display = 'none';
-            element.parentElement.appendChild(copyMark);
+            /\* Hide only the icon image: display none would remove the
+             \* focused button and drop keyboard focus to the page body. \*/
+            element.style.backgroundImage = 'none';
+            element.appendChild(copyMark);
 
             setTimeout(() => {
                 copyMark.remove();
                 element.innerHTML = originalHTML;
+                element.style.backgroundImage = '';
                 element.style = originalStyle;
             }, 1000);
         })
@@ -1340,6 +1308,39 @@ function copyFeatureNamesToClipboard(element) {
         });
     return false;
 }
+
+/\* Prevent keys pressed inside a diagram from triggering notebook actions
+ \* (entering edit mode, moving the cell selection, scrolling the notebook).
+ \* The listener is on \`window\` in the capture phase because the notebook
+ \* processes its shortcuts on the document during capture, before any
+ \* listener attached inside the page body would run.
+ \*/
+if (!window.skEstimatorKeydownGuard) {
+    window.skEstimatorKeydownGuard = true;
+    window.addEventListener('keydown', function(event) {
+        const container = event.target instanceof Element
+            ? event.target.closest('.sk-top-container') : null;
+        if (container === null) {
+            return;
+        }
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.stopPropagation();
+            /\* Space only has a native action on summaries and buttons.
+             \* Anywhere else its default is to scroll the notebook, which
+             \* moves the focused element out of view. \*/
+            if (event.key === ' ' && !event.target.matches('summary, button')) {
+                event.preventDefault();
+            }
+        } else if (event.key === 'Escape') {
+            /\* Step back out to the diagram itself, so the keyboard position
+             \* stays inside it instead of dropping to the page body. \*/
+            event.target.blur();
+            container.focus();
+            event.stopPropagation();
+        }
+    }, true);
+}
+
 /\*\*
  \* Adapted from Skrub
  \* https://github.com/skrub-data/skrub/blob/403466d1d5d4dc76a7ef569b3f8228db59a31dc3/skrub/_reporting/_data/templates/report.js#L789
@@ -1398,7 +1399,6 @@ function detectTheme(element) {
     // Fallback to system preference
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
-
 
 function forceTheme(elementId) {
     const estimatorElement = document.querySelector(\`#${elementId}\`);
@@ -1444,6 +1444,9 @@ pipeline
   --sklearn-color-fitted-level-1: #d4ebff;
   --sklearn-color-fitted-level-2: #b3dbfd;
   --sklearn-color-fitted-level-3: cornflowerblue;
+  /\* Chosen to keep at least 3:1 contrast (WCAG 1.4.11) against every
+  background (in both light and dark themes). \*/
+  --sklearn-color-focus: #8f3ce0;
 }
 
 .sk-global.light {
@@ -1469,15 +1472,20 @@ pipeline
   padding: 0;
 }
 
-.sk-global input.sk-hidden--visually {
-  border: 0;
-  clip-path: inset(100%);
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  padding: 0;
-  position: absolute;
-  width: 1px;
+/\* The first selector is the scrollable container itself which is focusable. \*/
+.sk-global:focus-visible,
+.sk-global :focus-visible {
+  outline: 2px solid var(--sklearn-color-focus);
+  outline-offset: -2px;
+  border-radius: 0.25em;
+}
+
+/\* Focus ring sits outside copy-paste icon.
+   The outline is repeated because notebooks sets it. We need
+   a more specific selector than the generic rule above. \*/
+.sk-global .copy-paste-icon:focus-visible {
+    outline: 2px solid var(--sklearn-color-focus);
+    outline-offset: 2px;
 }
 
 .sk-global div.sk-dashed-wrapped {
@@ -1575,35 +1583,42 @@ clickable and can be expanded/collapsed.
 }
 
 /\* Toggleable label \*/
-.sk-global label.sk-toggleable_\_label {
+.sk-global summary.sk-toggleable_\_label {
   cursor: pointer;
-  display: flex;
+  text-align: center;
   width: 100%;
   margin-bottom: 0;
   padding: 0.5em;
   box-sizing: border-box;
-  text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
 }
 
-.sk-global label.sk-toggleable_\_label .caption {
+.sk-global summary::marker {
+  color: var(--sklearn-color-icon)
+}
+
+.sk-global summary.sk-toggleable_\_label--no-marker {
+  list-style: none;
+}
+
+/\* Lay out the label content (name + doc link) in a row next to the marker. \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-left: 0.5em;
+}
+
+/\* Stack the estimator name/caption with flex, since they are spans.
+  <summary> only accepts phrasing content \*/
+.sk-global summary.sk-toggleable_\_label .sk-toggleable_\_label-name {
+  display: flex;
+  flex-direction: column;
+}
+
+.sk-global summary.sk-toggleable_\_label .caption {
   font-size: 0.6rem;
   font-weight: lighter;
   color: var(--sklearn-color-text-muted);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:before {
-  /\* Arrow on the left of the label \*/
-  content: "▸";
-  float: left;
-  margin-right: 0.25em;
-  color: var(--sklearn-color-icon);
-}
-
-.sk-global label.sk-toggleable_\_label-arrow:hover:before {
-  color: var(--sklearn-color-text);
 }
 
 /\* Toggleable content - dropdown \*/
@@ -1633,65 +1648,57 @@ clickable and can be expanded/collapsed.
   background-color: var(--sklearn-color-fitted-level-0);
 }
 
-.sk-global input.sk-toggleable_\_control:checked~div.sk-toggleable_\_content {
+.sk-global details[open] > div.sk-toggleable_\_content {
   /\* Expand drop-down \*/
   display: block;
   width: 100%;
   overflow: visible;
 }
 
-.sk-global input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label-arrow:before {
-  content: "▾";
-}
-
 /\* Pipeline/ColumnTransformer-specific style \*/
 
-.sk-global div.sk-label input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label details[open] > summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-label.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-label.fitted details[open] > summary.sk-toggleable_\_label {
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
 /\* Estimator-specific style \*/
 
 /\* Colorize estimator box \*/
-.sk-global div.sk-estimator input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator details[open] > summary.sk-toggleable_\_label {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
-.sk-global div.sk-estimator.fitted input.sk-toggleable_\_control:checked~label.sk-toggleable_\_label {
+.sk-global div.sk-estimator.fitted details[open] > summary.sk-toggleable_\_label {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-2);
 }
 
-.sk-global div.sk-label label.sk-toggleable_\_label,
+/\* Estimator label \*/
+.sk-global div.sk-label summary.sk-toggleable_\_label,
 .sk-global div.sk-label label {
   /\* The background is the default theme color \*/
   color: var(--sklearn-color-text-on-default-background);
+  font-family: monospace;
+  font-weight: bold;
+  line-height: 1.2em;
 }
 
 /\* On hover, darken the color of the background \*/
-.sk-global div.sk-label:hover label.sk-toggleable_\_label {
+.sk-global div.sk-label:hover summary.sk-toggleable_\_label {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-unfitted-level-2);
 }
 
 /\* Label box, darken color on hover, fitted \*/
-.sk-global div.sk-label.fitted:hover label.sk-toggleable_\_label.fitted {
+.sk-global div.sk-label.fitted:hover summary.sk-toggleable_\_label.fitted {
   color: var(--sklearn-color-text);
   background-color: var(--sklearn-color-fitted-level-2);
-}
-
-/\* Estimator label \*/
-
-.sk-global div.sk-label label {
-  font-family: monospace;
-  font-weight: bold;
-  line-height: 1.2em;
 }
 
 .sk-global div.sk-label-container {
@@ -1745,7 +1752,7 @@ a:visited.sk-estimator-doc-link {
   text-align: center;
   /\* unfitted \*/
   border: var(--sklearn-color-unfitted-level-3) 1pt solid;
-  color: var(--sklearn-color-unfitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
 .sk-estimator-doc-link.fitted,
@@ -1754,14 +1761,15 @@ a:visited.sk-estimator-doc-link.fitted {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-0);
   border: var(--sklearn-color-fitted-level-3) 1pt solid;
-  color: var(--sklearn-color-fitted-level-3);
+  color: var(--sklearn-color-text);
 }
 
-/\* On hover \*/
+/\* On hover.
+   The descendant selectors are needed to outrank \`a:link.sk-estimator-doc-link\`
+   above, which is more specific than a bare \`.sk-estimator-doc-link:hover\`. \*/
 div.sk-estimator:hover .sk-estimator-doc-link:hover,
 .sk-estimator-doc-link:hover,
-div.sk-label-container:hover .sk-estimator-doc-link:hover,
-.sk-estimator-doc-link:hover {
+div.sk-label-container:hover .sk-estimator-doc-link:hover {
   /\* unfitted \*/
   background-color: var(--sklearn-color-unfitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -1771,8 +1779,7 @@ div.sk-label-container:hover .sk-estimator-doc-link:hover,
 
 div.sk-estimator.fitted:hover .sk-estimator-doc-link.fitted:hover,
 .sk-estimator-doc-link.fitted:hover,
-div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
-.sk-estimator-doc-link.fitted:hover {
+div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover {
   /\* fitted \*/
   background-color: var(--sklearn-color-fitted-level-3);
   border: var(--sklearn-color-fitted-level-0) 1pt solid;
@@ -1805,45 +1812,15 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
   border: var(--sklearn-color-fitted-level-3);
 }
 
-.sk-estimator-doc-link:hover span {
+.sk-estimator-doc-link:hover span,
+.sk-estimator-doc-link:focus-visible span {
   display: block;
 }
 
-/\* "?"-specific style due to the \`<a>\` HTML tag \*/
-
-.sk-global a.estimator_doc_link {
-  float: right;
-  font-size: 1rem;
-  line-height: 1em;
-  font-family: monospace;
-  background-color: var(--sklearn-color-unfitted-level-0);
-  border-radius: 1rem;
-  height: 1rem;
-  width: 1rem;
-  text-decoration: none;
-  /\* unfitted \*/
-  color: var(--sklearn-color-unfitted-level-1);
-  border: var(--sklearn-color-unfitted-level-1) 1pt solid;
-}
-
-.sk-global a.estimator_doc_link.fitted {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-0);
-  border: var(--sklearn-color-fitted-level-1) 1pt solid;
-  color: var(--sklearn-color-fitted-level-1);
-}
-
-/\* On hover \*/
-.sk-global a.estimator_doc_link:hover {
-  /\* unfitted \*/
-  background-color: var(--sklearn-color-unfitted-level-3);
-  color: var(--sklearn-color-background);
-  text-decoration: none;
-}
-
-.sk-global a.estimator_doc_link.fitted:hover {
-  /\* fitted \*/
-  background-color: var(--sklearn-color-fitted-level-3);
+/\* Focus ring round and outside of the small circular icon \*/
+.sk-global .sk-estimator-doc-link:focus-visible {
+  border-radius: 1em;
+  outline-offset: 1px;
 }
 
 .sk-top-container.sk-global {
@@ -1898,10 +1875,19 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
 /\*
     \`table td\`is set in notebook with right text-align.
     We need to overwrite it.
+    Padding added here so params without a doc link look like params
+    with a link.
 \*/
 .estimator-table table td.param {
     text-align: left;
     position: relative;
+    padding: .5em;
+}
+
+/\*
+    When the cell holds a link, the link brings its own padding
+\*/
+.estimator-table table td.param:has(a.param-doc-link) {
     padding: 0;
 }
 
@@ -1920,11 +1906,6 @@ div.sk-label-container:hover .sk-estimator-doc-link.fitted:hover,
     text-align: left !important;
 }
 
-.user-set td i,
-.default td i {
-    color: black;
-}
-
 td.fitted-att-type {
     white-space: preserve nowrap;
 }
@@ -1941,14 +1922,6 @@ a.param-doc-link:visited {
     color: inherit;
     display: block;
     padding: .5em;
-}
-
-@supports(anchor-name: --doc-link) {
-    a.param-doc-link,
-    a.param-doc-link:link,
-    a.param-doc-link:visited {
-    anchor-name: --doc-link;
-    }
 }
 
 /\* "hack" to make the entire area of the cell containing the link clickable \*/
@@ -1992,7 +1965,9 @@ a.param-doc-link::before {
     border: thin solid var(--sklearn-color-fitted-level-3);
 }
 
-.param-doc-link:hover .param-doc-description {
+/\* The tooltip is shown on hover and when the link takes keyboard focus. \*/
+.param-doc-link:hover .param-doc-description,
+.param-doc-link:focus .param-doc-description {
     display: block;
 }
 
@@ -2010,14 +1985,8 @@ a.param-doc-link::before {
     background-color: transparent;
 }
 
-.copy-paste-icon:focus-visible {
-    outline: 1px solid currentColor;
-    outline-offset: 1px;
-}
-
 .features {
   font-family: monospace;
-  cursor: pointer;
   background-color: var(--sklearn-color-unfitted-level-0);
   border: 1px dotted var(--sklearn-color-border-box);
   border-radius: .20em;
@@ -2031,13 +2000,15 @@ a.param-doc-link::before {
 
 .features summary {
   cursor: pointer;
-  display: flex;
   margin-bottom: 0;
   text-align: center;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5em;
   padding: .25em;
+}
+
+.features summary .features-summary-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
 }
 
 .features details[open] > summary {
@@ -2049,15 +2020,6 @@ a.param-doc-link::before {
 .features.fitted details[open] > summary {
   background-color: var(--sklearn-color-fitted-level-2);
   border-radius: .20em 0 0 0;
-}
-
-.features details > summary .arrow::before {
-  content: "▸";
-  color: grey;
-}
-
-.features details[open] > summary .arrow::before {
-  content: "▾";
 }
 
 .features details:hover > summary {
@@ -2100,9 +2062,16 @@ a.param-doc-link::before {
   filter: grayscale(100%) opacity(60%);
 }
 
+/\* The grayscale filter above also applies to the focus ring. Reset it.
+  The copy-paste buttons ring's style lives in estimator.css. \*/
+.features .copy-paste-icon:focus-visible {
+  filter: none;
+}
+
 .features .features-container table {
   width: 100%;
   margin: 0.01em;
+  table-layout: inherit;
 }
 
 .features .features-container table tr:nth-child(odd) {
@@ -2115,10 +2084,6 @@ a.param-doc-link::before {
 
 .features .features-container table tr:hover {
   background-color: #e0e0e0;
-}
-
-.features .features-container table {
-  table-layout: inherit;
 }
 
 .features .features-container table td {
@@ -2134,9 +2099,9 @@ a.param-doc-link::before {
   justify-content: center;
   margin-top: 0.5em;
 }
-</style><body><div id="sk-container-id-17" tabindex="0" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>Pipeline(steps=[(&#x27;tv&#x27;,
+</style><body><div id="sk-container-id-17" tabindex="0" role="region" aria-label="Pipeline estimator diagram" class="sk-top-container sk-global"><div class="sk-text-repr-fallback"><pre>Pipeline(steps=[(&#x27;tv&#x27;,
                  XySkrubLearner(learner=SkrubLearner(data_op=&lt;Concat: 4 tables&gt;))),
-                (&#x27;hgb&#x27;, HistGradientBoostingRegressor())])</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-80" type="checkbox" ><label for="sk-estimator-id-80" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>Pipeline</div></div><div><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html">?<span>Documentation for Pipeline</span></a><span class="sk-estimator-doc-link ">i<span>Not fitted</span></span></div></label><div class="sk-toggleable_\_content " data-param-prefix="">
+                (&#x27;hgb&#x27;, HistGradientBoostingRegressor())])</pre><b>In a Jupyter environment, please rerun this cell to show the HTML representation or trust the notebook. <br />On GitHub, the HTML representation is unable to render, please try loading this page with nbviewer.org.</b></div><div class="sk-container" hidden><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>Pipeline</span></span><span><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html">?<span>Documentation for Pipeline</span></a><span class="sk-estimator-doc-link ">i<span>Not fitted</span></span></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -2152,9 +2117,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-steps;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=steps,-list%20of%20tuples">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=steps,-list%20of%20tuples">
             steps
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-steps;">
             steps: list of tuples<br><br>List of (name of step, estimator) tuples that are to be chained in<br>sequential order. To be compatible with the scikit-learn API, all steps<br>must define \`fit\`. All non-last steps must also define \`transform\`. See<br>:ref:\`Combining Estimators &lt;combining_estimators&gt;\` for more details.</span>
         </a>
@@ -2172,14 +2137,14 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-transform_input;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=transform_input,-list%20of%20str%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=transform_input,-tuple%20or%20list%20of%20str%2C%20default%3D%28%22X_val%22%2C%29">
             transform_input
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-transform_input;">
-            transform_input: list of str, default=None<br><br>The names of the :term:\`metadata\` parameters that should be transformed by the<br>pipeline before passing it to the step consuming it.<br><br>This enables transforming some input arguments to \`\`fit\`\` (other than \`\`X\`\`)<br>to be transformed by the steps of the pipeline up to the step which requires<br>them. Requirement is defined via :ref:\`metadata routing &lt;metadata_routing&gt;\`.<br>For instance, this can be used to pass a validation set through the pipeline.<br><br>You can only set this if metadata routing is enabled, which you<br>can enable using \`\`sklearn.set_config(enable_metadata_routing=True)\`\`.<br><br>.. versionadded:: 1.6</span>
+            transform_input: tuple or list of str, default=(&quot;X_val&quot;,)<br><br>The names of the :term:\`metadata\` parameters that should be transformed by the<br>pipeline before passing it to the step consuming it.<br><br>This enables transforming some input arguments to \`\`fit\`\` (other than \`\`X\`\`)<br>to be transformed by the steps of the pipeline up to the step which requires<br>them. Requirement is defined via :ref:\`metadata routing &lt;metadata_routing&gt;\`.<br>For instance, this can be used to pass a validation set through the pipeline.<br><br>By default, the validation set \`X_val\` is always transformed.<br><br>You can only use this if metadata routing is enabled, which you<br>can enable using \`\`sklearn.set_config(enable_metadata_routing=True)\`\`.<br><br>.. versionadded:: 1.6<br><br>.. versionchanged:: 1.10<br>    The default changed from \`None\` to \`(&quot;X_val&quot;,)\`.</span>
         </a>
     </td>
-            <td class="value">None</td>
+            <td class="value">(&#x27;X_val&#x27;,)</td>
         </tr>
 
 
@@ -2192,9 +2157,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-memory;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=memory,-str%20or%20object%20with%20the%20joblib.Memory%20interface%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=memory,-str%20or%20object%20with%20the%20joblib.Memory%20interface%2C%20default%3DNone">
             memory
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-memory;">
             memory: str or object with the joblib.Memory interface, default=None<br><br>Used to cache the fitted transformers of the pipeline. The last step<br>will never be cached, even if it is a transformer. By default, no<br>caching is performed. If a string is given, it is the path to the<br>caching directory. Enabling caching triggers a clone of the transformers<br>before fitting. Therefore, the transformer instance given to the<br>pipeline cannot be inspected directly. Use the attribute \`\`named_steps\`\`<br>or \`\`steps\`\` to inspect estimators within the pipeline. Caching the<br>transformers is advantageous when fitting is time consuming. See<br>:ref:\`sphx_glr_auto_examples_neighbors_plot_caching_nearest_neighbors.py\`<br>for an example on how to enable caching.</span>
         </a>
@@ -2212,9 +2177,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-verbose;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=verbose,-bool%2C%20default%3DFalse">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.pipeline.Pipeline.html#:~:text=verbose,-bool%2C%20default%3DFalse">
             verbose
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-verbose;">
             verbose: bool, default=False<br><br>If True, the time elapsed while fitting each step will be printed as it<br>is completed.</span>
         </a>
@@ -2226,7 +2191,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div><div class="sk-serial"><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-81" type="checkbox" ><label for="sk-estimator-id-81" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>tv: XySkrubLearner</div></div></label><div class="sk-toggleable_\_content " data-param-prefix="tv_\_">
+    </div></details></div></div><div class="sk-serial"><div class="sk-item sk-dashed-wrapped"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>tv: XySkrubLearner</span></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="tv_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -2280,7 +2245,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div><div class="sk-parallel"><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-82" type="checkbox" ><label for="sk-estimator-id-82" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>learner: SkrubLearner</div></div></label><div class="sk-toggleable_\_content " data-param-prefix="tv_\_learner_\_"><pre>SkrubLearner(data_op=&lt;Concat: 4 tables&gt;)</pre></div></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-83" type="checkbox" ><label for="sk-estimator-id-83" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>SkrubLearner</div></div><div><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.SkrubLearner.html">?<span>Documentation for SkrubLearner</span></a></div></label><div class="sk-toggleable_\_content " data-param-prefix="tv_\_learner_\_"><div><div>
+    </div></details></div></div><div class="sk-parallel"><div class="sk-parallel-item"><div class="sk-item"><div class="sk-label-container"><div class="sk-label  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>learner: SkrubLearner</span></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="tv_\_learner_\_"><pre>SkrubLearner(data_op=&lt;Concat: 4 tables&gt;)</pre></div></details></div></div><div class="sk-serial"><div class="sk-item"><div class="sk-estimator  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>SkrubLearner</span></span><span><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://skrub-data.org/stable/reference/generated/skrub.SkrubLearner.html">?<span>Documentation for SkrubLearner</span></a></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="tv_\_learner_\_"><div><div>
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -2491,7 +2456,7 @@ a.param-doc-link::before {
 </g>
 </g>
 </svg>
-</div></div></div></div></div></div></div></div></div></div></div><div class="sk-item"><div class="sk-estimator  sk-toggleable"><input class="sk-toggleable_\_control sk-hidden--visually sk-global" id="sk-estimator-id-84" type="checkbox" ><label for="sk-estimator-id-84" class="sk-toggleable_\_label  sk-toggleable_\_label-arrow"><div><div>HistGradientBoostingRegressor</div></div><div><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html">?<span>Documentation for HistGradientBoostingRegressor</span></a></div></label><div class="sk-toggleable_\_content " data-param-prefix="hgb_\_">
+</div></div></div></div></details></div></div></div></div></div></div></div><div class="sk-item"><div class="sk-estimator  sk-toggleable"><details class="sk-toggleable" ><summary class="sk-toggleable_\_label "><span class="sk-toggleable_\_label-content"><span class="sk-toggleable_\_label-name"><span>HistGradientBoostingRegressor</span></span><span><a class="sk-estimator-doc-link " rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html">?<span>Documentation for HistGradientBoostingRegressor</span></a></span></span></summary><div class="sk-toggleable_\_content " data-param-prefix="hgb_\_">
         <div class="estimator-table">
             <details>
                 <summary>Parameters</summary>
@@ -2507,11 +2472,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-loss;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=loss,-%7B%27squared_error%27%2C%20%27absolute_error%27%2C%20%27gamma%27%2C%20%27poisson%27%2C%20%27quantile%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27squared_error%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=loss,-%7B%27squared_error%27%2C%20%27absolute_error%27%2C%20%27gamma%27%2C%20%27poisson%27%2C%20%27quantile%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27squared_error%27">
             loss
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-loss;">
-            loss: {&#x27;squared_error&#x27;, &#x27;absolute_error&#x27;, &#x27;gamma&#x27;, &#x27;poisson&#x27;, &#x27;quantile&#x27;},             default=&#x27;squared_error&#x27;<br><br>The loss function to use in the boosting process. Note that the<br>&quot;squared error&quot;, &quot;gamma&quot; and &quot;poisson&quot; losses actually implement<br>&quot;half least squares loss&quot;, &quot;half gamma deviance&quot; and &quot;half poisson<br>deviance&quot; to simplify the computation of the gradient. Furthermore,<br>&quot;gamma&quot; and &quot;poisson&quot; losses internally use a log-link, &quot;gamma&quot;<br>requires \`\`y &gt; 0\`\` and &quot;poisson&quot; requires \`\`y &gt;= 0\`\`.<br>&quot;quantile&quot; uses the pinball loss.<br><br>.. versionchanged:: 0.23<br>   Added option &#x27;poisson&#x27;.<br><br>.. versionchanged:: 1.1<br>   Added option &#x27;quantile&#x27;.<br><br>.. versionchanged:: 1.3<br>   Added option &#x27;gamma&#x27;.</span>
+            loss: {&#x27;squared_error&#x27;, &#x27;absolute_error&#x27;, &#x27;gamma&#x27;, &#x27;poisson&#x27;, &#x27;quantile&#x27;},             default=&#x27;squared_error&#x27;<br><br>The loss function to use in the boosting process. Note that the<br>&quot;squared error&quot;, &quot;gamma&quot; and &quot;poisson&quot; losses actually implement<br>&quot;half least squares loss&quot;, &quot;half gamma deviance&quot; and &quot;half poisson<br>deviance&quot; to simplify the computation of the gradient. Furthermore,<br>&quot;gamma&quot; and &quot;poisson&quot; losses internally use a log-link, &quot;gamma&quot;<br>requires \`\`y &gt; 0\`\` and &quot;poisson&quot; requires \`\`y &gt;= 0\`\`.<br>&quot;quantile&quot; uses the pinball loss.<br><br>.. versionchanged:: 1.1<br>   Added option &#x27;quantile&#x27;.<br><br>.. versionchanged:: 1.3<br>   Added option &#x27;gamma&#x27;.</span>
         </a>
     </td>
             <td class="value">&#x27;squared_error&#x27;</td>
@@ -2527,9 +2492,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-quantile;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=quantile,-float%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=quantile,-float%2C%20default%3DNone">
             quantile
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-quantile;">
             quantile: float, default=None<br><br>If loss is &quot;quantile&quot;, this parameter specifies which quantile to be estimated<br>and must be between 0 and 1.</span>
         </a>
@@ -2547,9 +2512,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-learning_rate;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=learning_rate,-float%2C%20default%3D0.1">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=learning_rate,-float%2C%20default%3D0.1">
             learning_rate
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-learning_rate;">
             learning_rate: float, default=0.1<br><br>The learning rate, also known as \*shrinkage\*. This is used as a<br>multiplicative factor for the leaves values. Use \`\`1\`\` for no<br>shrinkage.</span>
         </a>
@@ -2567,9 +2532,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_iter;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_iter,-int%2C%20default%3D100">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_iter,-int%2C%20default%3D100">
             max_iter
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_iter;">
             max_iter: int, default=100<br><br>The maximum number of iterations of the boosting process, i.e. the<br>maximum number of trees.</span>
         </a>
@@ -2587,9 +2552,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_leaf_nodes;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_leaf_nodes,-int%20or%20None%2C%20default%3D31">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_leaf_nodes,-int%20or%20None%2C%20default%3D31">
             max_leaf_nodes
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_leaf_nodes;">
             max_leaf_nodes: int or None, default=31<br><br>The maximum number of leaves for each tree. Must be strictly greater<br>than 1. If None, there is no maximum limit.</span>
         </a>
@@ -2607,9 +2572,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_depth;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_depth,-int%20or%20None%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_depth,-int%20or%20None%2C%20default%3DNone">
             max_depth
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_depth;">
             max_depth: int or None, default=None<br><br>The maximum depth of each tree. The depth of a tree is the number of<br>edges to go from the root to the deepest leaf.<br>Depth isn&#x27;t constrained by default.</span>
         </a>
@@ -2627,11 +2592,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-min_samples_leaf;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=min_samples_leaf,-int%2C%20default%3D20">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=min_samples_leaf,-int%2C%20default%3D20">
             min_samples_leaf
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-min_samples_leaf;">
-            min_samples_leaf: int, default=20<br><br>The minimum number of samples per leaf. For small datasets with less<br>than a few hundred samples, it is recommended to lower this value<br>since only very shallow trees would be built.</span>
+            min_samples_leaf: int, default=20<br><br>The minimum number of samples per leaf. For small datasets with less<br>than a few hundred samples, it is recommended to lower this value<br>since only very shallow trees would be built.<br><br>This constraint is applied to the sample count (number of data rows),<br>not the sum of sample weights.</span>
         </a>
     </td>
             <td class="value">20</td>
@@ -2647,9 +2612,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-l2_regularization;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=l2_regularization,-float%2C%20default%3D0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=l2_regularization,-float%2C%20default%3D0">
             l2_regularization
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-l2_regularization;">
             l2_regularization: float, default=0<br><br>The L2 regularization parameter penalizing leaves with small hessians.<br>Use \`\`0\`\` for no regularization (default).</span>
         </a>
@@ -2667,9 +2632,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_features;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_features,-float%2C%20default%3D1.0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_features,-float%2C%20default%3D1.0">
             max_features
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_features;">
             max_features: float, default=1.0<br><br>Proportion of randomly chosen features in each and every node split.<br>This is a form of regularization, smaller values make the trees weaker<br>learners and might prevent overfitting.<br>If interaction constraints from \`interaction_cst\` are present, only allowed<br>features are taken into account for the subsampling.<br><br>.. versionadded:: 1.4</span>
         </a>
@@ -2687,9 +2652,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-max_bins;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_bins,-int%2C%20default%3D255">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=max_bins,-int%2C%20default%3D255">
             max_bins
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-max_bins;">
             max_bins: int, default=255<br><br>The maximum number of bins to use for non-missing values. Before<br>training, each feature of the input array \`X\` is binned into<br>integer-valued bins, which allows for a much faster training stage.<br>Features with a small number of unique values may use less than<br>\`\`max_bins\`\` bins. In addition to the \`\`max_bins\`\` bins, one more bin<br>is always reserved for missing values. Must be no larger than 255.</span>
         </a>
@@ -2707,11 +2672,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-categorical_features;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=categorical_features,-array-like%20of%20%7Bbool%2C%20int%2C%20str%7D%20of%20shape%20%28n_features%29%20%20%20%20%20%20%20%20%20%20%20%20%20or%20shape%20%28n_categorical_features%2C%29%2C%20default%3D%27from_dtype%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=categorical_features,-array-like%20of%20%7Bbool%2C%20int%2C%20str%7D%20of%20shape%20%28n_features%29%20%20%20%20%20%20%20%20%20%20%20%20%20or%20shape%20%28n_categorical_features%2C%29%2C%20default%3D%27from_dtype%27">
             categorical_features
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-categorical_features;">
-            categorical_features: array-like of {bool, int, str} of shape (n_features)             or shape (n_categorical_features,), default=&#x27;from_dtype&#x27;<br><br>Indicates the categorical features.<br><br>- None : no feature will be considered categorical.<br>- boolean array-like : boolean mask indicating categorical features.<br>- integer array-like : integer indices indicating categorical<br>  features.<br>- str array-like: names of categorical features (assuming the training<br>  data has feature names).<br>- \`&quot;from_dtype&quot;\`: dataframe columns with dtype &quot;Categorical&quot; and &quot;Enum&quot; are<br>  considered to be categorical features. The input must be a dataframe that<br>  is supported by narwhals (or supports it): :func:\`narwhals.from_native\` must<br>  work. This is the case, for instance, for pandas and polars DataFrames.<br><br>For each categorical feature, there must be at most \`max_bins\` unique<br>categories. Negative values for categorical features encoded as numeric<br>dtypes are treated as missing values. All categorical values are<br>converted to floating point numbers. This means that categorical values<br>of 1.0 and 1 are treated as the same category.<br><br>Read more in the :ref:\`User Guide &lt;categorical_support_gbdt&gt;\` and<br>:ref:\`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_categorical.py\`.<br><br>.. versionadded:: 0.24<br><br>.. versionchanged:: 1.2<br>   Added support for feature names.<br><br>.. versionchanged:: 1.4<br>   Added \`&quot;from_dtype&quot;\` option.<br><br>.. versionchanged:: 1.6<br>   The default value changed from \`None\` to \`&quot;from_dtype&quot;\`.</span>
+            categorical_features: array-like of {bool, int, str} of shape (n_features)             or shape (n_categorical_features,), default=&#x27;from_dtype&#x27;<br><br>Indicates the categorical features.<br><br>- None : no feature will be considered categorical.<br>- boolean array-like : boolean mask indicating categorical features.<br>- integer array-like : integer indices indicating categorical<br>  features.<br>- str array-like: names of categorical features (assuming the training<br>  data has feature names).<br>- \`&quot;from_dtype&quot;\`: dataframe columns with dtype &quot;Categorical&quot; and &quot;Enum&quot; are<br>  considered to be categorical features. The input must be a dataframe<br>  supported by narwhals, meaning :func:\`narwhals.from_native\` must work.<br>  This is the case, for instance, for pandas and polars DataFrames.<br><br>For each categorical feature, there must be at most \`max_bins\` unique<br>categories. Missing values for categorical features should be<br>represented by \`\`np.nan\`\`; unknown categories at prediction time are<br>also treated as missing values.<br><br>Read more in the :ref:\`User Guide &lt;categorical_support_gbdt&gt;\` and<br>:ref:\`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_categorical.py\`.<br><br>.. versionchanged:: 1.2<br>   Added support for feature names.<br><br>.. versionchanged:: 1.4<br>   Added \`&quot;from_dtype&quot;\` option.<br><br>.. versionchanged:: 1.6<br>   The default value changed from \`None\` to \`&quot;from_dtype&quot;\`.</span>
         </a>
     </td>
             <td class="value">&#x27;from_dtype&#x27;</td>
@@ -2727,11 +2692,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-monotonic_cst;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=monotonic_cst,-array-like%20of%20int%20of%20shape%20%28n_features%29%20or%20dict%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=monotonic_cst,-array-like%20of%20int%20of%20shape%20%28n_features%29%20or%20dict%2C%20default%3DNone">
             monotonic_cst
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-monotonic_cst;">
-            monotonic_cst: array-like of int of shape (n_features) or dict, default=None<br><br>Monotonic constraint to enforce on each feature are specified using the<br>following integer values:<br><br>- 1: monotonic increase<br>- 0: no constraint<br>- -1: monotonic decrease<br><br>If a dict with str keys, map feature to monotonic constraints by name.<br>If an array, the features are mapped to constraints by position. See<br>:ref:\`monotonic_cst_features_names\` for a usage example.<br><br>Read more in the :ref:\`User Guide &lt;monotonic_cst_gbdt&gt;\`.<br><br>.. versionadded:: 0.23<br><br>.. versionchanged:: 1.2<br>   Accept dict of constraints with feature names as keys.</span>
+            monotonic_cst: array-like of int of shape (n_features) or dict, default=None<br><br>Monotonic constraint to enforce on each feature are specified using the<br>following integer values:<br><br>- 1: monotonic increase<br>- 0: no constraint<br>- -1: monotonic decrease<br><br>If a dict with str keys, map feature to monotonic constraints by name.<br>If an array, the features are mapped to constraints by position. See<br>:ref:\`monotonic_cst_features_names\` for a usage example.<br><br>Read more in the :ref:\`User Guide &lt;monotonic_cst_gbdt&gt;\`.<br><br>.. versionchanged:: 1.2<br>   Accept dict of constraints with feature names as keys.</span>
         </a>
     </td>
             <td class="value">None</td>
@@ -2747,9 +2712,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-interaction_cst;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=interaction_cst,-%7B%22pairwise%22%2C%20%22no_interactions%22%7D%20or%20sequence%20of%20lists/tuples/sets%20%20%20%20%20%20%20%20%20%20%20%20%20of%20int%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=interaction_cst,-%7B%22pairwise%22%2C%20%22no_interactions%22%7D%20or%20sequence%20of%20lists/tuples/sets%20%20%20%20%20%20%20%20%20%20%20%20%20of%20int%2C%20default%3DNone">
             interaction_cst
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-interaction_cst;">
             interaction_cst: {&quot;pairwise&quot;, &quot;no_interactions&quot;} or sequence of lists/tuples/sets             of int, default=None<br><br>Specify interaction constraints, the sets of features which can<br>interact with each other in child node splits.<br><br>Each item specifies the set of feature indices that are allowed<br>to interact with each other. If there are more features than<br>specified in these constraints, they are treated as if they were<br>specified as an additional set.<br><br>The strings &quot;pairwise&quot; and &quot;no_interactions&quot; are shorthands for<br>allowing only pairwise or no interactions, respectively.<br><br>For instance, with 5 features in total, \`interaction_cst=[{0, 1}]\`<br>is equivalent to \`interaction_cst=[{0, 1}, {2, 3, 4}]\`,<br>and specifies that each branch of a tree will either only split<br>on features 0 and 1 or only split on features 2, 3 and 4.<br><br>See :ref:\`this example&lt;ice-vs-pdp&gt;\` on how to use \`interaction_cst\`.<br><br>.. versionadded:: 1.2</span>
         </a>
@@ -2767,9 +2732,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-warm_start;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=warm_start,-bool%2C%20default%3DFalse">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=warm_start,-bool%2C%20default%3DFalse">
             warm_start
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-warm_start;">
             warm_start: bool, default=False<br><br>When set to \`\`True\`\`, reuse the solution of the previous call to fit<br>and add more estimators to the ensemble. For results to be valid, the<br>estimator should be re-trained on the same data only.<br>See :term:\`the Glossary &lt;warm_start&gt;\`.</span>
         </a>
@@ -2787,11 +2752,11 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-early_stopping;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=early_stopping,-%27auto%27%20or%20bool%2C%20default%3D%27auto%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=early_stopping,-%27auto%27%20or%20bool%2C%20default%3D%27auto%27">
             early_stopping
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-early_stopping;">
-            early_stopping: &#x27;auto&#x27; or bool, default=&#x27;auto&#x27;<br><br>If &#x27;auto&#x27;, early stopping is enabled if the sample size is larger than<br>10000 or if \`X_val\` and \`y_val\` are passed to \`fit\`. If True, early stopping<br>is enabled, otherwise early stopping is disabled.<br><br>.. versionadded:: 0.23</span>
+            early_stopping: &#x27;auto&#x27; or bool, default=&#x27;auto&#x27;<br><br>If &#x27;auto&#x27;, early stopping is enabled if the sample size is larger than<br>10000 or if \`X_val\` and \`y_val\` are passed to \`fit\`. If True, early stopping<br>is enabled, otherwise early stopping is disabled.</span>
         </a>
     </td>
             <td class="value">&#x27;auto&#x27;</td>
@@ -2807,9 +2772,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-scoring;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=scoring,-str%20or%20callable%20or%20None%2C%20default%3D%27loss%27">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=scoring,-str%20or%20callable%20or%20None%2C%20default%3D%27loss%27">
             scoring
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-scoring;">
             scoring: str or callable or None, default=&#x27;loss&#x27;<br><br>Scoring method to use for early stopping. Only used if \`early_stopping\`<br>is enabled. Options:<br><br>- str: see :ref:\`scoring_string_names\` for options.<br>- callable: a scorer callable object (e.g., function) with signature<br>  \`\`scorer(estimator, X, y)\`\`. See :ref:\`scoring_callable\` for details.<br>- \`None\`: the :ref:\`coefficient of determination &lt;r2_score&gt;\`<br>  (:math:\`R^2\`) is used.<br>- &#x27;loss&#x27;: early stopping is checked w.r.t the loss value.</span>
         </a>
@@ -2827,9 +2792,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-validation_fraction;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=validation_fraction,-int%20or%20float%20or%20None%2C%20default%3D0.1">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=validation_fraction,-int%20or%20float%20or%20None%2C%20default%3D0.1">
             validation_fraction
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-validation_fraction;">
             validation_fraction: int or float or None, default=0.1<br><br>Proportion (or absolute size) of training data to set aside as<br>validation data for early stopping. If None, early stopping is done on<br>the training data.<br>The value is ignored if either early stopping is not performed, e.g.<br>\`early_stopping=False\`, or if \`X_val\` and \`y_val\` are passed to fit.</span>
         </a>
@@ -2847,9 +2812,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-n_iter_no_change;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=n_iter_no_change,-int%2C%20default%3D10">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=n_iter_no_change,-int%2C%20default%3D10">
             n_iter_no_change
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-n_iter_no_change;">
             n_iter_no_change: int, default=10<br><br>Used to determine when to &quot;early stop&quot;. The fitting process is<br>stopped when none of the last \`\`n_iter_no_change\`\` scores are better<br>than the \`\`n_iter_no_change - 1\`\` -th-to-last one, up to some<br>tolerance. Only used if early stopping is performed.</span>
         </a>
@@ -2867,9 +2832,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-tol;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=tol,-float%2C%20default%3D1e-7">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=tol,-float%2C%20default%3D1e-7">
             tol
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-tol;">
             tol: float, default=1e-7<br><br>The absolute tolerance to use when comparing scores during early<br>stopping. The higher the tolerance, the more likely we are to early<br>stop: higher tolerance means that it will be harder for subsequent<br>iterations to be considered an improvement upon the reference score.</span>
         </a>
@@ -2887,9 +2852,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-verbose;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=verbose,-int%2C%20default%3D0">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=verbose,-int%2C%20default%3D0">
             verbose
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-verbose;">
             verbose: int, default=0<br><br>The verbosity level. If not zero, print some information about the<br>fitting process. \`\`1\`\` prints only summary info, \`\`2\`\` prints info per<br>iteration.</span>
         </a>
@@ -2907,9 +2872,9 @@ a.param-doc-link::before {
             <td class="param">
         <a class="param-doc-link"
             style="anchor-name: --doc-link-random_state;"
-            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
+            rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.10/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
             random_state
-            <span class="param-doc-description"
+            <span class="param-doc-description" tabindex="-1"
             style="position-anchor: --doc-link-random_state;">
             random_state: int, RandomState instance or None, default=None<br><br>Pseudo-random number generator to control the subsampling in the<br>binning process, and the train/validation data split if early stopping<br>is enabled.<br>Pass an int for reproducible output across multiple function calls.<br>See :term:\`Glossary &lt;random_state&gt;\`.</span>
         </a>
@@ -2921,7 +2886,7 @@ a.param-doc-link::before {
                 </table>
             </details>
         </div>
-    </div></div></div></div></div></div></div><script>/\*  Authors: The scikit-learn developers
+    </div></details></div></div></div></div></div></div><script>/\*  Authors: The scikit-learn developers
  SPDX-License-Identifier: BSD-3-Clause
 \*/
 
@@ -3001,12 +2966,15 @@ function copyFeatureNamesToClipboard(element) {
 
     navigator.clipboard.writeText(formattedText)
         .then(() => {
-            element.style.display = 'none';
-            element.parentElement.appendChild(copyMark);
+            /\* Hide only the icon image: display none would remove the
+             \* focused button and drop keyboard focus to the page body. \*/
+            element.style.backgroundImage = 'none';
+            element.appendChild(copyMark);
 
             setTimeout(() => {
                 copyMark.remove();
                 element.innerHTML = originalHTML;
+                element.style.backgroundImage = '';
                 element.style = originalStyle;
             }, 1000);
         })
@@ -3021,6 +2989,39 @@ function copyFeatureNamesToClipboard(element) {
         });
     return false;
 }
+
+/\* Prevent keys pressed inside a diagram from triggering notebook actions
+ \* (entering edit mode, moving the cell selection, scrolling the notebook).
+ \* The listener is on \`window\` in the capture phase because the notebook
+ \* processes its shortcuts on the document during capture, before any
+ \* listener attached inside the page body would run.
+ \*/
+if (!window.skEstimatorKeydownGuard) {
+    window.skEstimatorKeydownGuard = true;
+    window.addEventListener('keydown', function(event) {
+        const container = event.target instanceof Element
+            ? event.target.closest('.sk-top-container') : null;
+        if (container === null) {
+            return;
+        }
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.stopPropagation();
+            /\* Space only has a native action on summaries and buttons.
+             \* Anywhere else its default is to scroll the notebook, which
+             \* moves the focused element out of view. \*/
+            if (event.key === ' ' && !event.target.matches('summary, button')) {
+                event.preventDefault();
+            }
+        } else if (event.key === 'Escape') {
+            /\* Step back out to the diagram itself, so the keyboard position
+             \* stays inside it instead of dropping to the page body. \*/
+            event.target.blur();
+            container.focus();
+            event.stopPropagation();
+        }
+    }, true);
+}
+
 /\*\*
  \* Adapted from Skrub
  \* https://github.com/skrub-data/skrub/blob/403466d1d5d4dc76a7ef569b3f8228db59a31dc3/skrub/_reporting/_data/templates/report.js#L789
@@ -3080,7 +3081,6 @@ function detectTheme(element) {
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
 
-
 function forceTheme(elementId) {
     const estimatorElement = document.querySelector(\`#${elementId}\`);
     if (estimatorElement === null) {
@@ -3103,7 +3103,7 @@ cross_validate(
 ```
 
 ```none
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3113,7 +3113,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3123,7 +3123,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3133,7 +3133,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3143,7 +3143,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3154,7 +3154,7 @@ In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
 
-{'fit_time': array([1.4601512 , 1.45752907, 1.35250044, 1.4810226 , 1.37597418]), 'score_time': array([0.24492097, 0.22356796, 0.24468136, 0.25255442, 0.2258873 ]), 'test_score': array([-0.07534159, -0.07190631, -0.0721591 , -0.07772774, -0.07123368])}
+{'fit_time': array([1.32359791, 1.2724092 , 1.27412653, 1.26384163, 1.26965022]), 'score_time': array([0.2155776 , 0.21534967, 0.21330595, 0.21383166, 0.21474457]), 'test_score': array([-0.07219563, -0.06826327, -0.07271599, -0.07562513, -0.07600401])}
 ```
 
 <!-- GENERATED FROM PYTHON SOURCE LINES 85-92 -->
@@ -3184,7 +3184,7 @@ pd.DataFrame(grid_search.cv_results_)[
 ```
 
 ```none
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3194,7 +3194,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3204,7 +3204,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3214,7 +3214,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3224,7 +3224,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3234,7 +3234,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3244,7 +3244,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3254,7 +3254,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3264,7 +3264,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3274,7 +3274,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3284,7 +3284,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3294,7 +3294,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3304,7 +3304,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3314,7 +3314,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3324,7 +3324,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3334,7 +3334,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3344,7 +3344,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3354,7 +3354,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3364,7 +3364,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3374,7 +3374,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3384,7 +3384,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3394,7 +3394,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3404,7 +3404,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3414,7 +3414,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3424,7 +3424,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3434,7 +3434,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3444,7 +3444,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3454,7 +3454,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3464,7 +3464,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3474,7 +3474,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3484,7 +3484,7 @@ list(data_op.skb.get_vars(all_named_ops=True) | data_op.skb.get_choices(named_on
 In a future version of skrub this warning may become an exception.
 
   res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
-/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1566: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
+/home/circleci/project/.pixi/envs/doc/lib/python3.13/site-packages/sklearn/pipeline.py:1677: UserWarning: The following keys were passed in the environment but have no corresponding variable (or choice) in the DataOp:
 ['y'].
 This usually indicates a mis-typed variable name.
 To avoid this warning, remove the extra keys from the environment
@@ -3498,8 +3498,8 @@ In a future version of skrub this warning may become an exception.
 
 <div class="output_subarea output_html rendered_html output_result">
 
-<div id="report_c8667219-wrapper" hidden>
-    <template id="report_c8667219-template">
+<div id="report_9951d649-wrapper" hidden>
+    <template id="report_9951d649-template">
         <style>
          /\*!
 Pure v3.0.0
@@ -4926,7 +4926,7 @@ button.tab[data-has-warning]:not(:hover):not([data-is-selected]) {
 
 
                 <th
-                id="57c90567"
+                id="baff87d0"
                 class="table-cell elided-short "
 
                 data-role="padding"
@@ -4956,7 +4956,7 @@ data-spans_\_-1_\_-1
 
 
                 <th
-                id="94434ac2"
+                id="a50cea12"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -4990,7 +4990,7 @@ data-spans_\_-1_\_0
 
 
                 <th
-                id="3296c684"
+                id="ff7a02b4"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5024,7 +5024,7 @@ data-spans_\_-1_\_1
 
 
                 <th
-                id="540d4bc0"
+                id="ad0955d8"
                 class="table-cell elided-short clickable"
 
                 data-role="columns-level-value"
@@ -5072,7 +5072,7 @@ data-spans_\_-1_\_2
 
 
                 <th
-                id="977dcb90"
+                id="3807d14f"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -5100,7 +5100,7 @@ data-spans_\_0_\_-1
 
 
                 <td
-                id="a7135e55"
+                id="faecf2b0"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5130,7 +5130,7 @@ data-spans_\_0_\_0
 
 
                 <td
-                id="7e876646"
+                id="eb324322"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5160,7 +5160,7 @@ data-spans_\_0_\_1
 
 
                 <td
-                id="a8a72fc3"
+                id="3b0600ad"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5181,12 +5181,12 @@ data-spans_\_0_\_2
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.8964100577776668"
-                data-value-str="0.8964100577776668"
+                data-value-repr="0.8949037368987891"
+                data-value-str="0.8949037368987891"
 
                 data-column-idx="2"
 
-                >0.896</td>
+                >0.895</td>
 
             </tr>
 
@@ -5194,7 +5194,7 @@ data-spans_\_0_\_2
 
 
                 <th
-                id="2b8434b4"
+                id="c36422ff"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -5222,7 +5222,7 @@ data-spans_\_1_\_-1
 
 
                 <td
-                id="bd63a31e"
+                id="18c80818"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5252,7 +5252,7 @@ data-spans_\_1_\_0
 
 
                 <td
-                id="27f91e8b"
+                id="0a237eee"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5282,7 +5282,7 @@ data-spans_\_1_\_1
 
 
                 <td
-                id="bd90c459"
+                id="59433756"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5303,12 +5303,12 @@ data-spans_\_1_\_2
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.8942754106219999"
-                data-value-str="0.8942754106219999"
+                data-value-repr="0.8905783480582194"
+                data-value-str="0.8905783480582194"
 
                 data-column-idx="2"
 
-                >0.894</td>
+                >0.891</td>
 
             </tr>
 
@@ -5316,7 +5316,7 @@ data-spans_\_1_\_2
 
 
                 <th
-                id="f79fadb7"
+                id="2dabe0d6"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -5344,7 +5344,7 @@ data-spans_\_2_\_-1
 
 
                 <td
-                id="4d471117"
+                id="b47287aa"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5374,7 +5374,7 @@ data-spans_\_2_\_0
 
 
                 <td
-                id="5c8c5eb2"
+                id="862de839"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5404,7 +5404,7 @@ data-spans_\_2_\_1
 
 
                 <td
-                id="23ef015c"
+                id="2a671b36"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5425,12 +5425,12 @@ data-spans_\_2_\_2
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.8908937552969078"
-                data-value-str="0.8908937552969078"
+                data-value-repr="0.8848069234116996"
+                data-value-str="0.8848069234116996"
 
                 data-column-idx="2"
 
-                >0.891</td>
+                >0.885</td>
 
             </tr>
 
@@ -5438,7 +5438,7 @@ data-spans_\_2_\_2
 
 
                 <th
-                id="d1e01672"
+                id="d8ec665d"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -5459,14 +5459,14 @@ data-spans_\_3_\_-1
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="5"
-                data-value-str="5"
+                data-value-repr="3"
+                data-value-str="3"
 
-                >5</th>
+                >3</th>
 
 
                 <td
-                id="b5207157"
+                id="a67f70c9"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5496,7 +5496,7 @@ data-spans_\_3_\_0
 
 
                 <td
-                id="f8c6c356"
+                id="ef843c61"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5517,16 +5517,16 @@ data-spans_\_3_\_1
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="20"
-                data-value-str="20"
+                data-value-repr="10"
+                data-value-str="10"
 
                 data-column-idx="1"
 
-                >20</td>
+                >10</td>
 
 
                 <td
-                id="30c91858"
+                id="324e2c09"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5547,12 +5547,12 @@ data-spans_\_3_\_2
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.8754291017839216"
-                data-value-str="0.8754291017839216"
+                data-value-repr="0.8693229433555786"
+                data-value-str="0.8693229433555786"
 
                 data-column-idx="2"
 
-                >0.875</td>
+                >0.869</td>
 
             </tr>
 
@@ -5560,7 +5560,7 @@ data-spans_\_3_\_2
 
 
                 <th
-                id="fb00b3ea"
+                id="feba6d75"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -5588,7 +5588,7 @@ data-spans_\_4_\_-1
 
 
                 <td
-                id="e9e96559"
+                id="1a86fa3d"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5618,7 +5618,7 @@ data-spans_\_4_\_0
 
 
                 <td
-                id="633a1e69"
+                id="cf22a132"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5648,7 +5648,7 @@ data-spans_\_4_\_1
 
 
                 <td
-                id="77132b52"
+                id="4425dac2"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5669,8 +5669,8 @@ data-spans_\_4_\_2
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.8670020018740944"
-                data-value-str="0.8670020018740944"
+                data-value-repr="0.8668626417474494"
+                data-value-str="0.8668626417474494"
 
                 data-column-idx="2"
 
@@ -5682,7 +5682,7 @@ data-spans_\_4_\_2
 
 
                 <th
-                id="708a4a07"
+                id="2341a477"
                 class="table-cell elided-short clickable"
 
                 data-role="index-level-value"
@@ -5703,14 +5703,14 @@ data-spans_\_5_\_-1
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="3"
-                data-value-str="3"
+                data-value-repr="5"
+                data-value-str="5"
 
-                >3</th>
+                >5</th>
 
 
                 <td
-                id="720241ae"
+                id="dad3a4c4"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5740,7 +5740,7 @@ data-spans_\_5_\_0
 
 
                 <td
-                id="39fd4dd0"
+                id="3bc7eebe"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5761,16 +5761,16 @@ data-spans_\_5_\_1
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="10"
-                data-value-str="10"
+                data-value-repr="20"
+                data-value-str="20"
 
                 data-column-idx="1"
 
-                >10</td>
+                >20</td>
 
 
                 <td
-                id="6db5d2bb"
+                id="d28d9a36"
                 class="table-cell elided-short clickable"
 
                 data-role="dataframe-data"
@@ -5791,8 +5791,8 @@ data-spans_\_5_\_2
 
                 rowspan="1"
                 colspan="1"
-                data-value-repr="0.8632804178996883"
-                data-value-str="0.8632804178996883"
+                data-value-repr="0.8626584191600672"
+                data-value-str="0.8626584191600672"
 
                 data-column-idx="2"
 
@@ -6044,22 +6044,22 @@ data-spans_\_5_\_2
 
 
                 <dt>Mean ± Std</dt>
-                <dd>0.881 ±
-                    0.0145
+                <dd>0.878 ±
+                    0.0136
 
                 </dd>
 
 
                 <dt>Median ± IQR</dt>
-                <dd>0.875 ±
-                    0.0273
+                <dd>0.869 ±
+                    0.0237
 
                 </dd>
 
                 <dt>Min | Max</dt>
                 <dd>
                     <span class="min-value">0.863</span> |
-                    <span class="max-value">0.896</span>
+                    <span class="max-value">0.895</span>
 
                 </dd>
 
@@ -6519,19 +6519,19 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 
 
 
-                    <td data-value="0.8812151242090466" data-numeric>
-                        0.881</td>
-                    <td data-value="0.014507085024176075" data-numeric>
-                        0.0145</td>
+                    <td data-value="0.8781888354386339" data-numeric>
+                        0.878</td>
+                    <td data-value="0.01359976160038832" data-numeric>
+                        0.0136</td>
 
 
 
-                    <td data-value="0.8632804178996883" data-numeric>
+                    <td data-value="0.8626584191600672" data-numeric>
                         0.863</td>
-                    <td data-value="0.8754291017839216" data-numeric>
-                        0.875</td>
-                    <td data-value="0.8964100577776668" data-numeric>
-                        0.896</td>
+                    <td data-value="0.8693229433555786" data-numeric>
+                        0.869</td>
+                    <td data-value="0.8949037368987891" data-numeric>
+                        0.895</td>
 
 
                 </tr>
@@ -6564,7 +6564,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
         </div>
     </template>
 
-    <skrub-table-report class="report" id="report_c8667219">
+    <skrub-table-report class="report" id="report_9951d649">
     </skrub-table-report>
 
     <script type="module">
@@ -7668,7 +7668,7 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
     </script>
 </div>
 
-<div id="report_c8667219-wrapper-fallback">
+<div id="report_9951d649-wrapper-fallback">
     <h2>Please enable javascript</h2>
     <p>
         The skrub table reports need javascript to display correctly. If you are
@@ -7679,8 +7679,8 @@ No columns match the selected filter: <strong data-manager="ColumnFilterName"></
 </div>
 
 <script>
- document.getElementById("report_c8667219-wrapper").removeAttribute("hidden");
- document.getElementById("report_c8667219-wrapper-fallback").setAttribute("hidden", "");
+ document.getElementById("report_9951d649-wrapper").removeAttribute("hidden");
+ document.getElementById("report_9951d649-wrapper-fallback").setAttribute("hidden", "");
 </script>
 </div>
 <br />
@@ -7777,7 +7777,7 @@ pred
 <br />
 <br />
 
-**Total running time of the script:** (1 minutes 6.610 seconds)
+**Total running time of the script:** (1 minutes 1.938 seconds)
 
 **Estimated memory usage:**  532 MB
 
