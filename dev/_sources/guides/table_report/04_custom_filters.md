@@ -1,3 +1,5 @@
+<a id="user-guide-table-report-filters"></a>
+
 # How to define custom filters for the TableReport
 
 It is possible to define custom filters for the [`TableReport`](../../reference/generated/skrub.TableReport.md#skrub.TableReport) using either column

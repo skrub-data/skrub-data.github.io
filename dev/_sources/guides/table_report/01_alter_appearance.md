@@ -15,6 +15,6 @@ It is also possible to specify the floating point precision by setting the appro
 
 The column threshold that is used by the [`TableReport`](../../reference/generated/skrub.TableReport.md#skrub.TableReport) can be modified in a given
 script by using [`set_config()`](../../reference/generated/skrub.set_config.md#skrub.set_config) and changing the values of
-`table_report_plot_threshold` and `table_report_associations_threshold` to
+`table_report_plots_threshold` and `table_report_associations_threshold` to
 the desired threshold. Environment variables are also provided to set the threshold
 permanently. Refer to [How to configure and customize the default behavior of skrub](../utilities/customizing_configuration.md#user-guide-configuration-parameters) for more detail.

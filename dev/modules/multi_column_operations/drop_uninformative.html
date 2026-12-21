@@ -729,9 +729,6 @@ accept the same parameters for dropping columns.</p>
 <span class="go">2  2  6</span>
 </pre></div>
 </div>
-<div class="line-block">
-<div class="line"><br /></div>
-</div>
 </section>
 <section id="dropping-columns-with-many-missing-values">
 <h1>Dropping columns with many missing values<a class="headerlink" href="#dropping-columns-with-many-missing-values" title="Link to this heading">#</a></h1>
@@ -750,6 +747,20 @@ columns when the proportion of missing values exceeds a specified threshold.</p>
 <span class="gp">... </span>    <span class="s1">'diagnosis'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'flu'</span><span class="p">,</span> <span class="s1">'cold'</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">],</span>
 <span class="gp">... </span>    <span class="s1">'treatment'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'med_A'</span><span class="p">,</span> <span class="s1">'med_B'</span><span class="p">,</span> <span class="s1">'med_C'</span><span class="p">,</span> <span class="s1">'med_D'</span><span class="p">,</span> <span class="s1">'med_E'</span><span class="p">,</span> <span class="s1">'med_F'</span><span class="p">,</span> <span class="s1">'med_G'</span><span class="p">,</span> <span class="s1">'med_H'</span><span class="p">]</span>
 <span class="gp">... </span><span class="p">})</span>
+</pre></div>
+</div>
+<p>Here <code class="docutils literal notranslate"><span class="pre">blood_pressure</span></code> is missing in 62.5% of the rows and <code class="docutils literal notranslate"><span class="pre">diagnosis</span></code> in 75%.
+Setting <code class="docutils literal notranslate"><span class="pre">drop_null_fraction=0.5</span></code> in the <a class="reference internal" href="../../reference/generated/skrub.Cleaner.html#skrub.Cleaner" title="skrub.Cleaner"><code class="xref py py-class docutils literal notranslate"><span class="pre">Cleaner</span></code></a> drops both of them:</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Cleaner</span><span class="p">(</span><span class="n">drop_null_fraction</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span><span class="o">.</span><span class="n">fit_transform</span><span class="p">(</span><span class="n">df</span><span class="p">)</span>
+<span class="go">   patient_id   age treatment</span>
+<span class="go">0           1  25.0     med_A</span>
+<span class="go">1           2  30.0     med_B</span>
+<span class="go">2           3   NaN     med_C</span>
+<span class="go">3           4  45.0     med_D</span>
+<span class="go">4           5  50.0     med_E</span>
+<span class="go">5           6   NaN     med_F</span>
+<span class="go">6           7  60.0     med_G</span>
+<span class="go">7           8  65.0     med_H</span>
 </pre></div>
 </div>
 </section>
@@ -773,8 +784,9 @@ more than 50% missing values, but only if they have <code class="docutils litera
 <span class="go">7           8  65.0           150.0     med_H</span>
 </pre></div>
 </div>
-<p>You can apply the <a class="reference internal" href="../../reference/generated/skrub.DropUninformative.html#skrub.DropUninformative" title="skrub.DropUninformative"><code class="xref py py-class docutils literal notranslate"><span class="pre">DropUninformative</span></code></a> transformer to specific columns using
-For more advanced filtering operations, refer to the User Guide on
+<p>Only <code class="docutils literal notranslate"><span class="pre">diagnosis</span></code> is dropped: it is the only string column with more than 50%
+missing values, while <code class="docutils literal notranslate"><span class="pre">blood_pressure</span></code> is numeric and is left untouched.</p>
+<p>For more advanced filtering operations, refer to the User Guide on
 <a class="reference internal" href="selectors.html#user-guide-selectors"><span class="std std-ref">Skrub Selectors, for selecting columns in a dataframe</span></a> and the <a class="reference internal" href="../../reference/generated/skrub.ApplyToCols.html#skrub.ApplyToCols" title="skrub.ApplyToCols"><code class="xref py py-class docutils literal notranslate"><span class="pre">ApplyToCols</span></code></a> documentation for details
 on applying transformers to specific columns.</p>
 </section>

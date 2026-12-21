@@ -21,8 +21,9 @@ Some datasets include multiple tables: in this case, `path` isn’t available an
 instead each table should be loaded with its own path:
 
 ```python
+import pandas as pd
 from skrub.datasets import fetch_credit_fraud
-data = fetch_employee_salaries()
+data = fetch_credit_fraud()
 baskets = pd.read_csv(data.baskets_path)
 products = pd.read_csv(data.products_path)
 ```

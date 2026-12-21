@@ -774,9 +774,10 @@ specific columns and avoid others, like ID columns:</p>
 <p><a class="reference internal" href="../../reference/generated/skrub.ApplyToCols.html#skrub.ApplyToCols" title="skrub.ApplyToCols"><code class="xref py py-class docutils literal notranslate"><span class="pre">ApplyToCols</span></code></a> can allow the underlying encoder to decide which columns it can be applied to.
 For example, if we do not know in advance which columns can be transformed to datetime,
 we can use <a class="reference internal" href="../../reference/generated/skrub.ApplyToCols.html#skrub.ApplyToCols" title="skrub.ApplyToCols"><code class="xref py py-class docutils literal notranslate"><span class="pre">ApplyToCols</span></code></a> to map <a class="reference internal" href="../../reference/generated/skrub.ToDatetime.html#skrub.ToDatetime" title="skrub.ToDatetime"><code class="xref py py-class docutils literal notranslate"><span class="pre">ToDatetime</span></code></a> to all columns in a dataframe and pass
-<code class="docutils literal notranslate"><span class="pre">allow_reject=True</span></code>. In that case, non-datetime columns.  By default, all columns in
-<code class="docutils literal notranslate"><span class="pre">cols</span></code> must be transformed, and if one of them cannot be transformed an exception
-will be raised and the transformation will fail.</p>
+<code class="docutils literal notranslate"><span class="pre">allow_reject=True</span></code>. In that case, columns that are not datetimes are passed
+through unchanged. By default, all columns in <code class="docutils literal notranslate"><span class="pre">cols</span></code> must be transformed, and
+if one of them cannot be transformed an exception will be raised and the
+transformation will fail.</p>
 <p>It is possible to change how rejected columns are handled through the <code class="docutils literal notranslate"><span class="pre">allow_reject</span></code>
 parameter.
 By default, no special handling is performed and rejections are considered

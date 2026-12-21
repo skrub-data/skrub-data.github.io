@@ -96,13 +96,19 @@ on the date, time and weather conditions.
 
 
 
+.. rst-class:: sphx-glr-script-out
+
+ .. code-block:: none
+
+    Downloading 'bike_sharing' from https://github.com/skrub-data/skrub-data-files/raw/refs/heads/main/bike_sharing.zip (attempt 1/3)
+
 
 .. raw:: html
 
     <div class="output_subarea output_html rendered_html output_result">
 
-    <div id="report_c4552d80-wrapper" hidden>
-        <template id="report_c4552d80-template">
+    <div id="report_b49565ef-wrapper" hidden>
+        <template id="report_b49565ef-template">
             <style>
              /*!
     Pure v3.0.0
@@ -1529,7 +1535,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="70dae933"
+                    id="280b1166"
                     class="table-cell elided-short "
                 
                     data-role="padding"
@@ -1559,7 +1565,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="27fd5585"
+                    id="32c70c76"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1593,7 +1599,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="b76ba0d0"
+                    id="6951e786"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1627,7 +1633,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="d6ab7a4e"
+                    id="8ce039ba"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1661,7 +1667,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="aaec9c1c"
+                    id="75866e1f"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1695,7 +1701,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="fd4aa973"
+                    id="d36d1363"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1729,7 +1735,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="56ca53d3"
+                    id="f177eb70"
                     class="table-cell elided-short clickable"
                 
                     data-role="columns-level-value"
@@ -1777,7 +1783,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="541eebda"
+                    id="c145ac78"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -1805,7 +1811,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="ad1a2a93"
+                    id="df3c9dae"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1835,7 +1841,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="0e069047"
+                    id="f87851d1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1865,7 +1871,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="c60e380a"
+                    id="010ba2a6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1895,7 +1901,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="19396c8a"
+                    id="7de7dd2d"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1925,7 +1931,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="020f96d0"
+                    id="3ffdb086"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1955,7 +1961,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="b51380cc"
+                    id="b283f7a3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -1989,7 +1995,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="55cee108"
+                    id="79112ef4"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2017,7 +2023,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="d2f46ab2"
+                    id="58b35169"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2047,7 +2053,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="43d74456"
+                    id="d49a3e19"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2077,7 +2083,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="9854db8d"
+                    id="0f14571c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2107,7 +2113,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="21ae2aea"
+                    id="3f232669"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2137,7 +2143,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="f5332ce8"
+                    id="42e0678b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2167,7 +2173,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="2bc18151"
+                    id="6b4554e8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2201,7 +2207,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="986c09aa"
+                    id="ef1a38d5"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2229,7 +2235,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="b9071799"
+                    id="439f37e2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2259,7 +2265,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="6e665e2f"
+                    id="aa329cbb"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2289,7 +2295,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="506cf4cc"
+                    id="fc489e26"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2319,7 +2325,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="97c4f768"
+                    id="cfcdabc4"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2349,7 +2355,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="8e27ed3a"
+                    id="a9415cb9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2379,7 +2385,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="a18dabf1"
+                    id="8224094b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2413,7 +2419,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="e32136c1"
+                    id="471f69b2"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2441,7 +2447,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="da29a27d"
+                    id="d9d70282"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2471,7 +2477,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="cbe1c182"
+                    id="b67bee98"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2501,7 +2507,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="de0eee1e"
+                    id="23847ef6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2531,7 +2537,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="9bb02452"
+                    id="f437eeb0"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2561,7 +2567,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="c268af81"
+                    id="8c7df980"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2591,7 +2597,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="e1f8e5ca"
+                    id="5d942289"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2625,7 +2631,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="9c7cecfc"
+                    id="d4c3ca08"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2653,7 +2659,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="7b4adcb2"
+                    id="2d56b861"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2683,7 +2689,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="06213c91"
+                    id="2b001153"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2713,7 +2719,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="6d0d22e6"
+                    id="3995448e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2743,7 +2749,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="d96e7b6d"
+                    id="09799cc7"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2773,7 +2779,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="4130b482"
+                    id="8476e39c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2803,7 +2809,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="0c52ba9d"
+                    id="0f0b1205"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2917,7 +2923,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="ff02a19b"
+                    id="805ee5f1"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -2945,7 +2951,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="04a384c2"
+                    id="59e7f61a"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -2975,7 +2981,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="d4618eca"
+                    id="2aea18ee"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3005,7 +3011,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="63fa5985"
+                    id="a525f5c3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3035,7 +3041,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="0cfa7e5d"
+                    id="2ec77a8c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3065,7 +3071,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="6ed07938"
+                    id="5cb7c3f2"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3095,7 +3101,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="f223cacd"
+                    id="8370c639"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3129,7 +3135,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="18c88679"
+                    id="e855c7de"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -3157,7 +3163,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="80ffc99f"
+                    id="d138fd6b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3187,7 +3193,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="7b5d40cc"
+                    id="38d077fd"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3217,7 +3223,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="625ab8f7"
+                    id="6bbdaa60"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3247,7 +3253,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="6d7f8e54"
+                    id="e7ccefa9"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3277,7 +3283,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="43584943"
+                    id="6db91a81"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3307,7 +3313,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="b9764b3c"
+                    id="825e65dc"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3341,7 +3347,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="72692fc7"
+                    id="0aff68f7"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -3369,7 +3375,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="d7e8dc19"
+                    id="e0f184b8"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3399,7 +3405,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="83d972c8"
+                    id="339c21de"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3429,7 +3435,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="edc58775"
+                    id="6ce2691c"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3459,7 +3465,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="549cfcc9"
+                    id="c5c94fb0"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3489,7 +3495,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="fa152831"
+                    id="e27dace3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3519,7 +3525,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="75a55bc1"
+                    id="e8d50ccc"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3553,7 +3559,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="4acb40ac"
+                    id="6093fdf2"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -3581,7 +3587,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="772339c6"
+                    id="471efa40"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3611,7 +3617,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="a4f45b5e"
+                    id="25f0846e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3641,7 +3647,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="f9e38779"
+                    id="f827316e"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3671,7 +3677,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="df9c5437"
+                    id="077be7bd"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3701,7 +3707,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="3e463ab8"
+                    id="3782a1cc"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3731,7 +3737,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="ac09ca6a"
+                    id="a85b3894"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3765,7 +3771,7 @@ on the date, time and weather conditions.
                 
                 
                     <th
-                    id="5c66b5cb"
+                    id="b0d97663"
                     class="table-cell elided-short clickable"
                 
                     data-role="index-level-value"
@@ -3793,7 +3799,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="984bef50"
+                    id="1cf686f6"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3823,7 +3829,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="628aeb96"
+                    id="9519bf9b"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3853,7 +3859,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="a4a78cb7"
+                    id="2fe54d35"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3883,7 +3889,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="6ee4f0c3"
+                    id="43510a4f"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3913,7 +3919,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="c985886f"
+                    id="c1fcf4d3"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -3943,7 +3949,7 @@ on the date, time and weather conditions.
                 
                 
                     <td
-                    id="042a7674"
+                    id="786f4bc1"
                     class="table-cell elided-short clickable"
                 
                     data-role="dataframe-data"
@@ -5076,7 +5082,7 @@ on the date, time and weather conditions.
             </div>
         </template>
 
-        <skrub-table-report class="report" id="report_c4552d80">
+        <skrub-table-report class="report" id="report_b49565ef">
         </skrub-table-report>
 
         <script type="module">
@@ -6180,7 +6186,7 @@ on the date, time and weather conditions.
         </script>
     </div>
 
-    <div id="report_c4552d80-wrapper-fallback">
+    <div id="report_b49565ef-wrapper-fallback">
         <h2>Please enable javascript</h2>
         <p>
             The skrub table reports need javascript to display correctly. If you are
@@ -6191,8 +6197,8 @@ on the date, time and weather conditions.
     </div>
 
     <script>
-     document.getElementById("report_c4552d80-wrapper").removeAttribute("hidden");
-     document.getElementById("report_c4552d80-wrapper-fallback").setAttribute("hidden", "");
+     document.getElementById("report_b49565ef-wrapper").removeAttribute("hidden");
+     document.getElementById("report_b49565ef-wrapper-fallback").setAttribute("hidden", "");
     </script>
     </div>
     <br />
@@ -6397,9 +6403,9 @@ Here, for example, we want it to extract the day of the week:
 
 .. GENERATED FROM PYTHON SOURCE LINES 131-137
 
-.. note:
+.. note::
     For more information on how to customize the |TableVectorizer|, see
-    :ref:`sphx_glr_auto_examples_0010_dirty_categories.py`.
+    :ref:`user_guide_table_vectorizer`.
 
 Inspecting the |TableVectorizer| further, we can check that the
 |DatetimeEncoder| is used on the correct column(s).
@@ -6730,9 +6736,9 @@ and transforms datetime columns by default.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 12.779 seconds)
+   **Total running time of the script:** (0 minutes 12.625 seconds)
 
-**Estimated memory usage:**  533 MB
+**Estimated memory usage:**  555 MB
 
 
 .. _sphx_glr_download_auto_examples_01_encoding_0030_datetime_encoder.py:

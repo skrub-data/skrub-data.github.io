@@ -7,6 +7,9 @@ datetime and categorical data. The encoders covered in this section convert the
 raw features found in an input dataframe into numeric features that can be used
 directly by machine learning models.
 
+To write your own column-wise transformer, see
+[How to define your own column-wise transformer](guides/column_operations/advanced_columnwise_operations.md#user-guide-single-column-transformer).
+
 <!-- File to ..include in a document with a big table of content, to give
 it 'style' --> <script>
  window.addEventListener('DOMContentLoaded', function() {

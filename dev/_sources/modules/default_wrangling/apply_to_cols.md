@@ -108,9 +108,10 @@ Note that the column “id” was not encoded and was instead left as-is.
 [`ApplyToCols`](../../reference/generated/skrub.ApplyToCols.md#skrub.ApplyToCols) can allow the underlying encoder to decide which columns it can be applied to.
 For example, if we do not know in advance which columns can be transformed to datetime,
 we can use [`ApplyToCols`](../../reference/generated/skrub.ApplyToCols.md#skrub.ApplyToCols) to map [`ToDatetime`](../../reference/generated/skrub.ToDatetime.md#skrub.ToDatetime) to all columns in a dataframe and pass
-`allow_reject=True`. In that case, non-datetime columns.  By default, all columns in
-`cols` must be transformed, and if one of them cannot be transformed an exception
-will be raised and the transformation will fail.
+`allow_reject=True`. In that case, columns that are not datetimes are passed
+through unchanged. By default, all columns in `cols` must be transformed, and
+if one of them cannot be transformed an exception will be raised and the
+transformation will fail.
 
 It is possible to change how rejected columns are handled through the `allow_reject`
 parameter.

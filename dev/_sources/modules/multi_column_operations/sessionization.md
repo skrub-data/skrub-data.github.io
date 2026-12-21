@@ -54,6 +54,7 @@ With the session ID, it becomes possible to compute aggregations on
 each session, for example to find the duration or number of sessions
 by a user.
 
+#### WARNING
 Caution! Aggregation can introduce data leakage. Records should only be aggregated from
 within the training set at training time, and the test set at predict time. To
 ensure this is the case, any code that performs aggregation can be wrapped in a
