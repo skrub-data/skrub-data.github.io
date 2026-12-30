@@ -217,13 +217,13 @@ for num_transformer in [
 
 ```none
 Cross-validation R2 scores for StandardScaler (higher is better):
-[0.84708011 0.83902817 0.85563235]
+[0.84871346 0.8394567  0.85072055]
 
 Cross-validation R2 scores for QuantileTransformer (higher is better):
-[0.76354587 0.77372156 0.77101695]
+[0.76799074 0.78077582 0.76494861]
 
 Cross-validation R2 scores for SquashingScaler (higher is better):
-[0.88754876 0.89506422 0.90689605]
+[0.88788503 0.89536077 0.90742376]
 ```
 
 <!-- GENERATED FROM PYTHON SOURCE LINES 200-203 -->
@@ -232,8 +232,8 @@ On the employee salaries dataset, the [`SquashingScaler`](../reference/generated
 better than [`StandardScaler`](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html#sklearn.preprocessing.StandardScaler) and [`QuantileTransformer`](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.QuantileTransformer.html#sklearn.preprocessing.QuantileTransformer) on all
 cross-validation folds.
 
-**Total running time of the script:** (0 minutes 26.056 seconds)
+**Total running time of the script:** (0 minutes 27.948 seconds)
 
-**Estimated memory usage:**  535 MB
+**Estimated memory usage:**  555 MB
 
 <a id="sphx-glr-download-auto-examples-0100-squashing-scaler-py"></a>
